@@ -1,0 +1,520 @@
+{
+  "schema_version": "1.0",
+  "edition": "evening",
+  "published_at": "2026-11-28T17:57:21+01:00",
+  "language": "de-CH",
+  "publish": true,
+  "items": [
+    {
+      "id": "politik-abstimmung-29-november",
+      "section": "Politik",
+      "headline": "Abstimmungssonntag: Vier eidgenössische Vorlagen an der Urne",
+      "summary": "Am Sonntag, 29. November, entscheiden die Stimmberechtigten über vier eidgenössische Vorlagen: eine Erhöhung der Mehrwertsteuer von 8,1 auf 8,5 Prozent zur Teilfinanzierung der 13. AHV-Rente, die «Fairness-Initiative» der Mitte gegen die Heiratsstrafe bei der direkten Bundessteuer, die Volksinitiative zur Einschränkung von lautem Feuerwerk sowie eine Änderung des Kriegsmaterialgesetzes, gegen die das Referendum ergriffen wurde. Die Mehrwertsteuererhöhung soll jährlich rund 1,4 Milliarden Franken einbringen, Lebensmittel und Medikamente wären davon ausgenommen; die Gesetzesänderung würde Exporte an 36 Partnerstaaten unter Bedingungen auch bei bewaffneten Konflikten erlauben und die Weitergabe an Drittstaaten lockern. In der letzten Leewas-Umfrage von 20 Minuten und Tamedia von Mitte November lagen die Mehrwertsteuervorlage (57 Prozent Nein) und die Fairness-Initiative (59 Prozent Nein) im Nein-Trend, die Feuerwerksinitiative mit 62 Prozent im Ja; beim Kriegsmaterialgesetz zeichnete sich mit 49 zu 48 Prozent ein knappes Rennen ab. Erste Resultate werden am Sonntagnachmittag erwartet.",
+      "sources": [
+        {
+          "name": "20 Minuten: Liveticker zu 13. AHV-Rente (MWST) und Fairness-Initiative",
+          "url": "https://www.20min.ch/story/abstimmung-schweiz-13-ahv-rente-mwst-und-fairness-initiative-im-liveticker-103670553",
+          "published_at": "2026-11-20T11:05:33+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "20 Minuten: Liveticker zu Kriegsmaterialgesetz und Feuerwerksinitiative",
+          "url": "https://www.20min.ch/story/abstimmungssonntag-im-liveticker-kriegsmaterialgesetz-und-feuerwerksinitiative-103670555",
+          "published_at": "2026-11-20T13:58:22+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-11-28-evening/politik-abstimmung-29-november-1024-r01.jpg",
+        "alt": "Flache Illustration: eine Hand wirft ein leeres Stimmcouvert in eine schlichte Urne, daneben vier gestapelte Couverts.",
+        "caption": "Symbolbild zum Abstimmungssonntag",
+        "credit": "Front News",
+        "status": "ready"
+      },
+      "lead": true
+    },
+    {
+      "id": "politik-mitte-delegierte-winterthur",
+      "section": "Politik",
+      "headline": "Mitte-Delegierte sagen Nein zur AKW-Vorlage und lehnen Grüne Bundesratskandidatin ab",
+      "summary": "Die Delegierten der Mitte Schweiz haben am Samstag in Winterthur nach langer Debatte mit 134 zu 85 Stimmen bei 13 Enthaltungen die Nein-Parole zur AKW-Vorlage beschlossen, über die am 28. Februar 2027 abgestimmt wird. Die Mitte-Frauen hatten ein Nein beantragt, die Sektion Ü60 ein Ja. Deutliche Ja-Parolen fassten die Delegierten zum Wirtschaftsabkommen der EFTA-Staaten mit Malaysia und zur Vorlage über die Gesamtarbeitsverträge. Parteipräsident Philipp Matthias Bregy erteilte der Grünen Kandidatin Delphine Klopfenstein Broggini für die Bundesratswahl vom 9. Dezember eine Absage, kritisierte aber die eingeschränkte Auswahl mit den SVP-Kandidaten Thomas Aeschi und Michael Graber, ohne eine Präferenz zu nennen.",
+      "sources": [
+        {
+          "name": "SRF: Die Mitte will keine neuen Atomkraftwerke zulassen",
+          "url": "https://www.srf.ch/news/schweiz/delegiertenversammlung-die-mitte-will-keine-neuen-atomkraftwerke-zulassen",
+          "published_at": "2026-11-28T15:05:17+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "swissinfo.ch (Keystone-SDA): Mitte sagt Ja zu Malaysia-Abkommen und Lohn-Vorlage",
+          "url": "https://www.swissinfo.ch/ger/mitte-schweiz-sagt-ja-zu-malaysia-abkommen-und-lohn-vorlage/92452220",
+          "published_at": "2026-11-28T13:35:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "RTS: Le Centre exclut la candidate des Verts",
+          "url": "https://www.rts.ch/info/suisse/2026/article/succession-parmelin-le-centre-exclut-la-candidate-des-verts-29430975.html",
+          "published_at": "2026-11-28T14:11:20+01:00",
+          "updated_at": "2026-11-28T17:40:33+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-11-28-evening/politik-mitte-delegierte-winterthur-1024-r01.jpg",
+        "alt": "Flache Illustration: ein Saal mit leeren Stuhlreihen von hinten, davor ein Rednerpult und hochgehaltene leere Stimmkarten.",
+        "caption": "Symbolbild zur Delegiertenversammlung der Mitte",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "politik-bundesratswahl-video-grueter",
+      "section": "Politik",
+      "headline": "Bundesratswahl: Neues Video zur Bundeshaus-Rangelei, Grüter relativiert Blocher-Kritik",
+      "summary": "Ein vom «Tages-Anzeiger» veröffentlichtes Video zeigt weitere Szenen des Gerangels der beiden offiziellen SVP-Bundesratskandidaten Thomas Aeschi und Michael Graber mit Sicherheitskräften im Bundeshaus im Juni 2024. Laut SRF ist darauf zu sehen, wie Graber nach einer ersten Intervention der Polizei erneut die Konfrontation sucht, während Aeschi weggeführt wird; beide räumten gegenüber der Zeitung Fehlverhalten ein. Der Vorfall ereignete sich während des Besuchs des ukrainischen Parlamentspräsidenten Ruslan Stefantschuk, als eine Treppe im Bundeshaus gesperrt war. Gleichzeitig versuchte SVP-Vizefraktionschef Franz Grüter, der das Auswahlverfahren leitete, in einem SRF-Interview die Kritik von alt Bundesrat Christoph Blocher am Zweierticket zu relativieren; die Wahl findet am 9. Dezember statt.",
+      "sources": [
+        {
+          "name": "SRF: Neues Video zeigt weitere Details der Bundeshaus-Rangelei",
+          "url": "https://www.srf.ch/news/schweiz/handgemenge-im-bundeshaus-neues-video-zeigt-weitere-details-der-bundeshaus-rangelei",
+          "published_at": "2026-11-28T14:48:42+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "SRF: Vize-Fraktionschef Franz Grüter relativiert Blochers Kritik",
+          "url": "https://www.srf.ch/news/schweiz/svp-ticket-in-der-kritik-vize-fraktionschef-franz-grueter-relativiert-blochers-kritik",
+          "published_at": "2026-11-28T14:29:41+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-11-28-evening/politik-bundesratswahl-video-grueter-1024-r01.jpg",
+        "alt": "Flache Illustration: eine breite Steintreppe mit gespanntem Absperrband, im Vordergrund die Silhouette einer Videokamera auf einem Stativ.",
+        "caption": "Symbolbild zur Debatte um die SVP-Kandidaturen",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "politik-ausserrhoden-standesinitiative",
+      "section": "Politik",
+      "headline": "Ausserrhoden will zweiten Wahlgang bei Nationalratswahlen ermöglichen",
+      "summary": "Der Kanton Appenzell Ausserrhoden will mit einer Standesinitiative erreichen, dass Kantone mit nur einem Nationalratssitz das Wahlsystem ändern können. Heute ist dort gewählt, wer im ersten Wahlgang am meisten Stimmen erhält, auch ohne absolute Mehrheit; künftig sollen die betroffenen Kantone freiwillig einen zweiten Wahlgang einführen dürfen. Betroffen wären neben Ausserrhoden auch Appenzell Innerrhoden, Glarus, Nidwalden, Obwalden und Uri. Als Beispiel nennt SRF die Wahl von 2015 in Ausserrhoden, bei der der Sieger 36 Prozent der Stimmen erreichte; über die Initiative muss das eidgenössische Parlament entscheiden.",
+      "sources": [
+        {
+          "name": "SRF: Ausserrhoden will Wahlkrimi in zwei Akten",
+          "url": "https://www.srf.ch/news/schweiz/ausserrhoder-standesinitiative-nationalratswahlen-ausserrhoden-will-wahlkrimi-in-zwei-akten",
+          "published_at": "2026-11-28T08:27:25+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-11-28-evening/politik-ausserrhoden-standesinitiative-1024-r01.jpg",
+        "alt": "Flache Illustration: zwei nebeneinanderstehende Wahlurnen, verbunden durch einen geschwungenen Pfeil, vor sanften Hügeln.",
+        "caption": "Symbolbild zur Wahl in zwei Wahlgängen",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wirtschaft-zuckerrueben-ernte",
+      "section": "Wirtschaft",
+      "headline": "Zuckerrübenernte fällt rund 30 Prozent tiefer aus",
+      "summary": "Die Schweizer Zuckerrübenbauern ernten in diesem Jahr laut ihrem Verband rund 30 Prozent weniger als im Durchschnitt. Nicolas Wermeille, Geschäftsführer des Verbands der Schweizer Zuckerrübenpflanzer, spricht von einem «katastrophalen» Jahr: Wegen Hitze und Wassermangels seien die Rüben kleiner und von minderer Qualität, zudem hätten Schädlinge ideale Bedingungen gehabt. Einige Produzenten hätten ihre gesamte Ernte verloren; nur ein Teil der Betroffenen sei versichert. Die Rüben werden derzeit unter anderem in der Zuckerfabrik Aarberg angeliefert.",
+      "sources": [
+        {
+          "name": "SRF/RSI: «Katastrophales» Jahr für Zuckerbauern",
+          "url": "https://www.srf.ch/news/dialog/rund-ein-drittel-weniger-rueben-katastrophales-jahr-fuer-zuckerbauern-koennte-folgen-haben",
+          "published_at": "2026-11-28T06:57:02+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-11-28-evening/wirtschaft-zuckerrueben-ernte-1024-r01.jpg",
+        "alt": "KI-generiertes, fotoähnliches Symbolbild: ein Haufen erdiger Zuckerrüben am Rand eines abgeernteten Feldes im Herbstlicht.",
+        "caption": "Symbolbild zur Zuckerrübenernte",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wirtschaft-basler-rheinhafen-kran",
+      "section": "Wirtschaft",
+      "headline": "Basler Rheinhafen erhält grössten Containerkran der Schweiz",
+      "summary": "Im Basler Rheinhafen steht ein neuer Containerkran, der rund 700 Tonnen wiegt und 35 Meter hoch ist; laut SRF ist er der grösste der Schweiz. Er lädt Container zwischen Schiffen, Lastwagen und Güterzügen um. Der alte, seit über 20 Jahren genutzte Kran bleibe parallel in Betrieb, womit sich die Umschlagkapazität verdopple, sagt Daniel Kaufmann vom Betreiber Contargo. Die Investition folgt auf einen Sommer, in dem wegen historisch tiefer Pegelstände monatelang keine Schiffe nach Basel fahren konnten.",
+      "sources": [
+        {
+          "name": "SRF: Basler Rheinhafen erhält grössten Kran der Schweiz",
+          "url": "https://www.srf.ch/news/schweiz/wichtiger-gueterumschlagplatz-35-meter-hoch-basler-rheinhafen-erhaelt-groessten-kran-der-schweiz",
+          "published_at": "2026-11-28T10:07:15+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-11-28-evening/wirtschaft-basler-rheinhafen-kran-1024-r01.jpg",
+        "alt": "Flache Illustration: ein grosser Portalkran hebt einen Container von einem Flussschiff, daneben ein Güterzug.",
+        "caption": "Symbolbild zum Containerumschlag am Rhein",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-zuerich-warehouse-pfefferspray",
+      "section": "Zürich & Regionen",
+      "headline": "Erneut Pfefferspray im Zürcher Club Warehouse",
+      "summary": "Im Warehouse Club in Zürich-Altstetten ist am späten Freitagabend erneut Pfefferspray versprüht worden, rund zwei Wochen nach einem ersten Vorfall im selben Lokal. Gäste flüchteten hustend ins Freie; die Stadtpolizei Zürich bestätigte einen Einsatz, auch der Rettungsdienst rückte aus. Laut «20 Minuten» stehen die Pfefferspray-Vorfälle in der Zürcher Ausgangsszene im Zusammenhang mit Entreissdiebstählen. Die Veranstalter bedauerten den Vorfall und verwiesen auf bereits verschärfte Eingangskontrollen.",
+      "sources": [
+        {
+          "name": "20 Minuten: Zweiter Pfefferspray-Vorfall im Warehouse innert zwei Wochen",
+          "url": "https://www.20min.ch/story/diebstahl-masche-wieder-pfefferspray-im-warehouse-meide-jetzt-ausgang-in-zuerich-103675094",
+          "published_at": "2026-11-28T15:42:27+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Blick: Erneute Attacke mit Pfefferspray im Club Warehouse",
+          "url": "https://www.blick.ch/schweiz/erneute-attacke-mit-pfefferspray-im-club-warehouse-in-zuerich/ncq84k8",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-11-28-evening/regionen-zuerich-warehouse-pfefferspray-1024-r01.jpg",
+        "alt": "Flache Illustration: ein leerer Club-Eingang bei Nacht mit offener Notausgangstür, davor ein Blaulicht.",
+        "caption": "Symbolbild zum Vorfall im Zürcher Nachtleben",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-st-moritz-dior-einbruch",
+      "section": "Zürich & Regionen",
+      "headline": "St. Moritz: Auto bei Einbruchsversuch in Luxusboutique gefahren",
+      "summary": "In St. Moritz GR ist am frühen Samstagmorgen um 4.20 Uhr bei einem Einbruchsversuch ein Auto in das Schaufenster einer Dior-Filiale gefahren. Die Täter flüchteten, wie die Kantonspolizei Graubünden gegenüber Keystone-SDA bestätigte. Die Polizei leitete eine Fahndung ein. Die Höhe des Schadens war am Samstag noch offen.",
+      "sources": [
+        {
+          "name": "watson (Keystone-SDA): Auto fährt bei Einbruchversuch in Dior-Filiale",
+          "url": "https://www.watson.ch/schweiz/polizeirapport/231152451-st-moritz-auto-faehrt-bei-einbruchversuch-in-dior-filiale",
+          "published_at": "2026-11-28T13:44:15+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "swissinfo.ch (Keystone-SDA): Auto fährt in St. Moritz in Dior-Filiale",
+          "url": "https://www.swissinfo.ch/ger/einbruch%3a-auto-f%c3%a4hrt-in-st%2e-moritz-in-dior-filiale/92452682",
+          "published_at": "2026-11-28T13:07:47+01:00",
+          "updated_at": "2026-11-28T13:10:35+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-11-28-evening/regionen-st-moritz-dior-einbruch-1024-r01.jpg",
+        "alt": "Flache Illustration: ein zersplittertes Schaufenster einer leeren Boutique in einer verschneiten Gasse bei Nacht, davor Blaulicht.",
+        "caption": "Symbolbild zum Einbruch in St. Moritz",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "gesellschaft-epfl-roboterhand",
+      "section": "Gesellschaft",
+      "headline": "EPFL entwickelt Roboterhand, die selbstständig davonkrabbeln kann",
+      "summary": "Ein Forschungsteam der ETH Lausanne (EPFL) hat eine Roboterhand entwickelt, die sich vom Roboterarm lösen, auf ihren Fingern fortbewegen und selbstständig Gegenstände greifen kann. Die Hand kann mit bis zu sechs identischen Fingern mit Silikonspitzen ausgestattet werden. Je zwei beliebige Finger können eine Greifzange bilden, ähnlich wie der menschliche Daumen mit den übrigen Fingern. Damit wollen die Forschenden einige anatomische Grenzen der menschlichen Hand überwinden, an der sich die meisten Roboterhände orientieren.",
+      "sources": [
+        {
+          "name": "SRF: Diese Lausanner Roboterhand kann sich selbstständig fortbewegen",
+          "url": "https://www.srf.ch/news/dialog/sechs-finger-und-mehr-diese-lausanner-roboterhand-kann-sich-selbststaendig-fortbewegen",
+          "published_at": "2026-11-28T07:32:14+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-11-28-evening/gesellschaft-epfl-roboterhand-1024-r01.jpg",
+        "alt": "Flache Illustration: eine stilisierte sechsfingrige Roboterhand krabbelt wie eine Spinne über einen Labortisch zu einem Würfel.",
+        "caption": "Symbolbild zur Roboterhand der EPFL",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-caviezel-snowboard-sieg",
+      "section": "Sport",
+      "headline": "Snowboard: Caviezel gewinnt Weltcup-Auftakt in China",
+      "summary": "Der Bündner Alpin-Snowboarder Dario Caviezel hat zum Saisonauftakt den Parallel-Riesenslalom in Snow Ruyi in der chinesischen Region Zhangjiakou gewonnen. Bereits Schnellster der Qualifikation, setzte er sich im Final mit zwei Zehnteln Vorsprung gegen den Österreicher Benjamin Karl durch. Für den 31-Jährigen ist es der fünfte Weltcupsieg und der vierte im Parallel-Riesenslalom. Seinen letzten Sieg hatte er im März zum Saisonschluss in Kanada gefeiert.",
+      "sources": [
+        {
+          "name": "SRF: Caviezel lanciert Saison mit Paukenschlag",
+          "url": "https://www.srf.ch/sport/mehr-sport/snowboard/weltcup-snowboard-alpin-sieg-in-china-caviezel-lanciert-saison-mit-paukenschlag",
+          "published_at": "2026-11-28T08:58:35+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-11-28-evening/sport-caviezel-snowboard-sieg-1024-r01.jpg",
+        "alt": "KI-generiertes, fotoähnliches Symbolbild: ein Raceboard für Alpin-Snowboarding steht im frischen Schnee neben roten und blauen Torstangen.",
+        "caption": "Symbolbild zum Snowboard-Weltcup",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-wintersport-britschgi-podest",
+      "section": "Sport",
+      "headline": "Wintersport: Britschgi auf dem Podest, Dämpfer für Biathlon-Staffeln",
+      "summary": "Eiskunstläufer Lukas Britschgi hat am Grand Prix in Tokio mit 266,02 Punkten den dritten Platz hinter dem Amerikaner Ilia Malinin und dem Franzosen Kevin Aymoz belegt; Malinin hatte im Kurzprogramm einen Weltrekord aufgestellt. Im Biathlon-Weltcup in Kontiolahti wurden Amy Baserga und Niklas Hartweg in der Single-Mixed-Staffel nach einem missratenen Stehendschiessen Achte, die Mixed-Staffel kam auf Rang 15. Langläufer Valerio Grond schied im Klassik-Sprint von Kuusamo im Halbfinal aus und wurde Siebter. Beim Bob-Weltcup-Auftakt in Altenberg fuhr Michael Vogt im Zweierbob auf Rang 7.",
+      "sources": [
+        {
+          "name": "SRF: Podestplatz für Eiskunstläufer Britschgi – Vogt zum Auftakt 7.",
+          "url": "https://www.srf.ch/sport/mehr-sport/wintersport/news-aus-dem-wintersport-podestplatz-fuer-eiskunstlaeufer-britschgi-vogt-zum-auftakt-7",
+          "published_at": "2026-11-28T16:19:46+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "SRF: Schweizer Mixed-Staffeln in Kontiolahti schwer geschlagen",
+          "url": "https://www.srf.ch/sport/mehr-sport/biathlon/biathlon-weltcup-kontiolahti-schweizer-mixed-staffeln-schwer-geschlagen",
+          "published_at": "2026-11-28T16:36:59+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "SRF: Grond im Sprint von Kuusamo auf Rang 7",
+          "url": "https://www.srf.ch/sport/mehr-sport/langlauf/langlauf-sprints-in-kuusamo-grond-muss-sich-bei-vikes-premieren-sieg-mit-rang-7-begnuegen",
+          "published_at": "2026-11-28T14:33:30+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-11-28-evening/sport-wintersport-britschgi-podest-1024-r01.jpg",
+        "alt": "Flache Illustration: Schlittschuhe auf einer Eisfläche, daneben Biathlon-Zielscheiben und gekreuzte Langlaufski im Schnee.",
+        "caption": "Symbolbild zum Wintersport-Wochenende",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    }
+  ],
+  "handoff": {
+    "edition_id": "2026-11-28-evening",
+    "revision": 1,
+    "research_completed_at": "2026-11-28T17:53:29+01:00",
+    "ready_at": "2026-11-28T17:57:21+01:00",
+    "content_hash": "sha256:efa2264ecc922266d2a9c1d5b3c3948b90012ae9594b38f76b8e6854bfa90a17",
+    "image_rights": {
+      "politik-abstimmung-29-november": {
+        "rights": "ai_generated_own"
+      },
+      "politik-mitte-delegierte-winterthur": {
+        "rights": "ai_generated_own"
+      },
+      "politik-bundesratswahl-video-grueter": {
+        "rights": "ai_generated_own"
+      },
+      "politik-ausserrhoden-standesinitiative": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-zuckerrueben-ernte": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-basler-rheinhafen-kran": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-zuerich-warehouse-pfefferspray": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-st-moritz-dior-einbruch": {
+        "rights": "ai_generated_own"
+      },
+      "gesellschaft-epfl-roboterhand": {
+        "rights": "ai_generated_own"
+      },
+      "sport-caviezel-snowboard-sieg": {
+        "rights": "ai_generated_own"
+      },
+      "sport-wintersport-britschgi-podest": {
+        "rights": "ai_generated_own"
+      }
+    },
+    "media": {
+      "politik-abstimmung-29-november": {
+        "path": "media/politik-abstimmung-29-november-1024-r01.jpg",
+        "sha256": "d207ddb4dfffa8cf645dcdd6044a34decc62994dda72bb86a5e8d0c598830d33",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "created_at": "2026-11-28T17:57:21+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-11-28",
+        "original_generated_at_note": "date only; the GenerateImage tool returned no generation timestamp (generated shortly before the encode during the 2026-11-28 evening run, Europe/Zurich)",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/a57b114f59368738821586da38a4bf7f872a0efe388150e1220565f521f3e156.jpg",
+        "original_sha256": "a57b114f59368738821586da38a4bf7f872a0efe388150e1220565f521f3e156",
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern style, 4:3. A hand dropping a blank ballot envelope into a simple wooden ballot box, next to it four stacked plain envelopes in different muted colors, calm neutral background. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-mitte-delegierte-winterthur": {
+        "path": "media/politik-mitte-delegierte-winterthur-1024-r01.jpg",
+        "sha256": "11175cc5a3a4b84decaf9d6dad871b0f7ad24c1a803b4fc19b60b9363e0e1634",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "created_at": "2026-11-28T17:57:21+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-11-28",
+        "original_generated_at_note": "date only; the GenerateImage tool returned no generation timestamp (generated shortly before the encode during the 2026-11-28 evening run, Europe/Zurich)",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/124f03308b7c4e49e91b32387bbe8b6679e039c4c3b86e3e0332e3146488f858.jpg",
+        "original_sha256": "124f03308b7c4e49e91b32387bbe8b6679e039c4c3b86e3e0332e3146488f858",
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern style, 4:3. A conference hall seen from behind rows of empty chairs, raised blank voting cards in the air as simple shapes, a lectern on a stage, in the corner a small stylized cooling tower next to a wind turbine silhouette. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-bundesratswahl-video-grueter": {
+        "path": "media/politik-bundesratswahl-video-grueter-1024-r01.jpg",
+        "sha256": "6736d5e89ad9d5128bb50d5cc0c3c7563f017f79ffb231787f899f52dca7f848",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "created_at": "2026-11-28T17:57:21+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-11-28",
+        "original_generated_at_note": "date only; the GenerateImage tool returned no generation timestamp (generated shortly before the encode during the 2026-11-28 evening run, Europe/Zurich)",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/00304638a4488967de02534ccc73d5d17fbbf27277aacc64c5cef9f9af37cfb1.jpg",
+        "original_sha256": "00304638a4488967de02534ccc73d5d17fbbf27277aacc64c5cef9f9af37cfb1",
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern style, 4:3. A wide stone staircase in a generic grand interior hall with a barrier tape stretched across it, in the foreground the simple silhouette of a video camera on a tripod, empty scene. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-ausserrhoden-standesinitiative": {
+        "path": "media/politik-ausserrhoden-standesinitiative-1024-r01.jpg",
+        "sha256": "8e694e11ce5c61e1d21cd9132149433e762a450f7229fd112c7970de690aa4c1",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "created_at": "2026-11-28T17:57:21+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-11-28",
+        "original_generated_at_note": "date only; the GenerateImage tool returned no generation timestamp (generated shortly before the encode during the 2026-11-28 evening run, Europe/Zurich)",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/096657fc44775f21ec7ab7c5f1418bc3942fbd5faea48a961f4db88f235fd7c3.jpg",
+        "original_sha256": "096657fc44775f21ec7ab7c5f1418bc3942fbd5faea48a961f4db88f235fd7c3",
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern style, 4:3. Two simple ballot boxes side by side with a curved arrow leading from the first to the second, set before gentle green rolling hills with scattered farmhouses. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-zuckerrueben-ernte": {
+        "path": "media/wirtschaft-zuckerrueben-ernte-1024-r01.jpg",
+        "sha256": "e09cc198d29b0d8b1f4dde3693416d654e2e5fe0eaaa4d95b76349ba0c02d5b5",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "created_at": "2026-11-28T17:57:21+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-11-28",
+        "original_generated_at_note": "date only; the GenerateImage tool returned no generation timestamp (generated shortly before the encode during the 2026-11-28 evening run, Europe/Zurich)",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/d04b959a738ac372549928f7915890d7ec73adb58ddd05f1ea77d6f507f5aa28.jpg",
+        "original_sha256": "d04b959a738ac372549928f7915890d7ec73adb58ddd05f1ea77d6f507f5aa28",
+        "style": "photo-like AI image (symbolic)",
+        "prompt": "Photorealistic symbolic stock-style photograph, natural light, shallow depth of field, 4:3. A large pile of freshly harvested earthy sugar beets at the edge of a harvested brown field, overcast late autumn light, distant generic tree line. No people, no faces, no text, no letters, no numbers, no logos, no brand marks.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-basler-rheinhafen-kran": {
+        "path": "media/wirtschaft-basler-rheinhafen-kran-1024-r01.jpg",
+        "sha256": "47c55b23447b27f08434d1da949ba77a1a6ca094f67b1aa40e752005efa03e19",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "created_at": "2026-11-28T17:57:21+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-11-28",
+        "original_generated_at_note": "date only; the GenerateImage tool returned no generation timestamp (generated shortly before the encode during the 2026-11-28 evening run, Europe/Zurich)",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/fb2b168a6f2dc4360525694bdf2b2c64c6d9dfb8dde47b02715041f13facb86a.jpg",
+        "original_sha256": "fb2b168a6f2dc4360525694bdf2b2c64c6d9dfb8dde47b02715041f13facb86a",
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern style, 4:3. A large gantry container crane lifting a plain shipping container from a river barge onto a waiting freight train, calm river, generic industrial port. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-zuerich-warehouse-pfefferspray": {
+        "path": "media/regionen-zuerich-warehouse-pfefferspray-1024-r01.jpg",
+        "sha256": "269ce99caca148ed1475ba33046d1ef8698f20713c74c40c5b3bb2f5c05edc2f",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "created_at": "2026-11-28T17:57:21+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-11-28",
+        "original_generated_at_note": "date only; the GenerateImage tool returned no generation timestamp (generated shortly before the encode during the 2026-11-28 evening run, Europe/Zurich)",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/6bfa64052991c2351ff19972438a8e3222248c12f6002dea6ff558b891a5cefc.jpg",
+        "original_sha256": "6bfa64052991c2351ff19972438a8e3222248c12f6002dea6ff558b891a5cefc",
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern style, 4:3. An empty nightclub entrance at night with colored stage lights inside, an open emergency exit door, a blue emergency vehicle light glowing outside on the pavement. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-st-moritz-dior-einbruch": {
+        "path": "media/regionen-st-moritz-dior-einbruch-1024-r01.jpg",
+        "sha256": "59bdf8e0790f448bd4fa87e7f1df32d9be2394f4b8c19ee35e971e16d3c6081e",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "created_at": "2026-11-28T17:57:21+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-11-28",
+        "original_generated_at_note": "date only; the GenerateImage tool returned no generation timestamp (generated shortly before the encode during the 2026-11-28 evening run, Europe/Zurich)",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/7888a909d0f79a138601d092e633e332c42b5f3f242e583718a98a9cf2286c16.jpg",
+        "original_sha256": "7888a909d0f79a138601d092e633e332c42b5f3f242e583718a98a9cf2286c16",
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern style, 4:3. A shattered display window of an empty generic boutique in a snowy mountain village lane at night, blue police light reflecting on the snow, no cars visible. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "gesellschaft-epfl-roboterhand": {
+        "path": "media/gesellschaft-epfl-roboterhand-1024-r01.jpg",
+        "sha256": "d41be0413065bfa97e74634df252f5ced60b1ac41adb35e848468f0906c72ad6",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "created_at": "2026-11-28T17:57:21+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-11-28",
+        "original_generated_at_note": "date only; the GenerateImage tool returned no generation timestamp (generated shortly before the encode during the 2026-11-28 evening run, Europe/Zurich)",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/5bc20f9fc1faeef51a2c1d245ac3ccf7ea516def327b3bbc62366fe27f4aad15.jpg",
+        "original_sha256": "5bc20f9fc1faeef51a2c1d245ac3ccf7ea516def327b3bbc62366fe27f4aad15",
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern style, 4:3. A stylized robotic hand with six identical segmented fingers and soft rounded fingertips walking like a spider across a clean laboratory table toward a small cube, detached robot arm in the background. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-caviezel-snowboard-sieg": {
+        "path": "media/sport-caviezel-snowboard-sieg-1024-r01.jpg",
+        "sha256": "674440b8ac0d7016142df72ca6d1bc44ff6fff071b1cc8adeb2ac5ff5b5f41cc",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "created_at": "2026-11-28T17:57:21+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-11-28",
+        "original_generated_at_note": "date only; the GenerateImage tool returned no generation timestamp (generated shortly before the encode during the 2026-11-28 evening run, Europe/Zurich)",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/0173a6a38df9da7cea98527069533ce59682fa2eca2b0c7f8c3f05fc2d7cccb2.jpg",
+        "original_sha256": "0173a6a38df9da7cea98527069533ce59682fa2eca2b0c7f8c3f05fc2d7cccb2",
+        "style": "photo-like AI image (symbolic)",
+        "prompt": "Photorealistic symbolic stock-style photograph, natural light, shallow depth of field, 4:3. A hard-boot alpine racing snowboard standing upright in fresh groomed snow beside red and blue slalom gate poles on an empty piste, clear winter sky, mountains softly blurred. No people, no faces, no text, no letters, no numbers, no logos, no brand marks.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-wintersport-britschgi-podest": {
+        "path": "media/sport-wintersport-britschgi-podest-1024-r01.jpg",
+        "sha256": "bab2e89db3f1fdfffb47bc65330891ece5a35bbd7628067c62475fdcc39f470c",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "created_at": "2026-11-28T17:57:21+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-11-28",
+        "original_generated_at_note": "date only; the GenerateImage tool returned no generation timestamp (generated shortly before the encode during the 2026-11-28 evening run, Europe/Zurich)",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/22c362cf9dad9233d0d57a7a4f60fc88e7bef0ecd3b0baca5597f07da1f9feca.jpg",
+        "original_sha256": "22c362cf9dad9233d0d57a7a4f60fc88e7bef0ecd3b0baca5597f07da1f9feca",
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern style, 4:3. A pair of figure skates resting on a smooth ice surface, beside them a row of round biathlon targets and crossed cross-country skis in snow, wintry pastel palette. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      }
+    }
+  }
+}
