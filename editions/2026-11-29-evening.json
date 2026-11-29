@@ -1,0 +1,591 @@
+{
+  "schema_version": "1.0",
+  "edition": "evening",
+  "published_at": "2026-11-29T18:02:13+01:00",
+  "language": "de-CH",
+  "publish": true,
+  "items": [
+    {
+      "id": "politik-ahv-mwst-nein",
+      "section": "Politik",
+      "headline": "Volk und Stände lehnen Mehrwertsteuer-Erhöhung für die 13. AHV-Rente ab",
+      "summary": "Die Stimmberechtigten haben die Zusatzfinanzierung der 13. AHV-Rente über die Mehrwertsteuer mit 55,2 Prozent Nein abgelehnt, auch 24 von 26 Kantonen sagten Nein. Vorgesehen war eine Erhöhung des Normalsatzes um 0,4 auf 8,5 Prozent sowie des Sondersatzes für Beherbergung auf 4,0 Prozent. Die 13. Rente wird trotzdem im Dezember erstmals ausbezahlt; Bundesrätin Elisabeth Baume-Schneider bezeichnete die Lage der AHV als ernst und sagte, bei der Suche nach neuen Lösungen dürfe kein Vorschlag tabu sein. Die SP lehnt ein höheres Rentenalter weiterhin ab und sieht die Gegner in der Pflicht, die FDP will die gesamte AHV-Finanzierung neu angehen und fordert einen runden Tisch.",
+      "sources": [
+        {
+          "name": "SRF: Die Finanzierung der 13. AHV wird von Volk und Ständen abgelehnt",
+          "url": "https://www.srf.ch/news/abstimmungssonntag-die-finanzierung-der-13-ahv-wird-von-volk-und-staenden-abgelehnt",
+          "published_at": null,
+          "updated_at": "2026-11-29T17:32:06+01:00"
+        },
+        {
+          "name": "20 Minuten: Volk lehnt MWST-Erhöhung ab – Reaktionen der Parteien",
+          "url": "https://www.20min.ch/story/13-ahv-rente-stimmvolk-lehnt-hoehere-mehrwertsteuer-ab-103668601",
+          "published_at": "2026-11-29T16:10:36+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "20 Minuten: «Situation der AHV ist ernst»: Bundesrat zu den Resultaten",
+          "url": "https://www.20min.ch/story/medienkonferenz-das-sagt-der-bundesrat-zu-den-abstimmungsresultaten-103672958",
+          "published_at": "2026-11-29T14:58:41+01:00",
+          "updated_at": "2026-11-29T16:38:39+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-11-29-evening/politik-ahv-mwst-nein-1024-r01.jpg",
+        "alt": "Flache Illustration: ein leeres Sparschwein neben einem Stapel Münzen und einem Kalenderblatt, daneben eine Waage im Gleichgewicht.",
+        "caption": "Symbolbild zur Finanzierung der 13. AHV-Rente",
+        "credit": "Front News",
+        "status": "ready"
+      },
+      "lead": true
+    },
+    {
+      "id": "politik-kriegsmaterialgesetz-ja",
+      "section": "Politik",
+      "headline": "Stimmvolk sagt Ja zur Lockerung des Kriegsmaterialgesetzes",
+      "summary": "Die Änderung des Kriegsmaterialgesetzes ist mit 54,3 Prozent Ja angenommen worden, die Stimmbeteiligung lag bei rund 48 Prozent. Sie erleichtert die Ausfuhr von Rüstungsgütern in 36 westliche Partnerstaaten, die unter bestimmten Voraussetzungen auch dann in der Schweiz einkaufen dürfen, wenn sie selbst in einen bewaffneten Konflikt verwickelt sind. Befürworter wie Mitte-Ständerätin Marianne Binder verweisen auf die veränderte Sicherheitslage, Gegner wie EVP-Nationalrat Marc Jost auf ein Gefühl der Unsicherheit und das deutlich grössere Kampagnenbudget der Ja-Seite. Bundespräsident Guy Parmelin betonte, die Schweiz halte an Neutralität und humanitärer Tradition fest; die Ukraine profitiert von der Änderung nicht.",
+      "sources": [
+        {
+          "name": "SRF: Stimmbevölkerung sagt Ja zur Änderung des Kriegsmaterialgesetzes",
+          "url": "https://www.srf.ch/news/abstimmungssonntag-stimmbevoelkerung-sagt-ja-zur-aenderung-des-kriegsmaterialgesetzes",
+          "published_at": null,
+          "updated_at": "2026-11-29T17:51:23+01:00"
+        },
+        {
+          "name": "swissinfo.ch: Ja zur Lockerung des Kriegsmaterialgesetzes",
+          "url": "https://www.swissinfo.ch/ger/abstimmungen/kriegsmaterialgesetz-der-ausgang-ist-ungewiss/92436261",
+          "published_at": "2026-11-29T17:20:20+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-11-29-evening/politik-kriegsmaterialgesetz-ja-1024-r01.jpg",
+        "alt": "Flache Illustration: verschlossene, unbeschriftete Transportkisten auf einer Laderampe, daneben eine Waage.",
+        "caption": "Symbolbild zur Abstimmung über das Kriegsmaterialgesetz",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "politik-feuerwerksinitiative-ja",
+      "section": "Politik",
+      "headline": "Feuerwerksinitiative angenommen: Lautes Feuerwerk für Private wird verboten",
+      "summary": "Die Feuerwerksinitiative ist mit 59,8 Prozent Ja und in allen Kantonen angenommen worden; am höchsten war die Zustimmung in Basel-Stadt mit 70,2 Prozent, am tiefsten im Tessin mit 52,9 Prozent. Verkauf und privater Gebrauch von knallendem Feuerwerk werden damit grundsätzlich verboten, leise Pyrotechnik wie Vulkane bleibt erlaubt, und Kantone können für überregional bedeutende Anlässe Ausnahmen bewilligen. Die Initianten und der Schweizer Tierschutz sprechen von einem Erfolg für Tiere und Umwelt, die Gegner fordern eine Umsetzung mit Augenmass. Das Parlament hat zwei Jahre Zeit für die Umsetzung, bis dahin gelten die bisherigen Regeln.",
+      "sources": [
+        {
+          "name": "swissinfo.ch: Schweizer Stimmvolk sagt deutlich Ja zur Feuerwerksinitiative",
+          "url": "https://www.swissinfo.ch/ger/abstimmungen/abstimmung-29-11-2026-feuerwerksinitiative/92450268",
+          "published_at": "2026-11-29T16:30:00+01:00",
+          "updated_at": "2026-11-29T17:09:21+01:00"
+        },
+        {
+          "name": "20 Minuten: Schweiz sagt Ja zum Feuerwerksverbot",
+          "url": "https://www.20min.ch/story/feuerwerksverbot-schweiz-sagt-ja-zur-feuerwerksinitiative-103666798",
+          "published_at": "2026-11-29T16:12:13+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "SRF: Volk und Stände nehmen Feuerwerksinitiative deutlich an",
+          "url": "https://www.srf.ch/news/abstimmungssonntag-volk-und-staende-nehmen-feuerwerksinitiative-deutlich-an",
+          "published_at": null,
+          "updated_at": "2026-11-29T16:25:24+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-11-29-evening/politik-feuerwerksinitiative-ja-1024-r01.jpg",
+        "alt": "KI-generiertes Symbolbild: unangezündete Feuerwerksraketen liegen in einer Kartonschachtel auf einem verschneiten Holztisch, im Hintergrund ein dunkler Winterhimmel.",
+        "caption": "Symbolbild zur angenommenen Feuerwerksinitiative",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "politik-fairness-initiative-nein",
+      "section": "Politik",
+      "headline": "Fairness-Initiative der Mitte gegen die Heiratsstrafe scheitert",
+      "summary": "Die Volksinitiative der Mitte für eine faire Bundessteuer für Ehepaare ist mit 58,9 Prozent Nein abgelehnt worden. Knappe Ja-Mehrheiten gab es nur in Appenzell Innerrhoden, Schaffhausen und Uri, am deutlichsten war das Nein in Basel-Stadt und der Waadt. Die Initiative wollte die gemeinsame Steuererklärung beibehalten, Verheiratete gegenüber Unverheirateten aber nicht benachteiligen; Gegner warnten vor Widersprüchen zur bereits beschlossenen Individualbesteuerung. Bundesrätin Karin Keller-Sutter sagte, das Volk habe damit den Entscheid für die Individualbesteuerung bestätigt.",
+      "sources": [
+        {
+          "name": "SRF: Stimmvolk sagt Nein zur Initiative gegen Heiratsstrafe",
+          "url": "https://www.srf.ch/news/abstimmungssonntag-stimmvolk-sagt-nein-zur-initiative-gegen-heiratsstrafe",
+          "published_at": null,
+          "updated_at": "2026-11-29T17:40:15+01:00"
+        },
+        {
+          "name": "20 Minuten: Bundesrat zu den Abstimmungsresultaten",
+          "url": "https://www.20min.ch/story/medienkonferenz-das-sagt-der-bundesrat-zu-den-abstimmungsresultaten-103672958",
+          "published_at": "2026-11-29T14:58:41+01:00",
+          "updated_at": "2026-11-29T16:38:39+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-11-29-evening/politik-fairness-initiative-nein-1024-r01.jpg",
+        "alt": "Flache Illustration: zwei Eheringe liegen auf einem leeren Formular neben einem Taschenrechner und einem Stift.",
+        "caption": "Symbolbild zur Abstimmung über die Ehepaarbesteuerung",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "politik-freiburg-staatsrat-demierre",
+      "section": "Politik",
+      "headline": "Freiburg: SVP-Staatsrat Philippe Demierre knapp abgewählt",
+      "summary": "Im zweiten Wahlgang der Freiburger Staatsratswahlen hat der bisherige SVP-Staatsrat Philippe Demierre die Wiederwahl um 233 Stimmen verpasst: Er erhielt 34'645 Stimmen, die grüne Staatsrätin Sylvie Bonvin-Sansonnens 34'878. Gewählt wurden neben ihr Markus Julmy (Mitte) sowie Lise-Marie Graden und Stephanie Tschopp (beide SP). Zusammen mit den im ersten Wahlgang gewählten Romain Collaud, Didier Castella (beide FDP) und Marie-France Roth Pasquier (Mitte) besteht die Regierung neu aus vier bürgerlichen und drei rot-grünen Mitgliedern. Die SVP ist damit nicht mehr im Freiburger Staatsrat vertreten.",
+      "sources": [
+        {
+          "name": "watson (Keystone-SDA): Staatsrat Demierre abgewählt – Rot-Grün holt dritten Sitz",
+          "url": "https://www.watson.ch/schweiz/sp/705524839-pleite-fuer-die-svp-in-freiburg-staatsrat-demierre-abgewaehlt",
+          "published_at": "2026-11-29T14:26:17+01:00",
+          "updated_at": "2026-11-29T16:09:45+01:00"
+        },
+        {
+          "name": "swissinfo.ch: Freiburger SVP-Staatsrat Philippe Demierre nicht wiedergewählt",
+          "url": "https://www.swissinfo.ch/ger/freiburger-svp-staatsrat-philippe-demierre-nicht-wiedergew%c3%a4hlt/92456907",
+          "published_at": "2026-11-29T14:44:04+01:00",
+          "updated_at": "2026-11-29T14:45:35+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-11-29-evening/politik-freiburg-staatsrat-demierre-1024-r01.jpg",
+        "alt": "Flache Illustration: leere Stühle um einen ovalen Sitzungstisch in einem hellen Raum mit grossen Fenstern.",
+        "caption": "Symbolbild zur Freiburger Staatsratswahl",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-zuerich-alterswohnungen-nein",
+      "section": "Zürich & Regionen",
+      "headline": "Stadt Zürich lehnt Quoten für Alterswohnungen ab",
+      "summary": "Die Stimmberechtigten der Stadt Zürich haben die SVP-Initiative, die 20 Prozent der städtischen Wohnungen für Menschen über 60 reservieren wollte, mit gut 73 Prozent Nein abgelehnt. Auch der Gegenvorschlag des Gemeinderats scheiterte mit knapp 53 Prozent Nein; er sah eine flexible Quote entsprechend dem Seniorenanteil in der Bevölkerung und zusätzliche 100 Millionen Franken für die Stiftung Alterswohnungen vor. Stadtrat und Gemeinderat hatten die Initiative abgelehnt, weil eine fixe Quote nicht zielführend sei. Gegen die Verknüpfung von Quote und Kredit im Gegenvorschlag hatten Juristen und die SVP zuvor rechtliche Einwände erhoben.",
+      "sources": [
+        {
+          "name": "SRF: Mehr Wohnraum für Senioren: Quotenregeln in Zürich scheitern",
+          "url": "https://www.srf.ch/news/abstimmung-stadt-zuerich-mehr-wohnraum-fuer-senioren-quotenregeln-in-zuerich-scheitern",
+          "published_at": null,
+          "updated_at": "2026-11-29T17:39:00+01:00"
+        },
+        {
+          "name": "NZZ: Initiative für mehr Alterswohnungen und Gegenvorschlag abgelehnt",
+          "url": "https://www.nzz.ch/zuerich/abstimmungen-in-zuerich-wird-die-stadt-mehr-alterswohnungen-erhalten-ld.10076555",
+          "published_at": "2026-11-29T12:37:41+01:00",
+          "updated_at": "2026-11-29T16:20:53+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-11-29-evening/regionen-zuerich-alterswohnungen-nein-1024-r01.jpg",
+        "alt": "Flache Illustration: ein mehrstöckiger Wohnblock mit Balkonen, auf einem Balkon stehen ein Gehstock und eine Pflanze.",
+        "caption": "Symbolbild zur Abstimmung über Alterswohnungen",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-wallis-flughafen-mindestlohn",
+      "section": "Zürich & Regionen",
+      "headline": "Wallis: Ja zum Flughafen-Gesetz, knappes Nein zum Mindestlohn",
+      "summary": "Die Walliser Stimmberechtigten haben mit 57 Prozent ein Gesetz angenommen, wonach eine neue Betriebsgesellschaft im Mehrheitsbesitz von Stadt Sitten und Kanton den Flughafen Sitten übernimmt. Künftig sollen sich alle Walliser Gemeinden an den Kosten beteiligen; die Regierung rechnet mit drei bis sechs Millionen Franken pro Jahr, Grüne, Teile der SP und Umweltverbände hatten dagegen das Referendum ergriffen. Einen kantonalen Mindestlohn von 22 Franken brutto pro Stunde mit Ausnahmen etwa für die Landwirtschaft lehnte das Stimmvolk mit 51,7 Prozent ab, die Differenz betrug weniger als 4000 Stimmen. Die Gewerkschaft Unia wertet das knappe Resultat als Signal an Arbeitgeber und Regierung.",
+      "sources": [
+        {
+          "name": "SRF: Wallis sagt deutlich Ja zum Flughafen Sitten",
+          "url": "https://www.srf.ch/news/abstimmungen-kanton-wallis-wallis-sagt-deutlich-ja-zum-flughafen-sitten",
+          "published_at": null,
+          "updated_at": "2026-11-29T15:59:38+01:00"
+        },
+        {
+          "name": "Le Temps (franz., Abo): Les Valaisans refusent un salaire minimum à 22 francs",
+          "url": "https://www.letemps.ch/suisse/valais/pour-moins-de-4000-voix-les-valaisans-refusent-un-salaire-minimum-a-22-francs-de-l-heure",
+          "published_at": "2026-11-29T16:43:06+01:00",
+          "updated_at": "2026-11-29T17:47:26+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-11-29-evening/regionen-wallis-flughafen-mindestlohn-1024-r01.jpg",
+        "alt": "Flache Illustration: ein kleines Propellerflugzeug auf einer Piste vor stilisierten Bergen, daneben eine Münze.",
+        "caption": "Symbolbild zu den Walliser Abstimmungen",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-kantonale-abstimmungen-ag-ur-bl",
+      "section": "Zürich & Regionen",
+      "headline": "Aargau senkt Einkommenssteuern, Uri lehnt höhere Autosteuer ab",
+      "summary": "Im Aargau hat das Stimmvolk mit 56 Prozent tieferen Einkommenssteuern zugestimmt; profitieren sollen vor allem Alleinstehende ab 55'000 und Verheiratete ab 110'000 Franken steuerbarem Einkommen, Kanton und Gemeinden verzichten auf 41 beziehungsweise 37 Millionen Franken pro Jahr. Regierung und bürgerliche Parlamentsmehrheit bezeichnen die Senkung wegen Mehreinnahmen aus neu bewerteten Liegenschaften als kostenneutral. In Uri lehnten 71,3 Prozent eine Erhöhung der seit 1998 unveränderten Strassenverkehrssteuer um zehn Prozent ab. In Basel-Landschaft nahmen 55 Prozent eine Initiative der Jungparteien an, die das U-Abo für Junge bis 25 auf einen Franken pro Tag verbilligt.",
+      "sources": [
+        {
+          "name": "SRF: Tiefere Einkommenssteuern im Aargau",
+          "url": "https://www.srf.ch/news/abstimmung-kanton-aargau-tiefere-einkommenssteuern-im-aargau",
+          "published_at": null,
+          "updated_at": "2026-11-29T16:19:27+01:00"
+        },
+        {
+          "name": "SRF: Höhere Strassenverkehrssteuern fallen in Uri deutlich durch",
+          "url": "https://www.srf.ch/news/abstimmung-kanton-uri-hoehere-strassenverkehrssteuern-fallen-im-volk-deutlich-durch",
+          "published_at": null,
+          "updated_at": "2026-11-29T17:29:53+01:00"
+        },
+        {
+          "name": "SRF: Baselland: ÖV-Abo für Junge wird billiger",
+          "url": "https://www.srf.ch/news/abstimmungen-baselland-oev-abo-fuer-junge-wird-billiger",
+          "published_at": null,
+          "updated_at": "2026-11-29T17:10:49+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-11-29-evening/regionen-kantonale-abstimmungen-ag-ur-bl-1024-r01.jpg",
+        "alt": "Flache Illustration: eine Urne mit Stimmzetteln neben einem kleinen Auto, einer Münze und einem Busbillett ohne Aufdruck.",
+        "caption": "Symbolbild zu den kantonalen Abstimmungen",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wirtschaft-just-eat-streik-golta",
+      "section": "Wirtschaft",
+      "headline": "Just-Eat-Kuriere streiken erneut, Stadtpräsident Golta unterstützt sie",
+      "summary": "Kurierinnen und Kuriere von Just Eat und dem Personaldienstleister Randstad haben am Samstag und Sonntag in Zürich erneut die Arbeit niedergelegt. Der Zürcher Stadtpräsident Raphael Golta (SP) erklärte in einer Videobotschaft auf dem Instagram-Profil der Gewerkschaft Syndicom seine «volle Solidarität» und kritisierte das Geschäftsmodell des Unternehmens. Just Eat streicht in der Schweiz 373 von rund 700 Stellen und will in der Deutschschweiz vermehrt auf selbstständige, pro Lieferung bezahlte Kuriere setzen, was die Firma mit Nachfrageschwankungen begründet. Die Streikenden fordern sechs Monatslöhne Abfindung und einen Härtefallfonds von einer Million Franken, Just Eat will kommende Woche den definitiven Sozialplan vorlegen.",
+      "sources": [
+        {
+          "name": "20 Minuten: «Volle Solidarität» für Kuriere: Golta legt sich mit Just Eat an",
+          "url": "https://www.20min.ch/story/just-eat-streik-zuercher-stadtpraesident-golta-unterstuetzt-die-kuriere-103675818",
+          "published_at": "2026-11-29T17:37:33+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "watson (Keystone-SDA): Just-Eat-Kuriere streiken erneut in Zürich",
+          "url": "https://www.watson.ch/schweiz/arbeitswelt/898986689-just-eat-kuriere-streiken-erneut-in-zuerich",
+          "published_at": "2026-11-29T15:19:43+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-11-29-evening/wirtschaft-just-eat-streik-golta-1024-r01.jpg",
+        "alt": "Flache Illustration: ein abgestelltes Velo am verschneiten Strassenrand, daneben eine leere orange Liefertasche.",
+        "caption": "Symbolbild zum Streik der Essenskuriere",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "gesellschaft-notenarchiv-parolari-winterthur",
+      "section": "Gesellschaft",
+      "headline": "Notenarchiv für Unterhaltungsmusik in Winterthur muss ausziehen",
+      "summary": "In einem Zivilschutzkeller in Winterthur lagern über 50'000 handbeschriebene Partituren, Arrangements und Solostimmen der gehobenen Unterhaltungsmusik. Zusammengetragen hat die Sammlung der 2019 verstorbene Dirigent Reto Parolari, der 1973 ein privates Orchester für dieses Genre gegründet hatte. Bis Ende Jahr müssen die Regale geräumt sein, eine neue Unterkunft für das Archiv ist laut SRF bisher nicht gefunden. Damit droht der Sammlung, die als europaweit bedeutend gilt, das Aus.",
+      "sources": [
+        {
+          "name": "SRF: Einmaliges Notenarchiv in Winterthur vor dem Aus",
+          "url": "https://www.srf.ch/news/schweiz/bye-bye-teleboy-notenarchiv-einmaliges-notenarchiv-in-winterthur-vor-dem-aus",
+          "published_at": null,
+          "updated_at": "2026-11-29T13:19:59+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-11-29-evening/gesellschaft-notenarchiv-parolari-winterthur-1024-r01.jpg",
+        "alt": "Flache Illustration: lange Metallregale voller Ordner und Notenmappen in einem Kellerraum, davor ein leerer Notenständer.",
+        "caption": "Symbolbild zum Winterthurer Notenarchiv",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-snowboard-duo-podest-wintersport",
+      "section": "Sport",
+      "headline": "Snowboard-Duo Casanova/von Siebenthal im Team-Final Zweite",
+      "summary": "Gian Casanova und Xenia von Siebenthal haben im Team-Parallel-Riesenslalom im chinesischen Snow Ruyi den 2. Platz belegt; im Final unterlagen sie dem deutschen Duo Stefan Baumeister/Melanie Hochreiter, nachdem von Siebenthal in ihrem Lauf von der Piste gerutscht war. Es ist der zweite Schweizer Podestplatz im zweiten Saisonrennen, nach dem Einzelsieg von Dario Caviezel am Samstag. Skispringer Sandro Hauswirth wurde einen Tag nach seinem ersten Weltcup-Podest im zweiten Springen in Kuusamo 13. Im Bob fuhr Debora Annen im Zweier auf Rang 6 und Sandro Vogt im Vierer auf Rang 7.",
+      "sources": [
+        {
+          "name": "SRF: Schweizer Snowboard-Duo auf Podest – Rang 13 für Hauswirth",
+          "url": "https://www.srf.ch/sport/mehr-sport/wintersport/news-aus-dem-wintersport-schweizer-snowboard-duo-auf-podest-rang-13-fuer-hauswirth",
+          "published_at": null,
+          "updated_at": "2026-11-29T17:47:24+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-11-29-evening/sport-snowboard-duo-podest-wintersport-1024-r01.jpg",
+        "alt": "KI-generiertes Symbolbild: zwei Reihen roter und blauer Torflaggen auf einer frisch präparierten, leeren Skipiste unter blauem Himmel.",
+        "caption": "Symbolbild zum Parallel-Riesenslalom im Snowboard",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-luoto-gotteron",
+      "section": "Sport",
+      "headline": "Fribourg-Gottéron holt Stürmer Joona Luoto von Kloten",
+      "summary": "Der von Verletzungen geplagte Meister Fribourg-Gottéron verpflichtet per sofort den finnischen Stürmer Joona Luoto vom EHC Kloten. Der 29-Jährige erhielt einen Vertrag bis Saisonende und soll die Ausfälle der schwedischen Teamstützen Marcus Sörensen und Jacob de la Rose kompensieren. Für Kloten hatte er in dieser Saison in 23 Spielen 11 Skorerpunkte erzielt, in der Saison 2023/24 kam er für den SC Bern auf 30 Punkte in 52 Spielen. Auch der HC Lugano reagierte auf Verletzungen und holte bis Saisonende Stürmer Dmytro Timashov.",
+      "sources": [
+        {
+          "name": "SRF: Stürmer Luoto wechselt per sofort von Kloten zu Freiburg",
+          "url": "https://www.srf.ch/sport/eishockey/eishockey-allgemein/news-aus-der-national-league-stuermer-luoto-wechselt-per-sofort-von-kloten-zu-freiburg",
+          "published_at": null,
+          "updated_at": "2026-11-29T10:37:49+01:00"
+        },
+        {
+          "name": "watson: Klotens Joona Luoto wechselt zu Gottéron",
+          "url": "https://www.watson.ch/sport/fliegender-wechsel/247870052-national-league-transfers-klotens-joona-luoto-wechselt-zu-gotteron",
+          "published_at": "2026-11-29T14:18:50+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-11-29-evening/sport-luoto-gotteron-1024-r01.jpg",
+        "alt": "Flache Illustration: ein Eishockeyschläger und ein Puck auf einer leeren Eisfläche, im Hintergrund eine leere Spielerbank.",
+        "caption": "Symbolbild zum Transfer in der National League",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    }
+  ],
+  "handoff": {
+    "edition_id": "2026-11-29-evening",
+    "revision": 1,
+    "research_completed_at": "2026-11-29T18:00:05+01:00",
+    "ready_at": "2026-11-29T18:02:13+01:00",
+    "content_hash": "sha256:e3ccadb8349784c3d26e63bb0705c1b171abde1c24f73b76259f9f22fd46bd97",
+    "image_rights": {
+      "politik-ahv-mwst-nein": {
+        "rights": "ai_generated_own"
+      },
+      "politik-kriegsmaterialgesetz-ja": {
+        "rights": "ai_generated_own"
+      },
+      "politik-feuerwerksinitiative-ja": {
+        "rights": "ai_generated_own"
+      },
+      "politik-fairness-initiative-nein": {
+        "rights": "ai_generated_own"
+      },
+      "politik-freiburg-staatsrat-demierre": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-zuerich-alterswohnungen-nein": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-wallis-flughafen-mindestlohn": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-kantonale-abstimmungen-ag-ur-bl": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-just-eat-streik-golta": {
+        "rights": "ai_generated_own"
+      },
+      "gesellschaft-notenarchiv-parolari-winterthur": {
+        "rights": "ai_generated_own"
+      },
+      "sport-snowboard-duo-podest-wintersport": {
+        "rights": "ai_generated_own"
+      },
+      "sport-luoto-gotteron": {
+        "rights": "ai_generated_own"
+      }
+    },
+    "media": {
+      "politik-ahv-mwst-nein": {
+        "path": "media/politik-ahv-mwst-nein-1024-r01.jpg",
+        "sha256": "6c29548a7d51510a83011e93b0b423c6850cb8d4af70e13d1eb36b720345f53c",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "created_at": "2026-11-29T18:02:12+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-11-29",
+        "original_generated_at_note": "date only; the GenerateImage tool returned no generation timestamp (generated shortly before the encode during the 2026-11-29 evening run, Europe/Zurich)",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/fde5dbdb146947b7657d097922ce213e4a688934da970bec4676c5360a4c246a.jpg",
+        "original_sha256": "fde5dbdb146947b7657d097922ce213e4a688934da970bec4676c5360a4c246a",
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern style, 4:3. An empty ceramic piggy bank next to a small stack of coins and a simple balance scale, a blank calendar sheet in the background, soft warm beige and blue palette. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-kriegsmaterialgesetz-ja": {
+        "path": "media/politik-kriegsmaterialgesetz-ja-1024-r01.jpg",
+        "sha256": "78a7b1e087ad881a9bdeca24908c4adb881ee28c85cccfc325a1c0aaef7e37c2",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "created_at": "2026-11-29T18:02:12+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-11-29",
+        "original_generated_at_note": "date only; the GenerateImage tool returned no generation timestamp (generated shortly before the encode during the 2026-11-29 evening run, Europe/Zurich)",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/4a6c0ecb28d3354ec858d90e8f7224ed717a1784551acc02206ffbaa0290a646.jpg",
+        "original_sha256": "4a6c0ecb28d3354ec858d90e8f7224ed717a1784551acc02206ffbaa0290a646",
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern style, 4:3. Several closed plain olive-green transport crates stacked on a loading ramp of a warehouse, a simple balance scale standing beside them, muted grey and green palette. No weapons visible, no real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-feuerwerksinitiative-ja": {
+        "path": "media/politik-feuerwerksinitiative-ja-1024-r01.jpg",
+        "sha256": "b2c2bd981edc767e54dd3892f1a54b8f681b4275ebdb990c1240c2be65afbbb3",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "created_at": "2026-11-29T18:02:12+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-11-29",
+        "original_generated_at_note": "date only; the GenerateImage tool returned no generation timestamp (generated shortly before the encode during the 2026-11-29 evening run, Europe/Zurich)",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/b5b2eee62e91b674392be889c68406da7904d19df9647f07d1b8290ebda83b73.jpg",
+        "original_sha256": "b5b2eee62e91b674392be889c68406da7904d19df9647f07d1b8290ebda83b73",
+        "style": "photo-realistic",
+        "prompt": "Photo-realistic symbolic image, 4:3, natural evening light. A few unlit generic firework rockets with plain wooden sticks lying in an open plain cardboard box on a snow-dusted wooden garden table, dark blue winter evening sky in the background, shallow depth of field. No people, no faces, no text, no letters, no numbers, no logos, no flags, no labels on the rockets.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-fairness-initiative-nein": {
+        "path": "media/politik-fairness-initiative-nein-1024-r01.jpg",
+        "sha256": "3f0ee308090e542c4544a9674e88c26fc6183cceb3f4cad80d7e7c948614babb",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "created_at": "2026-11-29T18:02:13+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-11-29",
+        "original_generated_at_note": "date only; the GenerateImage tool returned no generation timestamp (generated shortly before the encode during the 2026-11-29 evening run, Europe/Zurich)",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/cbaa6753b49e1081d24464dea75f3aaba8d1195def57fa4036fc6641f005f50c.jpg",
+        "original_sha256": "cbaa6753b49e1081d24464dea75f3aaba8d1195def57fa4036fc6641f005f50c",
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern style, 4:3. Two simple gold wedding rings lying on a blank sheet of paper next to a plain calculator and a pen on a desk, soft pastel palette. No real people, no faces, no text, no letters, no numbers on the paper or calculator, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-freiburg-staatsrat-demierre": {
+        "path": "media/politik-freiburg-staatsrat-demierre-1024-r01.jpg",
+        "sha256": "d11b92d20a8925b9259c5697ec4c4e5b0c493d33e0c2e8dc760241aa0dadb8eb",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "created_at": "2026-11-29T18:02:13+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-11-29",
+        "original_generated_at_note": "date only; the GenerateImage tool returned no generation timestamp (generated shortly before the encode during the 2026-11-29 evening run, Europe/Zurich)",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/356681b3b742e1dcaed71f6d1c8a9ad6b0d96b4a1a61b6fe3a4bf183b01e1338.jpg",
+        "original_sha256": "356681b3b742e1dcaed71f6d1c8a9ad6b0d96b4a1a61b6fe3a4bf183b01e1338",
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern style, 4:3. Seven empty chairs around an oval wooden meeting table in a bright room with tall windows, one chair pushed slightly away from the table, calm blue and warm wood palette. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-zuerich-alterswohnungen-nein": {
+        "path": "media/regionen-zuerich-alterswohnungen-nein-1024-r01.jpg",
+        "sha256": "649517dee47ac2a4a15056cc09114df306d3c2521cc65fdfe96c771d36d3f260",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "created_at": "2026-11-29T18:02:13+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-11-29",
+        "original_generated_at_note": "date only; the GenerateImage tool returned no generation timestamp (generated shortly before the encode during the 2026-11-29 evening run, Europe/Zurich)",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/6a2b426034c4ebf859a38de4e01e947ba0b132db47ad524a164d8b4b482cc047.jpg",
+        "original_sha256": "6a2b426034c4ebf859a38de4e01e947ba0b132db47ad524a164d8b4b482cc047",
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern style, 4:3. A generic multi-storey residential apartment block with balconies, on one balcony a walking cane leaning against the railing next to a potted plant, soft afternoon colors. No real people, no faces, no text, no letters, no numbers, no logos, no flags, no recognisable building.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-wallis-flughafen-mindestlohn": {
+        "path": "media/regionen-wallis-flughafen-mindestlohn-1024-r01.jpg",
+        "sha256": "8a3b80a6570b014f33e17778c03bd77155103941e5dee26072fe64affd101b55",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "created_at": "2026-11-29T18:02:13+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-11-29",
+        "original_generated_at_note": "date only; the GenerateImage tool returned no generation timestamp (generated shortly before the encode during the 2026-11-29 evening run, Europe/Zurich)",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/4371557fde45f6de0de5223de555c99481f145a9fb1e11a4723588919005bb84.jpg",
+        "original_sha256": "4371557fde45f6de0de5223de555c99481f145a9fb1e11a4723588919005bb84",
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern style, 4:3. A small generic propeller aircraft standing on a runway in front of stylized snowy alpine mountains, a large simple coin shape in the foreground, muted blue and sand palette. No real people, no faces, no text, no letters, no numbers, no logos, no flags, no recognisable airport.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-kantonale-abstimmungen-ag-ur-bl": {
+        "path": "media/regionen-kantonale-abstimmungen-ag-ur-bl-1024-r01.jpg",
+        "sha256": "059dbf0fffdff403e09d3382fdb1c5f57c52b5e552d67a4d2880c9cb74e9665f",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "created_at": "2026-11-29T18:02:13+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-11-29",
+        "original_generated_at_note": "date only; the GenerateImage tool returned no generation timestamp (generated shortly before the encode during the 2026-11-29 evening run, Europe/Zurich)",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/8bd1a9c2f1725b56455ca50c615d44ed5282c3d1759a13ba9785032244c4ced2.jpg",
+        "original_sha256": "8bd1a9c2f1725b56455ca50c615d44ed5282c3d1759a13ba9785032244c4ced2",
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern style, 4:3. A simple ballot box with blank folded ballots, next to it a small toy-like car, a large coin and a blank bus ticket, arranged on a light background, cheerful muted palette. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-just-eat-streik-golta": {
+        "path": "media/wirtschaft-just-eat-streik-golta-1024-r01.jpg",
+        "sha256": "3d9ad0aa3908fff3d05b2d99cfa926ded870bc363043afbd413c6021676f1d2a",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "created_at": "2026-11-29T18:02:13+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-11-29",
+        "original_generated_at_note": "date only; the GenerateImage tool returned no generation timestamp (generated shortly before the encode during the 2026-11-29 evening run, Europe/Zurich)",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/52cc398495e91c526fee1b22bb5566b69379159275cb10cf4a6138c1b8ab3ae7.jpg",
+        "original_sha256": "52cc398495e91c526fee1b22bb5566b69379159275cb10cf4a6138c1b8ab3ae7",
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern style, 4:3. A parked bicycle with an empty plain cube-shaped delivery backpack resting against it at a city street curb on a grey winter day, light snow on the ground, muted orange and grey palette. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "gesellschaft-notenarchiv-parolari-winterthur": {
+        "path": "media/gesellschaft-notenarchiv-parolari-winterthur-1024-r01.jpg",
+        "sha256": "63c9be5d78bb4686d6aca82838b6b5d2bc88e6a59dab75aaf3953448ade5f710",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "created_at": "2026-11-29T18:02:13+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-11-29",
+        "original_generated_at_note": "date only; the GenerateImage tool returned no generation timestamp (generated shortly before the encode during the 2026-11-29 evening run, Europe/Zurich)",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/07a9899d0f87443c78312340284f844499d6a76f02d9102dcb0be5640d05a26f.jpg",
+        "original_sha256": "07a9899d0f87443c78312340284f844499d6a76f02d9102dcb0be5640d05a26f",
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern style, 4:3. Long metal shelves filled with folders and sheet music binders in a low-ceilinged basement room lit by a single lamp, an empty music stand in front, warm sepia palette. No real people, no faces, no text, no letters, no readable notes, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-snowboard-duo-podest-wintersport": {
+        "path": "media/sport-snowboard-duo-podest-wintersport-1024-r01.jpg",
+        "sha256": "793009be41ebd0bb523d2a4b516f3a1c540c2047e481bc2a06b2b7b63c16f3cd",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "created_at": "2026-11-29T18:02:13+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-11-29",
+        "original_generated_at_note": "date only; the GenerateImage tool returned no generation timestamp (generated shortly before the encode during the 2026-11-29 evening run, Europe/Zurich)",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/878f4b2a8dac953a5df79f20adf2b7fbb5d652afb593cb8e386de62f988c5638.jpg",
+        "original_sha256": "878f4b2a8dac953a5df79f20adf2b7fbb5d652afb593cb8e386de62f988c5638",
+        "style": "photo-realistic",
+        "prompt": "Photo-realistic symbolic image, 4:3, bright winter daylight. Two parallel lines of plain red and blue race gate flags on a freshly groomed empty snow slope, blue sky, snowy mountains softly blurred in the background, crisp detail on the snow. No people, no faces, no text, no letters, no numbers, no logos, no flags of countries, no sponsor banners.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-luoto-gotteron": {
+        "path": "media/sport-luoto-gotteron-1024-r01.jpg",
+        "sha256": "d18f3f4cc45a2d8f9d58916c241eaf54cde62e79e407c857f2e5c5c1be72bf8a",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "created_at": "2026-11-29T18:02:13+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-11-29",
+        "original_generated_at_note": "date only; the GenerateImage tool returned no generation timestamp (generated shortly before the encode during the 2026-11-29 evening run, Europe/Zurich)",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/2f8bb13a92b70f81da9d05175d4824d729ffbe5eb9016c32b96ff1f11f73d594.jpg",
+        "original_sha256": "2f8bb13a92b70f81da9d05175d4824d729ffbe5eb9016c32b96ff1f11f73d594",
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern style, 4:3. An ice hockey stick and a puck lying on an empty ice rink, an empty players bench with boards in the background, cool white and blue palette. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      }
+    }
+  }
+}
