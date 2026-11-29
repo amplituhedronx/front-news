@@ -1,0 +1,573 @@
+{
+  "schema_version": "1.0",
+  "edition": "morning",
+  "published_at": "2026-11-29T07:02:29+01:00",
+  "language": "de-CH",
+  "publish": true,
+  "items": [
+    {
+      "id": "politik-svp-notfallplan-bundesratswahl",
+      "section": "Politik",
+      "headline": "Bundesratswahl: SVP bereitet Notfallplan vor, Köppel kritisiert Ticket",
+      "summary": "Laut «SonntagsBlick» hat die SVP-Parteispitze für die Bundesratswahl vom 9. Dezember einen Notfallplan vorbereitet: Nimmt ein Parteimitglied eine Wahl ausserhalb des offiziellen Tickets an, sollen Fraktion und Parteivorstand am nächsten Morgen über eine Wiederaufnahme beraten, wofür in beiden Gremien eine Zweidrittelmehrheit nötig ist. Der frühere Nationalrat Roger Köppel bezeichnete das Zweierticket mit Thomas Aeschi und Michael Graber in der «SonntagsZeitung» als «Fake-Ticket» und sprach sich wie Christoph Blocher für den Berner Regierungsrat Pierre Alain Schnegg aus; die Nationalräte Thomas de Courten und Martin Haab wiesen Blochers Einmischung zurück. Graber räumte zum Video seines Gerangels mit Bundespolizisten ein Fehlverhalten ein, bleibt aber Kandidat. FDP-Co-Präsidentin Susanne Vincenz-Stauffacher sagte der «NZZ am Sonntag», ihre Fraktion fände bei einem erweiterten Ticket auch Zeit für ein Hearing mit drei Personen.",
+      "sources": [
+        {
+          "name": "20 Minuten: «Horrorcharakter»: Köppel legt mit Kritik am SVP-Ticket nach",
+          "url": "https://www.20min.ch/story/bundesratswahlen-horror-koeppel-legt-mit-kritik-am-svp-ticket-nach-103675495",
+          "published_at": "2026-11-29T01:14:01+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "watson: SVP-Streit eskaliert: Köppel attackiert Aeschi – Blocher erhält Gegenwind",
+          "url": "https://www.watson.ch/schweiz/bundesrat/584204680-svp-streit-koeppel-attackiert-aeschi-blocher-erhaelt-gegenwind",
+          "published_at": "2026-11-29T05:38:44+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "watson (Keystone-SDA): Die Sonntagsnews",
+          "url": "https://www.watson.ch/schweiz/svp/283813196-svp-bereitet-sich-auf-wilde-bundesratswahl-vor-die-sonntagsnews",
+          "published_at": "2026-11-29T05:58:24+01:00",
+          "updated_at": "2026-11-29T06:54:31+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-11-29-morning/politik-svp-notfallplan-bundesratswahl-1024-r01.jpg",
+        "alt": "Flache Illustration: zwei leere Stühle an einem langen Sitzungstisch, ein dritter Stuhl steht etwas abseits, darüber eine schlichte Kuppel.",
+        "caption": "Symbolbild zum Streit um das SVP-Bundesratsticket",
+        "credit": "Front News",
+        "status": "ready"
+      },
+      "lead": true
+    },
+    {
+      "id": "politik-bund-starlink",
+      "section": "Politik",
+      "headline": "Bund kauft Satelliten-Internet von Starlink, teils als Hauptverbindung",
+      "summary": "Die Bundesverwaltung beschafft laut «SonntagsBlick» Zugänge zum Satelliten-Internet des US-Anbieters Starlink und des europäischen Konkurrenten Oneweb, um die Kommunikation von rund 170 Schweizer Auslandvertretungen widerstandsfähiger zu machen. An Standorten ohne ausreichende Bodeninfrastruktur soll Starlink gemäss Bundesamt für Informatik als «primäre Verbindung» dienen. Im August hatte der Bundesrat den Dienst noch als Notfallreserve für Krisen bezeichnet; diese Aussage sei erfolgt, als die Beschaffung noch im Aufbau war, erklärte die Bundeskanzlei. Angaben zu Kosten oder zu einer Risikoprüfung machte der Bund nicht, Mitte-Ständerat Fabio Regazzi warnt vor neuen Abhängigkeiten.",
+      "sources": [
+        {
+          "name": "20 Minuten: Bund setzt auf Starlink – Iran soll Dienst missbraucht haben",
+          "url": "https://www.20min.ch/story/satelliteninternet-bund-setzt-auf-starlink-iran-soll-dienst-missbraucht-haben-103675498",
+          "published_at": "2026-11-29T02:26:49+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Nau.ch (Keystone-SDA): Bund kauft Zugänge zum Satelliten-Internet von Starlink",
+          "url": "https://www.nau.ch/politik/bundeshaus/elon-musk-bund-kauft-zugange-zum-satelliten-internet-von-starlink-67208384",
+          "published_at": "2026-11-29T06:06:43+01:00",
+          "updated_at": "2026-11-29T06:10:28+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-11-29-morning/politik-bund-starlink-1024-r01.jpg",
+        "alt": "Flache Illustration: eine kleine flache Satellitenantenne auf einem Gebäudedach unter einem Nachthimmel mit stilisierten Satelliten.",
+        "caption": "Symbolbild zur Starlink-Beschaffung des Bundes",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wirtschaft-us-investitionen-281-milliarden",
+      "section": "Wirtschaft",
+      "headline": "Schweizer Firmen erhöhen US-Investitionszusagen auf 281 Milliarden Dollar",
+      "summary": "Schweizer Unternehmen haben laut Zahlen der Schweizerisch-Amerikanischen Handelskammer bis November 67,7 Milliarden Dollar in den USA investiert und ihre Zusagen bis 2030 von 200 auf 281 Milliarden Dollar erhöht, wie die «NZZ am Sonntag» berichtet. Die Investitionen waren Kernstück der Zusagen, dank denen die USA die zuvor verhängten Strafzölle von 39 Prozent gesenkt hatten; das Jahresziel ist damit bereits erfüllt. Am meisten investierten Finanzdienstleister mit 19 Milliarden Dollar, vor der Pharma- und Biotechbranche mit 15,6 Milliarden. Der US-Handelsbeauftragte Jamieson Greer hält sich in seinem jüngsten Bericht eine Erhöhung auf 20 Prozent vor, falls die Schweiz weitere Zusagen wie die Anerkennung von Zertifikaten nicht umsetzt; diese Anpassungen sind für nächstes Jahr vorgesehen.",
+      "sources": [
+        {
+          "name": "NZZ (Paywall): Schweizer Unternehmen erhöhen ihr Investitionsversprechen auf 280 Milliarden",
+          "url": "https://www.nzz.ch/wirtschaft/zollstreit-mit-den-usa-schweizer-unternehmen-erhoehen-ihr-investitionsversprechen-auf-280-milliarden-ld.10076597",
+          "published_at": "2026-11-28T21:45:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "watson (Keystone-SDA): Die Sonntagsnews",
+          "url": "https://www.watson.ch/schweiz/svp/283813196-svp-bereitet-sich-auf-wilde-bundesratswahl-vor-die-sonntagsnews",
+          "published_at": "2026-11-29T05:58:24+01:00",
+          "updated_at": "2026-11-29T06:54:31+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-11-29-morning/wirtschaft-us-investitionen-281-milliarden-1024-r01.jpg",
+        "alt": "Flache Illustration: eine Brücke aus gestapelten Münzen spannt sich über ein stilisiertes Meer zwischen zwei Küsten.",
+        "caption": "Symbolbild zu den Schweizer Investitionen in den USA",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "gesellschaft-usi-ki-hackerangriff",
+      "section": "Gesellschaft",
+      "headline": "KI-Agenten hacken Tessiner Universität: Daten von 8000 Nutzern gestohlen",
+      "summary": "Die Universität der italienischen Schweiz (USI) in Lugano ist Opfer eines Cyberangriffs durch KI-Agenten geworden, wie ihr operativer Direktor Alan Valnegri der «NZZ am Sonntag» sagte. Die Agenten nutzten vor rund zwei Wochen eine Lücke in einer Software für Online-Anmeldungen und erbeuteten Daten von rund 8000 Personen, die darüber Bewerbungen, Stipendienanträge oder Umfragen ausgefüllt hatten. Die Universität nahm das System vom Netz, installierte eine Ersatzlösung und informierte die Betroffenen; eine erste Spur führt in die Niederlande, Forderungen gab es keine. Das Bundesamt für Cybersicherheit hatte diese Woche fünf Angriffe durch KI-Agenten in der Schweiz bestätigt, vier davon erfolgreich.",
+      "sources": [
+        {
+          "name": "NZZ (Paywall): Achtung, jetzt hackt die KI",
+          "url": "https://www.nzz.ch/wirtschaft/achtung-jetzt-hackt-die-ki-ld.10077080",
+          "published_at": "2026-11-29T05:30:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "watson (Keystone-SDA): Die Sonntagsnews",
+          "url": "https://www.watson.ch/schweiz/svp/283813196-svp-bereitet-sich-auf-wilde-bundesratswahl-vor-die-sonntagsnews",
+          "published_at": "2026-11-29T05:58:24+01:00",
+          "updated_at": "2026-11-29T06:54:31+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-11-29-morning/gesellschaft-usi-ki-hackerangriff-1024-r01.jpg",
+        "alt": "Flache Illustration: ein aufgeklappter Laptop auf einem Hörsaalpult, aus dem Bildschirm ziehen abstrakte Datenwürfel davon, daneben ein offenes Vorhängeschloss.",
+        "caption": "Symbolbild zum Cyberangriff auf die Universität in Lugano",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wirtschaft-swissp-armasuisse-ausschreibung",
+      "section": "Wirtschaft",
+      "headline": "Thuner Munitionsfabrik SwissP sieht sich durch Armasuisse-Ausschreibung bedroht",
+      "summary": "Eine Ausschreibung des Bundesamts für Rüstung Armasuisse für Kleinkalibermunition bedroht laut «SonntagsZeitung» die Existenz der Thuner Munitionsfabrik SwissP. Die Ausschreibung sei einseitig auf den Solothurner Hersteller Saltech ausgerichtet, der seine Munitionsproduktion nach Ungarn ausgelagert hat. SwissP wolle in der Schweiz produzieren, setze dafür aber voraus, die Armee weiterhin beliefern zu können, sagte Verwaltungsratspräsidentin Corina Eichenberger der Zeitung. Gemäss den Ausschreibungsunterlagen soll das Verfahren ausdrücklich der Sicherung der Kleinkalibermunitionsproduktion in der Schweiz dienen.",
+      "sources": [
+        {
+          "name": "watson (Keystone-SDA): Die Sonntagsnews",
+          "url": "https://www.watson.ch/schweiz/svp/283813196-svp-bereitet-sich-auf-wilde-bundesratswahl-vor-die-sonntagsnews",
+          "published_at": "2026-11-29T05:58:24+01:00",
+          "updated_at": "2026-11-29T06:54:31+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-11-29-morning/wirtschaft-swissp-armasuisse-ausschreibung-1024-r01.jpg",
+        "alt": "Flache Illustration: eine leere Fabrikhalle mit stillstehendem Förderband und geschlossenen Metallkisten.",
+        "caption": "Symbolbild zur Ausschreibung für Armeemunition",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-zuerich-spitex-kontrollen",
+      "section": "Zürich & Regionen",
+      "headline": "Spitex-Boom: Kanton Zürich kündigt Kontrolloffensive an",
+      "summary": "Die Zürcher Gesundheitsdirektion will ab Frühjahr 2027 umfangreiche Kontrollen der Kostenrechnungen und Betriebsunterlagen bei Spitex-Institutionen durchführen, wie sie gegenüber der NZZ erstmals bekanntgab. Hintergrund ist das starke Wachstum der Branche: 2025 stiegen die Spitex-Pflegestunden laut Bund um über 15 Prozent, 227 gewinnorientierte Firmen wurden neu gegründet, ihre Zahl stieg um 24,4 Prozent auf 1050. Eine Erhebung der Zürcher Gesundheitskonferenz hatte ergeben, dass 91 Prozent von 64 Anbietern ohne Leistungsauftrag keine oder unvollständige Finanzunterlagen lieferten; der Kanton will zudem anrechenbare Kosten für Löhne, Fahrzeuge und Werbung begrenzen. Auch Solothurn hat die Aufsicht verstärkt, das Wallis und das Tessin haben die Zulassung neuer privater Anbieter gestoppt.",
+      "sources": [
+        {
+          "name": "NZZ (Paywall): Behörden kündigen Kontroll-Offensive bei Spitex-Anbietern an",
+          "url": "https://www.nzz.ch/schweiz/spitex-boom-fahrt-ins-ungewisse-ld.10074198",
+          "published_at": "2026-11-28T21:45:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-11-29-morning/regionen-zuerich-spitex-kontrollen-1024-r01.jpg",
+        "alt": "Flache Illustration: ein E-Bike mit Pflegetasche steht vor einem Wohnblock im Schnee, daneben ein Klemmbrett mit Abhakliste.",
+        "caption": "Symbolbild zu den Kontrollen bei Spitex-Anbietern",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wirtschaft-finma-ki-klumpenrisiko",
+      "section": "Wirtschaft",
+      "headline": "Finma prüft Klumpenrisiken bei der Finanzierung von KI-Rechenzentren",
+      "summary": "Die Finanzmarktaufsicht Finma klärt laut «SonntagsZeitung» Risiken bei der Finanzierung von Rechenzentren für künstliche Intelligenz ab. Gemäss einer von der Zeitung zitierten Studie der Zurich-Versicherung dient inzwischen mehr als ein Viertel der neu ausgegebenen Schweizer Unternehmensanleihen der Finanzierung von KI. Die Behörde untersuche dabei auch die eingeschränkte Transparenz ausserbilanzieller Verschuldung bei Schweizer Banken und Versicherern, sagte ein Finma-Sprecher. Im Fokus steht die starke Konzentration auf wenige KI-Anbieter und Rechenzentrumsbetreiber.",
+      "sources": [
+        {
+          "name": "watson (Keystone-SDA): Die Sonntagsnews",
+          "url": "https://www.watson.ch/schweiz/svp/283813196-svp-bereitet-sich-auf-wilde-bundesratswahl-vor-die-sonntagsnews",
+          "published_at": "2026-11-29T05:58:24+01:00",
+          "updated_at": "2026-11-29T06:54:31+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-11-29-morning/wirtschaft-finma-ki-klumpenrisiko-1024-r01.jpg",
+        "alt": "Flache Illustration: lange Reihen von Serverschränken in einem Rechenzentrum, darüber eine schwebende Waage.",
+        "caption": "Symbolbild zu den Risiken der KI-Finanzierung",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-horw-handyverbot",
+      "section": "Zürich & Regionen",
+      "headline": "Horw verbietet Schulkindern das Mitnehmen von Handys",
+      "summary": "Die Gemeindeschule Horw im Kanton Luzern führt ab Montag ein generelles Mitnahmeverbot für Handys ein, das auch für den Schulweg gilt. Betroffen sind zudem Smartwatches, Smart Glasses, Kameras und weitere Geräte, mit denen fotografiert, gefilmt oder Ton aufgenommen werden kann. Die Schule begründet den Schritt mit Risiken für die Privatsphäre und mit Cybermobbing; Gemeindepräsident Gaudenz Zemp verwies gegenüber der «Luzerner Zeitung» auf einen Fall, der bei der Jugendanwaltschaft liegt. Eingezogene Geräte werden nur den Eltern zurückgegeben, aus der Elternschaft gibt es Kritik an der Regelung.",
+      "sources": [
+        {
+          "name": "20 Minuten: Schulkinder aus Horw müssen ab Montag ihre Handys zu Hause lassen",
+          "url": "https://www.20min.ch/story/cybermobbing-schulkinder-aus-horw-muessen-ab-montag-ihre-handys-zu-hause-lassen-103675153",
+          "published_at": "2026-11-28T20:16:42+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-11-29-morning/regionen-horw-handyverbot-1024-r01.jpg",
+        "alt": "Flache Illustration: ein Schulrucksack und daneben ein Smartphone in einer kleinen Ablageschale auf einem Küchentisch.",
+        "caption": "Symbolbild zum Handyverbot an der Schule Horw",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "gesellschaft-das-zelt-konkurs",
+      "section": "Gesellschaft",
+      "headline": "Tourneetheater «Das Zelt» ist konkurs, Neustart mit neuer Firma geplant",
+      "summary": "Die Sanierung des Tourneetheaters «Das Zelt» ist gescheitert; Gründer Adrian Steiner kündigte gegenüber SRF an, am Montag die Bilanz zu deponieren, eine Medienmitteilung bestätigte den Konkurs. Der Betrieb soll dennoch weitergehen: Eine im Oktober gegründete «Das Zelt GmbH», die der Swissgroup AG gehört, will am 12. März auf der Zürcher Kasernenwiese die Jubiläumstournee zum 25-jährigen Bestehen starten. Weil die Infrastruktur wie Zelte und Technik der Swissgroup gehört, ist sie laut Steiner nicht vom Konkurs betroffen. Kritik am Firmenkonstrukt weist er zurück, Künstler, Angestellte und Besuchende warten laut Berichten noch auf Gagen, Löhne und Rückerstattungen.",
+      "sources": [
+        {
+          "name": "SRF: «Das Zelt» ist konkurs – die Show geht weiter",
+          "url": "https://www.srf.ch/news/gesellschaft/neustart-dank-firmenkonstrukt-das-zelt-ist-konkurs-die-show-geht-weiter",
+          "published_at": "2026-11-28T17:57:46+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "watson: «Das Zelt» ist konkurs – weitergehen soll es trotzdem",
+          "url": "https://www.watson.ch/schweiz/kultur/145994947-das-zelt-konkurs-weitergehen-soll-es-trotzdem",
+          "published_at": "2026-11-28T19:10:46+01:00",
+          "updated_at": "2026-11-28T22:30:46+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-11-29-morning/gesellschaft-das-zelt-konkurs-1024-r01.jpg",
+        "alt": "Flache Illustration: ein grosses, leeres Veranstaltungszelt bei Dämmerung auf einer Wiese, der Eingang ist geschlossen.",
+        "caption": "Symbolbild zum Konkurs des Tourneetheaters",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-lustrinelli-union-entlassen",
+      "section": "Sport",
+      "headline": "Union Berlin entlässt Trainer Mauro Lustrinelli",
+      "summary": "Der Bundesligist Union Berlin hat sich am Samstagabend nach der 1:2-Niederlage in Mainz per sofort von Trainer Mauro Lustrinelli getrennt; auch die Assistenten Sascha Stauch, Michel Renggli und Enrico Schirinzi müssen gehen. Der Tessiner hatte das Amt im Sommer übernommen, nachdem er den FC Thun zum Schweizer Meistertitel geführt hatte. Nach elf Spielen mit nur einem Sieg liegt Union mit sieben Punkten auf dem zweitletzten Platz, Präsident Dirk Zingler sieht den Klassenerhalt gefährdet. Ein Nachfolger wurde noch nicht bekanntgegeben.",
+      "sources": [
+        {
+          "name": "SRF: Lustrinelli muss bei Union Berlin gehen",
+          "url": "https://www.srf.ch/sport/fussball/internationale-ligen/nach-niederlage-gegen-mainz-lustrinelli-muss-bei-union-berlin-gehen",
+          "published_at": "2026-11-28T22:53:24+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "20 Minuten: Union Berlin schmeisst Lustrinelli raus",
+          "url": "https://www.20min.ch/story/bundesliga-union-berlin-schmeisst-lustrinelli-raus-103675488",
+          "published_at": "2026-11-28T22:44:55+01:00",
+          "updated_at": "2026-11-28T22:57:52+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-11-29-morning/sport-lustrinelli-union-entlassen-1024-r01.jpg",
+        "alt": "Flache Illustration: eine leere Trainerbank am Rand eines Fussballfelds unter Flutlicht, auf der Bank liegt eine Taktiktafel.",
+        "caption": "Symbolbild zum Trainerwechsel bei Union Berlin",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-super-league-15-runde",
+      "section": "Sport",
+      "headline": "Super League: GC schlägt Basel spät, FCZ bleibt ungeschlagen",
+      "summary": "In der 15. Runde der Super League haben die Grasshoppers den FC Basel dank einem Tor von Nikolas Muci in der Nachspielzeit mit 2:1 besiegt; Xherdan Shaqiri hatte Basel nach seiner Einwechslung in Führung gebracht, Samuel Krasniqi glich aus. Der FC Zürich kam in Vaduz zweimal nach Rückstand zurück und spielte 2:2, er ist damit seit neun Spielen ohne Niederlage. Servette und Lausanne-Sport trennten sich im Léman-Derby 0:0, nachdem der Schiedsrichter einen späten Penalty für Servette nach Videostudium zurückgenommen hatte. Lausanne bleibt drei Punkte hinter Vaduz Tabellenletzter.",
+      "sources": [
+        {
+          "name": "SRF: Muci schiesst GC in der Nachspielzeit zum Sieg über Basel",
+          "url": "https://www.srf.ch/sport/fussball/super-league/fcb-weiter-in-der-krise-muci-schiesst-gc-in-der-nachspielzeit-zum-sieg-ueber-basel",
+          "published_at": "2026-11-28T20:22:26+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "SRF: Der FCZ wahrt in Vaduz seine lange Ungeschlagenheit",
+          "url": "https://www.srf.ch/sport/fussball/super-league/2-2-im-rheinpark-der-fcz-wahrt-in-vaduz-seine-lange-ungeschlagenheit",
+          "published_at": "2026-11-28T22:38:40+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "SRF: Zähes Léman-Derby endet torlos",
+          "url": "https://www.srf.ch/sport/fussball/super-league/15-runde-der-super-league-zaehes-leman-derby-endet-torlos",
+          "published_at": "2026-11-28T22:38:04+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-11-29-morning/sport-super-league-15-runde-1024-r01.jpg",
+        "alt": "KI-generiertes Symbolbild: ein Fussball liegt auf einem leicht verschneiten Rasen unter Flutlicht, im Hintergrund ein unscharfes Tornetz.",
+        "caption": "Symbolbild zur 15. Runde der Super League",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-hauswirth-podest-kuusamo",
+      "section": "Sport",
+      "headline": "Skispringer Sandro Hauswirth erstmals auf dem Weltcup-Podest",
+      "summary": "Der Berner Oberländer Sandro Hauswirth hat beim Weltcup-Skispringen in Kuusamo (FIN) mit Sprüngen auf 139,5 und 142,5 Meter den 2. Platz belegt und erstmals in seiner Karriere einen Podestplatz erreicht. Der 26-Jährige lag nur hinter dem Österreicher Stephan Embacher, Dritter wurde der Norweger Marius Lindvik. Erst eine Woche zuvor hatte Hauswirth in Lillehammer mit Rang 10 erstmals die Top 10 erreicht. Gregor Deschwanden verbesserte sich im zweiten Durchgang auf Rang 7, Killian Peier wurde 27.",
+      "sources": [
+        {
+          "name": "SRF: Hauswirth springt erstmals auf das Podest",
+          "url": "https://www.srf.ch/sport/mehr-sport/skispringen/skispringen-in-kuusamo-hauswirth-springt-erstmals-auf-das-podest",
+          "published_at": "2026-11-28T18:24:47+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "watson: Skispringer Sandro Hauswirth fliegt zum ersten Mal aufs Weltcup-Podest",
+          "url": "https://www.watson.ch/sport/skispringen/108703512-skispringer-sandro-hauswirth-fliegt-zum-ersten-mal-aufs-weltcup-podest",
+          "published_at": "2026-11-28T18:23:58+01:00",
+          "updated_at": "2026-11-28T20:59:36+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-11-29-morning/sport-hauswirth-podest-kuusamo-1024-r01.jpg",
+        "alt": "KI-generiertes Symbolbild: eine verschneite Skisprungschanze in der Abenddämmerung mit Flutlicht, umgeben von Nadelwald.",
+        "caption": "Symbolbild zum Weltcup-Skispringen",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    }
+  ],
+  "handoff": {
+    "edition_id": "2026-11-29-morning",
+    "revision": 1,
+    "research_completed_at": "2026-11-29T06:58:29+01:00",
+    "ready_at": "2026-11-29T07:02:29+01:00",
+    "content_hash": "sha256:7baac27cc9994bed2784a21997deea1fb1f714f847cc9fdd2730d015a8126c59",
+    "image_rights": {
+      "politik-svp-notfallplan-bundesratswahl": {
+        "rights": "ai_generated_own"
+      },
+      "politik-bund-starlink": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-us-investitionen-281-milliarden": {
+        "rights": "ai_generated_own"
+      },
+      "gesellschaft-usi-ki-hackerangriff": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-swissp-armasuisse-ausschreibung": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-zuerich-spitex-kontrollen": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-finma-ki-klumpenrisiko": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-horw-handyverbot": {
+        "rights": "ai_generated_own"
+      },
+      "gesellschaft-das-zelt-konkurs": {
+        "rights": "ai_generated_own"
+      },
+      "sport-lustrinelli-union-entlassen": {
+        "rights": "ai_generated_own"
+      },
+      "sport-super-league-15-runde": {
+        "rights": "ai_generated_own"
+      },
+      "sport-hauswirth-podest-kuusamo": {
+        "rights": "ai_generated_own"
+      }
+    },
+    "media": {
+      "politik-svp-notfallplan-bundesratswahl": {
+        "path": "media/politik-svp-notfallplan-bundesratswahl-1024-r01.jpg",
+        "sha256": "38b66e59def62459b1e7a9ed5541a61e7ea1a55848af419f09d0de1a929c35ac",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "created_at": "2026-11-29T07:02:17+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-11-29",
+        "original_generated_at_note": "date only; the GenerateImage tool returned no generation timestamp (generated shortly before the encode during the 2026-11-29 morning run, Europe/Zurich)",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/8128881ab0b1d153984b7376986b324f77bab178de04f3e6e5ff80f658f1b6f2.jpg",
+        "original_sha256": "8128881ab0b1d153984b7376986b324f77bab178de04f3e6e5ff80f658f1b6f2",
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern style, 4:3. Two empty chairs side by side at a long wooden meeting table under a simple stylized dome, a third empty chair standing slightly apart, soft warm parliament tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-bund-starlink": {
+        "path": "media/politik-bund-starlink-1024-r01.jpg",
+        "sha256": "ecd2557dbcfb5463b2c08bdccc95c24fc75980c31d89f5fbbf052d9ed59cdfa9",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "created_at": "2026-11-29T07:02:17+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-11-29",
+        "original_generated_at_note": "date only; the GenerateImage tool returned no generation timestamp (generated shortly before the encode during the 2026-11-29 morning run, Europe/Zurich)",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/346d259e6f979e38587b616eb3e4073f65e86f0fbe7e169e5588a13de1c25d3d.jpg",
+        "original_sha256": "346d259e6f979e38587b616eb3e4073f65e86f0fbe7e169e5588a13de1c25d3d",
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern style, 4:3. A small flat rectangular satellite dish on the roof of a plain office building, above it a dark blue night sky with a few tiny stylized satellites and thin dotted signal lines. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-us-investitionen-281-milliarden": {
+        "path": "media/wirtschaft-us-investitionen-281-milliarden-1024-r01.jpg",
+        "sha256": "7ec6f687fb5721bc96f6f15f725e9a95efff93f8dbe65e5eacc704ff83a4bd75",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "created_at": "2026-11-29T07:02:17+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-11-29",
+        "original_generated_at_note": "date only; the GenerateImage tool returned no generation timestamp (generated shortly before the encode during the 2026-11-29 morning run, Europe/Zurich)",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/2b5d350b7c0084ae2edf5ace83834b59bdd010dc07579b74a9eeb663f64baec7.jpg",
+        "original_sha256": "2b5d350b7c0084ae2edf5ace83834b59bdd010dc07579b74a9eeb663f64baec7",
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern style, 4:3. A bridge made of stacked golden coins spanning a calm stylized ocean between two simple coastlines, small factory and office silhouettes on the far shore, muted blue and ochre palette. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "gesellschaft-usi-ki-hackerangriff": {
+        "path": "media/gesellschaft-usi-ki-hackerangriff-1024-r01.jpg",
+        "sha256": "4fb2ebe369aa8f7cb51c0480313ef05073cbc09327ca5261cef9f926fc290bcc",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "created_at": "2026-11-29T07:02:18+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-11-29",
+        "original_generated_at_note": "date only; the GenerateImage tool returned no generation timestamp (generated shortly before the encode during the 2026-11-29 morning run, Europe/Zurich)",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/8f057273a9f096febbc64534f37a831153f0608519af310846b003fdd2004f7f.jpg",
+        "original_sha256": "8f057273a9f096febbc64534f37a831153f0608519af310846b003fdd2004f7f",
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern style, 4:3. An open laptop on a lecture hall desk, small abstract glowing cubes of data drifting out of the blank screen, an open padlock next to it, empty rows of seats in the background, cool teal and grey palette. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-swissp-armasuisse-ausschreibung": {
+        "path": "media/wirtschaft-swissp-armasuisse-ausschreibung-1024-r01.jpg",
+        "sha256": "54f57c7a0ee05301f78319b97c440c59d487ce7b86ae125605aadcd38283a742",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "created_at": "2026-11-29T07:02:18+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-11-29",
+        "original_generated_at_note": "date only; the GenerateImage tool returned no generation timestamp (generated shortly before the encode during the 2026-11-29 morning run, Europe/Zurich)",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/0547522efa0098d4c3dd0b09386b1aeda730e95d33d021061cca60bdecef6a93.jpg",
+        "original_sha256": "0547522efa0098d4c3dd0b09386b1aeda730e95d33d021061cca60bdecef6a93",
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern style, 4:3. A quiet industrial factory hall with an idle conveyor belt and a row of closed plain metal crates, large windows letting in pale light, muted olive and grey palette. No real people, no faces, no text, no letters, no numbers, no logos, no flags, no weapons.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-zuerich-spitex-kontrollen": {
+        "path": "media/regionen-zuerich-spitex-kontrollen-1024-r01.jpg",
+        "sha256": "f746965e3cbdbcf94b1a2878f72ce07de45aa2712ac8e00cffdbb2f976ed83fa",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "created_at": "2026-11-29T07:02:18+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-11-29",
+        "original_generated_at_note": "date only; the GenerateImage tool returned no generation timestamp (generated shortly before the encode during the 2026-11-29 morning run, Europe/Zurich)",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/890be7fb247223c1da85d8613e2a1aba81ff8b5fb826604a6e66d6f6ff24a79d.jpg",
+        "original_sha256": "890be7fb247223c1da85d8613e2a1aba81ff8b5fb826604a6e66d6f6ff24a79d",
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern style, 4:3. A white e-bike with a medical care bag parked in front of a simple apartment block dusted with snow, in the foreground a clipboard with a blank checklist and a pen, soft winter palette. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-finma-ki-klumpenrisiko": {
+        "path": "media/wirtschaft-finma-ki-klumpenrisiko-1024-r01.jpg",
+        "sha256": "21e0f8ad9c61218bbff9582467bd77b7cbe815953393512cda55d68a615d03fc",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "created_at": "2026-11-29T07:02:18+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-11-29",
+        "original_generated_at_note": "date only; the GenerateImage tool returned no generation timestamp (generated shortly before the encode during the 2026-11-29 morning run, Europe/Zurich)",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/94cd755873184316d3800f72d15c70db735c52e53b3de5a99af477fd90bd7fd9.jpg",
+        "original_sha256": "94cd755873184316d3800f72d15c70db735c52e53b3de5a99af477fd90bd7fd9",
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern style, 4:3. Long rows of server racks in a data center with small indicator lights, above them a large floating balance scale with stacked coins on one side, cool blue and copper palette. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-horw-handyverbot": {
+        "path": "media/regionen-horw-handyverbot-1024-r01.jpg",
+        "sha256": "1d4a3d6f55357e2e8c89f577388511f58a1a6206db44c062566a26177a1eca24",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "created_at": "2026-11-29T07:02:18+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-11-29",
+        "original_generated_at_note": "date only; the GenerateImage tool returned no generation timestamp (generated shortly before the encode during the 2026-11-29 morning run, Europe/Zurich)",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/d568014cc46e01ed0089c612ec488e396ed5ec6bf52bf6e76189f284efd4de0d.jpg",
+        "original_sha256": "d568014cc46e01ed0089c612ec488e396ed5ec6bf52bf6e76189f284efd4de0d",
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern style, 4:3. A child's school backpack standing by a front door, next to it a smartphone resting in a small tray on a hallway shelf, warm morning light, soft pastel palette. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "gesellschaft-das-zelt-konkurs": {
+        "path": "media/gesellschaft-das-zelt-konkurs-1024-r01.jpg",
+        "sha256": "cded1b90d31efdcc7363d9858a71680b4c704ccc21310b57e0d60a0a50e62c27",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "created_at": "2026-11-29T07:02:18+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-11-29",
+        "original_generated_at_note": "date only; the GenerateImage tool returned no generation timestamp (generated shortly before the encode during the 2026-11-29 morning run, Europe/Zurich)",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/c2b1db29a3df8f39b4b89752b16b9d9dec2bc17dfc6e03572cd64f8560e8bc93.jpg",
+        "original_sha256": "c2b1db29a3df8f39b4b89752b16b9d9dec2bc17dfc6e03572cd64f8560e8bc93",
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern style, 4:3. A large empty circus-style event tent standing on a meadow at dusk, entrance flaps closed, a few unlit string lights, muted purple and dusty red palette. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-lustrinelli-union-entlassen": {
+        "path": "media/sport-lustrinelli-union-entlassen-1024-r01.jpg",
+        "sha256": "2cf1b6d9ad85f2adc2f84b76921c8274b6bf33f31a665cd546ad571884f9c8b4",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "created_at": "2026-11-29T07:02:18+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-11-29",
+        "original_generated_at_note": "date only; the GenerateImage tool returned no generation timestamp (generated shortly before the encode during the 2026-11-29 morning run, Europe/Zurich)",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/74be181861c617e0168bea75cb6897fbbeeceafcca09bdd17e34feddb28c369d.jpg",
+        "original_sha256": "74be181861c617e0168bea75cb6897fbbeeceafcca09bdd17e34feddb28c369d",
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern style, 4:3. An empty coaching bench at the edge of a football pitch under floodlights at night, a blank tactics board lying on the bench, muted green and dark blue palette. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-super-league-15-runde": {
+        "path": "media/sport-super-league-15-runde-1024-r01.jpg",
+        "sha256": "0e840c494c585c0faf3a21b1f7871b7439e9223fc9fb4499387405abcbcb5d1c",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "created_at": "2026-11-29T07:02:18+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-11-29",
+        "original_generated_at_note": "date only; the GenerateImage tool returned no generation timestamp (generated shortly before the encode during the 2026-11-29 morning run, Europe/Zurich)",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/581bdcd8bd3ab2431392bc8056308d685e03b7820f4d228c3ff653452088db9b.jpg",
+        "original_sha256": "581bdcd8bd3ab2431392bc8056308d685e03b7820f4d228c3ff653452088db9b",
+        "style": "photo-realistic",
+        "prompt": "Photo-realistic symbolic image, 4:3, natural light. A classic white football resting on a frosty, lightly snow-dusted grass pitch at night under bright floodlights, a blurred goal net in the background, shallow depth of field, cold winter atmosphere. No people, no faces, no text, no letters, no numbers, no logos, no flags, no recognisable stadium.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-hauswirth-podest-kuusamo": {
+        "path": "media/sport-hauswirth-podest-kuusamo-1024-r01.jpg",
+        "sha256": "a67a32af38ef751e7b569e487978bde760243ae0990a91eaa6a77e38ce1d2b0c",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "created_at": "2026-11-29T07:02:18+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-11-29",
+        "original_generated_at_note": "date only; the GenerateImage tool returned no generation timestamp (generated shortly before the encode during the 2026-11-29 morning run, Europe/Zurich)",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/b11719b6c177abad9bcac6cb6b03d76627f52ff2a1769a63308bbab9268f98fd.jpg",
+        "original_sha256": "b11719b6c177abad9bcac6cb6b03d76627f52ff2a1769a63308bbab9268f98fd",
+        "style": "photo-realistic",
+        "prompt": "Photo-realistic symbolic image, 4:3, natural light. A snow-covered ski jumping hill seen from the side at blue hour, the in-run lit by floodlights, surrounded by snowy pine forest, crisp winter air, no spectators. No people, no faces, no text, no letters, no numbers, no logos, no flags, no recognisable venue.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      }
+    }
+  }
+}
