@@ -1,0 +1,684 @@
+{
+  "schema_version": "1.0",
+  "edition": "evening",
+  "published_at": "2026-11-30T17:58:07+01:00",
+  "language": "de-CH",
+  "publish": true,
+  "items": [
+    {
+      "id": "politik-wintersession-praesidien",
+      "section": "Politik",
+      "headline": "Wintersession eröffnet: Katja Christ ist erste grünliberale Nationalratspräsidentin, Werner Salzmann führt den Ständerat",
+      "summary": "Zum Auftakt der Wintersession hat der Nationalrat die Basler GLP-Nationalrätin Katja Christ mit 155 von 180 gültigen Stimmen zu seiner Präsidentin gewählt; sie folgt auf Pierre-André Page (SVP/FR) und ist die erste Grünliberale in diesem Amt. Die 54-jährige Anwältin aus Riehen ist damit für ein Jahr formell die höchste Schweizerin. Im Ständerat übernimmt der Berner SVP-Politiker Werner Salzmann mit 45 Stimmen das Präsidium von Stefan Engler (Mitte/GR); der Landwirt und Agraringenieur kündigte an, die kleine Kammer straffer führen zu wollen. Auf dem Programm des Nationalrats stehen als Nächstes die Finanzierung des Rüstungsfonds und ab Dienstag das Budget 2027.",
+      "sources": [
+        {
+          "name": "SRF: Katja Christ ist höchste Schweizerin",
+          "url": "https://www.srf.ch/news/schweiz/hoechste-schweizerin-katja-christ-mein-groesster-skandal-war-wahl-in-den-nationalrat",
+          "published_at": null,
+          "updated_at": "2026-11-30T15:36:26+01:00"
+        },
+        {
+          "name": "swissinfo.ch (Keystone-SDA): Katja Christ ist als erste Grünliberale die höchste Schweizerin",
+          "url": "https://www.swissinfo.ch/ger/katja-christ-ist-als-erste-gr%c3%bcnliberale-die-h%c3%b6chste-schweizerin/92462587",
+          "published_at": "2026-11-30T15:40:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "SRF: Werner Salzmann will die kleine Kammer straffer führen",
+          "url": "https://www.srf.ch/news/schweiz/neuer-staenderatspraesident-werner-salzmann-will-die-kleine-kammer-straffer-fuehren",
+          "published_at": null,
+          "updated_at": "2026-11-30T16:34:04+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-11-30-evening/politik-wintersession-praesidien-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: ein halbrunder Ratssaal mit einem von einem Lichtkegel beleuchteten leeren Stuhl, davor ein leerer Stimmzettel und ein Kalenderblatt.",
+        "caption": "Symbolbild zur Wahl der Ratspräsidien",
+        "credit": "Front News",
+        "status": "ready"
+      },
+      "lead": true
+    },
+    {
+      "id": "politik-terror-razzia-neuhausen",
+      "section": "Politik",
+      "headline": "Terrorverdacht: Fedpol nimmt sechs Personen fest, Moschee in Neuhausen geschlossen",
+      "summary": "Das Bundesamt für Polizei hat im Auftrag der Bundesanwaltschaft im Umfeld einer Moschee in Neuhausen am Rheinfall 19 Hausdurchsuchungen durchgeführt und sechs Männer zwischen 26 und 35 Jahren festgenommen, je drei aus den Kantonen Schaffhausen und Zürich. Sie stehen im Verdacht, die verbotenen Organisationen Islamischer Staat und al-Kaida unterstützt zu haben, namentlich durch die Verbreitung von Propaganda; einer ist bereits mehrfach rechtskräftig wegen IS-Unterstützung verurteilt, mehrere verkehrten früher im Umfeld der 2017 geschlossenen An’Nur-Moschee in Winterthur. Die Schaffhauser Polizei schloss die Moschee gestützt auf das kantonale Polizeigesetz, weil dort gewalttätiger Extremismus vermittelt worden sein soll. Für alle Beschuldigten gilt die Unschuldsvermutung.",
+      "sources": [
+        {
+          "name": "SRF: Grossrazzia mit Festnahmen in Schaffhausen, Zürich und im Thurgau",
+          "url": "https://www.srf.ch/news/schweiz/grossrazzia-zahlreiche-festnahmen-in-schaffhausen-zuerich-und-im-thurgau",
+          "published_at": null,
+          "updated_at": "2026-11-30T14:47:35+01:00"
+        },
+        {
+          "name": "NZZ: Das Fedpol geht gegen mutmassliche IS- und Al-Kaida-Anhänger vor (Paywall möglich)",
+          "url": "https://www.nzz.ch/zuerich/hausdurchsuchungen-und-festnahmen-das-fedpol-geht-gegen-mutmassliche-schweizer-is-und-kaida-anhaenger-vor-ld.10078521",
+          "published_at": "2026-11-30T11:50:07+01:00",
+          "updated_at": "2026-11-30T12:07:35+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-11-30-evening/politik-terror-razzia-neuhausen-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: eine leere gepflasterte Altstadtgasse bei Nacht mit einem Absperrband und blauem Lichtschein an den Hauswänden.",
+        "caption": "Symbolbild zur Anti-Terror-Aktion",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "politik-buffat-urteil",
+      "section": "Politik",
+      "headline": "Nationalrat Michaël Buffat wegen häuslicher Gewalt zu drei Jahren verurteilt",
+      "summary": "Ein Waadtländer Strafgericht hat SVP-Nationalrat Michaël Buffat wegen Gewalt gegen seine frühere Partnerin zu einer Freiheitsstrafe von drei Jahren verurteilt, davon sechs Monate unbedingt; der Generalstaatsanwalt hatte ein Jahr unbedingt beantragt. Das Gericht, das wegen des grossen Interesses in Renens tagte, sprach ihn unter anderem der Körperverletzung, Drohung, Nötigung und Freiheitsberaubung schuldig und bezeichnete das Verschulden als sehr schwer. Buffat trat danach aus der SVP Waadt aus, die ihn zum Rücktritt von allen politischen Ämtern auffordert; laut NZZ verlangen auch alle Fraktionsspitzen ausser jener der SVP seinen Rücktritt. Am Nachmittag nahm Buffat an der Sitzung des Nationalrats teil; das Urteil ist erstinstanzlich.",
+      "sources": [
+        {
+          "name": "SRF: Michaël Buffat zu drei Jahren Freiheitsstrafe verurteilt",
+          "url": "https://www.srf.ch/news/schweiz/svp-nationalrat-vor-gericht-michael-buffat-zu-drei-jahren-freiheitsstrafe-verurteilt",
+          "published_at": null,
+          "updated_at": "2026-11-30T12:14:48+01:00"
+        },
+        {
+          "name": "SRF: Michaël Buffat tritt aus der SVP Waadt aus",
+          "url": "https://www.srf.ch/news/schweiz/nach-verurteilung-michael-buffat-tritt-aus-der-svp-waadt-aus",
+          "published_at": null,
+          "updated_at": "2026-11-30T16:02:52+01:00"
+        },
+        {
+          "name": "NZZ: Fraktionsspitzen fordern Buffat zum Rücktritt auf (Paywall möglich)",
+          "url": "https://www.nzz.ch/schweiz/der-svp-nationalrat-michael-buffat-wird-wegen-gewalt-gegen-seine-ex-partnerin-zu-drei-jahren-freiheitsstrafe-verurteilt-ld.10074500",
+          "published_at": "2026-11-30T11:51:25+01:00",
+          "updated_at": "2026-11-30T17:16:37+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-11-30-evening/politik-buffat-urteil-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: ein leerer Gerichtssaal mit Richterpult, Hammer, Akten und einer Waage.",
+        "caption": "Symbolbild zum Urteil gegen Michaël Buffat",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "politik-ahv-fonds-warnung",
+      "section": "Politik",
+      "headline": "Nach dem AHV-Nein: BSV-Direktorin warnt vor leerem Fonds nach 2040",
+      "summary": "Ohne zusätzliche Einnahmen sei der AHV-Ausgleichsfonds nach 2040 vollständig aufgebraucht, sagte Doris Bianchi, Direktorin des Bundesamts für Sozialversicherungen, im Westschweizer Radio RTS. Es brauche rasch neue Finanzierungsquellen, die politisch mehrheitsfähig seien, wobei eine einzelne Massnahme nicht genüge. Laut NZZ verfügt die AHV heute über Reserven von rund 50 Milliarden Franken, die 2025 mit einer Rendite von 5,9 Prozent rund 2,4 Milliarden Franken einbrachten; sinkt das Vermögen, muss der Fonds vorsichtiger anlegen und erzielt tiefere Erträge. Die 13. AHV-Rente, die jährlich rund 4 Milliarden Franken kostet, wird im Dezember erstmals ausbezahlt.",
+      "sources": [
+        {
+          "name": "RTS: Le fonds AVS «sera totalement vide après 2040», alerte Doris Bianchi (Französisch)",
+          "url": "https://www.rts.ch/info/suisse/2026/article/financement-avs-le-fonds-sera-vide-apres-2040-alerte-l-ofas-29432656.html",
+          "published_at": "2026-11-30T11:36:04+01:00",
+          "updated_at": "2026-11-30T12:00:26+01:00"
+        },
+        {
+          "name": "NZZ: Der AHV-Fonds ist in der Klemme (Paywall möglich)",
+          "url": "https://www.nzz.ch/wirtschaft/der-ahv-fonds-ist-in-der-klemme-letztes-jahr-verdiente-er-noch-ueber-zwei-milliarden-franken-doch-diese-einnahmen-sind-in-gefahr-ld.10078361",
+          "published_at": "2026-11-30T12:21:36+01:00",
+          "updated_at": "2026-11-30T15:19:06+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-11-30-evening/politik-ahv-fonds-warnung-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: ein leeres Sparschwein neben einem kleinen Münzstapel und einem Kalenderblatt, daneben eine Waage.",
+        "caption": "Symbolbild zu den Finanzen der AHV",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "politik-bundesratswahl-bauern-hearing",
+      "section": "Politik",
+      "headline": "Bundesratswahl: Bauernvertreter halten Aeschi und Graber für wählbar",
+      "summary": "Zum Auftakt der Hearings für die Nachfolge von Bundesrat Guy Parmelin hat die Konferenz der bäuerlichen Parlamentarierinnen und Parlamentarier die beiden offiziellen SVP-Kandidaten Thomas Aeschi und Michael Graber angehört. Bauernverbandspräsident Markus Ritter bezeichnete beide als gut vorbereitet und wählbar, eine Empfehlung gab die Gruppe mit über dreissig Mitgliedern aus vier Fraktionen aber nicht ab. Der Berner SVP-Regierungsrat Pierre Alain Schnegg liess gegenüber RTS offen, ob er eine Wahl ausserhalb des offiziellen Tickets annehmen würde, obwohl die SVP-Bewerber schriftlich zugesichert hatten, dies nicht zu tun. In den kommenden Tagen folgen die Hearings der Fraktionen, gewählt wird am 9. Dezember.",
+      "sources": [
+        {
+          "name": "NZZ: Der Bauernverband stellt sich hinter Thomas Aeschi und Michael Graber (Paywall möglich)",
+          "url": "https://www.nzz.ch/schweiz/ein-lobgesang-nach-schwierigen-tagen-der-bauernverband-stellt-sich-hinter-thomas-aeschi-und-michael-graber-ld.10078427",
+          "published_at": "2026-11-30T16:28:19+01:00",
+          "updated_at": "2026-11-30T16:51:05+01:00"
+        },
+        {
+          "name": "SRF: Wilde Bundesratswahl – Schnegg hält sich alle Optionen offen",
+          "url": "https://www.srf.ch/news/dialog/bundesratswahlen-wilde-bundesratswahl-schnegg-haelt-sich-alle-optionen-offen",
+          "published_at": null,
+          "updated_at": "2026-11-30T12:23:09+01:00"
+        },
+        {
+          "name": "RTS: Les parlementaires paysans soutiennent le ticket de l'UDC (Französisch)",
+          "url": "https://www.rts.ch/info/suisse/2026/article/succession-parmelin-les-paysans-soutiennent-le-ticket-udc-29433184.html",
+          "published_at": null,
+          "updated_at": "2026-11-30T14:54:28+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-11-30-evening/politik-bundesratswahl-bauern-hearing-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: ein Sitzungszimmer mit langem Holztisch, leeren Stühlen, Wassergläsern und zwei Namensschildern ohne Schrift.",
+        "caption": "Symbolbild zu den Hearings vor der Bundesratswahl",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wirtschaft-bip-q3-bestaetigt",
+      "section": "Wirtschaft",
+      "headline": "Seco bestätigt: Schweizer Wirtschaft wächst im dritten Quartal nur noch um 0,2 Prozent",
+      "summary": "Das reale, um Sportgrossanlässe bereinigte Bruttoinlandprodukt ist von Juli bis September um 0,2 Prozent gewachsen, wie das Staatssekretariat für Wirtschaft mitteilte; damit bestätigt sich die Schnellschätzung von Mitte November. Ohne Bereinigung betrug das Plus 0,1 Prozent. Die Werte für das erste und zweite Quartal revidierte das Seco auf 0,3 und 1,3 Prozent nach unten; das starke zweite Quartal war vor allem von der Chemie- und Pharmabranche getragen. Der Inlandkonsum blieb in fast allen Bereichen solide, nur bei Freizeit, Sport und Kultur gingen die Ausgaben zurück.",
+      "sources": [
+        {
+          "name": "SRF: Die Schweizer Wirtschaft wächst nur noch wenig",
+          "url": "https://www.srf.ch/news/wirtschaft/bip-steigt-leicht-an-die-schweizer-wirtschaft-waechst-nur-noch-wenig",
+          "published_at": null,
+          "updated_at": "2026-11-30T13:39:03+01:00"
+        },
+        {
+          "name": "Le Temps: Coup de frein économique confirmé au troisième trimestre (Französisch, Paywall möglich)",
+          "url": "https://www.letemps.ch/economie/coup-de-frein-economique-confirme-en-suisse-au-troisieme-trimestre",
+          "published_at": "2026-11-30T14:58:08+01:00",
+          "updated_at": "2026-11-30T17:13:13+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-11-30-evening/wirtschaft-bip-q3-bestaetigt-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: ein Balkendiagramm mit leicht steigendem letztem Balken vor einer Fabrik, Zahnrädern und einem Laborkolben.",
+        "caption": "Symbolbild zum Wirtschaftswachstum im dritten Quartal",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wirtschaft-clariant-ashland",
+      "section": "Wirtschaft",
+      "headline": "Clariant kauft den US-Konkurrenten Ashland für 4,7 Milliarden Dollar",
+      "summary": "Der Basler Spezialchemiekonzern Clariant übernimmt den amerikanischen Hersteller Ashland für 4,7 Milliarden Dollar inklusive Schulden; es wäre laut NZZ die grösste Akquisition seit der Abspaltung von Sandoz 1995. Das fusionierte Unternehmen käme auf einen Pro-forma-Umsatz von rund 4,9 Milliarden Franken und etwa 11'500 Mitarbeitende, die jährlichen Synergien beziffert Clariant auf rund 170 Millionen Dollar, grösstenteils aus Kosteneinsparungen. Hauptsitz und Börsenkotierung bleiben in der Schweiz, mit dem Geschäft kommt jedoch ein neuer Grossaktionär hinzu, und bestehende Aktionäre werden verwässert. Der Abschluss der Transaktion wird gegen Ende 2027 erwartet.",
+      "sources": [
+        {
+          "name": "SRF: Clariant übernimmt Ashland und richtet Portfolio neu aus",
+          "url": "https://www.srf.ch/news/wirtschaft/spezialchemiekonzern-clariant-uebernimmt-ashland-und-richtet-portfolio-neu-aus",
+          "published_at": null,
+          "updated_at": "2026-11-30T09:44:46+01:00"
+        },
+        {
+          "name": "NZZ: Kauf von Ashland – Clariant hat genug vom Schrumpfen (Paywall möglich)",
+          "url": "https://www.nzz.ch/wirtschaft/kauf-von-ashland-clariant-hat-genug-vom-schrumpfen-ld.10078436",
+          "published_at": "2026-11-30T17:13:10+01:00",
+          "updated_at": "2026-11-30T17:49:34+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-11-30-evening/wirtschaft-clariant-ashland-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: treppenartig ansteigende Stapel von Goldmünzen, daneben ein Containerschiff-Modell und ein Laborkolben.",
+        "caption": "Symbolbild zur Übernahme von Ashland durch Clariant",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wirtschaft-micasa-ceo-freigestellt",
+      "section": "Wirtschaft",
+      "headline": "Micasa stellt Chef Manuel Landolt per sofort frei",
+      "summary": "Der finanziell angeschlagene Möbelhändler Micasa hat CEO Manuel Landolt auf dessen eigenen Wunsch mit sofortiger Wirkung freigestellt. Erst vergangene Woche war bekannt geworden, dass Landolt seinen Vertrag per Ende Februar 2027 gekündigt hatte und bis dahin im Amt bleiben sollte. Bis zur Wahl einer Nachfolge leitet Verwaltungsratspräsidentin Beatrix Ferkinghoff das Unternehmen; im Vordergrund stehe die finanzielle Stabilisierung. Die frühere Migros-Tochter gehört seit Oktober dem Logistikunternehmer Toni Shala; laut NZZ liegt eine schriftliche Zahlungszusage in substanzieller Höhe vor, der Geldeingang steht aber noch aus.",
+      "sources": [
+        {
+          "name": "Blick: Micasa-Chef per sofort freigestellt",
+          "url": "https://www.blick.ch/wirtschaft/verwaltungsraetin-uebernimmt-micasa-chef-per-sofort-freigestellt/v4qjvyy",
+          "published_at": "2026-11-30T15:48:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "NZZ: Micasa-CEO Landolt ab sofort freigestellt (Meldungen Wirtschaft) (Paywall möglich)",
+          "url": "https://www.nzz.ch/wirtschaft/wirtschaft-die-neuesten-meldungen-ld.10075772",
+          "published_at": null,
+          "updated_at": "2026-11-30T16:18:44+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-11-30-evening/wirtschaft-micasa-ceo-freigestellt-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: ein leerer Möbel-Ausstellungsraum mit Sofa und Stehlampe, ein leerer Bürostuhl und eine abwärts zeigende Kurve an der Wand.",
+        "caption": "Symbolbild zum Führungswechsel bei Micasa",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-zuerich-ukraine-sozialhilfe",
+      "section": "Zürich & Regionen",
+      "headline": "Zürcher Kantonsrat: Ukraine-Geflüchtete sollen auch nach fünf Jahren nur Asylfürsorge erhalten",
+      "summary": "Der Zürcher Kantonsrat hat in erster Lesung mit 112 zu 57 Stimmen eine Änderung des Sozialhilfegesetzes gutgeheissen: Personen mit Schutzstatus S, die nach fünf Jahren eine Aufenthaltsbewilligung erhalten, sollen weiterhin nur die rund 30 Prozent tiefere Asylfürsorge beziehen. Betroffen sind im Kanton rund 8000 Personen; Regierungsrat Mario Fehr (parteilos) argumentierte, wer arbeiten könne, solle nicht mit höherer Sozialhilfe belohnt werden. SP, Grüne und AL lehnten die Vorlage ab und warnten, sie treffe vor allem alleinerziehende Mütter und erschwere die Integration. Die Schlussabstimmung folgt in rund vier Wochen, ein Referendum der linken Ratsseite gilt als möglich.",
+      "sources": [
+        {
+          "name": "NZZ: Zürich streitet über den Umgang mit Ukraine-Flüchtlingen (Paywall möglich)",
+          "url": "https://www.nzz.ch/zuerich/kanton-zuerich-streit-um-sozialhilfe-fuer-ukraine-fluechtlinge-ld.10078511",
+          "published_at": "2026-11-30T15:46:48+01:00",
+          "updated_at": "2026-11-30T16:35:20+01:00"
+        },
+        {
+          "name": "swissinfo.ch (Keystone-SDA): Ukraine-Geflüchtete sollen in Zürich nur Asylfürsorge erhalten",
+          "url": "https://www.swissinfo.ch/ger/ukraine-gefl%C3%BCchtete-sollen-in-z%C3%BCrich-nur-asylf%C3%BCrsorge-erhalten/92460013",
+          "published_at": "2026-11-30T14:13:46+01:00",
+          "updated_at": "2026-11-30T14:15:51+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-11-30-evening/regionen-zuerich-ukraine-sozialhilfe-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: ein geschlossener Reisepass ohne Wappen, ein Koffer und ein gestempeltes Dokument auf einem Tisch.",
+        "caption": "Symbolbild zur Sozialhilfe für Schutzsuchende",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-wohlen-jugendgericht",
+      "section": "Zürich & Regionen",
+      "headline": "Tötungsdelikt in Wohlen AG: Jugendgericht verurteilt 18-Jährigen",
+      "summary": "Das Jugendgericht Bremgarten hat einen heute 18-jährigen Mazedonier unter anderem wegen vorsätzlicher Tötung zu vier Jahren Freiheitsentzug verurteilt, der im Jugendstrafrecht möglichen Höchststrafe. Er hatte im Juni 2024 in Wohlen einen 26-jährigen Schweizer erstochen; die beiden waren befreundet, der Auslöser der Tat blieb laut den Aargauer Gerichten ungeklärt. Die Strafe wird zugunsten einer Unterbringung und einer ambulanten Therapie aufgeschoben, die höchstens bis zum 25. Altersjahr dauern können. Das Urteil ist noch nicht rechtskräftig.",
+      "sources": [
+        {
+          "name": "SRF: 26-Jährigen erstochen – 18-Jähriger vom Jugendgericht verurteilt",
+          "url": "https://www.srf.ch/news/schweiz/toetungsdelikt-wohlen-2024-26-jaehrigen-erstochen-18-jaehriger-vom-jugendgericht-verurteilt",
+          "published_at": null,
+          "updated_at": "2026-11-30T10:54:48+01:00"
+        },
+        {
+          "name": "20 Minuten: 16-Jähriger erstach Freund – Unterbringung bis zum 25. Lebensjahr",
+          "url": "https://www.20min.ch/story/wohlen-ag-18-jaehriger-verurteilt-freiheitsentzug-aufgeschoben-103676377",
+          "published_at": "2026-11-30T09:01:33+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-11-30-evening/regionen-wohlen-jugendgericht-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: ein Richterhammer auf einem Holzpult neben einem zugeklappten Aktendossier.",
+        "caption": "Symbolbild zum Urteil des Jugendgerichts",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-zermatt-gletscherspalte",
+      "section": "Zürich & Regionen",
+      "headline": "Tödlicher Sturz in eine Gletscherspalte oberhalb von Zermatt",
+      "summary": "Auf dem Breithornplateau oberhalb von Zermatt ist am Samstag eine Person in eine Gletscherspalte gestürzt und ums Leben gekommen, wie die Walliser Kantonspolizei mitteilte. Die Person war kurz vor 9 Uhr mit zwei Begleitern etwas nördlich der Normalroute Richtung Breithorn unterwegs; die mit einem Helikopter der Air Zermatt ausgerückten Retter konnten sie nur noch tot bergen. Die Identifikation ist im Gang, die Staatsanwaltschaft untersucht den Unfall. Gemäss einer von SRF zitierten Studie endeten zwischen 2010 und 2020 von 321 erfassten Spaltenstürzen 21 tödlich, durchschnittlich etwa zwei pro Jahr.",
+      "sources": [
+        {
+          "name": "SRF: Person stirbt nach Sturz in Gletscherspalte oberhalb von Zermatt",
+          "url": "https://www.srf.ch/news/schweiz/bergunfall-im-wallis-person-stirbt-nach-sturz-in-gletscherspalte-oberhalb-von-zermatt",
+          "published_at": null,
+          "updated_at": "2026-11-30T14:54:06+01:00"
+        },
+        {
+          "name": "20 Minuten: Tödlicher Sturz in Gletscherspalte auf dem Breithornplateau",
+          "url": "https://www.20min.ch/story/zermatt-vs-auf-dem-breithornplateau-toedlicher-sturz-in-gletscherspalte-103676435",
+          "published_at": "2026-11-30T10:30:48+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-11-30-evening/regionen-zermatt-gletscherspalte-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: die Silhouette eines Rettungshelikopters über steilem, bewaldetem Felsgelände mit einem dunklen Felsdurchgang und einer Seilrolle.",
+        "caption": "Symbolbild zur Bergrettung im Wallis",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-frauen-nati-playoff-oesterreich",
+      "section": "Sport",
+      "headline": "Frauen-Nati vor WM-Playoff gegen Österreich: Hinspiel am Dienstag in Bern",
+      "summary": "Die Schweizer Frauen-Nationalmannschaft trifft in der zweiten Runde der Playoffs für die WM 2027 in Brasilien auf Österreich. Das Hinspiel findet am Dienstag, 1. Dezember, im Berner Wankdorf vor über 20'000 erwarteten Zuschauerinnen und Zuschauern statt, das Rückspiel am 5. Dezember in Wien. In der Weltrangliste liegen die beiden Teams mit den Plätzen 26 und 25 direkt hintereinander; SFV-Direktorin Frauenfussball Marion Daube schätzt die Chancen auf 50:50. Österreich hat sich noch nie für eine Weltmeisterschaft qualifiziert; SRF überträgt beide Partien live.",
+      "sources": [
+        {
+          "name": "SRF: Österreich lechzt nach WM-Premiere",
+          "url": "https://www.srf.ch/sport/fussball/frauen-fussball/schweizer-gegner-in-playoffs-sommermaerchen-ist-lange-her-oesterreich-lechzt-nach-wm-premiere",
+          "published_at": null,
+          "updated_at": "2026-11-30T13:22:56+01:00"
+        },
+        {
+          "name": "20 Minuten: «Kein Überteam» – Österreich vor dem Duell mit der Nati",
+          "url": "https://www.20min.ch/story/wm-quali-kein-ueberteam-siegessicheres-oesterreich-giftelt-gegen-die-nati-103673581",
+          "published_at": "2026-11-30T17:46:02+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-11-30-evening/sport-frauen-nati-playoff-oesterreich-1024-r01.jpg",
+        "alt": "KI-generiertes, fotorealistisches Symbolbild: ein Fussball liegt auf einem leicht verschneiten Rasen unter Flutlicht, im Hintergrund ein unscharfes Tornetz.",
+        "caption": "Symbolbild zum WM-Playoff der Frauen-Nati",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    }
+  ],
+  "handoff": {
+    "edition_id": "2026-11-30-evening",
+    "revision": 1,
+    "research_completed_at": "2026-11-30T17:57:42+01:00",
+    "ready_at": "2026-11-30T17:58:07+01:00",
+    "content_hash": "sha256:be72e6ce9c79e45fd982c2d0afcfe5a67d8ffea5fa9090a789a8bba41479c6e1",
+    "image_rights": {
+      "politik-wintersession-praesidien": {
+        "rights": "ai_generated_own"
+      },
+      "politik-terror-razzia-neuhausen": {
+        "rights": "ai_generated_own"
+      },
+      "politik-buffat-urteil": {
+        "rights": "ai_generated_own"
+      },
+      "politik-ahv-fonds-warnung": {
+        "rights": "ai_generated_own"
+      },
+      "politik-bundesratswahl-bauern-hearing": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-bip-q3-bestaetigt": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-clariant-ashland": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-micasa-ceo-freigestellt": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-zuerich-ukraine-sozialhilfe": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-wohlen-jugendgericht": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-zermatt-gletscherspalte": {
+        "rights": "ai_generated_own"
+      },
+      "sport-frauen-nati-playoff-oesterreich": {
+        "rights": "ai_generated_own"
+      }
+    },
+    "media": {
+      "politik-wintersession-praesidien": {
+        "path": "media/politik-wintersession-praesidien-1024-r01.jpg",
+        "sha256": "c3fb47fb940267a7d1d6ceb5a0d4105f278a5e02b4fa9934ca995b1e7bd167cf",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "created_at": "2026-11-30T17:57:53+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-11-23",
+        "original_generated_at_note": "date only; the GenerateImage tool returned no generation timestamp (generated shortly before the encode during the 2026-11-23 morning run, Europe/Zurich)",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/69b3f425f765b5b8a82005e690cb24e78ae053d729b6a916fa78653c3a5ad530.jpg",
+        "original_sha256": "69b3f425f765b5b8a82005e690cb24e78ae053d729b6a916fa78653c3a5ad530",
+        "reused": true,
+        "reused_from": {
+          "edition_id": "2026-11-23-morning",
+          "handoff_file": "2026-11-23-morning/r01.json",
+          "item_id": "politik-marti-staenderat-kandidatur"
+        },
+        "reuse_note": "existing AI illustration reused; original file hash re-verified against the provenance recorded in the source edition; no new image generation in this run",
+        "style": "flat illustration",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern style, 4:3. A stylised semicircular parliament chamber of a small upper house, one empty chair highlighted with a soft spotlight, a blank ballot card and a calendar page in the foreground. No real people, no faces, no text, no letters, no numbers, no logos, no flags."
+      },
+      "politik-terror-razzia-neuhausen": {
+        "path": "media/politik-terror-razzia-neuhausen-1024-r01.jpg",
+        "sha256": "9accde96e3820cd6bdd1cfcdb978fe4c5e38c4cbb23c38ee26c6accc48418956",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "created_at": "2026-11-30T17:57:53+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-11-22",
+        "original_generated_at_note": "date only; the GenerateImage tool returned no generation timestamp (generated shortly before the encode during the 2026-11-22 evening run, Europe/Zurich)",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/b241586a7eecdfa0bd97dcdc966158911cd8bdf1fc4e4dbf87b0ddae3b20a4da.jpg",
+        "original_sha256": "b241586a7eecdfa0bd97dcdc966158911cd8bdf1fc4e4dbf87b0ddae3b20a4da",
+        "reused": true,
+        "reused_from": {
+          "edition_id": "2026-11-22-evening",
+          "handoff_file": "2026-11-22-evening/r01.json",
+          "item_id": "regionen-biel-stichwaffe-festnahme"
+        },
+        "reuse_note": "existing AI illustration reused; original file hash re-verified against the provenance recorded in the source edition; no new image generation in this run",
+        "style": "flat illustration",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern style, 4:3. A quiet old-town alley at night with cobblestones, a police barrier tape across it and the blue glow of an emergency light on the walls, no weapon shown, no people. No real people, no faces, no text, no letters, no numbers, no logos, no flags."
+      },
+      "politik-buffat-urteil": {
+        "path": "media/politik-buffat-urteil-1024-r01.jpg",
+        "sha256": "0a16da70d0daf63fcbefb0937386a20f602fde3c92352392c2b32d8df04cf7c3",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "created_at": "2026-11-30T17:57:53+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-11-23",
+        "original_generated_at_note": "date only; the GenerateImage tool returned no generation timestamp (generated shortly before the encode during the 2026-11-23 evening run, Europe/Zurich)",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/4db8e3c75bcf8e02a96708ad6c6cbfd74664d61edd241c9532b15c983111ef4c.jpg",
+        "original_sha256": "4db8e3c75bcf8e02a96708ad6c6cbfd74664d61edd241c9532b15c983111ef4c",
+        "reused": true,
+        "reused_from": {
+          "edition_id": "2026-11-23-evening",
+          "handoff_file": "2026-11-23-evening/r01.json",
+          "item_id": "politik-buffat-prozess-renens"
+        },
+        "reuse_note": "existing AI illustration reused; original file hash re-verified against the provenance recorded in the source edition; no new image generation in this run",
+        "style": "flat illustration",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern style, 4:3. An empty courtroom with a wooden judge's bench, a small gavel, closed case files and a scale of justice on a table, soft daylight from tall windows. No real people, no faces, no text, no letters, no numbers, no logos, no flags."
+      },
+      "politik-ahv-fonds-warnung": {
+        "path": "media/politik-ahv-fonds-warnung-1024-r01.jpg",
+        "sha256": "6c29548a7d51510a83011e93b0b423c6850cb8d4af70e13d1eb36b720345f53c",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "created_at": "2026-11-30T17:57:53+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-11-29",
+        "original_generated_at_note": "date only; the GenerateImage tool returned no generation timestamp (generated shortly before the encode during the 2026-11-29 evening run, Europe/Zurich)",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/fde5dbdb146947b7657d097922ce213e4a688934da970bec4676c5360a4c246a.jpg",
+        "original_sha256": "fde5dbdb146947b7657d097922ce213e4a688934da970bec4676c5360a4c246a",
+        "reused": true,
+        "reused_from": {
+          "edition_id": "2026-11-29-evening",
+          "handoff_file": "2026-11-29-evening/r01.json",
+          "item_id": "politik-ahv-mwst-nein"
+        },
+        "reuse_note": "existing AI illustration reused; original file hash re-verified against the provenance recorded in the source edition; no new image generation in this run",
+        "style": "flat illustration",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern style, 4:3. An empty ceramic piggy bank next to a small stack of coins and a simple balance scale, a blank calendar sheet in the background, soft warm beige and blue palette. No real people, no faces, no text, no letters, no numbers, no logos, no flags."
+      },
+      "politik-bundesratswahl-bauern-hearing": {
+        "path": "media/politik-bundesratswahl-bauern-hearing-1024-r01.jpg",
+        "sha256": "f5ca8cbb9419fca43cc365fff3da287c7863a752ead37b9aa2130d9f88c88a2d",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "created_at": "2026-11-30T17:57:53+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-11-24",
+        "original_generated_at_note": "date only; the GenerateImage tool returned no generation timestamp (generated shortly before the encode during the 2026-11-24 morning run, Europe/Zurich)",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/a6a86becc8fc8248739ec9c4e331b86ba856357f366a895df9fb16dc92728ae4.jpg",
+        "original_sha256": "a6a86becc8fc8248739ec9c4e331b86ba856357f366a895df9fb16dc92728ae4",
+        "reused": true,
+        "reused_from": {
+          "edition_id": "2026-11-24-morning",
+          "handoff_file": "2026-11-24-morning/r01.json",
+          "item_id": "politik-bundesratswahl-engler-hearings"
+        },
+        "reuse_note": "existing AI illustration reused; original file hash re-verified against the provenance recorded in the source edition; no new image generation in this run",
+        "style": "flat illustration",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern style, 4:3. A parliamentary meeting room with a long wooden table, rows of empty chairs, water glasses, notepads and two blank name cards at the head of the table, tall windows behind. No real people, no faces, no text, no letters, no numbers, no logos, no flags."
+      },
+      "wirtschaft-bip-q3-bestaetigt": {
+        "path": "media/wirtschaft-bip-q3-bestaetigt-1024-r01.jpg",
+        "sha256": "0c6784fea6b9e40d104a6247b2c612e2e23bd4153ca9a6dd97d488a976d2f620",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "created_at": "2026-11-30T17:57:53+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-11-16",
+        "original_generated_at_note": "date only; the GenerateImage tool returned no generation timestamp (generated shortly before the encode during the 2026-11-16 evening run, Europe/Zurich)",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/e3f05f0dd4c7021595a14007d9f639deaeffc257e5b8db5c34cf7f9bddfc17db.jpg",
+        "original_sha256": "e3f05f0dd4c7021595a14007d9f639deaeffc257e5b8db5c34cf7f9bddfc17db",
+        "reused": true,
+        "reused_from": {
+          "edition_id": "2026-11-16-evening",
+          "handoff_file": "2026-11-16-evening/r01.json",
+          "item_id": "wirtschaft-bip-q3"
+        },
+        "reuse_note": "existing AI illustration reused; original file hash re-verified against the provenance recorded in the source edition; no new image generation in this run",
+        "style": "flat illustration",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-clariant-ashland": {
+        "path": "media/wirtschaft-clariant-ashland-1024-r01.jpg",
+        "sha256": "578812140b73bc194058f469c455c3df916c3808f47957973da0d523bfbbde71",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "created_at": "2026-11-30T17:57:53+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-11-27",
+        "original_generated_at_note": "date only; the GenerateImage tool returned no generation timestamp (generated shortly before the encode during the 2026-11-27 morning run, Europe/Zurich)",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/df57911056576d10393bf5b200f581b4e96e742449012c698a8c7921a4c63742.jpg",
+        "original_sha256": "df57911056576d10393bf5b200f581b4e96e742449012c698a8c7921a4c63742",
+        "reused": true,
+        "reused_from": {
+          "edition_id": "2026-11-27-morning",
+          "handoff_file": "2026-11-27-morning/r01.json",
+          "item_id": "wirtschaft-bilanz-reichste"
+        },
+        "reuse_note": "existing AI illustration reused; original file hash re-verified against the provenance recorded in the source edition; no new image generation in this run",
+        "style": "flat illustration",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern style, 4:3. Stacks of gold coins of increasing height arranged like a staircase, a small cargo ship model and a lab flask beside them, soft blue background. No real people, no faces, no text, no letters, no numbers, no logos, no flags."
+      },
+      "wirtschaft-micasa-ceo-freigestellt": {
+        "path": "media/wirtschaft-micasa-ceo-freigestellt-1024-r01.jpg",
+        "sha256": "4dc7049252651490d02595f42e40300c4f30ef71427ba99087cff7647827b198",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "created_at": "2026-11-30T17:57:53+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-11-23",
+        "original_generated_at_note": "date only; the GenerateImage tool returned no generation timestamp (generated shortly before the encode during the 2026-11-23 evening run, Europe/Zurich)",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/bfeaacba4ff668e6e83d859dec6e973912a19ebba231dcc488dff0fb1e2e96b9.jpg",
+        "original_sha256": "bfeaacba4ff668e6e83d859dec6e973912a19ebba231dcc488dff0fb1e2e96b9",
+        "reused": true,
+        "reused_from": {
+          "edition_id": "2026-11-23-evening",
+          "handoff_file": "2026-11-23-evening/r01.json",
+          "item_id": "wirtschaft-micasa-ceo-ruecktritt"
+        },
+        "reuse_note": "existing AI illustration reused; original file hash re-verified against the provenance recorded in the source edition; no new image generation in this run",
+        "style": "flat illustration",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern style, 4:3. An empty furniture showroom with a sofa, a floor lamp and a coffee table, an empty office chair turned away from a desk in the foreground, a falling sales arrow drawn as an abstract curve on a wall. No real people, no faces, no text, no letters, no numbers, no logos, no flags."
+      },
+      "regionen-zuerich-ukraine-sozialhilfe": {
+        "path": "media/regionen-zuerich-ukraine-sozialhilfe-1024-r01.jpg",
+        "sha256": "8982a9152ab791aec1a9876c8b88d32e97f485926c409b00460bf459b702eb8f",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "created_at": "2026-11-30T17:57:53+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-11-11",
+        "original_generated_at_note": "date only; the GenerateImage tool returned no generation timestamp (generated shortly before the encode during the 2026-11-11 evening run, Europe/Zurich)",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/1b8caa80fc16abd72ba95db4efac6be98f427cc02d5447791ffcc0a717f865e0.jpg",
+        "original_sha256": "1b8caa80fc16abd72ba95db4efac6be98f427cc02d5447791ffcc0a717f865e0",
+        "reused": true,
+        "reused_from": {
+          "edition_id": "2026-11-11-evening",
+          "handoff_file": "2026-11-11-evening/r01.json",
+          "item_id": "politik-status-s-reisen"
+        },
+        "reuse_note": "existing AI illustration reused; original file hash re-verified against the provenance recorded in the source edition; no new image generation in this run",
+        "style": "flat illustration",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-wohlen-jugendgericht": {
+        "path": "media/regionen-wohlen-jugendgericht-1024-r01.jpg",
+        "sha256": "187e004e4961043a1c0809f8779fb60406e95177774872bed9a3c786f5ac9a03",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "created_at": "2026-11-30T17:57:53+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-11-28",
+        "original_generated_at_note": "date only; the GenerateImage tool returned no generation timestamp (generated shortly before the encode during the 2026-11-28 morning run, Europe/Zurich)",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/ec650948d3b5bf2e2f8b8f65a44fbfe1a71135fb2fb79da0f68eba13a0d16e5b.jpg",
+        "original_sha256": "ec650948d3b5bf2e2f8b8f65a44fbfe1a71135fb2fb79da0f68eba13a0d16e5b",
+        "reused": true,
+        "reused_from": {
+          "edition_id": "2026-11-28-morning",
+          "handoff_file": "2026-11-28-morning/r01.json",
+          "item_id": "regionen-basel-thuering-anklage"
+        },
+        "reuse_note": "existing AI illustration reused; original file hash re-verified against the provenance recorded in the source edition; no new image generation in this run",
+        "style": "flat illustration",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern style, 4:3. A wooden judge's gavel resting on a desk next to a closed case file folder, neutral courtroom background with empty benches. No people, no faces, no text, no letters, no numbers, no logos."
+      },
+      "regionen-zermatt-gletscherspalte": {
+        "path": "media/regionen-zermatt-gletscherspalte-1024-r01.jpg",
+        "sha256": "a18cae6946efcdd195be3d1e84bcd44f7d20c069175c7e82a7a337c31037d1e5",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "created_at": "2026-11-30T17:57:53+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-11-16",
+        "original_generated_at_note": "date only; the GenerateImage tool returned no generation timestamp (generated shortly before the encode during the 2026-11-16 evening run, Europe/Zurich)",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/6ccabc965023d96d364541fee12b966e461d45a67cb99d50f8164a29a6ca7056.jpg",
+        "original_sha256": "6ccabc965023d96d364541fee12b966e461d45a67cb99d50f8164a29a6ca7056",
+        "reused": true,
+        "reused_from": {
+          "edition_id": "2026-11-16-evening",
+          "handoff_file": "2026-11-16-evening/r01.json",
+          "item_id": "regionen-bergunfaelle"
+        },
+        "reuse_note": "existing AI illustration reused; original file hash re-verified against the provenance recorded in the source edition; no new image generation in this run",
+        "style": "flat illustration",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-frauen-nati-playoff-oesterreich": {
+        "path": "media/sport-frauen-nati-playoff-oesterreich-1024-r01.jpg",
+        "sha256": "0e840c494c585c0faf3a21b1f7871b7439e9223fc9fb4499387405abcbcb5d1c",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "created_at": "2026-11-30T17:57:53+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-11-29",
+        "original_generated_at_note": "date only; the GenerateImage tool returned no generation timestamp (generated shortly before the encode during the 2026-11-29 morning run, Europe/Zurich)",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/581bdcd8bd3ab2431392bc8056308d685e03b7820f4d228c3ff653452088db9b.jpg",
+        "original_sha256": "581bdcd8bd3ab2431392bc8056308d685e03b7820f4d228c3ff653452088db9b",
+        "reused": true,
+        "reused_from": {
+          "edition_id": "2026-11-29-morning",
+          "handoff_file": "2026-11-29-morning/r01.json",
+          "item_id": "sport-super-league-15-runde"
+        },
+        "reuse_note": "existing AI illustration reused; original file hash re-verified against the provenance recorded in the source edition; no new image generation in this run",
+        "style": "photo-realistic",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own",
+        "prompt": "Photo-realistic symbolic image, 4:3, natural light. A classic white football resting on a frosty, lightly snow-dusted grass pitch at night under bright floodlights, a blurred goal net in the background, shallow depth of field, cold winter atmosphere. No people, no faces, no text, no letters, no numbers, no logos, no flags, no recognisable stadium."
+      }
+    }
+  }
+}
