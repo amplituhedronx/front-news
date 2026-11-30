@@ -1,0 +1,549 @@
+{
+  "schema_version": "1.0",
+  "edition": "morning",
+  "published_at": "2026-11-30T07:01:14+01:00",
+  "language": "de-CH",
+  "publish": true,
+  "items": [
+    {
+      "id": "politik-wintersession-start",
+      "section": "Politik",
+      "headline": "Wintersession beginnt: EU-Verträge, Rüstungsfinanzierung, UBS-Kapital und Budget auf der Traktandenliste",
+      "summary": "Heute beginnt in Bern die dreiwöchige Wintersession der eidgenössischen Räte. Der Nationalrat berät in der zweiten und dritten Sessionswoche an sechs Tagen über das Vertragspaket mit der EU, das der Ständerat im Herbst angepasst und dem Ständemehr unterstellt hat; der Ständerat befasst sich zudem mit dem Stromabkommen. Umstritten sind ausserdem die Finanzierung zusätzlicher Rüstungsausgaben, die Eigenkapitalvorgaben für UBS-Auslandstöchter und das Budget 2027, dessen Ablehnung die Finanzkommission des Nationalrats beantragt. Höhepunkte sind die Bundesratswahl vom 9. Dezember und die Gesamterneuerung des Bundesgerichts, bei der die Wiederwahl von Bundesrichterin Beatrice van de Graaf offen ist.",
+      "sources": [
+        {
+          "name": "SRF: Das sind die Highlights der Wintersession",
+          "url": "https://www.srf.ch/news/schweiz/parlament-vor-monsterdebatten-das-sind-die-highlights-der-wintersession",
+          "published_at": null,
+          "updated_at": "2026-11-30T05:45:54+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-11-30-morning/politik-wintersession-start-1024-r01.jpg",
+        "alt": "Flache Illustration: leerer halbrunder Parlamentssaal mit Holzpulten, vorne ein Rednerpult mit Glocke und einem hohen Aktenstapel.",
+        "caption": "Symbolbild zum Start der Wintersession",
+        "credit": "Front News",
+        "status": "ready"
+      },
+      "lead": true
+    },
+    {
+      "id": "politik-ahv-umfrage-kompromiss",
+      "section": "Politik",
+      "headline": "Nach dem AHV-Nein: Umfrage zeigt Altersgraben, Parteien weiter uneins über Lösungen",
+      "summary": "Gemäss der Leewas-Nachbefragung im Auftrag von Tamedia und 20 Minuten lehnten 61 Prozent der 18- bis 34-Jährigen die Mehrwertsteuer-Erhöhung für die 13. AHV-Rente ab, während Rentnerinnen und Rentner mit 52 Prozent zustimmten. Auf die Frage nach der künftigen Sicherung der AHV sprachen sich 53 Prozent dafür aus, dass der Bund anderswo spart; 32 Prozent befürworteten eine Lebensarbeitszeit, eine starre Erhöhung des Rentenalters fand deutlich weniger Zuspruch. Bundesrätin Elisabeth Baume-Schneider will laut SRF alle Optionen prüfen, doch SP und Grüne lehnen ein höheres Rentenalter ab, während die bürgerlichen Parteien neue Steuern ausschliessen. Die Mitte warnt vor einer Blockade im Wahljahr.",
+      "sources": [
+        {
+          "name": "20 Minuten: Nachabstimmungsbefragung – Mehrheit will für die AHV beim Bund sparen",
+          "url": "https://www.20min.ch/story/nachabstimmungsbefragung-nein-zu-steuern-hoeherem-rentenalter-volk-will-fuer-ahv-sparen-103675996",
+          "published_at": "2026-11-30T05:02:23+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "SRF: Die schwierige Suche nach einem AHV-Kompromiss",
+          "url": "https://www.srf.ch/news/nein-zu-hoeherer-mehrwertsteuer-die-schwierige-suche-nach-einem-ahv-kompromiss",
+          "published_at": null,
+          "updated_at": "2026-11-30T06:04:32+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-11-30-morning/politik-ahv-umfrage-kompromiss-1024-r01.jpg",
+        "alt": "Flache Illustration: runder Tisch in Tortenstück-Farben von oben, leere Stühle, in der Mitte ein Sparschwein und eine Lesebrille.",
+        "caption": "Symbolbild zur Suche nach einer AHV-Lösung",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "politik-kriegsmaterial-reaktion-deutschland",
+      "section": "Politik",
+      "headline": "Kriegsmaterialgesetz: Deutscher Botschafter sieht Grundproblem nicht gelöst",
+      "summary": "Nach dem Ja zur Lockerung des Kriegsmaterialgesetzes mit 54,3 Prozent bezeichnet der deutsche Botschafter in Bern, Markus Potzel, das Ergebnis gegenüber SRF als positiv und spricht von Erleichterungen für die deutsch-schweizerische Rüstungskooperation. Das Grundproblem bleibe aber bestehen, weil der Bundesrat weiterhin ein Vetorecht bei der Weitergabe und beim Export in Konfliktgebiete habe. Wie die NZZ berichtet, bedauern Politiker aus beiden Lagern, dass die Ukraine von den neuen Regeln nicht profitiert. Die Befürworter betonen, die Revision solle vor allem die Abhängigkeit der Schweizer Rüstungsindustrie vom Ausland verringern.",
+      "sources": [
+        {
+          "name": "SRF: Deutscher Botschafter – «Dies löst das Grundproblem nicht»",
+          "url": "https://www.srf.ch/news/ja-zum-kriegsmaterialgesetz-deutscher-botschafter-dies-loest-das-grundproblem-nicht",
+          "published_at": null,
+          "updated_at": "2026-11-29T19:37:04+01:00"
+        },
+        {
+          "name": "NZZ: Waffenexporte – Schweiz lockert Regeln, Ukraine-Blockade bleibt umstritten (Paywall möglich)",
+          "url": "https://www.nzz.ch/schweiz/die-schweiz-lockert-die-waffenexporte-doch-die-ukraine-blockade-bleibt-umstritten-ld.10074284",
+          "published_at": "2026-11-29T17:28:12+01:00",
+          "updated_at": "2026-11-29T17:43:03+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-11-30-morning/politik-kriegsmaterial-reaktion-deutschland-1024-r01.jpg",
+        "alt": "Flache Illustration: zwei geschlossene olivgrüne Transportkisten auf einer Palette vor einer Schranke, daneben ein offenes Vorhängeschloss.",
+        "caption": "Symbolbild zu den gelockerten Exportregeln",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-zuerich-schulen-gewaltmeldungen",
+      "section": "Zürich & Regionen",
+      "headline": "Stadt Zürich: Schulen melden mehr Gewaltvorfälle an die Fachstelle",
+      "summary": "Die Schulen der Stadt Zürich haben der Fachstelle für Gewaltprävention im letzten Schuljahr 106 Vorfälle gemeldet, vier Jahre zuvor waren es 71. Das geht aus einer Antwort des Stadtrats auf eine Anfrage aus der FDP-Fraktion des Gemeinderats hervor. Im Schulkreis Letzi verdoppelten sich die Meldungen innert fünf Jahren von 10 auf 21; gemessen an der Schülerzahl liegt der Schulkreis Limmattal mit durchschnittlich vier Fällen pro 1000 Kinder vorne. Weil keine Meldepflicht besteht, erfasst die Statistik nur freiwillig gemeldete Fälle, und der Stadtrat sieht über fünf Jahre keine klar erkennbare Entwicklung.",
+      "sources": [
+        {
+          "name": "20 Minuten: Hunderte Gewalt-Vorfälle – Zürcher Schulen holen öfter Hilfe",
+          "url": "https://www.20min.ch/story/gewalt-an-zuercher-schulen-mittelstufe-meldet-am-meisten-vorfaelle-103675196",
+          "published_at": "2026-11-30T04:58:06+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-11-30-morning/regionen-zuerich-schulen-gewaltmeldungen-1024-r01.jpg",
+        "alt": "Flache Illustration: leeres Schulzimmer mit Pulten, leerer Wandtafel und einem Telefon sowie Klemmbrett auf dem Lehrerpult.",
+        "caption": "Symbolbild zu Gewaltmeldungen an Schulen",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-thun-steffisburg-wahlen",
+      "section": "Zürich & Regionen",
+      "headline": "Thun wieder mit bürgerlicher Regierung, in Steffisburg entscheiden 28 Stimmen",
+      "summary": "In Thun hat die SVP bei den Gemeinderatswahlen den Sitz zurückgeholt, den die SP erst im Sommer bei einer Ersatzwahl gewonnen hatte: Serge Lanz (SVP) ersetzt Claudius Domeyer (SP). Die übrigen vier Mitglieder wurden bestätigt, Eveline Salzmann (SVP) bleibt Stadtpräsidentin, und die SVP stellt wieder drei von fünf Sitzen. Im benachbarten Steffisburg wurde der 29-jährige Yanick Ottmann (GLP) mit 2701 Stimmen zum Gemeindepräsidenten gewählt. Amtsinhaber und SVP-Grossrat Reto Jakob erhielt 2673 Stimmen, die Stimmbeteiligung lag bei 56,9 Prozent.",
+      "sources": [
+        {
+          "name": "SRF: Thuner Stadtregierung ist wieder bürgerlich",
+          "url": "https://www.srf.ch/news/wahlen-stadt-thun-thuner-stadtregierung-ist-wieder-buergerlich",
+          "published_at": null,
+          "updated_at": null
+        },
+        {
+          "name": "swissinfo.ch (Keystone-SDA): Grünliberaler gewinnt in Steffisburg Kampfwahl gegen SVP-Grossrat",
+          "url": "https://www.swissinfo.ch/ger/gr%c3%bcnliberaler-gewinnt-in-steffisburg-kampfwahl-gegen-svp-grossrat/92458462",
+          "published_at": "2026-11-29T20:52:34+01:00",
+          "updated_at": "2026-11-29T20:55:43+01:00"
+        },
+        {
+          "name": "Nau.ch: Yanick Ottmann (GLP) ist neuer Gemeindepräsident von Steffisburg",
+          "url": "https://www.nau.ch/ort/steffisburg/steffisburg-be-yanick-ottmann-glp-ist-neuer-gemeindeprasident-67208613",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-11-30-morning/regionen-thun-steffisburg-wahlen-1024-r01.jpg",
+        "alt": "Flache Illustration: Wahlurne mit eingeworfenem Couvert vor einer stilisierten Kleinstadt an einem See mit Bergen.",
+        "caption": "Symbolbild zu den Gemeindewahlen im Raum Thun",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-zollikon-schweine-neophyten",
+      "section": "Zürich & Regionen",
+      "headline": "Zollikon setzt Schweine gegen invasive Kletterpflanze im Wald ein",
+      "summary": "Im Zolliker Wald durchwühlen neun Turopolje-Schweine ein abgesperrtes Gebiet, um das invasive Henrys Geissblatt zurückzudrängen. Die Schlingpflanze wickelt sich um junge Bäume, bildet über den Kronen ein Dach und schadet laut Revierförster der heimischen Artenvielfalt. Beim Wühlen reissen die Schweine die Wurzeln der Pflanze aus; eine Fläche, auf der sie vor drei Jahren weideten, ist laut SRF inzwischen fast frei davon. Der Kanton Zürich unterstützt den Einsatz.",
+      "sources": [
+        {
+          "name": "SRF: Wenn Schweine auf Neophyten-Jagd gehen",
+          "url": "https://www.srf.ch/news/schweiz/artenvielfalt-wenn-schweine-auf-neophyten-jagd-gehen",
+          "published_at": null,
+          "updated_at": "2026-11-30T05:51:28+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-11-30-morning/regionen-zollikon-schweine-neophyten-1024-r01.jpg",
+        "alt": "Flache Illustration: mehrere borstige Schweine wühlen in einer eingezäunten Waldlichtung zwischen von Ranken umschlungenen Jungbäumen.",
+        "caption": "Symbolbild zum Einsatz von Schweinen gegen Neophyten",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "gesellschaft-zuerich-lokaljournalismus-studie",
+      "section": "Gesellschaft",
+      "headline": "Studie: Lokaljournalismus im Kanton Zürich lebt, wird aber seltener",
+      "summary": "Eine Studie des Forschungsinstituts Öffentlichkeit und Gesellschaft (FÖG) der Universität Zürich im Auftrag des Kantons zählt 129 Medien, die über Lokales und Regionales im Kanton berichten; über alle 160 Gemeinden wird weiterhin berichtet. In 29 untersuchten Titeln fanden die Forschenden für 2025 rund 400'000 Berichte über Zürcher Gemeinden, fast jeder zweite davon über Zürich oder Winterthur. Zwischen 2015 und 2025 ging die Zahl der Beiträge in 14 langfristig untersuchten Medien jedoch um einen Fünftel zurück. Am wenigsten Beachtung im Verhältnis zur Bevölkerung erhalten laut Studie nicht ländliche Gebiete, sondern kleinere Städte und Agglomerationsgemeinden wie Dübendorf, Opfikon oder Uster.",
+      "sources": [
+        {
+          "name": "NZZ: Keine «Newswüsten» im Kanton Zürich – Studie zum Lokaljournalismus (Paywall möglich)",
+          "url": "https://www.nzz.ch/zuerich/studie-zu-lokaljournalismus-keine-newswuesten-im-kanton-zuerich-ld.10075650",
+          "published_at": "2026-11-30T05:03:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-11-30-morning/gesellschaft-zuerich-lokaljournalismus-studie-1024-r01.jpg",
+        "alt": "Flache Illustration: Stapel gefalteter Lokalzeitungen mit grauen Textlinien und einer Lupe auf einer Holzbank, im Hintergrund Dorfhäuser.",
+        "caption": "Symbolbild zur Studie über Lokaljournalismus",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "gesellschaft-zuercher-geigenbauer-gold",
+      "section": "Gesellschaft",
+      "headline": "Zürcher Geigenbauer gewinnen in Cleveland zweimal Doppelgold",
+      "summary": "Zwei Geigenbauer aus Zürich-Altstetten, Boris Haug und Gianmaria Stelzer, haben am internationalen Wettbewerb der Violin Society of America in Cleveland zweimal Doppelgold, einmal Silber und eine besondere Anerkennung gewonnen. Sie traten gemeinsam mit einem Streichquartett aus zwei Geigen, einer Viola und einem Cello an und investierten nach eigenen Angaben 700 bis 800 Arbeitsstunden. Als Besonderheit nennen sie die Verwendung von Schweizer Materialien, etwa Buche statt Ebenholz. Die Auszeichnungen bringen ihnen laut 20 Minuten Aufträge bis ins Jahr 2029.",
+      "sources": [
+        {
+          "name": "20 Minuten: Zürcher Geigenbauer räumen in Cleveland ab",
+          "url": "https://www.20min.ch/story/geigenbauer-aus-zuerich-zweimal-doppelgold-bei-wettbewerb-in-cleveland-103675572",
+          "published_at": "2026-11-30T04:58:13+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-11-30-morning/gesellschaft-zuercher-geigenbauer-gold-1024-r01.jpg",
+        "alt": "Flache Illustration: zwei Geigen, eine Bratsche und ein Cello nebeneinander auf einer Werkbank mit Werkzeug, Holzspänen und einer kleinen Goldmedaille.",
+        "caption": "Symbolbild zum Erfolg der Zürcher Geigenbauer",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wetter-hoch-nelio-nebel",
+      "section": "Verkehr & Wetter",
+      "headline": "Hoch «Nelio» bringt eine neblige, meist trockene Woche",
+      "summary": "Das Hoch «Nelio» bestimmt das Wetter in der Schweiz bis Mittwoch. Im Flachland und in den nördlichen Alpentälern hält sich verbreitet zäher Hochnebel mit Temperaturen um 2 bis 7 Grad, darüber ist es meist sonnig; die Nebelobergrenze liegt am Dienstag zwischen 1100 und 1500 Metern. Im Tessin und im Wallis wird es recht sonnig. Am Donnerstag kann im Westen etwas Regen fallen, ab Freitag weht wieder Bise.",
+      "sources": [
+        {
+          "name": "Nau.ch: Diese Woche wird neblig und meist trocken",
+          "url": "https://www.nau.ch/news/schweiz/wetter-diese-woche-wird-neblig-und-meist-trocken-67208625",
+          "published_at": "2026-11-30T04:23:40+01:00",
+          "updated_at": "2026-11-30T06:48:20+01:00"
+        },
+        {
+          "name": "MeteoSchweiz: Allgemeine Lage",
+          "url": "https://www.meteoschweiz.admin.ch/service-und-publikationen/applikationen/allgemeine-lage.html",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-11-30-morning/wetter-hoch-nelio-nebel-1024-r01.jpg",
+        "alt": "KI-generiertes Symbolbild im Fotostil: Blick von einem Bergrücken auf ein dichtes Nebelmeer über einem Tal unter blauem Himmel, keine Aufnahme eines realen Orts.",
+        "caption": "Symbolbild zur Hochnebellage",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-rast-slalom-killington",
+      "section": "Sport",
+      "headline": "Camille Rast gewinnt erneut den Slalom von Killington",
+      "summary": "Camille Rast hat wie 2024 den Weltcup-Slalom im US-amerikanischen Killington gewonnen. Die Walliserin verdrängte im zweiten Lauf die zuvor führenden Katharina Truppe und Mikaela Shiffrin und siegte 9 Hundertstel vor Lara Colturi; Shiffrin wurde Dritte und erreichte als erste Frau 100 Weltcup-Podestplätze im Slalom. Für Rast ist es der fünfte Weltcupsieg. Wegen Schnee und Regen in der Nacht hatte zuvor eine Absage des Rennens zur Diskussion gestanden.",
+      "sources": [
+        {
+          "name": "SRF: Rast wiederholt Sieg von 2024 – Shiffrin macht die 100 voll",
+          "url": "https://www.srf.ch/sport/ski-alpin/weltcup-frauen/frauen-slalom-in-killington-rast-wiederholt-sieg-von-2024-shiffrin-macht-die-100-voll",
+          "published_at": null,
+          "updated_at": "2026-11-29T21:05:26+01:00"
+        },
+        {
+          "name": "Le Temps: Victorieuse du slalom de Killington, Camille Rast lance sa saison",
+          "url": "https://www.letemps.ch/sport/ski-snowboard/victorieuse-du-slalom-de-killington-camille-rast-lance-sa-saison-pour-de-bon",
+          "published_at": "2026-11-29T21:19:59+01:00",
+          "updated_at": "2026-11-30T06:45:28+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-11-30-morning/sport-rast-slalom-killington-1024-r01.jpg",
+        "alt": "KI-generiertes Symbolbild im Fotostil: rote und blaue Slalomstangen auf einer vereisten Piste unter Flutlicht bei leichtem Schneefall, ohne Personen.",
+        "caption": "Symbolbild zum Slalom-Weltcup",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-riesenslalom-copper-odermatt",
+      "section": "Sport",
+      "headline": "Riesenslalom Copper Mountain: Schweizer Podestserie reisst, Odermatt Achter",
+      "summary": "Im Weltcup-Riesenslalom von Copper Mountain hat Lucas Pinheiro Braathen seinen vierten Riesenslalom-Sieg in Folge gefeiert, 14 Hundertstel vor Stefan Brennsteiner und vor Anton Grammel. Marco Odermatt fiel nach einem Fehler im zweiten Lauf vom sechsten auf den achten Rang zurück, Loïc Meillard wurde 22. Damit endet eine Serie von fünf Riesenslaloms in Folge mit Schweizer Podestplatz. Der Weltcup zieht weiter nach Beaver Creek, wo von Donnerstag bis Sonntag zwei Abfahrten, ein Super-G und ein Riesenslalom geplant sind.",
+      "sources": [
+        {
+          "name": "SRF: Pinheiro Braathen dominiert weiter – Schweizer Podestserie reisst",
+          "url": "https://www.srf.ch/sport/ski-alpin/weltcup-maenner/riesenslalom-copper-mountain-pinheiro-braathen-dominiert-weiter-schweizer-podestserie-reisst",
+          "published_at": null,
+          "updated_at": "2026-11-29T22:13:33+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-11-30-morning/sport-riesenslalom-copper-odermatt-1024-r01.jpg",
+        "alt": "Flache Illustration: Riesenslalom-Strecke mit roten und blauen Torflaggen an einem verschneiten Berghang mit Tannen.",
+        "caption": "Symbolbild zum Riesenslalom der Männer",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-yb-essende-rekord",
+      "section": "Sport",
+      "headline": "YB siegt in Sion, Essende stellt Torrekord auf",
+      "summary": "Die Young Boys haben in der 15. Runde der Super League das Verfolgerduell in Sion mit 1:0 gewonnen. Samuel Essende traf kurz vor der Pause per Kopf und erzielte damit im neunten Spiel in Serie ein Tor, was einen neuen Ligarekord bedeutet; bisher teilte er die Bestmarke mit Guillaume Hoarau und Alex Frei. Leader Lugano spielte in Luzern unentschieden, Thun schlug St. Gallen 2:0.",
+      "sources": [
+        {
+          "name": "SRF: YB bindet Sion zurück – Essende mit Rekord",
+          "url": "https://www.srf.ch/sport/fussball/super-league/15-runde-der-super-league-immer-wieder-essende-yb-bindet-sion-zurueck",
+          "published_at": null,
+          "updated_at": "2026-11-29T18:32:19+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-11-30-morning/sport-yb-essende-rekord-1024-r01.jpg",
+        "alt": "Flache Illustration: ein Fussball fliegt nachts unter Flutlicht ins Netz eines Tors, leerer Rasen.",
+        "caption": "Symbolbild zur Super League",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    }
+  ],
+  "handoff": {
+    "edition_id": "2026-11-30-morning",
+    "revision": 1,
+    "research_completed_at": "2026-11-30T06:57:51+01:00",
+    "ready_at": "2026-11-30T07:01:14+01:00",
+    "content_hash": "sha256:c7408a5c2a1b7db13636dd9a8a5258e3080bde5a58747cd38f575c18ff901c42",
+    "image_rights": {
+      "politik-wintersession-start": {
+        "rights": "ai_generated_own"
+      },
+      "politik-ahv-umfrage-kompromiss": {
+        "rights": "ai_generated_own"
+      },
+      "politik-kriegsmaterial-reaktion-deutschland": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-zuerich-schulen-gewaltmeldungen": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-thun-steffisburg-wahlen": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-zollikon-schweine-neophyten": {
+        "rights": "ai_generated_own"
+      },
+      "gesellschaft-zuerich-lokaljournalismus-studie": {
+        "rights": "ai_generated_own"
+      },
+      "gesellschaft-zuercher-geigenbauer-gold": {
+        "rights": "ai_generated_own"
+      },
+      "wetter-hoch-nelio-nebel": {
+        "rights": "ai_generated_own"
+      },
+      "sport-rast-slalom-killington": {
+        "rights": "ai_generated_own"
+      },
+      "sport-riesenslalom-copper-odermatt": {
+        "rights": "ai_generated_own"
+      },
+      "sport-yb-essende-rekord": {
+        "rights": "ai_generated_own"
+      }
+    },
+    "media": {
+      "politik-wintersession-start": {
+        "path": "media/politik-wintersession-start-1024-r01.jpg",
+        "sha256": "3bd3f88ebf07c35510ad52ed9d1d31a782591e3cdab96d9d812240dcce32e3cb",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "created_at": "2026-11-30T07:01:09+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-11-30",
+        "original_generated_at_note": "date only; the GenerateImage tool returned no generation timestamp (generated shortly before the encode during the 2026-11-30 morning run, Europe/Zurich)",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/d741d1909557bf0c1fe0055a2f62bb50a861d793564d785829d1a32d75eeb31a.jpg",
+        "original_sha256": "d741d1909557bf0c1fe0055a2f62bb50a861d793564d785829d1a32d75eeb31a",
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern style, 4:3. A generic semicircular parliament chamber with empty wooden desks and green chairs seen from above, a tall stack of paper files and a small bell on a lectern in front, soft green and beige palette. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-ahv-umfrage-kompromiss": {
+        "path": "media/politik-ahv-umfrage-kompromiss-1024-r01.jpg",
+        "sha256": "3bf47e325ecdda9bab40ff75e1403e5f7aefad688d50f36a4a733f845293add2",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "created_at": "2026-11-30T07:01:09+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-11-30",
+        "original_generated_at_note": "date only; the GenerateImage tool returned no generation timestamp (generated shortly before the encode during the 2026-11-30 morning run, Europe/Zurich)",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/1d86f0c519e7b9233e73e463a4ae2510d9f28feabafc98cd9f625b8972dc348c.jpg",
+        "original_sha256": "1d86f0c519e7b9233e73e463a4ae2510d9f28feabafc98cd9f625b8972dc348c",
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern style, 4:3. A pie chart-like round table seen from above with several empty chairs around it, a closed piggy bank and a pair of reading glasses lying in the middle, muted blue and ochre palette. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-kriegsmaterial-reaktion-deutschland": {
+        "path": "media/politik-kriegsmaterial-reaktion-deutschland-1024-r01.jpg",
+        "sha256": "b36dd1c88351829685861c745fcf33ea533508d70972a210e463e557f92aa93d",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "created_at": "2026-11-30T07:01:09+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-11-30",
+        "original_generated_at_note": "date only; the GenerateImage tool returned no generation timestamp (generated shortly before the encode during the 2026-11-30 morning run, Europe/Zurich)",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/189ff9f262098e3ba8b00c0907f3c843bebd9a74f9d011c2c004a86298f47329.jpg",
+        "original_sha256": "189ff9f262098e3ba8b00c0907f3c843bebd9a74f9d011c2c004a86298f47329",
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern style, 4:3. Two plain closed olive-green transport crates on a pallet in front of a simple stylized border barrier with a red-white boom gate, an open padlock lying beside them, muted grey and green palette, no weapons visible. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-zuerich-schulen-gewaltmeldungen": {
+        "path": "media/regionen-zuerich-schulen-gewaltmeldungen-1024-r01.jpg",
+        "sha256": "f008fd7b269d2bbe98e339e4314c106eb276990610bcbfdef5f84ab3db7ef135",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "created_at": "2026-11-30T07:01:10+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-11-30",
+        "original_generated_at_note": "date only; the GenerateImage tool returned no generation timestamp (generated shortly before the encode during the 2026-11-30 morning run, Europe/Zurich)",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/6cd493f13675797c4be85f9294abda680d11be749d166d57a7a126ab5a61ffb6.jpg",
+        "original_sha256": "6cd493f13675797c4be85f9294abda680d11be749d166d57a7a126ab5a61ffb6",
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern style, 4:3. An empty school classroom with small desks and chairs, a blank green chalkboard, a telephone receiver icon and a plain clipboard on the teacher's desk, calm muted teal and sand palette. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-thun-steffisburg-wahlen": {
+        "path": "media/regionen-thun-steffisburg-wahlen-1024-r01.jpg",
+        "sha256": "b8921cb013fdc8f5446a493baf24d4667f3e0973c27fc2d5f7599953c25d51f4",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "created_at": "2026-11-30T07:01:10+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-11-30",
+        "original_generated_at_note": "date only; the GenerateImage tool returned no generation timestamp (generated shortly before the encode during the 2026-11-30 morning run, Europe/Zurich)",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/d35999ce1e0c07d5710a24b0c32034dce2804a82a8bd2ee5aadbc9bd87e1ef49.jpg",
+        "original_sha256": "d35999ce1e0c07d5710a24b0c32034dce2804a82a8bd2ee5aadbc9bd87e1ef49",
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern style, 4:3. A wooden ballot box with an envelope being dropped in, a stylized small town with pitched roofs and a lake with mountains in the background, muted blue and warm grey palette. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-zollikon-schweine-neophyten": {
+        "path": "media/regionen-zollikon-schweine-neophyten-1024-r01.jpg",
+        "sha256": "35f8161e46215e05c78abc42d995e22ff5ab57b48646d3ff5e40a325a9588a79",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "created_at": "2026-11-30T07:01:10+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-11-30",
+        "original_generated_at_note": "date only; the GenerateImage tool returned no generation timestamp (generated shortly before the encode during the 2026-11-30 morning run, Europe/Zurich)",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/204c4216bc989aab61e3bc84c5971f489f8271c4315cd875503afea07e076dd1.jpg",
+        "original_sha256": "204c4216bc989aab61e3bc84c5971f489f8271c4315cd875503afea07e076dd1",
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern style, 4:3. Several hairy pigs rooting in the soil of a fenced forest clearing, tangled climbing vines on young trees around them, earthy brown and green palette. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "gesellschaft-zuerich-lokaljournalismus-studie": {
+        "path": "media/gesellschaft-zuerich-lokaljournalismus-studie-1024-r01.jpg",
+        "sha256": "baffd0ba7c2254bb0f6363922f3918a1c3f2004973c5bd41242c118e89b202a2",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "created_at": "2026-11-30T07:01:10+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-11-30",
+        "original_generated_at_note": "date only; the GenerateImage tool returned no generation timestamp (generated shortly before the encode during the 2026-11-30 morning run, Europe/Zurich)",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/0a7430d2256c847aace954038217e99b0cd41b779790f463bc848d812800001c.jpg",
+        "original_sha256": "0a7430d2256c847aace954038217e99b0cd41b779790f463bc848d812800001c",
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern style, 4:3. A small stack of folded local newspapers with blank columns on a wooden bench, a magnifying glass on top, small stylized village houses in the background, muted cream and slate palette, all newspaper text replaced by plain grey lines. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "gesellschaft-zuercher-geigenbauer-gold": {
+        "path": "media/gesellschaft-zuercher-geigenbauer-gold-1024-r01.jpg",
+        "sha256": "a05d5e3fe467ae361e9a846a71c592314d7b73fbc1dab0be3ab65bff4de0128d",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "created_at": "2026-11-30T07:01:10+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-11-30",
+        "original_generated_at_note": "date only; the GenerateImage tool returned no generation timestamp (generated shortly before the encode during the 2026-11-30 morning run, Europe/Zurich)",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/029e43a1f6f6cc36ea3a344bcb52362bf78d79389bdf92c4b94d77f91ea507d6.jpg",
+        "original_sha256": "029e43a1f6f6cc36ea3a344bcb52362bf78d79389bdf92c4b94d77f91ea507d6",
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern style, 4:3. A string quartet of instruments, two violins, a viola and a cello, displayed side by side on a workshop bench with carving tools and wood shavings, a small gold ribbon medal beside them, warm amber palette. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wetter-hoch-nelio-nebel": {
+        "path": "media/wetter-hoch-nelio-nebel-1024-r01.jpg",
+        "sha256": "134dcbaf98af3c557c818c35b4f7720b749d15a885d10ce3f039deb03b4733e3",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "created_at": "2026-11-30T07:01:10+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-11-30",
+        "original_generated_at_note": "date only; the GenerateImage tool returned no generation timestamp (generated shortly before the encode during the 2026-11-30 morning run, Europe/Zurich)",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/bbb19f75ebecd63fb7688dc029e203ba025e6df526fbefd587dff7b69e622822.jpg",
+        "original_sha256": "bbb19f75ebecd63fb7688dc029e203ba025e6df526fbefd587dff7b69e622822",
+        "style": "photo-realistic",
+        "prompt": "Photo-realistic symbolic image, 4:3, natural light. Wide view from a mountain ridge above a dense sea of fog covering a lowland valley, sunny clear blue sky above, a few bare trees in the foreground, distant generic snow-capped peaks, early winter atmosphere. No people, no buildings, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-rast-slalom-killington": {
+        "path": "media/sport-rast-slalom-killington-1024-r01.jpg",
+        "sha256": "b777694be3c8738f9001b6ee7997d1a4a887a4ff8506923c9ab099012edad399",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "created_at": "2026-11-30T07:01:10+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-11-30",
+        "original_generated_at_note": "date only; the GenerateImage tool returned no generation timestamp (generated shortly before the encode during the 2026-11-30 morning run, Europe/Zurich)",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/38ab451d70d57ebc0675cf36445bb26eb929ec98db23f03f869cca93e51458f0.jpg",
+        "original_sha256": "38ab451d70d57ebc0675cf36445bb26eb929ec98db23f03f869cca93e51458f0",
+        "style": "photo-realistic",
+        "prompt": "Photo-realistic symbolic image, 4:3, natural light. Close-up of red and blue slalom gate poles standing in a groomed icy ski slope at dusk under floodlights, light snowfall, snow spray in the air, nobody on the slope, shallow depth of field. No people, no faces, no text, no letters, no numbers, no logos, no flags, no banners.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-riesenslalom-copper-odermatt": {
+        "path": "media/sport-riesenslalom-copper-odermatt-1024-r01.jpg",
+        "sha256": "5db4a645b9b56d2d06f7ca9e10aa4df2066f94539db7654685419769a3cae633",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "created_at": "2026-11-30T07:01:10+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-11-30",
+        "original_generated_at_note": "date only; the GenerateImage tool returned no generation timestamp (generated shortly before the encode during the 2026-11-30 morning run, Europe/Zurich)",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/bdd27eaf71007e5247de6598a220bad36799db253825fb16feaa614ed1176f5d.jpg",
+        "original_sha256": "bdd27eaf71007e5247de6598a220bad36799db253825fb16feaa614ed1176f5d",
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern style, 4:3. A wide alpine giant slalom course with large red and blue gate flags winding down a snowy mountain slope, pine trees and a pale blue sky, a small finish arch without any writing at the bottom. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-yb-essende-rekord": {
+        "path": "media/sport-yb-essende-rekord-1024-r01.jpg",
+        "sha256": "0813d36da754f34846f8783a554a0dac300b26ec7e08766a9f1859aac50bfd24",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "created_at": "2026-11-30T07:01:10+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-11-30",
+        "original_generated_at_note": "date only; the GenerateImage tool returned no generation timestamp (generated shortly before the encode during the 2026-11-30 morning run, Europe/Zurich)",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/2c71a2e78fd526f3f99f4e8efbb6845370a40829ced323c42af91a77779f2da1.jpg",
+        "original_sha256": "2c71a2e78fd526f3f99f4e8efbb6845370a40829ced323c42af91a77779f2da1",
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern style, 4:3. A football flying into the net of a goal at night, stadium floodlights glowing, empty green pitch, abstract yellow and black accents. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      }
+    }
+  }
+}
