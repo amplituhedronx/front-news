@@ -1,0 +1,585 @@
+{
+  "schema_version": "1.0",
+  "edition": "evening",
+  "published_at": "2026-12-01T18:01:22+01:00",
+  "language": "de-CH",
+  "publish": true,
+  "items": [
+    {
+      "id": "politik-ruestungsfonds-nr-mwst",
+      "section": "Politik",
+      "headline": "Rüstungsfonds: Auch der Nationalrat will die Mehrwertsteuer um 0,2 Prozentpunkte erhöhen",
+      "summary": "Der Nationalrat hat sich am Dienstag dafür ausgesprochen, den geplanten Fonds von 24 Milliarden Franken für die Armee teilweise mit einer befristeten Erhöhung der Mehrwertsteuer um 0,2 Prozentpunkte zu finanzieren, und ist damit dem Ständerat gefolgt. Den Ausschlag gaben in knappen Abstimmungen GLP, Mitte, SP und Grüne; unterlegen ist das von SVP und FDP unterstützte Kommissionsmodell, das ohne neue Steuern auskommen und das Geld aus Einsparungen, Kreditresten, Kürzungen bei der Entwicklungshilfe und einem Teil des Kantonsanteils an der direkten Bundessteuer beschaffen wollte. SVP und FDP warnten nach dem Nein zur Mehrwertsteuer für die AHV vor einer Niederlage an der Urne, die Befürworter argumentierten, mehr Sicherheit sei ohne Zusatzeinnahmen nicht zu haben. Offen bleibt, ob Fonds und Steuererhöhung miteinander verknüpft werden, wie es der Nationalrat will, und wie die SP in der Schlussabstimmung stimmt; die Vorlage geht nun zurück an den Ständerat.",
+      "sources": [
+        {
+          "name": "NZZ: Die Armee soll 24 Milliarden zusätzlich erhalten – auch über die Mehrwertsteuer (Paywall möglich)",
+          "url": "https://www.nzz.ch/schweiz/die-armee-soll-24-milliarden-zusaetzlich-erhalten-auch-ueber-die-mehrwertsteuer-ld.10079428",
+          "published_at": "2026-12-01T10:44:36+01:00",
+          "updated_at": "2026-12-01T16:27:23+01:00"
+        },
+        {
+          "name": "SRF: Ringen um Armeefinanzierung – warum die Linke für die Mehrwertsteuer stimmte",
+          "url": "https://www.srf.ch/news/schweiz/ringen-um-armeefinanzierung-linke-will-ploetzlich-mehr-geld-fuers-militaer-die-hintergruende",
+          "published_at": "2026-12-01T15:09:12+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-01-evening/politik-ruestungsfonds-nr-mwst-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: eine Balkenwaage mit einem grauen Schild in einem stilisierten halbrunden Ratssaal.",
+        "caption": "Symbolbild zur Finanzierung des Rüstungsfonds",
+        "credit": "Front News",
+        "status": "ready"
+      },
+      "lead": true
+    },
+    {
+      "id": "politik-budget-2027-nationalrat",
+      "section": "Politik",
+      "headline": "Bundesbudget 2027: Nationalrat startet Debatte, Ablehnung durch SVP, SP und Grüne droht",
+      "summary": "Der Nationalrat hat am Dienstag die Debatte über den Voranschlag 2027 des Bundes begonnen, der Einnahmen und Ausgaben von je rund 94 Milliarden Franken vorsieht und die Schuldenbremse einhält. SVP, SP und Grüne kündigten aus unterschiedlichen Gründen an, das Budget in der Gesamtabstimmung abzulehnen, während FDP, Mitte und GLP dafür eintreten; die Finanzkommission beantragt mit klarem Mehr, das Budget an den Bundesrat zurückzuweisen. Ein Budget gilt als gescheitert, wenn ein Rat zweimal oder beide Räte je einmal Nein sagen; dann müsste der Bundesrat in der dritten Sessionswoche ein Übergangsbudget vorlegen, zuletzt war das 1974 der Fall. Die Detailberatung mit über hundert Minderheitsanträgen ist für Mittwoch und Donnerstag angesetzt.",
+      "sources": [
+        {
+          "name": "SRF: Start zur Budgetdebatte im Nationalrat – Vorwürfe und Forderungen",
+          "url": "https://www.srf.ch/news/schweiz/voranschlag-2027-start-zur-budgetdebatte-im-nationalrat-vorwuerfe-und-forderungen",
+          "published_at": "2026-12-01T17:36:46+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "SRF: Nationalrat will Budget ablehnen – was ein Nein bedeuten würde",
+          "url": "https://www.srf.ch/news/schweiz/wintersession-2026-nationalrat-will-budget-ablehnen-kommt-es-jetzt-zum-shutdown",
+          "published_at": "2026-12-01T05:46:49+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-01-evening/politik-budget-2027-nationalrat-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: ein aufgeschlagenes Haushaltsbuch mit leeren Seiten, daneben ein Taschenrechner und zwei Abstimmungsknöpfe in Grün und Rot.",
+        "caption": "Symbolbild zur Budgetdebatte im Nationalrat",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "politik-sonko-lebenslang",
+      "section": "Politik",
+      "headline": "Bundesstrafgericht verurteilt früheren gambischen Innenminister Sonko zu lebenslanger Haft",
+      "summary": "Die Berufungskammer des Bundesstrafgerichts hat den früheren gambischen Innenminister Ousman Sonko wegen Verbrechen gegen die Menschlichkeit, darunter mehrfache Tötung, Folter und Vergewaltigung, zu einer lebenslangen Freiheitsstrafe verurteilt und für 15 Jahre des Landes verwiesen. Die erste Instanz hatte ihn 2024 zu 20 Jahren verurteilt; das Berufungsgericht stellte zwar Vorwürfe zu Taten vor 2001 ein, wertete aber unter anderem eine Tötung im Jahr 2011 und eine weitere 2016 als besonders schwer. Sonko, der unter dem früheren Machthaber Yahya Jammeh Minister war und 2016 in die Schweiz kam, hat jede Schuld bestritten und sitzt seit Januar 2017 in Haft. Das Urteil kann ans Bundesgericht weitergezogen werden.",
+      "sources": [
+        {
+          "name": "SRF: Bundesstrafgericht – lebenslange Freiheitsstrafe für Ousman Sonko",
+          "url": "https://www.srf.ch/news/schweiz/urteil-im-berufungsprozess-bundesstrafgericht-lebenslange-freiheitsstrafe-fuer-ousman-sonko",
+          "published_at": "2026-12-01T14:13:46+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Le Temps (französisch): Ousman Sonko voit sa sanction s'alourdir en appel (Paywall möglich)",
+          "url": "https://www.letemps.ch/suisse/juge-en-suisse-l-ex-ministre-gambien-ousman-sonko-voit-sa-sanction-s-alourdir-en-appel-avec-une-peine-de-prison-a-vie",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-01-evening/politik-sonko-lebenslang-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: ein Richterhammer auf einem Holzpult vor einer stilisierten Säulenfassade, ohne Personen.",
+        "caption": "Symbolbild zum Urteil des Bundesstrafgerichts",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "politik-bundesgericht-geldwaescherei",
+      "section": "Politik",
+      "headline": "Bundesgericht: Jede Auslandsüberweisung von Deliktsgeld gilt als Geldwäscherei",
+      "summary": "Das Bundesgericht hat in einem Leitentscheid festgehalten, dass grundsätzlich jede Überweisung von deliktisch erlangten Vermögenswerten ins Ausland als Geldwäschereihandlung gilt, ohne dass zusätzliche Verschleierungsakte nötig sind. Im konkreten Fall hatte ein pensionierter Anwalt sein Schweizer Bankkonto für eine Betrugsmasche zur Verfügung gestellt; die Einzahlungen der Geschädigten wurden kurz darauf an Firmenkonten in Grossbritannien, Spanien und Polen weitergeleitet, und die Berner Justiz verurteilte ihn zu einer bedingten Geldstrafe. Das Gericht begründet den Entscheid damit, dass jede Verschiebung ins Ausland eine spätere Einziehung wegen aufwendiger Rechtshilfeverfahren erschwere. Damit wird es für die Strafverfolgung einfacher, Kontoinhaber und Strohleute zu belangen.",
+      "sources": [
+        {
+          "name": "SRF: Bundesgericht senkt Hürde für Geldwäscherei-Verurteilungen",
+          "url": "https://www.srf.ch/news/schweiz/leitentscheid-bundesgericht-senkt-huerde-fuer-geldwaescherei-verurteilungen",
+          "published_at": "2026-12-01T12:00:07+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-01-evening/politik-bundesgericht-geldwaescherei-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: Geldscheine fliegen als stilisierte Pfeile von einem Bankgebäude über eine Grenzlinie, darüber eine Lupe.",
+        "caption": "Symbolbild zum Geldwäscherei-Urteil",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "politik-sem-pilot-renitente-gestoppt",
+      "section": "Politik",
+      "headline": "SEM stoppt Pilotprojekte für renitente Asylsuchende in Flumenthal und im Tessin",
+      "summary": "Das Staatssekretariat für Migration hat das geplante Pilotprojekt für einen separaten Bereich für renitente Asylsuchende im Bundesasylzentrum Flumenthal SO vorläufig gestoppt. Nach Angaben der Gemeinde Deitingen will das SEM solche Projekte nur gemeinsam mit den Standortgemeinden und nicht gegen deren Willen durchführen; im Tessin war ein gleiches Projekt in Pasture bereits im Februar nach Widerstand von Kanton und Gemeinden auf Eis gelegt worden. Hintergrund ist die Schliessung des Zentrums in Les Verrières NE, dessen Vertrag die Gemeinde 2025 gekündigt hatte. Laut SEM stellen von rund 6000 Asylsuchenden in den Bundesasylzentren erfahrungsgemäss einige Dutzend eine besondere Belastung dar.",
+      "sources": [
+        {
+          "name": "SRF: Pilotprojekt für renitente Asylsuchende wird vorläufig gestoppt",
+          "url": "https://www.srf.ch/news/schweiz/bundesasylzentrum-flumenthal-pilotprojekt-fuer-renitente-asylsuchende-wird-vorlaeufig-gestoppt",
+          "published_at": "2026-12-01T07:03:43+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-01-evening/politik-sem-pilot-renitente-gestoppt-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: ein generisches Verwaltungsgebäude hinter einem Zaun, davor ein leeres achteckiges Stoppschild ohne Schrift.",
+        "caption": "Symbolbild zum gestoppten Pilotprojekt des SEM",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wirtschaft-lagarde-wef",
+      "section": "Wirtschaft",
+      "headline": "Christine Lagarde soll neue Präsidentin des WEF werden",
+      "summary": "Die abtretende Präsidentin der Europäischen Zentralbank, Christine Lagarde, soll an die Spitze des Weltwirtschaftsforums (WEF) in Cologny GE rücken. Laut NZZ, die sich auf zwei dem Forum nahestehende Quellen stützt, dürfte der Stiftungsrat die Französin am Freitag als Nachfolgerin des Interimsduos André Hoffmann und Larry Fink wählen; zuerst hatte die Agentur Bloomberg berichtet. Weil Mitglieder laut Statuten höchstens zwölf Jahre im Stiftungsrat bleiben dürfen und Lagarde ihm seit 2008 angehört, muss dafür die Amtszeitbegrenzung gelockert werden. Das WEF wollte sich offiziell nicht äussern.",
+      "sources": [
+        {
+          "name": "NZZ: Christine Lagarde soll nach Regeländerung die Leitung des WEF übernehmen (Paywall möglich)",
+          "url": "https://www.nzz.ch/wirtschaft/christine-lagarde-soll-nach-regelaenderung-die-leitung-des-wef-uebernehmen-ld.10079558",
+          "published_at": "2026-12-01T11:07:43+01:00",
+          "updated_at": "2026-12-01T17:38:23+01:00"
+        },
+        {
+          "name": "20 Minuten: Von der EZB zum WEF – Lagarde wird wohl Schwab ersetzen",
+          "url": "https://www.20min.ch/story/medienbericht-von-der-ezb-zum-wef-lagarde-wird-wohl-schwab-ersetzen-103676883",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-01-evening/wirtschaft-lagarde-wef-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: ein leerer Konferenzsaal mit Stuhlreihen, Rednerpult und Globus, durch die Fenster sind verschneite Berge zu sehen.",
+        "caption": "Symbolbild zur Führung des Weltwirtschaftsforums",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wirtschaft-tamedia-ceo-ruecktritt",
+      "section": "Wirtschaft",
+      "headline": "Tamedia-CEO Jessica Peppel-Schulz tritt per Ende Jahr zurück",
+      "summary": "Jessica Peppel-Schulz gibt ihre Funktion als CEO von Tamedia nach gut drei Jahren per Ende Jahr ab, wie das Medienunternehmen mitteilte. Bis eine Nachfolge gefunden ist, übernehmen die Mitglieder der Geschäftsleitung gemeinsam die operative Verantwortung und berichten direkt an Verleger und Verwaltungsratspräsident Pietro Supino. Peppel-Schulz nannte die anstehende mehrjährige Neuausrichtung und persönliche Gründe für den Zeitpunkt. In ihre Amtszeit fielen drei Sparrunden, zuletzt mit 41 betroffenen Mitarbeitenden, gegen die es Proteste und einen Warnstreik gab; Tamedia gehört zur TX Group und beschäftigt rund 1300 Personen.",
+      "sources": [
+        {
+          "name": "NZZ: Tamedia-CEO Jessica Peppel-Schulz tritt zurück (Paywall möglich)",
+          "url": "https://www.nzz.ch/wirtschaft/tamedia-ceo-jessica-peppel-schulz-tritt-zurueck-ld.10080049",
+          "published_at": "2026-12-01T16:56:01+01:00",
+          "updated_at": "2026-12-01T17:33:47+01:00"
+        },
+        {
+          "name": "20 Minuten: CEO Peppel-Schulz verlässt Tamedia per Ende Jahr",
+          "url": "https://www.20min.ch/story/medienunternehmen-ceo-peppel-schulz-verlaesst-tamedia-per-ende-jahr-103677150",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-01-evening/wirtschaft-tamedia-ceo-ruecktritt-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: ein Stapel gefalteter Zeitungen ohne lesbare Schrift neben einem Tablet und einem leeren Bürostuhl.",
+        "caption": "Symbolbild zum Wechsel an der Tamedia-Spitze",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wirtschaft-referenzzinssatz",
+      "section": "Wirtschaft",
+      "headline": "Hypothekarischer Referenzzinssatz bleibt bei 1,25 Prozent",
+      "summary": "Das Bundesamt für Wohnungswesen belässt den für Mietverhältnisse massgebenden Referenzzinssatz bei 1,25 Prozent, dem historischen Tiefststand, auf den er im September 2025 gesunken war. Vermieter erhalten damit keinen neuen Grund für Mietzinserhöhungen, Mieter aber auch keinen Anspruch auf eine Senkung. Bei einem Anstieg um 0,25 Prozentpunkte dürften Mieten grundsätzlich um 3 Prozent steigen, bei einer Senkung könnten Mieter eine Reduktion um 2,9 Prozent verlangen. Der Entscheid war erwartet worden; der Satz wird vierteljährlich überprüft.",
+      "sources": [
+        {
+          "name": "SRF: Hypo-Referenzzinssatz bleibt historisch tief bei 1,25 Prozent",
+          "url": "https://www.srf.ch/news/schweiz/mietwohnungen-hypo-referenzzinssatz-bleibt-historisch-tief-bei-1-25-prozent",
+          "published_at": "2026-12-01T08:24:29+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-01-evening/wirtschaft-referenzzinssatz-1024-r01.jpg",
+        "alt": "KI-generiertes, fotorealistisch wirkendes Symbolbild: eine generische Reihe moderner Mehrfamilienhäuser mit Balkonen im weichen Abendlicht, ohne Personen und ohne Schrift; keine Aufnahme eines realen Ortes.",
+        "caption": "Symbolbild zum Referenzzinssatz für Mieten",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-designwerk-stellenabbau",
+      "section": "Zürich & Regionen",
+      "headline": "Winterthur: Volvo-Tochter Designwerk streicht 127 von 180 Stellen",
+      "summary": "Der Elektrolastwagen-Hersteller Designwerk Technologies baut 127 seiner 180 Stellen ab, wie die Personalchefin gegenüber «20 Minuten» bestätigte. Betroffen sind die Standorte Winterthur und Seuzach; der Entscheid steht nach einem Konsultationsverfahren fest. Die 2008 gegründete Firma gehört seit zwei Jahren vollständig zum schwedischen Volvo-Konzern, der sich auf Anfrage zunächst nicht äusserte. Es ist ein weiterer grösserer Stellenabbau in der Winterthurer Industrie innert kurzer Zeit.",
+      "sources": [
+        {
+          "name": "20 Minuten: Volvo-Tochter Designwerk streicht 127 von 180 Stellen",
+          "url": "https://www.20min.ch/story/lastwagenbauer-winterthurer-volvo-tochter-streicht-127-von-180-stellen-103676667",
+          "published_at": "2026-12-01T07:54:21+01:00",
+          "updated_at": "2026-12-01T07:54:21+01:00"
+        },
+        {
+          "name": "NZZ: Schon wieder ein grosser Stellenabbau in der Winterthurer Industrie (Paywall möglich)",
+          "url": "https://www.nzz.ch/zuerich/schon-wieder-ein-grosser-stellenabbau-in-der-winterthurer-industrie-der-elektro-lastwagen-bauer-designwerk-entlaesst-rund-130-seiner-180-angestellten-ld.10079544",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-01-evening/regionen-designwerk-stellenabbau-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: ein generischer elektrischer Lastwagen ohne Logo vor einer Werkhalle, daneben ein Karton mit Büroutensilien.",
+        "caption": "Symbolbild zum Stellenabbau bei Designwerk",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-basel-bucherer-einbruch",
+      "section": "Zürich & Regionen",
+      "headline": "Basel: Vier Festnahmen nach Einbruch bei Juwelier an der Freien Strasse",
+      "summary": "In der Nacht auf Dienstag sind vier Männer mit einem Fahrzeug durch die Glastür der Bucherer-Filiale an der Freien Strasse in Basel gefahren und haben Wertsachen gestohlen. Laut der Staatsanwaltschaft Basel-Stadt flüchteten sie in einem zweiten Fahrzeug mit stark überhöhter Geschwindigkeit Richtung Frankreich, wurden aber von der Kantonspolizei in der Burgfelderstrasse gestoppt. Festgenommen wurden vier rumänische Staatsangehörige im Alter von 40 bis 45 Jahren. Die Kriminalpolizei ermittelt den genauen Ablauf und die Höhe der Beute.",
+      "sources": [
+        {
+          "name": "20 Minuten: Rammbock-Einbruch bei Luxusjuwelier – vier Diebe gefasst",
+          "url": "https://www.20min.ch/story/basel-einbruch-bei-luxusjuwelier-video-zeigt-verhaftung-der-taeter-103676856",
+          "published_at": "2026-12-01T10:43:12+01:00",
+          "updated_at": "2026-12-01T10:43:12+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-01-evening/regionen-basel-bucherer-einbruch-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: ein Paar Handschellen neben einer stilisierten Uhr auf dunklem Hintergrund, mit blauem Blaulicht-Schimmer.",
+        "caption": "Symbolbild zum Einbruch in Basel",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "gesellschaft-covid-zunahme",
+      "section": "Gesellschaft",
+      "headline": "BAG: Covid-Fälle steigen wieder, zwei neue Varianten im Abwasser",
+      "summary": "Das Coronavirus breitet sich in der Schweiz wieder stärker aus, wie das Bundesamt für Gesundheit bestätigt. Wurden Anfang und Mitte Oktober noch weniger als 200 laborbestätigte Fälle pro Woche gemeldet, waren es vom 16. bis 22. November 613; die Positivitätsrate lag in der Kalenderwoche 45 bei rund 14 Prozent. Im Abwasser wurden zudem die Varianten ST.1 und PJ.2.1 nachgewiesen, die von der WHO beobachtet werden; laut BAG gibt es derzeit keine Hinweise auf schwerere Verläufe. Die meisten Ansteckungen gehen weiterhin auf die Variante XFG zurück, gegen die auch die aktuellen Impfstoffe gerichtet sind.",
+      "sources": [
+        {
+          "name": "20 Minuten: Covid-Fälle nehmen weiter zu – zwei neue Varianten nachgewiesen",
+          "url": "https://www.20min.ch/story/schweiz-covid-faelle-nehmen-weiter-zu-zwei-neue-varianten-nachgewiesen-103676789",
+          "published_at": "2026-12-01T09:54:00+01:00",
+          "updated_at": "2026-12-01T09:54:00+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-01-evening/gesellschaft-covid-zunahme-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: stilisierte Viruspartikel über einer abstrakten, ansteigenden Kurve, daneben ein Reagenzglas.",
+        "caption": "Symbolbild zur Zunahme der Covid-Fälle",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-chamot-berthod-gestorben",
+      "section": "Sport",
+      "headline": "Abfahrts-Olympiasiegerin Madeleine Chamot-Berthod mit 95 Jahren gestorben",
+      "summary": "Die Waadtländer Skirennfahrerin Madeleine Chamot-Berthod ist im Alter von 95 Jahren gestorben. An ihrem 25. Geburtstag gewann sie 1956 in Cortina d'Ampezzo Olympiagold in der Abfahrt, mit 4,7 Sekunden Vorsprung auf ihre Teamkollegin Frieda Dänzer, und entschied zudem die nur als WM-Disziplin gewertete Kombination für sich. Bereits 1954 war sie an der WM in Åre im Riesenslalom und in der Kombination Zweite geworden. Die aus Château-d'Oex stammende Bauerntochter verbrachte ihren Lebensabend in Penthalaz bei Lausanne.",
+      "sources": [
+        {
+          "name": "SRF Sport: Abfahrts-Olympiasiegerin Chamot-Berthod gestorben",
+          "url": "https://www.srf.ch/sport/ski-alpin/pionierin-wurde-95-jahre-alt-abfahrts-olympiasiegerin-chamot-berthod-gestorben",
+          "published_at": "2026-12-01T16:17:54+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-01-evening/sport-chamot-berthod-gestorben-1024-r01.jpg",
+        "alt": "KI-generiertes, fotorealistisch wirkendes Symbolbild: ein Paar alte Holzski mit Lederbindungen, an einen verschneiten Holzzaun gelehnt, vor unscharfen Winterbergen; ohne Personen und ohne Schrift.",
+        "caption": "Symbolbild zum Tod der Olympiasiegerin von 1956",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    }
+  ],
+  "handoff": {
+    "edition_id": "2026-12-01-evening",
+    "revision": 1,
+    "research_completed_at": "2026-12-01T17:57:50+01:00",
+    "ready_at": "2026-12-01T18:01:22+01:00",
+    "content_hash": "sha256:c3841aeba34e40a2ce42739a290c69de9d38cf3e2973283de6995b1723061954",
+    "image_rights": {
+      "politik-ruestungsfonds-nr-mwst": {
+        "rights": "ai_generated_own"
+      },
+      "politik-budget-2027-nationalrat": {
+        "rights": "ai_generated_own"
+      },
+      "politik-sonko-lebenslang": {
+        "rights": "ai_generated_own"
+      },
+      "politik-bundesgericht-geldwaescherei": {
+        "rights": "ai_generated_own"
+      },
+      "politik-sem-pilot-renitente-gestoppt": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-lagarde-wef": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-tamedia-ceo-ruecktritt": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-referenzzinssatz": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-designwerk-stellenabbau": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-basel-bucherer-einbruch": {
+        "rights": "ai_generated_own"
+      },
+      "gesellschaft-covid-zunahme": {
+        "rights": "ai_generated_own"
+      },
+      "sport-chamot-berthod-gestorben": {
+        "rights": "ai_generated_own"
+      }
+    },
+    "media": {
+      "politik-ruestungsfonds-nr-mwst": {
+        "path": "media/politik-ruestungsfonds-nr-mwst-1024-r01.jpg",
+        "sha256": "192d5bb40a745dbfa20d84137986b19566bdc7dbad9f1c44f92e9489244f113c",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-01T18:01:21+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-01T17:59:30+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/4055dbc23cc617d102f3ba57aef9f5a49199bc6236808dfce8cf124685b0ebc8.jpg",
+        "original_sha256": "4055dbc23cc617d102f3ba57aef9f5a49199bc6236808dfce8cf124685b0ebc8",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style, 4:3. A plain grey shield on one side of a balance scale and a small stack of coins on the other, in front of a stylised semicircular parliament chamber. No real people, no faces, no text, no letters, no numbers, no logos, no flags with text.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-budget-2027-nationalrat": {
+        "path": "media/politik-budget-2027-nationalrat-1024-r01.jpg",
+        "sha256": "e07cdecdbb6381995876f7fdf3975e4a29ae57f516e374988f0ad1da38529658",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-01T18:01:21+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-01T17:59:30+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/69571295759f4c12a2f23e16d67e5a34c512c6d614739476d28bfcf4ed0f1374.jpg",
+        "original_sha256": "69571295759f4c12a2f23e16d67e5a34c512c6d614739476d28bfcf4ed0f1374",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style, 4:3. An open budget ledger book with blank pages, a pocket calculator beside it, and two large voting buttons, one green and one red, on a desk. No real people, no faces, no text, no letters, no numbers, no logos, no flags with text.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-sonko-lebenslang": {
+        "path": "media/politik-sonko-lebenslang-1024-r01.jpg",
+        "sha256": "95111483be4c0a7981fb2abebac14ccd8a685e363ef5d824405f0c6976471d7a",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-01T18:01:21+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-01T17:59:41+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/8150e0637cb594ce0da6211ab26292c71781fd02e832ac781df43a958dc9194b.jpg",
+        "original_sha256": "8150e0637cb594ce0da6211ab26292c71781fd02e832ac781df43a958dc9194b",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style, 4:3. A wooden judge's gavel on a wooden desk in front of a stylised generic classical column facade, empty courtroom mood, no persons. No real people, no faces, no text, no letters, no numbers, no logos, no flags with text.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-bundesgericht-geldwaescherei": {
+        "path": "media/politik-bundesgericht-geldwaescherei-1024-r01.jpg",
+        "sha256": "fb7fb37c3759f776046aabfa591434451f4a2efc1df6b95a11d081c6141ae91b",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-01T18:01:21+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-01T17:59:42+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/7e24879e4361c9f7a907d71f5e48675e2f0291cf67ce4e82ff8048da1252ee16.jpg",
+        "original_sha256": "7e24879e4361c9f7a907d71f5e48675e2f0291cf67ce4e82ff8048da1252ee16",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style, 4:3. Banknotes flying as stylised arrows from a generic bank building across a dashed border line, with a large magnifying glass above them. No real people, no faces, no text, no letters, no numbers, no logos, no flags with text.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-sem-pilot-renitente-gestoppt": {
+        "path": "media/politik-sem-pilot-renitente-gestoppt-1024-r01.jpg",
+        "sha256": "d18ad96cd2158b959a5bc086be81b7b42dc2b96efb1db97a3579d312accba008",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-01T18:01:21+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-01T17:59:55+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/0ed374df96338c72b26e3ba8b8af006b7e63c295bfb6c6c386f8aed00107dc34.jpg",
+        "original_sha256": "0ed374df96338c72b26e3ba8b8af006b7e63c295bfb6c6c386f8aed00107dc34",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style, 4:3. A simple generic institutional building with a fence, and in front of it a blank octagonal stop sign symbol without any lettering. No real people, no faces, no text, no letters, no numbers, no logos, no flags with text.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-lagarde-wef": {
+        "path": "media/wirtschaft-lagarde-wef-1024-r01.jpg",
+        "sha256": "4940b12b55c0e167847bd125243c34c76917f79ac9b14b3d0a28a5773bc97524",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-01T18:01:21+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-01T17:59:57+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/c05c0d2a304277b1a5de87e235cfc2206f4fbe05d19e8178ae1be3e653a0959b.jpg",
+        "original_sha256": "c05c0d2a304277b1a5de87e235cfc2206f4fbe05d19e8178ae1be3e653a0959b",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style, 4:3. An empty conference hall with a lectern and a stylised globe, large windows showing snowy mountains in the background. No real people, no faces, no text, no letters, no numbers, no logos, no flags with text.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-tamedia-ceo-ruecktritt": {
+        "path": "media/wirtschaft-tamedia-ceo-ruecktritt-1024-r01.jpg",
+        "sha256": "6ba432e0083120cc90de4b510a630ffa8b2697337046535400ec9811cb915133",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-01T18:01:21+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-01T18:00:07+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/cccd95f40ae66cfdad635cea7954421d3382dbb73ca9e214515fab75bbaf758a.jpg",
+        "original_sha256": "cccd95f40ae66cfdad635cea7954421d3382dbb73ca9e214515fab75bbaf758a",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style, 4:3. A stack of folded newspapers with only abstract grey lines instead of text, next to a tablet and an empty office chair. No real people, no faces, no text, no letters, no numbers, no logos, no flags with text.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-referenzzinssatz": {
+        "path": "media/wirtschaft-referenzzinssatz-1024-r01.jpg",
+        "sha256": "cc259857a6bd633eab5616df4a5ec76b31aebaec864ceadd6c2231ea3a0324e4",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-01T18:01:21+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-01T18:00:09+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/79b88e4003af247aabff482766aa08ec29e965e1387b3381c0b0808f0ad76605.jpg",
+        "original_sha256": "79b88e4003af247aabff482766aa08ec29e965e1387b3381c0b0808f0ad76605",
+        "reused": false,
+        "style": "photo-realistic",
+        "prompt": "Photorealistic symbolic stock-style photograph, natural light, shallow depth of field, 4:3. A generic row of modern Swiss-style apartment buildings with balconies in soft evening light, no people, no signs, no recognisable landmark. No real people, no faces, no text, no letters, no numbers, no logos, no flags with text.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-designwerk-stellenabbau": {
+        "path": "media/regionen-designwerk-stellenabbau-1024-r01.jpg",
+        "sha256": "03d58e76bbe3f74632f0c1bf24649504dd3ca8881082cf9a5c33e0fe215b0c84",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-01T18:01:21+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-01T18:00:24+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/d0d2c874714f35749340ae8aca30f518c8cd6d7cac42a9fe9d6a6ccfec1c6dc0.jpg",
+        "original_sha256": "d0d2c874714f35749340ae8aca30f518c8cd6d7cac42a9fe9d6a6ccfec1c6dc0",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style, 4:3. A generic electric truck without any branding parked in front of a factory hall, and a cardboard box with office items in the foreground. No real people, no faces, no text, no letters, no numbers, no logos, no flags with text.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-basel-bucherer-einbruch": {
+        "path": "media/regionen-basel-bucherer-einbruch-1024-r01.jpg",
+        "sha256": "64d6db230016e65394f59d9e9b7b2b04a5005679e9ae9832957a098f72bc2611",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-01T18:01:21+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-01T18:00:24+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/37c4482a19e6171dbb6139d98e3b1fe5cb7ecdeb1d1b27792155ee4296f7b3d1.jpg",
+        "original_sha256": "37c4482a19e6171dbb6139d98e3b1fe5cb7ecdeb1d1b27792155ee4296f7b3d1",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style, 4:3. A pair of handcuffs next to a stylised wristwatch on a dark background with a soft blue emergency-light glow. No real people, no faces, no text, no letters, no numbers, no logos, no flags with text.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "gesellschaft-covid-zunahme": {
+        "path": "media/gesellschaft-covid-zunahme-1024-r01.jpg",
+        "sha256": "9d284e25f1b12e901baaa52a8a2dd49856bcc83370073002ee2756b80f570b98",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-01T18:01:22+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-01T18:00:34+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/b99264cd2b6e3b3c7bd3e04889b738d60aa66bba255549c874cff5e2c599dac3.jpg",
+        "original_sha256": "b99264cd2b6e3b3c7bd3e04889b738d60aa66bba255549c874cff5e2c599dac3",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style, 4:3. Stylised virus particles floating above an abstract rising line curve, with a test tube beside it, clean lab feel. No real people, no faces, no text, no letters, no numbers, no logos, no flags with text.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-chamot-berthod-gestorben": {
+        "path": "media/sport-chamot-berthod-gestorben-1024-r01.jpg",
+        "sha256": "fdc62a97744714a2e2cd2a48d67ff1d6b91b0a7122b2c1bafadd89588440e5a9",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-01T18:01:22+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-01T18:00:32+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/9ab0ff6eae6a5f5f95ea6f5c34a8f68074aca5352ad7b2fce1bf3f8bef103dde.jpg",
+        "original_sha256": "9ab0ff6eae6a5f5f95ea6f5c34a8f68074aca5352ad7b2fce1bf3f8bef103dde",
+        "reused": false,
+        "style": "photo-realistic",
+        "prompt": "Photorealistic symbolic stock-style photograph, natural light, shallow depth of field, 4:3. A pair of old vintage wooden skis with leather bindings leaning against a snow-covered wooden fence, blurred winter mountains in the background, no people. No real people, no faces, no text, no letters, no numbers, no logos, no flags with text.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      }
+    }
+  }
+}
