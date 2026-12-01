@@ -1,0 +1,579 @@
+{
+  "schema_version": "1.0",
+  "edition": "morning",
+  "published_at": "2026-12-01T07:01:43+01:00",
+  "language": "de-CH",
+  "publish": true,
+  "items": [
+    {
+      "id": "politik-ruestungsfonds-mwst",
+      "section": "Politik",
+      "headline": "Rüstungsfonds: Nationalrat debattiert Finanzierung ohne Mehrwertsteuererhöhung",
+      "summary": "Der Nationalrat hat am Montag die Debatte über die Finanzierung des Sicherheitsfonds für die Armee begonnen, der von 2028 bis 2045 mit 24 Milliarden Franken ausgestattet werden soll. Die vorberatende Kommission beantragt, auf die vom Ständerat beschlossene befristete Mehrwertsteuererhöhung um 0,2 Prozentpunkte zu verzichten und den Fonds stattdessen aus Einsparungen im Bundeshaushalt, etwa bei der internationalen Zusammenarbeit, aus einem Teil des Kantonsanteils an der direkten Bundessteuer und aus nicht beanspruchten Krediten zu speisen; der Abbau der Covid-Schulden würde sich dadurch verlangsamen. Die GLP kritisiert, die Kantone würden so ohne Anhörung mit rund 400 Millionen Franken pro Jahr belastet, während SP und Grüne eine befristete Steuer auf grosse Vermögen und einen kleineren Fonds von 19 Milliarden Franken vorschlagen. Der Entscheid des Nationalrats wird für Dienstag erwartet.",
+      "sources": [
+        {
+          "name": "Le Temps (Keystone-ATS, französisch): Le National veut renoncer à une hausse de la TVA pour financer l'armée (Paywall möglich)",
+          "url": "https://www.letemps.ch/suisse/le-national-veut-renoncer-a-une-hausse-de-la-tva-pour-financer-l-armee-et-puiser-dans-les-economies-federales",
+          "published_at": "2026-11-30T20:50:51+01:00",
+          "updated_at": "2026-12-01T05:40:33+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-01-morning/politik-ruestungsfonds-mwst-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: eine Balkenwaage mit einem Münzstapel und einem grauen Schild vor einem halbrunden Ratssaal, daneben ein aufgeschlagenes leeres Buch.",
+        "caption": "Symbolbild zur Finanzierung des Rüstungsfonds",
+        "credit": "Front News",
+        "status": "ready"
+      },
+      "lead": true
+    },
+    {
+      "id": "politik-eu-umfrage-le-temps",
+      "section": "Politik",
+      "headline": "Umfrage: Mehr Befürworter als Gegner des EU-Vertragspakets, viele noch unentschlossen",
+      "summary": "In einer Umfrage des Instituts MIS Trend für «Le Temps» sprechen sich 41 Prozent der Deutschschweizer und 39 Prozent der Westschweizer für oder eher für das neue Vertragspaket mit der EU aus; 31 beziehungsweise 24 Prozent lehnen es ab. Unentschlossen sind 28 Prozent in der Deutschschweiz und 37 Prozent in der Romandie. Einen EU-Beitritt lehnen in beiden Landesteilen über 70 Prozent ab, während knapp zwei Drittel angesichts des Zollkonflikts mit den USA eine Annäherung an die EU für nötig halten. Befragt wurden vom 19. bis 23. Oktober 1113 Personen; der Nationalrat berät das Vertragspaket in der laufenden Wintersession.",
+      "sources": [
+        {
+          "name": "swissinfo.ch (Keystone-SDA): Schweizer stehen neuen Abkommen mit der EU eher positiv gegenüber",
+          "url": "https://www.swissinfo.ch/ger/schweizer-stehen-neuen-abkommen-mit-der-eu-eher-positiv-gegen%c3%bcber/92465418",
+          "published_at": "2026-12-01T06:25:48+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Le Temps (französisch): Sondage exclusif – Les Romands ne se sont jamais sentis aussi suisses (Paywall möglich)",
+          "url": "https://www.letemps.ch/suisse/sondage-exclusif-les-romands-ne-se-sont-jamais-sentis-aussi-suisses",
+          "published_at": "2026-12-01T05:30:02+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-01-morning/politik-eu-umfrage-le-temps-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: zwei Sprechblasen, eine mit einem Sternenkreis, eine mit einem weissen Kreuz auf Rot, darunter ein abstraktes Balkendiagramm mit Fragezeichen.",
+        "caption": "Symbolbild zur Umfrage über das EU-Vertragspaket",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "politik-bundesratswahl-aeschi-interview",
+      "section": "Politik",
+      "headline": "Bundesratswahl: Aeschi entschuldigt sich für Rangelei auf der Bundeshaustreppe",
+      "summary": "Der SVP-Bundesratskandidat Thomas Aeschi hat sich in Interviews mit Tamedia und der NZZ für sein Verhalten bei einer Rangelei auf der Bundeshaustreppe im Juni 2024 entschuldigt, in die auch sein Mitbewerber Michael Graber involviert war. Er räumte ein, ihm sei «auch schon mal der Kragen geplatzt», und sagte, für einen Bundesrat gälten andere Massstäbe als für einen Fraktionspräsidenten. Aeschi gab an, er habe mit dem Berner Regierungsrat Pierre Alain Schnegg auf dem Ticket gerechnet, wies aber die Kritik zurück, das Zweierticket Aeschi/Graber sei faktisch ein Einerticket. Die Vereinigte Bundesversammlung wählt am 9. Dezember.",
+      "sources": [
+        {
+          "name": "swissinfo.ch (Keystone-SDA): Aeschi hat mit Schnegg auf dem Bundesratsticket gerechnet",
+          "url": "https://www.swissinfo.ch/ger/aeschi-hat-mit-schnegg-auf-dem-bundesratsticket-gerechnet/92465086",
+          "published_at": "2026-12-01T02:26:54+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "NZZ: Interview mit Thomas Aeschi (Paywall möglich)",
+          "url": "https://www.nzz.ch/schweiz/thomas-aeschi-rueckblickend-war-mein-damaliges-verhalten-auf-der-bundeshaustreppe-nicht-angemessen-ld.10076694",
+          "published_at": "2026-12-01T03:27:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-01-morning/politik-bundesratswahl-aeschi-interview-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: Treppe vor einem stilisierten Kuppelgebäude, darauf ein leerer Stimmzettel und eine leere Sprechblase.",
+        "caption": "Symbolbild zur Bundesratswahl",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "politik-schweizer-is-anhaenger-irak",
+      "section": "Politik",
+      "headline": "Drei Schweizer IS-Anhänger in Bagdad inhaftiert – Prozesse laut EDA nicht vor 2027",
+      "summary": "Drei Schweizer, die vor rund zehn Jahren nach Syrien gereist waren, um für die Terrormiliz IS zu kämpfen, sind in den Irak überstellt worden und sitzen im Gefängnis al-Karkh bei Bagdad. Das EDA bestätigte entsprechende Recherchen von RTS; laut RTS gehören sie zu rund 5500 Dschihadisten, die Ende Januar von den USA aus Syrien in den Irak gebracht wurden. Schweizer Diplomaten haben die drei im Juni besucht; ein Prozesstermin steht nicht fest, und das EDA rechnet nicht vor 2027 mit den Verfahren. Laut EDA droht ihnen nach heutigem Stand voraussichtlich keine Todesstrafe; weitere Angaben macht das Departement aus Gründen des Persönlichkeitsschutzes nicht.",
+      "sources": [
+        {
+          "name": "SRF: Drei Schweizer Dschihadisten sind im Irak",
+          "url": "https://www.srf.ch/news/schweiz/terrorismus-drei-schweizer-dschihadisten-sind-im-irak",
+          "published_at": null,
+          "updated_at": "2026-11-30T19:02:06+01:00"
+        },
+        {
+          "name": "RTS (französisch): Djihadistes suisses en Irak, pas de peine de mort selon Berne",
+          "url": "https://www.rts.ch/info/suisse/2026/article/djihadistes-suisses-en-irak-pas-de-peine-de-mort-selon-berne-29432924.html",
+          "published_at": "2026-11-30T12:14:32+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-01-morning/politik-schweizer-is-anhaenger-irak-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: vergittertes Fenster in einer sandfarbenen Wand, davor auf einem Tisch ein geschlossener Pass ohne Wappen und eine Aktentasche.",
+        "caption": "Symbolbild zu den in Bagdad inhaftierten Schweizern",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "politik-mettraux-icc-richter",
+      "section": "Politik",
+      "headline": "Guénaël Mettraux wird erster Schweizer Richter am Internationalen Strafgerichtshof",
+      "summary": "Der Völkerrechtler Guénaël Mettraux ist am Montag als erster Schweizer zum Richter am Internationalen Strafgerichtshof (ICC) in Den Haag gewählt worden, wie das EDA mitteilte. Seine Amtszeit dauert neun Jahre und beginnt 2027. Der 1968 geborene Jurist hat über 25 Jahre Erfahrung im internationalen Strafrecht, arbeitete unter anderem für den ICC und das Jugoslawien-Tribunal und ist derzeit Richter an den Sonderkammern für Kosovo in Den Haag. Der ICC verfolgt schwerste Verbrechen nach internationalem Recht wie Völkermord und Verbrechen gegen die Menschlichkeit.",
+      "sources": [
+        {
+          "name": "SRF: Schweizer Guénaël Mettraux wird ICC-Richter",
+          "url": "https://www.srf.ch/news/international/zum-ersten-mal-ein-schweizer-schweizer-guenael-mettraux-wird-icc-richter",
+          "published_at": null,
+          "updated_at": "2026-11-30T18:19:40+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-01-morning/politik-mettraux-icc-richter-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: leere Richterbank mit Hammer und Waage vor einem grossen Globus, auf der Bank ein kleiner Anstecker mit weissem Kreuz auf Rot.",
+        "caption": "Symbolbild zur Wahl an den Internationalen Strafgerichtshof",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-zuerich-handyverbot-umfrage",
+      "section": "Zürich & Regionen",
+      "headline": "Umfrage: 71 Prozent im Kanton Zürich für Handyverbot an der Volksschule",
+      "summary": "Laut einer repräsentativen Sotomo-Befragung im Auftrag der Zürcher Handelskammer, der NZZ und von Tele Züri sind 71 Prozent der Befragten klar oder eher für ein kantonales Verbot privater Smartphones an der Volksschule; 16 Prozent wollen die Frage den einzelnen Schulen überlassen, 9 Prozent lehnen eine kantonale Regel klar ab. Die Zustimmung zieht sich durch alle Parteien, von 78 Prozent bei SVP-Anhängern bis 64 Prozent bei jenen der FDP. Der Kantonsrat hatte im Spätsommer ein Postulat von SVP und EDU mit 92 zu 82 Stimmen angenommen, das ein Verbot vom Kindergarten bis zur dritten Sekundarklasse verlangt, auch in Pausen und Betreuungszeiten. Am Zug ist nun der Regierungsrat.",
+      "sources": [
+        {
+          "name": "NZZ: Umfrage zu Smartphones an der Volksschule (Paywall möglich)",
+          "url": "https://www.nzz.ch/zuerich/umfrage-zu-smartphones-an-der-volksschule-zuercher-wollen-ein-kantonales-verbot-ld.10066534",
+          "published_at": "2026-12-01T05:11:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-01-morning/regionen-zuerich-handyverbot-umfrage-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: Schulpult mit Rucksack und Stiften, daneben eine Holzkiste mit ausgeschalteten Smartphones, darüber ein Kreisdiagramm.",
+        "caption": "Symbolbild zum Handyverbot an Zürcher Schulen",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-winterthur-brand-bolero",
+      "section": "Zürich & Regionen",
+      "headline": "Brand beim Winterthurer Club Bolero verursacht grossen Sachschaden",
+      "summary": "Beim Winterthurer Nachtclub Bolero in Bahnhofsnähe ist am Montag gegen 12.45 Uhr eine Baumaschine in Brand geraten, die für Belagsarbeiten auf dem Vorplatz eingesetzt wurde; das Feuer griff auf das Dach des Güterschuppens über. Die Feuerwehr verhinderte eine weitere Ausbreitung, musste dafür aber Teile des Dachs abbrechen; das Gebäude wurde evakuiert, verletzt wurde laut Polizei niemand. Über die Warn-App Alertswiss wurde die Bevölkerung bis kurz vor 17 Uhr aufgefordert, Fenster und Türen geschlossen zu halten. Die genaue Brandursache untersucht der Brandermittlungsdienst der Kantonspolizei Zürich.",
+      "sources": [
+        {
+          "name": "swissinfo.ch (Keystone-SDA): Grosser Sachschaden bei Brand von Winterthurer Nachtclub Bolero",
+          "url": "https://www.swissinfo.ch/ger/grosser-sachschaden-bei-brand-von-winterthurer-nachtclub-bolero/92461411",
+          "published_at": "2026-11-30T19:12:42+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "NZZ: Feuer in Bahnhofsnähe sorgt für Grosseinsatz in Winterthur (Meldungen Polizei)",
+          "url": "https://www.nzz.ch/zuerich/winterthur-feuer-in-bahnhofsnaehe-sorgt-fuer-grosseinsatz-ld.10041727",
+          "published_at": null,
+          "updated_at": "2026-11-30T18:49:41+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-01-morning/regionen-winterthur-brand-bolero-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: kleiner Holzschuppen mit grauer Rauchwolke, davor ein stilisiertes Feuerwehrauto und eine Strassenwalze.",
+        "caption": "Symbolbild zum Brand in Winterthur",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-freiburg-wahl-bestaetigt",
+      "section": "Zürich & Regionen",
+      "headline": "Freiburger Staatsratswahl trotz Erfassungsfehlern in 15 Gemeinden bestätigt",
+      "summary": "Nach der Staatsratswahl vom Sonntag haben routinemässige Kontrollen im Kanton Freiburg in 15 Gemeinden Unregelmässigkeiten bei der Erfassung der Stimmzettel ergeben, wie die Staatskanzlei am Montag mitteilte. Die Fehler gingen auf Unachtsamkeiten bei der Eingabe oder Validierung zurück, nicht auf das Scan- oder das Zusammenführungssystem. Die korrigierten Zahlen ändern weder die Reihenfolge der Gewählten noch verringern sie den Abstand zwischen der zuletzt gewählten und der ersten nicht gewählten Person. Nach der Überprüfung kommt der abgewählte SVP-Staatsrat Philippe Demierre auf 34'630 Stimmen, Sylvie Bonvin-Sansonnens (Grüne) auf 34'880.",
+      "sources": [
+        {
+          "name": "swissinfo.ch (Keystone-SDA): Freiburger Staatsrats-Wahl trotz Fehlern bestätigt",
+          "url": "https://www.swissinfo.ch/ger/freiburger-staatsrats-wahl-trotz-fehlern-best%c3%a4tigt/92464665",
+          "published_at": "2026-11-30T20:39:50+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-01-morning/regionen-freiburg-wahl-bestaetigt-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: Scanner für Stimmzettel mit Stapeln leerer Zettel, daneben eine Lupe und ein grünes Häkchen.",
+        "caption": "Symbolbild zur Nachkontrolle der Freiburger Wahl",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "gesellschaft-wort-des-jahres",
+      "section": "Gesellschaft",
+      "headline": "«Brandtragödie» ist Deutschschweizer Wort des Jahres 2026",
+      "summary": "Die Jury der Zürcher Hochschule für Angewandte Wissenschaften (ZHAW) hat «Brandtragödie» zum Deutschschweizer Wort des Jahres 2026 gewählt; der Begriff steht für den Brand in der Bar «Le Constellation» in Crans-Montana kurz nach Neujahr mit 41 Todesopfern und über 100 Verletzten. Auf Platz zwei folgt «KI-generiert», auf Platz drei «Hitzewelle». In der Romandie wurde «drame» gewählt, in der italienischen Schweiz «epistemia», ein Begriff für eine durch KI erzeugte bequeme Illusion von Wissen, und im rätoromanischen Landesteil «intschertezza» (Unsicherheit). Die ZHAW ermittelt die Wörter seit 2017 anhand eines Textkorpus, Einsendungen aus der Bevölkerung und Vorschlägen der Jurys.",
+      "sources": [
+        {
+          "name": "SRF: «Brandtragödie» ist Deutschschweizer Wort des Jahres 2026",
+          "url": "https://www.srf.ch/radio-srf-1/mundart/hitzesommer-nur-auf-platz-3-brandtragoedie-ist-deutschschweizer-wort-des-jahres-2026",
+          "published_at": null,
+          "updated_at": "2026-12-01T05:59:21+01:00"
+        },
+        {
+          "name": "swissinfo.ch (Keystone-SDA): «Brandtragödie» ist das Deutschschweizer Wort des Jahres",
+          "url": "https://www.swissinfo.ch/ger/%22brandtrag%c3%b6die%22-ist-das-deutschschweizer-wort-des-jahres/92465375",
+          "published_at": "2026-12-01T06:00:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-01-morning/gesellschaft-wort-des-jahres-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: aufgeschlagenes Wörterbuch mit leeren Seiten, darauf drei kleine Podestblöcke mit leeren Karten, daneben eine Lupe.",
+        "caption": "Symbolbild zum Wort des Jahres",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "gesellschaft-social-scoring",
+      "section": "Gesellschaft",
+      "headline": "TA-Swiss-Studie: Behörden setzen vermehrt auf Punktesysteme für erwünschtes Verhalten",
+      "summary": "Behörden und öffentliche Dienste in der Schweiz wenden laut einer neuen Studie der Stiftung TA-Swiss zunehmend sogenanntes Social Scoring an, also Punkte- und Belohnungssysteme für bestimmtes Verhalten, oft ohne sich dessen bewusst zu sein. Als Beispiel nennt die Studie eine Kampagne der Basler Verkehrsbetriebe, bei der Fahrgäste für höfliches Verhalten gemeinsam Punkte sammelten und mit einer Fahrt im historischen Tram belohnt wurden. Im Privatsektor sind solche Ansätze etwa bei Schrittzähler-Apps von Krankenkassen verbreitet. Mitautor Johan Rochel sagt, wenn der Staat Punkte verteile, stellten sich Fragen der demokratischen Kontrolle und der Freiheit, zumal solche Projekte schleichend ausgeweitet werden könnten.",
+      "sources": [
+        {
+          "name": "SRF: Studie warnt – Behörden nutzen vermehrt Punktesystem",
+          "url": "https://www.srf.ch/news/dialog/social-scoring-in-der-schweiz-studie-warnt-behoerden-nutzen-vermehrt-punktesystem",
+          "published_at": null,
+          "updated_at": "2026-12-01T05:41:33+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-01-morning/gesellschaft-social-scoring-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: Smartphone mit Sternsymbolen und Punktemarken, umgeben von Symbolen für Tram, Recyclingbehälter und Schrittzähler.",
+        "caption": "Symbolbild zu Social Scoring durch Behörden",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "gesellschaft-gletschermumie-huefifirn",
+      "section": "Gesellschaft",
+      "headline": "Mumifizierte Leiche auf Urner Gletscher gibt Rätsel auf",
+      "summary": "Ein Bergsteiger hat Ende August auf dem Hüfifirn im hintersten Maderanertal auf rund 2800 Metern über Meer eine männliche Leiche entdeckt, die die Kantonspolizei Uri per Helikopter bergen liess. Der stark mumifizierte Mann trug Knickerbocker-Hosen, ein Hemd, ein rotes Halstuch und nagelbeschlagene Bergschuhe; gefunden wurden zudem Reste eines Leinenrucksacks, ein Steigeisen eines Einsiedler Herstellers und ein Goldring mit kaum lesbarer Inschrift. Anhand persönlicher Gegenstände und Münzen grenzt die Polizei den Todeszeitpunkt auf die Zeit zwischen 1925 und spätestens Mitte der 1950er-Jahre ein. Die Ermittler gehen von einem Bergunfall aus; wer der Mann war, ist bisher nicht geklärt.",
+      "sources": [
+        {
+          "name": "SRF: Mumifizierte Leiche auf Urner Gletscher gibt Rätsel auf",
+          "url": "https://www.srf.ch/news/schweiz/gletschermumie-vom-huefifirn-mumifizierte-leiche-auf-urner-gletscher-gibt-raetsel-auf",
+          "published_at": null,
+          "updated_at": "2026-11-30T21:48:06+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-01-morning/gesellschaft-gletschermumie-huefifirn-1024-r01.jpg",
+        "alt": "KI-generiertes symbolisches Bild im fotorealistischen Stil, keine Aufnahme des Fundes: ein altes rostiges Steigeisen und ein abgenutzter Lederbergschuh mit Nägeln auf Gletschereis vor unscharfen Schneebergen.",
+        "caption": "Symbolbild zum Fund auf dem Hüfifirn",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-evz-ambri",
+      "section": "Sport",
+      "headline": "Zug schlägt Ambri im Nachholspiel 7:2 und rückt auf Rang 2 vor",
+      "summary": "Der EV Zug hat das am 11. November wegen eines tropfenden Hallendachs nach 8:16 Minuten abgebrochene Heimspiel gegen Ambri-Piotta am Montag nachgeholt und 7:2 gewonnen. Nach zwei Dritteln führten die Zuger bereits 6:0; Dominik Kubalik war an fünf Toren beteiligt, Vinzenz Rohrer traf doppelt. Mit dem vierten Sieg nach 60 Minuten in Serie, dem Bestwert der Liga, stieg der EVZ in der National League vom dritten auf den zweiten Rang. Ambri gab trotz der Niederlage mit 32:28 mehr Torschüsse ab.",
+      "sources": [
+        {
+          "name": "SRF Sport: Effizienter EVZ kantert Ambri 7:2 nieder",
+          "url": "https://www.srf.ch/sport/eishockey/national-league/national-league-am-montag-4-spiele-12-punkte-effizienter-evz-kantert-ambri-7-2-nieder",
+          "published_at": null,
+          "updated_at": "2026-11-30T23:21:31+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-01-morning/sport-evz-ambri-1024-r01.jpg",
+        "alt": "KI-generiertes symbolisches Bild im fotorealistischen Stil, keine Spielaufnahme: ein Puck und eine Schlägerschaufel auf frischem Eis vor einem leeren Tor.",
+        "caption": "Symbolbild zum Eishockey in der National League",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    }
+  ],
+  "handoff": {
+    "edition_id": "2026-12-01-morning",
+    "revision": 1,
+    "research_completed_at": "2026-12-01T06:56:47+01:00",
+    "ready_at": "2026-12-01T07:01:43+01:00",
+    "content_hash": "sha256:1ab09be9cf13018d6b225b6f33a1ebc6d4ce825d268c95a445f6009ed9df9683",
+    "image_rights": {
+      "politik-ruestungsfonds-mwst": {
+        "rights": "ai_generated_own"
+      },
+      "politik-eu-umfrage-le-temps": {
+        "rights": "ai_generated_own"
+      },
+      "politik-bundesratswahl-aeschi-interview": {
+        "rights": "ai_generated_own"
+      },
+      "politik-schweizer-is-anhaenger-irak": {
+        "rights": "ai_generated_own"
+      },
+      "politik-mettraux-icc-richter": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-zuerich-handyverbot-umfrage": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-winterthur-brand-bolero": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-freiburg-wahl-bestaetigt": {
+        "rights": "ai_generated_own"
+      },
+      "gesellschaft-wort-des-jahres": {
+        "rights": "ai_generated_own"
+      },
+      "gesellschaft-social-scoring": {
+        "rights": "ai_generated_own"
+      },
+      "gesellschaft-gletschermumie-huefifirn": {
+        "rights": "ai_generated_own"
+      },
+      "sport-evz-ambri": {
+        "rights": "ai_generated_own"
+      }
+    },
+    "media": {
+      "politik-ruestungsfonds-mwst": {
+        "path": "media/politik-ruestungsfonds-mwst-1024-r01.jpg",
+        "sha256": "5b6441441441c40db2e824d59c4fd3362fa8086d0378b5b50038000642b6804b",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-01T07:01:43+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-01T06:58:11+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/465d01a932ff59cb131005eedc95a2fd0ace51a1f5a150fa79726bd4193bec83.jpg",
+        "original_sha256": "465d01a932ff59cb131005eedc95a2fd0ace51a1f5a150fa79726bd4193bec83",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style, 4:3. A stylised semicircular parliament chamber in the background; in the foreground a balance scale weighing a stack of coins against a plain grey shield, next to an open ledger book with blank pages. No real people, no faces, no text, no letters, no numbers, no logos, no flags with text.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-eu-umfrage-le-temps": {
+        "path": "media/politik-eu-umfrage-le-temps-1024-r01.jpg",
+        "sha256": "17b88ca53ac675f577fbeb586ea2abdbe4533f43a35ba0d47f59324b13508dd0",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-01T07:01:43+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-01T06:58:11+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/446a3e66201964f76d640d50e51a536d44ad849d66ee3fb59ee55630fad8580a.jpg",
+        "original_sha256": "446a3e66201964f76d640d50e51a536d44ad849d66ee3fb59ee55630fad8580a",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style, 4:3. Two overlapping speech bubbles, one containing a ring of small yellow stars on blue, the other a red square with a white cross; below them an abstract bar chart with three bars of different heights and a question mark symbol. No real people, no faces, no text, no letters, no numbers, no logos, no flags with text.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-bundesratswahl-aeschi-interview": {
+        "path": "media/politik-bundesratswahl-aeschi-interview-1024-r01.jpg",
+        "sha256": "4c638ee6173b8d5c7a6cd5ccf1c8c756056e19967d8649261aec10931f2c73fb",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-01T07:01:43+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-01T06:59:22+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/a8c8c4e87929782e19a0d0f221097288b82c10831ae2efe9b299335516a8677f.jpg",
+        "original_sha256": "a8c8c4e87929782e19a0d0f221097288b82c10831ae2efe9b299335516a8677f",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Flat 2D vector editorial illustration, simple geometric shapes, muted pastel colours, no photorealism, no realistic textures, 4:3. A simple stylised staircase of a generic parliament building with a small generic dome drawn as simple shapes, a blank ballot card with two empty lines on the steps and an empty speech bubble beside it. No real people, no faces, no text, no letters, no numbers, no logos, no flags with text.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-schweizer-is-anhaenger-irak": {
+        "path": "media/politik-schweizer-is-anhaenger-irak-1024-r01.jpg",
+        "sha256": "ddd16523bb3a850ed520101973e591b61a807b4a8180791ac7e2acdfd348fcc1",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-01T07:01:43+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-01T06:58:11+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/6384d145f2e5e5037f879651bda42c5ab30f4700157570e9e804a2c26fc196d7.jpg",
+        "original_sha256": "6384d145f2e5e5037f879651bda42c5ab30f4700157570e9e804a2c26fc196d7",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style, 4:3. A barred prison window in a sand-coloured wall, on a table in front a closed generic passport without emblem and a diplomat's briefcase, desert tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags with text.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-mettraux-icc-richter": {
+        "path": "media/politik-mettraux-icc-richter-1024-r01.jpg",
+        "sha256": "3498be67bf6dc45f356840d75fa46db8691434339b2d213e80e8079340ea3154",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-01T07:01:43+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-01T06:58:11+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/57a7b8ebae9a690f136514b0d2a132b2761028a005d9ba6d03333622e3b77696.jpg",
+        "original_sha256": "57a7b8ebae9a690f136514b0d2a132b2761028a005d9ba6d03333622e3b77696",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style, 4:3. An empty international courtroom bench with a wooden gavel and a pair of scales, a large globe on the wall behind, a small pin with a red square and white cross on the bench. No real people, no faces, no text, no letters, no numbers, no logos, no flags with text.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-zuerich-handyverbot-umfrage": {
+        "path": "media/regionen-zuerich-handyverbot-umfrage-1024-r01.jpg",
+        "sha256": "ae4827195ff19ee45e322fe68830d11ba7975d94f8f136690492d1664ae48571",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-01T07:01:43+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-01T06:58:11+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/c61475b91975738fefd439a68f19c746a239cee5e8f66849bd5c01e80001a83a.jpg",
+        "original_sha256": "c61475b91975738fefd439a68f19c746a239cee5e8f66849bd5c01e80001a83a",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style, 4:3. A primary school classroom desk with a school backpack and pencils, next to it a wooden box with several switched-off smartphones inside and its lid half closed, an abstract pie chart floating above. No real people, no faces, no text, no letters, no numbers, no logos, no flags with text.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-winterthur-brand-bolero": {
+        "path": "media/regionen-winterthur-brand-bolero-1024-r01.jpg",
+        "sha256": "fba9c569c1221dc2fb8ae8c03cefbf989776b8c8d975afb7e39a6cea5975036e",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-01T07:01:43+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-01T06:59:22+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/39d256024be12486c2b58893fe31ad9c523c7bff7592c148ca06f4fa80639cdd.jpg",
+        "original_sha256": "39d256024be12486c2b58893fe31ad9c523c7bff7592c148ca06f4fa80639cdd",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Flat 2D vector editorial illustration, simple geometric shapes, muted pastel colours, no photorealism, no realistic textures, 4:3. A simple flat icon-style scene: a small stylised wooden shed shape with a soft grey cloud of smoke above its roof, a small stylised fire engine icon and a road roller icon beside it, plain background. No real people, no faces, no text, no letters, no numbers, no logos, no flags with text.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-freiburg-wahl-bestaetigt": {
+        "path": "media/regionen-freiburg-wahl-bestaetigt-1024-r01.jpg",
+        "sha256": "b62bcd7d777261a079d22d42fe85f73c9ee5fc2f7757fd0709aa9ce9dcb24ba1",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-01T07:01:43+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-01T06:58:49+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/80622576eaaaea744a1508ae5fcd6104cc3981168b53b8bf5f503137068d5d90.jpg",
+        "original_sha256": "80622576eaaaea744a1508ae5fcd6104cc3981168b53b8bf5f503137068d5d90",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style, 4:3. A generic ballot counting scanner machine with neat stacks of blank ballot papers, a large magnifying glass and a green check mark symbol. No real people, no faces, no text, no letters, no numbers, no logos, no flags with text.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "gesellschaft-wort-des-jahres": {
+        "path": "media/gesellschaft-wort-des-jahres-1024-r01.jpg",
+        "sha256": "37c8d3b821ce47939ca0baf0db247041f56016a8b98565273827b4771d3fc074",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-01T07:01:43+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-01T06:58:49+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/b9b0d5d0c6b0c954b1999f1b41f965e5c0b3d226efdac7e516a4038a86124b9a.jpg",
+        "original_sha256": "b9b0d5d0c6b0c954b1999f1b41f965e5c0b3d226efdac7e516a4038a86124b9a",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style, 4:3. An open dictionary with blank pages on a desk, three small podium blocks on top of it each holding a blank card, a magnifying glass beside it, soft warm colours. No real people, no faces, no text, no letters, no numbers, no logos, no flags with text.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "gesellschaft-social-scoring": {
+        "path": "media/gesellschaft-social-scoring-1024-r01.jpg",
+        "sha256": "2585e487ca969cdb1a42e0ccbdd871c3bdb00a2b0b801072e13293468cf2afc8",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-01T07:01:43+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-01T06:58:49+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/52f9f07367bed09668ac2b5d9ea4469cf8bdeab33a1e94bf9b0785099b472296.jpg",
+        "original_sha256": "52f9f07367bed09668ac2b5d9ea4469cf8bdeab33a1e94bf9b0785099b472296",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style, 4:3. A smartphone showing a row of abstract star icons and round point tokens flowing out, around it small icons of a city tram, a recycling bin and a step counter, cool colours. No real people, no faces, no text, no letters, no numbers, no logos, no flags with text.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "gesellschaft-gletschermumie-huefifirn": {
+        "path": "media/gesellschaft-gletschermumie-huefifirn-1024-r01.jpg",
+        "sha256": "bf1e3e537e5ea81e70055953d78918cc86ecc22bbfa82f3424ba8cd1bb020283",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-01T07:01:43+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-01T06:58:49+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/b0e7bad3d71387355637bef46174935cab8a61fac061b81912915fdf73108c19.jpg",
+        "original_sha256": "b0e7bad3d71387355637bef46174935cab8a61fac061b81912915fdf73108c19",
+        "reused": false,
+        "style": "photo-realistic",
+        "prompt": "Photorealistic symbolic stock-style photograph, natural light, shallow depth of field, 4:3. An old rusty vintage iron crampon and a worn antique leather mountain boot with hobnails lying on bluish glacier ice, blurred snowy mountain peaks in the background, no person present. No real people, no faces, no text, no letters, no numbers, no logos, no flags with text.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-evz-ambri": {
+        "path": "media/sport-evz-ambri-1024-r01.jpg",
+        "sha256": "d2efb4f4685169ca7dbd2c629ec74dd296b60bb7d34a8496889bf439bb551a2d",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-01T07:01:43+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-01T06:58:49+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/1a77139b72db331e5396a90676d4f91aebe2bdcbab7331ff55aebd386bc62f2c.jpg",
+        "original_sha256": "1a77139b72db331e5396a90676d4f91aebe2bdcbab7331ff55aebd386bc62f2c",
+        "reused": false,
+        "style": "photo-realistic",
+        "prompt": "Photorealistic symbolic stock-style photograph, natural light, shallow depth of field, 4:3. Close-up of a black ice hockey puck and the blade of a hockey stick on freshly resurfaced ice in front of an empty goal net, blurred arena lights in the background, no players. No real people, no faces, no text, no letters, no numbers, no logos, no flags with text.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      }
+    }
+  }
+}
