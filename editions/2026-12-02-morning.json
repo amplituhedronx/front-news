@@ -1,0 +1,609 @@
+{
+  "schema_version": "1.0",
+  "edition": "morning",
+  "published_at": "2026-12-02T06:56:50+01:00",
+  "language": "de-CH",
+  "publish": true,
+  "items": [
+    {
+      "id": "politik-br-wahl-hearings-fdp-glp",
+      "section": "Politik",
+      "headline": "Bundesratswahl: FDP empfiehlt das SVP-Ticket, GLP verlangt weitere Kandidaturen",
+      "summary": "Die SVP-Kandidaten Thomas Aeschi und Michael Graber haben sich am Dienstag den Hearings der FDP- und der GLP-Fraktion gestellt. Das FDP-Fraktionspräsidium empfiehlt seinen Mitgliedern, einen der beiden offiziellen Kandidaten zu wählen, ohne Vorzug für einen von ihnen; die Parlamentarier bleiben in ihrer Wahl frei, und die FDP bedauert, dass keine Kandidatur aus der Westschweiz vorliegt. Die GLP bezeichnet beide als nicht wählbar: Fraktionschefin Corina Gredig nannte Zweifel beim Respekt vor den Institutionen, beim Kollegialitätsprinzip und beim Rollenwechsel ins Regierungsamt und forderte die SVP auf, ihr Ticket zu erweitern. Die GLP will zudem die von den Grünen vorgeschlagene Genfer Nationalrätin Delphine Klopfenstein Broggini anhören; gewählt wird am 9. Dezember.",
+      "sources": [
+        {
+          "name": "Keystone-SDA via parlament.ch: FDP beurteilt SVP-Bundesratsticket wohlwollend – GLP lehnt es ab",
+          "url": "https://www.parlament.ch/de/services/news/Seiten/2026/20261201184924835194158159026_bsd180.aspx",
+          "published_at": "2026-12-01T18:49:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "NZZ: FDP vermisst einen Romand, GLP fordert neue Kandidaturen (Paywall möglich)",
+          "url": "https://www.nzz.ch/schweiz/die-fdp-vermisst-einen-romand-auf-dem-ticket-der-svp-die-glp-wird-aeschi-und-graber-nicht-unterstuetzen-und-fordert-neue-kandidaturen-ld.10079784",
+          "published_at": "2026-12-01T19:26:15+01:00",
+          "updated_at": "2026-12-01T20:16:47+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-02-morning/politik-br-wahl-hearings-fdp-glp-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: zwei leere Stühle vor einem stilisierten halbrunden Ratssaal mit Wahlzetteln.",
+        "caption": "Symbolbild zu den Hearings vor der Bundesratswahl",
+        "credit": "Front News",
+        "status": "ready"
+      },
+      "lead": true
+    },
+    {
+      "id": "politik-umfrage-svp-ticket",
+      "section": "Politik",
+      "headline": "Umfrage: Zwei Drittel wünschen sich eine Alternative zu Aeschi und Graber",
+      "summary": "Laut einer Leewas-Umfrage im Auftrag von 20 Minuten und Tamedia wünschen sich rund 66 Prozent der Stimmberechtigten eine andere Person als die beiden offiziellen SVP-Kandidaten für die Nachfolge von Guy Parmelin. Thomas Aeschi kommt auf 15 Prozent Zustimmung, Michael Graber auf 6 Prozent. Auch in der SVP-Anhängerschaft wollen 42 Prozent jemand anderen; Aeschi wird dort von knapp einem Drittel unterstützt, Graber von 11 Prozent. Die Befragung lief vom 25. bis 29. November mit über 15'000 Teilnehmenden und einem Fehlerbereich von plus/minus 3 Prozentpunkten; die Bundesversammlung ist an das Ergebnis nicht gebunden.",
+      "sources": [
+        {
+          "name": "20 Minuten: Bundesrats-Ticket fällt beim Volk durch – selbst SVPler gespalten",
+          "url": "https://www.20min.ch/story/parmelin-nachfolge-bundesrats-ticket-faellt-beim-volk-durch-selbst-svpler-gespalten-103676891",
+          "published_at": "2026-12-02T05:00:02+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "swissinfo.ch (Keystone-SDA): Zwei Drittel wollen eine Alternative zu Aeschi und Graber",
+          "url": "https://www.swissinfo.ch/ger/umfrage%3a-zwei-drittel-wollen-eine-alternative-zu-aeschi-und-graber/92471882",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-02-morning/politik-umfrage-svp-ticket-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: ein Balkendiagramm aus farbigen Säulen neben einer Wahlurne.",
+        "caption": "Symbolbild zur Umfrage über das SVP-Ticket",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "politik-buffat-svp-fraktion",
+      "section": "Politik",
+      "headline": "Fall Buffat: Auch die SVP-Fraktion fordert den Rücktritt aus dem Nationalrat",
+      "summary": "Nach seiner Verurteilung wegen häuslicher Gewalt fordert nun auch die SVP-Bundeshausfraktion Michaël Buffat (VD) zum Rücktritt aus dem Nationalrat auf. Vize-Fraktionschef Franz Grüter bestätigte den Beschluss vom Dienstag gegenüber Keystone-SDA; Buffat nahm an der Sitzung nicht mehr teil. Bereits am Vorabend hatten die Präsidien von SP, FDP, Mitte, Grünen und GLP in einer gemeinsamen Erklärung seinen Rücktritt verlangt. Buffat ist aus der SVP Waadt ausgetreten; über einen Rücktritt aus dem Rat entscheidet er selbst.",
+      "sources": [
+        {
+          "name": "Keystone-SDA via parlament.ch: SVP-Bundeshausfraktion fordert Rücktritt von Buffat",
+          "url": "https://www.parlament.ch/de/services/news/Seiten/2026/20261201163338045194158159026_bsd157.aspx",
+          "published_at": "2026-12-01T16:33:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Watson: SVP ruft verurteilten Nationalrat Buffat zum Rücktritt auf",
+          "url": "https://www.watson.ch/schweiz/gesellschaft-politik/951344177-svp-ruft-verurteilten-nationalrat-buffat-zum-ruecktritt-auf",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-02-morning/politik-buffat-svp-fraktion-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: ein leerer Sitz in einer Reihe von Parlamentspulten.",
+        "caption": "Symbolbild zur Rücktrittsforderung an Nationalrat Buffat",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "politik-jsvp-luzern-ausschluesse",
+      "section": "Politik",
+      "headline": "Junge SVP Luzern: Sechs weitere Ausschlüsse und ein neuer Präsident",
+      "summary": "An einer ausserordentlichen Generalversammlung der Jungen SVP Luzern in Hildisrieden hat JSVP-Schweiz-Präsident Nils Fiechter am Dienstagabend sechs weitere Mitglieder ausgeschlossen. Er begründet dies wie bei den zehn Ausschlüssen der Vorwoche mit einer Unterwanderung durch die rechtsextreme Gruppierung «Junge Tat», legte die Beweise aber nicht öffentlich vor. Die 21 Stimmberechtigten wählten Adrian Locher einstimmig zum neuen Präsidenten; die Versammlung fand unter Sicherheitsvorkehrungen und ohne Medien statt. Der ausgeschlossene bisherige Präsident Joel Bucher weist die Vorwürfe zurück und wirft Fiechter vor, die Versammlung gekapert zu haben.",
+      "sources": [
+        {
+          "name": "SRF: Weitere Ausschlüsse aus Junger SVP Luzern",
+          "url": "https://www.srf.ch/news/schweiz/unterwanderung-durch-junge-tat-weitere-ausschluesse-aus-junger-svp-luzern",
+          "published_at": "2026-12-02T06:43:43+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "swissinfo.ch (Keystone-SDA): «Keine Willkür» bei Ausschlüssen aus Junger SVP Luzern",
+          "url": "https://www.swissinfo.ch/ger/%22keine-willk%c3%bcr%22-bei-ausschl%c3%bcssen-aus-junger-svp-luzern/92471477",
+          "published_at": "2026-12-01T23:19:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-02-morning/politik-jsvp-luzern-ausschluesse-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: ein Versammlungsraum mit Stuhlreihen und einer geschlossenen Tür.",
+        "caption": "Symbolbild zur Versammlung der Jungen SVP Luzern",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "gesellschaft-terrorwarnung-weihnachtsmaerkte",
+      "section": "Gesellschaft",
+      "headline": "Britische Reisehinweise nennen Weihnachtsmärkte – NDB sieht unveränderte Lage",
+      "summary": "Das britische Aussenministerium warnt seit dem 1. Dezember in seinen Reisehinweisen für die Schweiz, Weihnachtsmärkte und grosse Festanlässe könnten Ziele von Terroranschlägen sein. Die gleiche Warnung gilt für über 20 Länder, darunter Deutschland, Italien, Belgien und die Niederlande; die Schweiz wird nicht besonders hervorgehoben. Der Nachrichtendienst des Bundes gibt keine spezielle Warnung heraus, stuft die Terrorbedrohung aber wie in den Vorjahren als erhöht ein, vor allem durch dschihadistisch inspirierte Einzelpersonen und Kleingruppen. Über Sicherheitsmassnahmen an Märkten entscheiden die kantonalen und städtischen Polizeibehörden.",
+      "sources": [
+        {
+          "name": "20 Minuten: Briten warnen vor Terror in der Schweiz – das sagt der NDB",
+          "url": "https://www.20min.ch/story/terrorwarnung-fuer-weihnachtsmaerkte-briten-nennen-auch-die-schweiz-103677034",
+          "published_at": "2026-12-01T18:36:20+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "The Independent: Christmas market warning issued as British tourists head to Europe (Englisch)",
+          "url": "https://www.independent.co.uk/travel/news-and-advice/christmas-uk-travel-advice-fcdo-terrorism-b3094633.html",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-02-morning/gesellschaft-terrorwarnung-weihnachtsmaerkte-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: Holzstände eines Weihnachtsmarkts mit Lichterketten am Abend.",
+        "caption": "Symbolbild zu Sicherheitshinweisen für Weihnachtsmärkte",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wirtschaft-kinderwerbung-selbstregulierung",
+      "section": "Wirtschaft",
+      "headline": "35 Firmen schränken Werbung für Süsses und Fettiges bei Kindern ein",
+      "summary": "35 Unternehmen aus Lebensmittelindustrie und Detailhandel verpflichten sich freiwillig, Kinder unter 13 Jahren nicht mehr gezielt mit Werbung für besonders zucker-, fett- oder salzreiche Produkte anzusprechen, wie das Bundesamt für Lebensmittelsicherheit und Veterinärwesen mitteilte. Betroffen sind etwa Websites, Gaming-Plattformen und soziale Netzwerke mit mindestens 30 Prozent Publikum unter 13 Jahren, TV-Werbung im Umfeld von Kindersendungen und Plakate in Schulnähe; massgebend sind die Nährwertkriterien der WHO. Sponsoring, Werbefiguren und saisonale Verpackungen wie Schoggi-Samichläuse bleiben erlaubt. Die Selbstregulierung gilt ab 1. Januar 2027 vorerst für vier Jahre.",
+      "sources": [
+        {
+          "name": "BLV: Lebensmittelindustrie reduziert Kinderwerbung für ungesunde Produkte",
+          "url": "https://www.blv.admin.ch/de/lebensmittelindustrie-reduziert-kinderwerbung-fuer-ungesunde-produkte",
+          "published_at": null,
+          "updated_at": null
+        },
+        {
+          "name": "SRF: Weniger Reklame für Süsses und Fettiges – Branche zieht mit",
+          "url": "https://www.srf.ch/news/wirtschaft/chips-cola-schokolade-weniger-reklame-fuer-suesses-und-fettiges-branche-zieht-mit",
+          "published_at": "2026-12-01T18:36:57+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-02-morning/wirtschaft-kinderwerbung-selbstregulierung-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: Chips, Schokolade und eine Limonadenflasche hinter einem durchgestrichenen Bildschirm.",
+        "caption": "Symbolbild zur Einschränkung von Kinderwerbung",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "verkehr-myride-pilotversuch",
+      "section": "Verkehr & Wetter",
+      "headline": "ÖV-Branche will Distanztarif «MyRide» ab Ende 2027 national testen",
+      "summary": "Der Strategierat der Alliance Swisspass hat einen nationalen Pilotversuch für das einheitliche Tarifsystem «MyRide» beschlossen, der im vierten Quartal 2027 beginnen und mindestens ein Jahr dauern soll. Statt Zonen und Streckentarifen soll der Preis nur nach der gefahrenen Distanz berechnet werden; das Halbtax soll durch ein Bonusmodell für Vielfahrende ergänzt werden. Getestet wird mit ausgewählten Kundinnen und Kunden ausschliesslich per automatischem Check-in/Check-out in bestehenden ÖV-Apps, die heutigen Tarife bleiben parallel gültig. Die Transportunternehmen und Verbünde müssen im Januar 2027 in einer Umfrage noch zustimmen.",
+      "sources": [
+        {
+          "name": "swissinfo.ch (Keystone-SDA): Pilotversuch für einheitlichen ÖV-Tarif startet Ende 2027",
+          "url": "https://www.swissinfo.ch/ger/pilotversuch-f%C3%BCr-einheitlichen-%C3%96v-tarif-startet-ende-2027/92468892",
+          "published_at": "2026-12-01T14:23:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "RTS: Le système tarifaire myRide sera testé à l’échelle suisse (Französisch)",
+          "url": "https://www.rts.ch/info/suisse/2026/article/transports-publics-le-systeme-myride-sera-teste-en-suisse-29434485.html",
+          "published_at": "2026-12-01T19:36:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-02-morning/verkehr-myride-pilotversuch-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: ein Smartphone mit Streckenlinie vor einem stilisierten Zug.",
+        "caption": "Symbolbild zum geplanten Distanztarif im ÖV",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-zuerich-blut-engpass",
+      "section": "Zürich & Regionen",
+      "headline": "Blutspende Zürich warnt vor Engpass über die Festtage",
+      "summary": "Blutspende SRK Zürich rechnet damit, dass die Blutbestände bis Weihnachten knapp werden, weil die mobilen Equipen, die rund drei Viertel der Spenden sammeln, über die Feiertage nicht unterwegs sind, der Bedarf der Spitäler aber hoch bleibt. Besonders gesucht sind die Blutgruppen 0 positiv, 0 negativ und A negativ. Im Oktober hat der Dienst laut Interimsdirektor Urs Baumberger so viel Blut an Spitäler abgegeben wie in keinem Oktober der letzten 20 Jahre; die Gründe sind unklar. Würde es kritisch, müssten allenfalls geplante Operationen verschoben werden; Spendetermine können online gebucht werden.",
+      "sources": [
+        {
+          "name": "SRF: Zürich droht in der Weihnachtszeit ein Blut-Engpass",
+          "url": "https://www.srf.ch/news/schweiz/mangelware-blutbestaende-zuerich-droht-in-der-weihnachtszeit-ein-blut-engpass",
+          "published_at": "2026-12-01T16:33:40+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Blutspende Zürich: Termin vereinbaren",
+          "url": "https://www.blutspendezurich.ch/blut-spenden/termin-vereinbaren",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-02-morning/regionen-zuerich-blut-engpass-1024-r01.jpg",
+        "alt": "KI-generiertes, fotoähnliches Symbolbild: mehrere Blutbeutel ohne Beschriftung in einem Kühlregal eines Labors.",
+        "caption": "Symbolbild zu knappen Blutreserven",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-zuerich-reizgas-klub",
+      "section": "Zürich & Regionen",
+      "headline": "Reizgas-Angriffe mit Diebstählen: Dritter Fall in Zürich innert Wochen",
+      "summary": "Im Zürcher Klub Warehouse haben Unbekannte in der Nacht auf Samstag gegen 1 Uhr Reizgas auf der Tanzfläche versprüht, offenbar um im Gedränge Gäste zu bestehlen; das Personal öffnete die Seitentüren und liess die Gäste ins Freie. Laut NZZ ist es der dritte solche Angriff in wenigen Wochen, Ende Oktober war es bei einem Rap-Konzert im Hallenstadion zu ähnlichen Vorfällen mit gestohlenem Goldschmuck gekommen. Die Polizei erkennt derzeit keine eigentliche Welle in den Zürcher Klubs, ähnliche Taten sind aber aus mehreren europäischen Ländern bekannt. Ermittler vermuten mobile, international vernetzte Banden; ob im Warehouse solche Täter am Werk waren, ist offen.",
+      "sources": [
+        {
+          "name": "NZZ: Pfefferspray im Zürcher Klub Warehouse – was hinter den Reizgas-Angriffen steckt (Paywall möglich)",
+          "url": "https://www.nzz.ch/zuerich/in-zuerich-werden-feiernde-mit-pfefferspray-angegriffen-und-ausgeraubt-solche-ueberfaelle-haeufen-sich-in-ganz-europa-ld.10079506",
+          "published_at": "2026-12-02T05:00:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-02-morning/regionen-zuerich-reizgas-klub-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: eine leere Tanzfläche mit Scheinwerfern und einer Nebelschwade.",
+        "caption": "Symbolbild zu Reizgas-Angriffen im Nachtleben",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-silvaplana-deutsch-kindergarten",
+      "section": "Zürich & Regionen",
+      "headline": "Silvaplana führt Deutsch ab dem Kindergarten ein – Kritik der Lia Rumantscha",
+      "summary": "Die Gemeinde Silvaplana im Oberengadin führt ab dem kommenden Schuljahr eine zweisprachige Schule ein; die Stimmberechtigten stimmten Ende November mit 98 zu 0 Stimmen zu. Hochdeutsch wird damit bereits im Kindergarten Unterrichtssprache, mindestens 70 Prozent des Unterrichts sollen aber weiterhin auf Puter stattfinden, das bisher alleinige Schulsprache war. Gemeindepräsident Daniel Bosshard begründet den Schritt mit dem Zuzug von Familien, für die die Schulsprache bei der Wohnortwahl mitentscheide. Die Lia Rumantscha befürchtet dagegen, dass die Schule als wichtige Stütze des Romanischen geschwächt wird, zumal immer mehr Oberengadiner Schulen zweisprachig unterrichten.",
+      "sources": [
+        {
+          "name": "SRF: Silvaplana setzt auf Deutsch ab dem Kindergarten",
+          "url": "https://www.srf.ch/news/schweiz/romanisch-unter-druck-silvaplana-setzt-auf-deutsch-ab-dem-kindergarten",
+          "published_at": "2026-12-01T21:05:40+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-02-morning/regionen-silvaplana-deutsch-kindergarten-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: ein Kindergartenraum mit Bauklötzen und zwei Sprechblasen in Bergkulisse.",
+        "caption": "Symbolbild zur zweisprachigen Schule im Oberengadin",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-frauen-nati-playoff-hinspiel",
+      "section": "Sport",
+      "headline": "WM-Playoff: Frauen-Nati verliert Hinspiel gegen Österreich 0:1",
+      "summary": "Das Schweizer Frauen-Nationalteam hat das Hinspiel der WM-Qualifikations-Playoffs gegen Österreich im Berner Wankdorf vor gut 22'000 Zuschauenden 0:1 verloren. Nach einer guten ersten Halbzeit traf die 20-jährige Österreicherin Sarah Gutmann in der 50. Minute mit einem Schlenzer aus spitzem Winkel, danach fand das Team von Trainer Rafel Navarro keine Antwort mehr. Das Rückspiel findet am Samstag, 5. Dezember, um 16.10 Uhr in Wien statt. Um sich doch noch für die WM 2027 zu qualifizieren, muss die Schweiz den Rückstand in Wien wettmachen.",
+      "sources": [
+        {
+          "name": "SRF Sport: 0:1 – Nati findet keine Antwort auf österreichischen Geniestreich",
+          "url": "https://www.srf.ch/sport/fussball/frauen-nationalteam/wm-quali-playoffs-hinspiel-0-1-nati-findet-keine-antwort-auf-oesterreichischen-geniestreich",
+          "published_at": "2026-12-01T20:53:04+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Schweizerischer Fussballverband: Schweiz unterliegt Österreich im Hinspiel knapp",
+          "url": "https://www.football.ch/sfv/nationalteams/a-team-frauen/uwnl/news/frauen-nationalteam-schweiz-unterliegt-oesterreich-in-hinspiel-knapp.aspx",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-02-morning/sport-frauen-nati-playoff-hinspiel-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: ein Fussball vor einem Tornetz in einem stilisierten Stadion.",
+        "caption": "Symbolbild zum WM-Playoff der Frauen-Nati",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-cup-achtelfinal-bruehl",
+      "section": "Sport",
+      "headline": "Schweizer Cup: Brühl wirft Aarau raus, Lausanne schlägt GC 5:1",
+      "summary": "Der SC Brühl St. Gallen aus der drittklassigen Promotion League hat im Achtelfinal des Schweizer Cups den FC Aarau aus der Challenge League 1:0 geschlagen. Aussenverteidiger Sanijel Kucani traf in der 43. Minute; laut SRF stehen die St. Galler erstmals seit 60 Jahren im Viertelfinal. Im zweiten Spiel des Abends gewann Lausanne-Sport gegen die Grasshoppers klar mit 5:1 und bescherte Trainer Ludovic Magnin im vierten Spiel seit seiner Rückkehr den ersten Sieg. Brühl ist das einzige verbliebene Team aus der Promotion League im Wettbewerb.",
+      "sources": [
+        {
+          "name": "SRF Sport: Erster Viertelfinal seit 60 Jahren – Brühl eliminiert den FC Aarau",
+          "url": "https://www.srf.ch/sport/fussball/schweizer-cup/schweizer-cup-achtelfinal-erster-viertelfinal-seit-60-jahren-bruehl-eliminiert-den-fc-aarau",
+          "published_at": "2026-12-01T21:05:13+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "SRF Sport: Lausanne hat gegen schwaches GC leichtes Spiel",
+          "url": "https://www.srf.ch/sport/fussball/schweizer-cup/5-1-im-cup-achtelfinal-lausanne-hat-gegen-schwaches-gc-leichtes-spiel",
+          "published_at": "2026-12-01T22:21:48+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-02-morning/sport-cup-achtelfinal-bruehl-1024-r01.jpg",
+        "alt": "KI-generiertes, fotoähnliches Symbolbild: ein Fussball auf nassem Rasen unter Flutlicht an einem Winterabend.",
+        "caption": "Symbolbild zum Cup-Achtelfinal",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    }
+  ],
+  "handoff": {
+    "edition_id": "2026-12-02-morning",
+    "revision": 1,
+    "research_completed_at": "2026-12-02T06:54:48+01:00",
+    "ready_at": "2026-12-02T06:56:50+01:00",
+    "content_hash": "sha256:79f283c3ccef4347b06f2091c35f9982935a463d8f4f2f0a0511fc5cb9e61997",
+    "image_rights": {
+      "politik-br-wahl-hearings-fdp-glp": {
+        "rights": "ai_generated_own"
+      },
+      "politik-umfrage-svp-ticket": {
+        "rights": "ai_generated_own"
+      },
+      "politik-buffat-svp-fraktion": {
+        "rights": "ai_generated_own"
+      },
+      "politik-jsvp-luzern-ausschluesse": {
+        "rights": "ai_generated_own"
+      },
+      "gesellschaft-terrorwarnung-weihnachtsmaerkte": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-kinderwerbung-selbstregulierung": {
+        "rights": "ai_generated_own"
+      },
+      "verkehr-myride-pilotversuch": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-zuerich-blut-engpass": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-zuerich-reizgas-klub": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-silvaplana-deutsch-kindergarten": {
+        "rights": "ai_generated_own"
+      },
+      "sport-frauen-nati-playoff-hinspiel": {
+        "rights": "ai_generated_own"
+      },
+      "sport-cup-achtelfinal-bruehl": {
+        "rights": "ai_generated_own"
+      }
+    },
+    "media": {
+      "politik-br-wahl-hearings-fdp-glp": {
+        "path": "media/politik-br-wahl-hearings-fdp-glp-1024-r01.jpg",
+        "sha256": "0a4a540c5667aaef5544913f45dce714d9b829732c461ca38ac114a3988896c5",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-02T06:56:50+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-02T06:55:16+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/bab230743291dd33c148622ee00a8156fa93079611c96eaa2b8287f24c60df0e.jpg",
+        "original_sha256": "bab230743291dd33c148622ee00a8156fa93079611c96eaa2b8287f24c60df0e",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style, 4:3. Two empty modern chairs facing a stylised semicircular parliament chamber, a few blank folded ballot papers floating above. No real people, no faces, no text, no letters, no numbers, no logos, no flags with text.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-umfrage-svp-ticket": {
+        "path": "media/politik-umfrage-svp-ticket-1024-r01.jpg",
+        "sha256": "228eaccad5e1bb5a3184b99f8ada6e949d54cba5693dc28992df04c4f520824b",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-02T06:56:50+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-02T06:55:14+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/53e6e700d8b6da793fc036b3c5dff962fa116338e6a4277ebf4b77a74514ad95.jpg",
+        "original_sha256": "53e6e700d8b6da793fc036b3c5dff962fa116338e6a4277ebf4b77a74514ad95",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style, 4:3. A simple bar chart made of three coloured columns of different heights next to a plain ballot box, with a few abstract speech bubbles. No real people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-buffat-svp-fraktion": {
+        "path": "media/politik-buffat-svp-fraktion-1024-r01.jpg",
+        "sha256": "2f56cc31ee8ce1c84846f1f668a70486a3ce72d96bb4165282baa028efbc6ab0",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-02T06:56:50+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-02T06:55:25+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/96a223b5f9c0e97b36210812058152381b1c56a086ca662dd6040045750ec6ae.jpg",
+        "original_sha256": "96a223b5f9c0e97b36210812058152381b1c56a086ca662dd6040045750ec6ae",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style, 4:3. A row of wooden parliament desks with one empty chair pushed back, a closed folder lying on the desk. No real people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-jsvp-luzern-ausschluesse": {
+        "path": "media/politik-jsvp-luzern-ausschluesse-1024-r01.jpg",
+        "sha256": "3c66724aced6aaec4145201b766dddfafc4419d3927e3fd2c54fac74a8273483",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-02T06:56:50+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-02T06:55:29+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/9a6900c0e70464aede92172cd38a09a928d2415deefcf465fea760170072fdb4.jpg",
+        "original_sha256": "9a6900c0e70464aede92172cd38a09a928d2415deefcf465fea760170072fdb4",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style, 4:3. An empty meeting room in a country inn with rows of chairs facing a small lectern and a closed wooden door. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "gesellschaft-terrorwarnung-weihnachtsmaerkte": {
+        "path": "media/gesellschaft-terrorwarnung-weihnachtsmaerkte-1024-r01.jpg",
+        "sha256": "663f8a4f5c2a291a18b0e0110c14e9472639c1fb68c7fe4a2313331f01bd143c",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-02T06:56:50+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-02T06:55:39+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/78d1f4f1ef9338a08ea48453e9592dbf270c4d6f68ea65bf93262fe71e8ee3c2.jpg",
+        "original_sha256": "78d1f4f1ef9338a08ea48453e9592dbf270c4d6f68ea65bf93262fe71e8ee3c2",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style, 4:3. A row of generic wooden Christmas market stalls with string lights at dusk, a simple shield outline in the sky. No real people, no faces, no text, no letters, no numbers, no logos, no recognisable landmarks.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-kinderwerbung-selbstregulierung": {
+        "path": "media/wirtschaft-kinderwerbung-selbstregulierung-1024-r01.jpg",
+        "sha256": "e6ce5686bb30c28e000e13ce091562ef73b4e54c608337eb0c319d9121499fb5",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-02T06:56:50+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-02T06:55:43+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/a2fae1b3ba2272e4c29596c66d9f9ea9e93fff6e7f65e6f328b731c26caad22a.jpg",
+        "original_sha256": "a2fae1b3ba2272e4c29596c66d9f9ea9e93fff6e7f65e6f328b731c26caad22a",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style, 4:3. A tablet screen showing a blank advertising banner with a large crossed-out circle, in front of it a bag of chips, a chocolate bar and a soda bottle without labels. No people, no faces, no text, no letters, no numbers, no logos, no brand names.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "verkehr-myride-pilotversuch": {
+        "path": "media/verkehr-myride-pilotversuch-1024-r01.jpg",
+        "sha256": "4ad7dfd0a160ea3786a320254e84fcac8f6e92a32b3c22f1df7e53621570e183",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-02T06:56:50+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-02T06:55:57+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/40fb3a4e683f435afd6505ce113a1a95472730c88b818a10708118c15f8a2e6c.jpg",
+        "original_sha256": "40fb3a4e683f435afd6505ce113a1a95472730c88b818a10708118c15f8a2e6c",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style, 4:3. A smartphone showing a simple dotted route line between two dots, in front of a stylised generic red and white passenger train on a track. No people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-zuerich-blut-engpass": {
+        "path": "media/regionen-zuerich-blut-engpass-1024-r01.jpg",
+        "sha256": "bf0ec07e409ab2e95ad57618b82ea478c2ca9f4ea47c74e974352c7982169f4e",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-02T06:56:50+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-02T06:55:56+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/08e9fa4f9e8a1efa56190212e1edb6388a6bce7a7a4dc674e0e9ae317f95d33d.jpg",
+        "original_sha256": "08e9fa4f9e8a1efa56190212e1edb6388a6bce7a7a4dc674e0e9ae317f95d33d",
+        "reused": false,
+        "style": "photo-realistic",
+        "prompt": "Photorealistic photo-like image, natural lighting, shallow depth of field, 4:3. Several full blood bags hanging in a clean medical refrigerator shelf in a laboratory, cool blue light. No people, no faces, no hands, no text, no labels with writing, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-zuerich-reizgas-klub": {
+        "path": "media/regionen-zuerich-reizgas-klub-1024-r01.jpg",
+        "sha256": "587ac1511b4ec3af66b53baf0ec6d1f2f21ad05b3f64741efe074caa3f220571",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-02T06:56:50+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-02T06:56:09+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/07483869c0d9eafbfa208b7d832f3d015d0e939a39e1e0cc62935806dd77452e.jpg",
+        "original_sha256": "07483869c0d9eafbfa208b7d832f3d015d0e939a39e1e0cc62935806dd77452e",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style, 4:3. An empty nightclub dance floor with coloured spotlights and a drifting greyish cloud of mist, an open emergency exit door at the side. No people, no faces, no text, no letters, no numbers, no logos, no signs with writing.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-silvaplana-deutsch-kindergarten": {
+        "path": "media/regionen-silvaplana-deutsch-kindergarten-1024-r01.jpg",
+        "sha256": "fb543d394c625e951cd8b320d783618f826d68222a9e1a37953e22086b3b4c06",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-02T06:56:50+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-02T06:56:11+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/4a9da05cf76565265c3cb294abf11297be24acfa67b6387631fbef6fe41c2a27.jpg",
+        "original_sha256": "4a9da05cf76565265c3cb294abf11297be24acfa67b6387631fbef6fe41c2a27",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style, 4:3. A bright kindergarten room with building blocks and small chairs, a window showing generic snowy alpine mountains, two overlapping empty speech bubbles in different colours. No people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-frauen-nati-playoff-hinspiel": {
+        "path": "media/sport-frauen-nati-playoff-hinspiel-1024-r01.jpg",
+        "sha256": "8cf8699f1b63b2aee1375033a18a95882000cb7b2fa80d5f1ab4cfa21f13cc23",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-02T06:56:50+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-02T06:56:20+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/b1f6c54490c4d583278d15d0dcb63b4adaf27bf69469cc6d372ef0432a2e6cfc.jpg",
+        "original_sha256": "b1f6c54490c4d583278d15d0dcb63b4adaf27bf69469cc6d372ef0432a2e6cfc",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style, 4:3. A football resting just in front of a goal net on a green pitch, a generic stylised stadium stand in the background under floodlights. No people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-cup-achtelfinal-bruehl": {
+        "path": "media/sport-cup-achtelfinal-bruehl-1024-r01.jpg",
+        "sha256": "62425a21b4297d0f05054e2f01ea833e12bf7fd9e9678365bf8a6d546671b106",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-02T06:56:50+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-02T06:56:25+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/444d03f164a7654652d164f0489842540e7e27f6afbaa8aba1d7859796d687f4.jpg",
+        "original_sha256": "444d03f164a7654652d164f0489842540e7e27f6afbaa8aba1d7859796d687f4",
+        "reused": false,
+        "style": "photo-realistic",
+        "prompt": "Photorealistic photo-like image, natural evening lighting, shallow depth of field, 4:3. A plain white football without markings lying on wet green grass of a small football pitch under floodlights on a cold winter evening, light mist, blurred empty stands in the background. No people, no faces, no text, no letters, no numbers, no logos, no advertising boards with writing.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      }
+    }
+  }
+}
