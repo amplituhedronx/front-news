@@ -1,0 +1,627 @@
+{
+  "schema_version": "1.0",
+  "edition": "evening",
+  "published_at": "2026-12-02T17:56:09+01:00",
+  "language": "de-CH",
+  "publish": true,
+  "items": [
+    {
+      "id": "politik-ruestungsfonds-staenderat",
+      "section": "Politik",
+      "headline": "Rüstungsfonds: Ständerat will Start auch ohne höhere Mehrwertsteuer",
+      "summary": "Der Ständerat hat am Mittwoch beschlossen, dass der geplante Rüstungsfonds für zusätzliche Armeeausgaben auch dann starten kann, wenn die vorgesehene Erhöhung der Mehrwertsteuer um 0,2 Prozentpunkte scheitert. Mit 28 zu 15 Stimmen bei einer Enthaltung nahm er einen Antrag von Benedikt Würth (Mitte/SG) an: Ohne Steuererhöhung würde der Höchstbetrag des Fonds jährlich um 800 Millionen Franken gekürzt, bis eine Anschlusslösung vorliegt, und der Bundesrat müsste innert eines Jahres eine Revision vorlegen. Der Nationalrat hatte am Dienstag mit Stimmen von Mitte, GLP, SP und Grünen eine feste Koppelung von Fonds und Mehrwertsteuer beschlossen; Kommissionssprecher Mathias Zopfi (Grüne/GL) argumentierte im Ständerat, eine Koppelung an die voraussichtlich erst 2028 stattfindende Abstimmung würde den Aufbau der Verteidigung verzögern. Die Vorlage geht mit dieser Differenz zurück an den Nationalrat.",
+      "sources": [
+        {
+          "name": "Keystone-SDA via parlament.ch: Ständerat will Rüstungsfonds bei Nein zu Mehrwertsteuer kürzen",
+          "url": "https://www.parlament.ch/de/services/news/Seiten/2026/20261202105456205194158159026_bsd064.aspx",
+          "published_at": "2026-12-02T10:54:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "swissinfo.ch: Ständerat will Rüstungsfonds von Mehrwertsteuererhöhung entkoppeln",
+          "url": "https://www.swissinfo.ch/ger/st%C3%A4nderat-will-r%C3%BCstungsfonds-von-mehrwertsteuererh%C3%B6hung-entkoppeln/92472976",
+          "published_at": "2026-12-02T09:49:19+01:00",
+          "updated_at": "2026-12-02T09:51:27+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-02-evening/politik-ruestungsfonds-staenderat-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: ein Schild, ein Sparschwein und eine Waage, zwischen denen Münzen aufgeteilt werden.",
+        "caption": "Symbolbild zur Finanzierung des Rüstungsfonds",
+        "credit": "Front News",
+        "status": "ready"
+      },
+      "lead": true
+    },
+    {
+      "id": "politik-olympia-2038-bundesbeitrag",
+      "section": "Politik",
+      "headline": "Winterspiele 2038: Parlament bewilligt bis zu 200 Millionen Franken",
+      "summary": "Der Bund kann die für 2038 geplanten Olympischen und Paralympischen Winterspiele in der Schweiz mit bis zu 200 Millionen Franken unterstützen. Der Ständerat genehmigte den Bundesbeitrag am Mittwoch mit 43 zu 0 Stimmen ohne Enthaltungen; der Nationalrat hatte bereits in der Herbstsession zugestimmt. Abweichend von der grossen Kammer verlangt der Ständerat unter anderem, dass die Aufteilung der Beiträge unter Austragungs- und übrigen Kantonen vor der Kreditbotschaft verbindlich geklärt ist und dass die Unterstützung umfassende Transparenz über Einnahmen und Finanzflüsse voraussetzt. Die Kantone wollen gleich viel beisteuern wie der Bund; wegen der Differenzen befasst sich der Nationalrat am Donnerstag nochmals mit der Vorlage.",
+      "sources": [
+        {
+          "name": "Keystone-SDA via parlament.ch: 200 Millionen Franken für Winterspiele in der Schweiz",
+          "url": "https://www.parlament.ch/de/services/news/Seiten/2026/20261202115827767194158159026_bsd086.aspx",
+          "published_at": "2026-12-02T11:58:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "SRF: Olympische Winterspiele 2038 – Ständerat sagt Ja zu 200 Millionen",
+          "url": "https://www.srf.ch/news/schweiz/olympische-winterspiele-2038-90-jahre-nach-st-moritz-rueckt-olympia-in-der-schweiz-naeher",
+          "published_at": "2026-12-02T13:34:11+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-02-evening/politik-olympia-2038-bundesbeitrag-1024-r01.jpg",
+        "alt": "KI-generiertes, fotoähnliches Symbolbild (keine Aufnahme): eine verschneite, nicht näher bestimmte Alpenkette und eine leere, frisch präparierte Skipiste.",
+        "caption": "Symbolbild zur Olympia-Kandidatur 2038",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "politik-budget-2027-nationalrat",
+      "section": "Politik",
+      "headline": "Budget 2027: Nationalrat stockt bei der Landwirtschaft auf und kürzt bei Schweiz Tourismus",
+      "summary": "Der Nationalrat hat in der Detailberatung des Bundesbudgets 2027 am Mittwoch erste Entscheide gefällt. Für die Landwirtschaft bewilligte er mehr Mittel als der Bundesrat, darunter zusätzliche 15 Millionen Franken für die Milchproduktion als Ausgleich für trockenheitsbedingte Kosten und 10 Millionen Franken mehr für Strukturanpassungen im Weinbau; SP und Grüne wollten ganz oder teilweise auf diese Erhöhungen verzichten. Bei Schweiz Tourismus kürzte er auf Antrag der Finanzkommission den Beitrag für die Landeswerbung um rund 5,6 auf rund 45 Millionen Franken, gegen eine Minderheit aus FDP und Mitte. Die Budgetberatung im Nationalrat geht weiter; der Ständerat befasst sich laut htr.ch am 8. Dezember mit dem Voranschlag.",
+      "sources": [
+        {
+          "name": "Keystone-SDA via parlament.ch: Mehr Geld für Bauern und Abstriche bei der Tourismuswerbung",
+          "url": "https://www.parlament.ch/de/services/news/Seiten/2026/20261202125310278194158159026_bsd105.aspx",
+          "published_at": "2026-12-02T12:53:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "htr.ch: Nationalrat will Budget für Schweiz Tourismus kürzen",
+          "url": "https://www.htr.ch/story/tourismus/nationalrat-will-budget-fuer-schweiz-tourismus-kuerzen-47272",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-02-evening/politik-budget-2027-nationalrat-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: ein offenes Kassenbuch mit Taschenrechner, daneben eine Weizengarbe und ein Reisekoffer.",
+        "caption": "Symbolbild zur Budgetdebatte im Nationalrat",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wirtschaft-teuerung-november",
+      "section": "Wirtschaft",
+      "headline": "Teuerung sinkt im November leicht auf 1,4 Prozent",
+      "summary": "Die Jahresteuerung in der Schweiz ist im November auf 1,4 Prozent zurückgegangen, nach 1,5 Prozent im Oktober, wie das Bundesamt für Statistik mitteilte. Gegenüber dem Vormonat sanken die Konsumentenpreise um 0,3 Prozent, der Landesindex erreichte 101,4 Punkte; billiger wurden vor allem Hotellerie, Benzin und Pauschalreisen ins Ausland. Wichtigster Preistreiber im Jahresvergleich bleibt die Energie: Erdölprodukte kosteten fast ein Drittel mehr als vor einem Jahr, während die Kerninflation leicht von 0,5 auf 0,6 Prozent stieg. Die Teuerung liegt weiterhin im Bereich von 0 bis 2 Prozent, den die Nationalbank als Preisstabilität definiert.",
+      "sources": [
+        {
+          "name": "SRF: Inflation geht im November leicht auf 1,4 Prozent zurück",
+          "url": "https://www.srf.ch/news/schweiz/teuerung-2026-inflation-geht-im-november-leicht-auf-1-4-prozent-zurueck",
+          "published_at": "2026-12-02T14:05:14+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "swissinfo.ch (Keystone-SDA): Inflation geht im November leicht auf 1,4 Prozent zurück",
+          "url": "https://www.swissinfo.ch/ger/inflation-geht-im-november-leicht-auf-1,4-prozent-zur%C3%BCck/92472560",
+          "published_at": "2026-12-02T08:37:21+01:00",
+          "updated_at": "2026-12-02T08:40:38+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-02-evening/wirtschaft-teuerung-november-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: ein Einkaufskorb mit Lebensmitteln neben einer stilisierten Zapfsäule und einem Pfeil.",
+        "caption": "Symbolbild zur Teuerung im November",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wirtschaft-finma-risikomonitor",
+      "section": "Wirtschaft",
+      "headline": "Finma warnt vor KI-, Cyber- und Hypothekarrisiken",
+      "summary": "Die Finanzmarktaufsicht Finma hat am Mittwoch ihren Risikomonitor 2026 vorgestellt und beurteilt den Finanzsektor als widerstandsfähig, erwartet aber steigende Kredit-, Cyber- und Sanktionsrisiken. Besonders hervorgehoben werden autonome KI-Agenten, die Fehlentscheide, Datenabflüsse und Abhängigkeiten verursachen könnten, sowie Kriminelle, die KI für schnellere Angriffe nutzen. Im Hypothekargeschäft weicht bei vielen Banken deutlich mehr als 15 Prozent der Neukredite von den internen Vergabekriterien ab; die Finma kündigte Stresstests, Vor-Ort-Kontrollen und bei Mängeln zusätzliche Eigenmittelanforderungen an. Am selben Tag hob Economiesuisse ihre Wachstumsprognose für 2026 von 1,0 auf 1,9 Prozent an und rechnet für die kommende Woche mit einer Leitzinserhöhung der Nationalbank auf 0,25 Prozent.",
+      "sources": [
+        {
+          "name": "SRF: Wirtschaft im Aufwind – doch Finma warnt vor neuen Risiken",
+          "url": "https://www.srf.ch/news/schweiz/risikomonitor-der-finma-wirtschaft-im-aufwind-doch-finma-warnt-vor-neuen-risiken",
+          "published_at": "2026-12-02T13:44:32+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Finma: Referat zum Risikomonitor 2026 (KI, Cyberrisiken und Hypotheken)",
+          "url": "https://www.finma.ch/de/dokumentation/finma-publikationen/referate-und-artikel/referate-folder/20261202-rede-marianne-bourgoz-mk-rm26/",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-02-evening/wirtschaft-finma-risikomonitor-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: ein stilisiertes Bankgebäude unter einer Lupe, umgeben von Symbolen für Haus, Schloss und Computerchip.",
+        "caption": "Symbolbild zum Risikomonitor der Finanzmarktaufsicht",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "gesellschaft-ki-cyberangriffe",
+      "section": "Gesellschaft",
+      "headline": "Bund bestätigt KI-gesteuerte Cyberangriffe auf zehn Schweizer Institutionen",
+      "summary": "Das Bundesamt für Cybersicherheit (Bacs) hat gegenüber SRF Meldungen über Cyberangriffe durch KI-Agenten auf zehn Institutionen in der Schweiz bestätigt, drei davon waren erfolgreich. Betroffen waren laut den Angaben sechs kantonale Behörden, bei denen ein Angriff gelang, sowie ein IT-Dienstleister und eine Bildungsinstitution, die erfolgreich angegriffen wurden; Angriffe auf zwei Finanzunternehmen scheiterten. Namen nennt das Bundesamt nicht, die Università della Svizzera italiana machte ihren Fall jedoch selbst öffentlich: Ein automatisierter Agent habe Mitte November eine Lücke in einer Formularsoftware gefunden und Daten von rund 8000 Nutzenden erbeutet. Solche Werkzeuge suchen selbstständig nach Schwachstellen wie Standardpasswörtern und ungepatchten Lücken.",
+      "sources": [
+        {
+          "name": "SRF: Zehn gemeldete Fälle – KI hackt sich in Schweizer Systeme",
+          "url": "https://www.srf.ch/news/wirtschaft/cyberangriffe-zehn-gemeldete-faelle-ki-hackt-sich-in-schweizer-systeme",
+          "published_at": "2026-12-02T07:08:03+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "20 Minuten: KI hackt Schweizer Institutionen – drei Angriffe erfolgreich",
+          "url": "https://www.20min.ch/story/universitaet-betroffen-ki-hackt-schweizer-institutionen-drei-angriffe-erfolgreich-103677491",
+          "published_at": "2026-12-02T07:54:09+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-02-evening/gesellschaft-ki-cyberangriffe-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: ein abstraktes Computernetzwerk, in dem ein Roboterarm ein gesprungenes Vorhängeschloss an einem Server bearbeitet.",
+        "caption": "Symbolbild zu KI-gesteuerten Cyberangriffen",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "gesellschaft-corona-grippe",
+      "section": "Gesellschaft",
+      "headline": "Corona-Fälle über dem Höchststand der Vorsaison, Grippewelle erwartet",
+      "summary": "Die Zahl der gemeldeten Corona-Fälle liegt in der Schweiz seit zwei Wochen über dem Höchststand der vergangenen Saison, wie das Bundesamt für Gesundheit am Mittwoch mitteilte. In der vergangenen Woche wurden 639 Fälle gemeldet, in der Woche davor 677; der bisherige Saisonhöchstwert lag bei 634 Fällen, und wegen Meldeverzögerungen können die jüngsten Zahlen noch steigen. Laut BAG gibt es bislang keine Hinweise, dass die Welle ihren Höhepunkt überschritten hat, zudem rechnet das Amt mit einem baldigen Beginn der Grippewelle. Im Abwasser werden seit Kurzem die Omikron-Unterlinien ST.1 und PJ.2.1 nachgewiesen.",
+      "sources": [
+        {
+          "name": "SRF: Corona-Welle übertrifft den Höchststand der vergangenen Saison",
+          "url": "https://www.srf.ch/news/schweiz/grippewelle-corona-welle-uebertrifft-den-hoechststand-der-vergangenen-saison",
+          "published_at": "2026-12-02T14:21:45+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "swissinfo.ch (Keystone-SDA): Aktuell mehr Corona-Fälle als auf dem Höhepunkt der letzten Saison",
+          "url": "https://www.swissinfo.ch/ger/aktuell-mehr-corona-f%C3%A4lle-als-auf-dem-h%C3%B6hepunkt-der-letzten-saison/92474852",
+          "published_at": "2026-12-02T12:29:29+01:00",
+          "updated_at": "2026-12-02T12:30:55+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-02-evening/gesellschaft-corona-grippe-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: ein Thermometer, eine Taschentuchbox und stilisierte Viren vor einem ansteigenden Balkenumriss.",
+        "caption": "Symbolbild zur Corona- und Grippesaison",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-zuerich-staatsverweigerer-urteil",
+      "section": "Zürich & Regionen",
+      "headline": "Entführung eines Betreibungsbeamten: Vier Jahre Haft für Staatsverweigerer",
+      "summary": "Das Bezirksgericht Zürich hat einen 66-jährigen Staatsverweigerer aus dem Zürcher Oberland wegen Entführung, Drohung und Verstössen gegen das Waffengesetz zu vier Jahren Freiheitsstrafe verurteilt. Der Mann war im Februar 2025 maskiert und bewaffnet ins Auto eines Mitarbeiters des Betreibungsamts Pfäffikon ZH gestiegen und hatte ihm während der Fahrt gedroht, um Betreibungen und die Pfändung eines Hauses zu verhindern; der Beamte konnte fliehen. Den Vorwurf der Vorbereitung eines Mordes sah das Gericht als nicht bewiesen an, weshalb die Strafe tiefer ausfiel als die von der Staatsanwaltschaft geforderten sechseinhalb Jahre; die Verteidigung hatte eine bedingte Strafe von 24 Monaten verlangt. Der Verurteilte muss den beiden Opfern eine Genugtuung zahlen, das Urteil ist noch nicht rechtskräftig.",
+      "sources": [
+        {
+          "name": "SRF: Entführungsfall Pfäffikon ZH – Staatsverweigerer muss vier Jahre ins Gefängnis",
+          "url": "https://www.srf.ch/news/schweiz/entfuehrungsfall-pfaeffikon-zh-staatsverweigerer-muss-vier-jahre-ins-gefaengnis",
+          "published_at": "2026-12-02T17:45:34+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "swissinfo.ch (Keystone-SDA): Zürcher Bezirksgericht verurteilt 66-jährigen Staatsverweigerer",
+          "url": "https://www.swissinfo.ch/ger/anwalt-will-f%C3%BCr-z%C3%BCrcher-staatsverweigerer-nur-bedingte-strafe/92472735",
+          "published_at": "2026-12-02T17:27:36+01:00",
+          "updated_at": "2026-12-02T17:30:35+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-02-evening/regionen-zuerich-staatsverweigerer-urteil-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: ein Richterhammer auf einem Tisch neben einer geschlossenen Akte und einer Waage.",
+        "caption": "Symbolbild zum Urteil des Bezirksgerichts",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-lauterbrunnen-basejumper",
+      "section": "Zürich & Regionen",
+      "headline": "Lauterbrunnental: Festnahme nach gespannten Nylonfäden, Basejumper tödlich verunglückt",
+      "summary": "Nach mehreren Vorfällen mit gespannten Nylonfäden an Absprung- und Landeplätzen für Basejumper im Lauterbrunnental sitzt eine Person in Untersuchungshaft, wie die Kantonspolizei Bern am Mittwoch mitteilte. Die Fäden waren zwischen September und November entdeckt worden; die im November angehaltene Person könnte laut Polizei mit den Vorfällen in Zusammenhang stehen, es gilt die Unschuldsvermutung, und die Staatsanwaltschaft Oberland ermittelt weiter. Unabhängig davon ist am Dienstagnachmittag in Stechelberg ein 39-jähriger polnischer Basejumper tödlich verunglückt, nachdem er nach dem Absprung bei Mürren mit der Felswand kollidiert war. Die genaue Unfallursache wird untersucht.",
+      "sources": [
+        {
+          "name": "Kantonspolizei Bern: Person nach Vorfällen bei Basejump-Örtlichkeiten in Untersuchungshaft",
+          "url": "https://www.police.be.ch/de/start.html?newsID=a5587b26-07f6-4a64-8098-3f022181813d",
+          "published_at": null,
+          "updated_at": null
+        },
+        {
+          "name": "SRF: Person nach Gefährdung von Basejumpern festgenommen",
+          "url": "https://www.srf.ch/news/schweiz/nylonschnuere-gegen-basejumper-person-nach-gefaehrdung-von-basejumpern-festgenommen",
+          "published_at": "2026-12-02T16:33:07+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Kantonspolizei Bern: Lauterbrunnen – Basejumper tödlich verunfallt",
+          "url": "https://www.police.be.ch/de/start.html?newsID=c69bda4f-410f-40fa-b64d-117a33250e7a",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-02-evening/regionen-lauterbrunnen-basejumper-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: eine steile Felswand mit Wasserfall in einem grünen Tal, im Vordergrund eine aufgerollte dünne Schnur auf einer Wiese und ein Absperrband ohne Schrift.",
+        "caption": "Symbolbild zu den Vorfällen im Lauterbrunnental",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-crans-montana-anhoerung",
+      "section": "Zürich & Regionen",
+      "headline": "Crans-Montana: Bar-Mitbesitzerin Jessica Moretti erneut befragt",
+      "summary": "Jessica Moretti, Miteigentümerin der Bar «Le Constellation» in Crans-Montana, ist am Mittwoch in Sitten erneut von der Walliser Staatsanwaltschaft zum Brand in der Bar einvernommen worden. Eine geplante Gegenüberstellung mit ihrem Ehemann Jacques Moretti war abgesagt worden, sie wurde deshalb allein befragt; ihre Anwälte gaben keine Stellungnahme ab. Opfer und Angehörige verfolgten den Termin vor Ort, und Opferanwalt Sébastien Fanti kritisierte, dass knapp ein Jahr nach dem Brand noch kein Gutachten vorliege und die Befragungen der beiden Hauptbeschuldigten nicht abgeschlossen seien. Die Ermittlungen dauern an, es gilt die Unschuldsvermutung.",
+      "sources": [
+        {
+          "name": "SRF: Bar-Besitzerin Jessica Moretti sagt erneut alleine aus",
+          "url": "https://www.srf.ch/news/schweiz/anhoerung-in-sitten-vs-bar-besitzerin-jessica-moretti-sagt-erneut-alleine-aus",
+          "published_at": "2026-12-02T15:08:52+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Le Temps (deutsche KI-Übersetzung): Jessica Moretti erneut von der Justiz befragt (Paywall möglich)",
+          "url": "https://www.letemps.ch/de/schweiz/wallis/jessica-moretti-nach-bald-einem-jahr-ermittlungen-zur-tragodie-von-crans-montana-erneut-von-der-justiz-befragt",
+          "published_at": "2026-12-02T12:00:52+01:00",
+          "updated_at": "2026-12-02T17:49:06+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-02-evening/regionen-crans-montana-anhoerung-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: eine geschlossene Holztür in einem neutralen Gerichtskorridor, davor eine leere Bank mit einem kleinen Strauss weisser Blumen.",
+        "caption": "Symbolbild zur Untersuchung nach dem Brand in Crans-Montana",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "verkehr-lausanne-grand-pont",
+      "section": "Verkehr & Wetter",
+      "headline": "Lausanne sperrt den Grand-Pont ab 16. Januar für Autos",
+      "summary": "Die Stadt Lausanne schliesst den Grand-Pont ab dem 16. Januar für den Autoverkehr. Die Achse bis Chauderon wird hauptsächlich Bussen, Taxis, Fussgängern und Velofahrenden vorbehalten; Zugang behalten Notfallfahrzeuge, öffentliche Dienste, lokale Lieferungen, Personen mit eingeschränkter Mobilität mit Parkkarte sowie Inhaber privater Parkplätze an der Strecke. Signalisation und Markierungen werden in der Nacht vom 15. auf den 16. Januar angebracht, bei schlechtem Wetter eine Woche später. Die Umnutzung soll Busse pünktlicher machen und begleitet die neue Tramlinie, die am 13. Dezember in Betrieb geht.",
+      "sources": [
+        {
+          "name": "RTS: Lausanne ferme le Grand-Pont aux voitures dès le 16 janvier (Französisch)",
+          "url": "https://www.rts.ch/info/regions/vaud/2026/article/lausanne-ferme-le-grand-pont-aux-voitures-des-le-16-janvier-29435128.html",
+          "published_at": "2026-12-02T10:46:55+01:00",
+          "updated_at": "2026-12-02T12:26:58+01:00"
+        },
+        {
+          "name": "24 heures: Le Grand-Pont fermé aux voitures le 16 janvier 2027 (Französisch, Paywall möglich)",
+          "url": "https://www.24heures.ch/grand-pont-laxe-ferme-aux-voitures-le-16-janvier-2027-401621980352",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-02-evening/verkehr-lausanne-grand-pont-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: eine stilisierte Steinbogenbrücke in einer Stadt mit Bus, Velo und Fussgängern sowie einem runden Verbotsschild ohne Schrift.",
+        "caption": "Symbolbild zur autofreien Brücke in Lausanne",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-tour-de-suisse-2027",
+      "section": "Sport",
+      "headline": "Tour de Suisse 2027 führt von Le Locle nach Vaduz",
+      "summary": "Die 90. Austragung der Tour de Suisse findet vom 16. bis 20. Juni 2027 statt und führt von Le Locle im Kanton Neuenburg nach Vaduz in Liechtenstein, wie die Organisatoren mitteilten. Wie 2026 bestreiten Frauen und Männer je fünf Etappen an denselben Tagen und Etappenorten, die Frauen jeweils vor den Männern. Die Königsetappe ist am vorletzten Renntag rund um Andermatt vorgesehen; welche Pässe befahren werden, ist noch offen. Die übrigen Etappenorte und die detaillierte Streckenführung werden später bekannt gegeben.",
+      "sources": [
+        {
+          "name": "SRF: Tour de Suisse 2027 von Le Locle nach Vaduz",
+          "url": "https://www.srf.ch/sport/rad/news-aus-dem-radsport-tour-de-suisse-2027-von-le-locle-nach-vaduz",
+          "published_at": "2026-12-02T12:09:40+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Tour de Suisse: La 90e édition traversera la Suisse d'ouest en est (Französisch)",
+          "url": "https://www.tourdesuisse.ch/fr/tour-de-suisse-2027-la-90e-edition-traversera-la-suisse-douest-en-est/",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-02-evening/sport-tour-de-suisse-2027-1024-r01.jpg",
+        "alt": "KI-generiertes, fotoähnliches Symbolbild (keine Aufnahme): ein Rennvelo lehnt an einer Steinmauer neben einer leeren, kurvigen Alpenpassstrasse im Sommer.",
+        "caption": "Symbolbild zur Tour de Suisse 2027",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    }
+  ],
+  "handoff": {
+    "edition_id": "2026-12-02-evening",
+    "revision": 1,
+    "research_completed_at": "2026-12-02T17:52:23+01:00",
+    "ready_at": "2026-12-02T17:56:09+01:00",
+    "content_hash": "sha256:1d4fdd206a75454b8b615a17f4d136f7c97231ae4e55a598187c37cd2884b0c6",
+    "image_rights": {
+      "politik-ruestungsfonds-staenderat": {
+        "rights": "ai_generated_own"
+      },
+      "politik-olympia-2038-bundesbeitrag": {
+        "rights": "ai_generated_own"
+      },
+      "politik-budget-2027-nationalrat": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-teuerung-november": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-finma-risikomonitor": {
+        "rights": "ai_generated_own"
+      },
+      "gesellschaft-ki-cyberangriffe": {
+        "rights": "ai_generated_own"
+      },
+      "gesellschaft-corona-grippe": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-zuerich-staatsverweigerer-urteil": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-lauterbrunnen-basejumper": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-crans-montana-anhoerung": {
+        "rights": "ai_generated_own"
+      },
+      "verkehr-lausanne-grand-pont": {
+        "rights": "ai_generated_own"
+      },
+      "sport-tour-de-suisse-2027": {
+        "rights": "ai_generated_own"
+      }
+    },
+    "media": {
+      "politik-ruestungsfonds-staenderat": {
+        "path": "media/politik-ruestungsfonds-staenderat-1024-r01.jpg",
+        "sha256": "6eb543b828491ee38809332c83a9df4418ade93d7811df1ce7f95e54d7c0653a",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-02T17:56:09+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-02T17:52:57+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/de625271bafb8e2d2a44a7f8a5cd2fb09fe180b235ecbab4b88eb45a2df8d378.jpg",
+        "original_sha256": "de625271bafb8e2d2a44a7f8a5cd2fb09fe180b235ecbab4b88eb45a2df8d378",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style, 4:3. A stylised shield next to a large piggy bank and a set of balance scales, with a few abstract coins being split between two piles. No real people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-olympia-2038-bundesbeitrag": {
+        "path": "media/politik-olympia-2038-bundesbeitrag-1024-r01.jpg",
+        "sha256": "582ceec79580ccbd9343329ea8c439978c8c6a430c8ecddb410ab8754c93cc39",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-02T17:56:09+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-02T17:52:50+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/4e11de4182c77b1092cbc4961ee97ca460327d1c1e09440928e82e58554f7546.jpg",
+        "original_sha256": "4e11de4182c77b1092cbc4961ee97ca460327d1c1e09440928e82e58554f7546",
+        "reused": false,
+        "style": "photo-realistic",
+        "prompt": "Photorealistic, natural light, 4:3, editorial stock-photo look. A snow-covered generic alpine mountain range under a clear blue winter sky, an empty freshly groomed ski slope in the foreground with fresh snow, no buildings, no venues. No real people, no faces, no text, no letters, no numbers, no logos. No flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-budget-2027-nationalrat": {
+        "path": "media/politik-budget-2027-nationalrat-1024-r01.jpg",
+        "sha256": "ea63e95dcacefc3afbd1daab46ee18d8aa3a10e3d3545226cb97cfb0a69665eb",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-02T17:56:09+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-02T17:53:04+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/a903839b4cbf38ebb8921265d1e2dfd174e5adb2431a1ca4c164689cad971139.jpg",
+        "original_sha256": "a903839b4cbf38ebb8921265d1e2dfd174e5adb2431a1ca4c164689cad971139",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style, 4:3. An open ledger book with a calculator, a small wheat sheaf on one side and a small suitcase with a travel tag on the other, symbolising budget priorities. No real people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-teuerung-november": {
+        "path": "media/wirtschaft-teuerung-november-1024-r01.jpg",
+        "sha256": "0de13b9eb57136a5dcb38c53d2e5330dd70d407f616cdb379c1778cea035f932",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-02T17:56:09+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-02T17:53:06+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/0ac4739c1f0b8a4bdce5659d1ba5c37a94263640224f3a540cc0beb007558894.jpg",
+        "original_sha256": "0ac4739c1f0b8a4bdce5659d1ba5c37a94263640224f3a540cc0beb007558894",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style, 4:3. A shopping basket with groceries next to a stylised fuel pump and a gently downward-curving arrow made of simple shapes. No real people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-finma-risikomonitor": {
+        "path": "media/wirtschaft-finma-risikomonitor-1024-r01.jpg",
+        "sha256": "b0b9f51be0eac0851e48ab362929a6092db7c269543a1dac723d7e731ac0ea8e",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-02T17:56:09+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-02T17:53:17+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/248cf2c3add310137a098e2eeeadfecc40a3428ac14ce1d16288b67e0aefb826.jpg",
+        "original_sha256": "248cf2c3add310137a098e2eeeadfecc40a3428ac14ce1d16288b67e0aefb826",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style, 4:3. A stylised bank building facade with a magnifying glass hovering over it, small abstract icons of a house, a padlock and a circuit chip around it. No real people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "gesellschaft-ki-cyberangriffe": {
+        "path": "media/gesellschaft-ki-cyberangriffe-1024-r01.jpg",
+        "sha256": "6b4cc3b33e4df7963e73ba495efae9064ef4944cf99426f509529e6cc563cb64",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-02T17:56:09+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-02T17:53:19+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/9ccfe2d0530b63720949e260131ba71cb396675dbc2f132a0ae85897b2d7c0f7.jpg",
+        "original_sha256": "9ccfe2d0530b63720949e260131ba71cb396675dbc2f132a0ae85897b2d7c0f7",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style, 4:3. An abstract computer network of connected nodes, a stylised robot-like cursor probing a cracked padlock on a server rack. No real people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "gesellschaft-corona-grippe": {
+        "path": "media/gesellschaft-corona-grippe-1024-r01.jpg",
+        "sha256": "895f2cf5eb8ccfd3409c2ce590e697c62f866cb5f17cb465034553796c792a0e",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-02T17:56:09+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-02T17:53:47+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/66ec830625d718539dae83a859fab4efffb9db3fbf795dcc045600076b63f31d.jpg",
+        "original_sha256": "66ec830625d718539dae83a859fab4efffb9db3fbf795dcc045600076b63f31d",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style, 4:3. A stylised thermometer, a box of tissues and abstract round virus shapes floating in the background, with a simple rising bar silhouette. No real people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-zuerich-staatsverweigerer-urteil": {
+        "path": "media/regionen-zuerich-staatsverweigerer-urteil-1024-r01.jpg",
+        "sha256": "46c128be721b3c86aec73e84baa4217d99de03ff94d894d98e3d9cf56af055c7",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-02T17:56:09+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-02T17:53:31+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/cb55cc47e472ff54e6afeb13451ae331b0a11913d4840f3cfce442b489f74739.jpg",
+        "original_sha256": "cb55cc47e472ff54e6afeb13451ae331b0a11913d4840f3cfce442b489f74739",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style, 4:3. A wooden judge's gavel resting on a plain desk beside a closed file folder and a set of balance scales. No real people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-lauterbrunnen-basejumper": {
+        "path": "media/regionen-lauterbrunnen-basejumper-1024-r01.jpg",
+        "sha256": "a2c30ac4b1914e0c2ff61aba6b3d7827b3d0ab7782b03a83c75fa8b035779da6",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-02T17:56:09+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-02T17:53:33+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/957e48644d417819a47cecedd6120c759b41e3943f4fd83ee6ecc6fef3cdc92a.jpg",
+        "original_sha256": "957e48644d417819a47cecedd6120c759b41e3943f4fd83ee6ecc6fef3cdc92a",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style, 4:3. A stylised steep cliff wall in a deep green valley with a thin waterfall, a coiled thin line of string on a grassy meadow in the foreground, and a small police tape barrier without any writing. No real people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-crans-montana-anhoerung": {
+        "path": "media/regionen-crans-montana-anhoerung-1024-r01.jpg",
+        "sha256": "2a6abf27153f965d51077935c072f68753c32d7aa7b9236b0baeae37f1488cb4",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-02T17:56:09+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-02T17:53:43+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/ae7314ddb13bfc2370735259ceb0d0942a9a6dea4cea20abd7177dba99805e03.jpg",
+        "original_sha256": "ae7314ddb13bfc2370735259ceb0d0942a9a6dea4cea20abd7177dba99805e03",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style, 4:3. A closed wooden door of a generic courthouse corridor with an empty bench in front, a small bouquet of white flowers lying on the bench. No real people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "verkehr-lausanne-grand-pont": {
+        "path": "media/verkehr-lausanne-grand-pont-1024-r01.jpg",
+        "sha256": "28d78487f950ca243a6161e86f71396b4de1dec292b0f8446a2e8119e1effdbe",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-02T17:56:09+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-02T17:53:56+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/193ec0e8cba0e37b7f68ffd929eef39c54228c7feded93429953545a4822e17e.jpg",
+        "original_sha256": "193ec0e8cba0e37b7f68ffd929eef39c54228c7feded93429953545a4822e17e",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style, 4:3. A stylised stone arch bridge in a city with a bus, a bicycle and pedestrians crossing, and a simple round no-car traffic sign without letters. No real people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-tour-de-suisse-2027": {
+        "path": "media/sport-tour-de-suisse-2027-1024-r01.jpg",
+        "sha256": "569ff540f0ca775197483d61371f219cfecef822d76db124eedf7637b3a7778b",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-02T17:56:09+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-02T17:54:03+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/f7195fb4b519a11b125ef1de3eca92afad2ba2af234b413ae2cb04e913f820c5.jpg",
+        "original_sha256": "f7195fb4b519a11b125ef1de3eca92afad2ba2af234b413ae2cb04e913f820c5",
+        "reused": false,
+        "style": "photo-realistic",
+        "prompt": "Photorealistic, natural light, 4:3, editorial stock-photo look. A modern road racing bicycle leaning against a stone wall beside a winding empty alpine pass road with green meadows and mountains in summer sunshine. No real people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      }
+    }
+  }
+}
