@@ -1,0 +1,633 @@
+{
+  "schema_version": "1.0",
+  "edition": "evening",
+  "published_at": "2026-12-03T17:53:30+01:00",
+  "language": "de-CH",
+  "publish": true,
+  "items": [
+    {
+      "id": "politik-budget-2027-nein",
+      "section": "Politik",
+      "headline": "Nationalrat lehnt das Bundesbudget 2027 ab",
+      "summary": "Nach dreitägiger Debatte hat der Nationalrat am Donnerstag den Voranschlag 2027 des Bundes in der Gesamtabstimmung mit 113 zu 65 Stimmen bei 7 Enthaltungen abgelehnt. Dagegen stimmten SP, Grüne und SVP aus gegensätzlichen Gründen: Die Linke kritisiert Kürzungen etwa bei Klima, Bildung und internationaler Zusammenarbeit, die SVP verlangt stärkere Einsparungen unter anderem beim Bundespersonal, im Asylbereich und bei der Entwicklungshilfe. FDP, Mitte und GLP unterstützten das Budget von rund 94 Milliarden Franken. Nun berät der Ständerat; lehnen beide Räte ab oder ein Rat zweimal, geht das Budget an den Bundesrat zurück, der ein Übergangsbudget vorlegen müsste – zuletzt kam das 1974 vor.",
+      "sources": [
+        {
+          "name": "SRF: Nationalrat lehnt Budget ab – so geht es jetzt weiter",
+          "url": "https://www.srf.ch/news/schweiz/wintersession-2026-nationalrat-lehnt-budget-ab-so-geht-es-jetzt-weiter",
+          "published_at": "2026-12-03T17:30:57+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "20 Minuten: Nationalrat lehnt Bundesbudget ab",
+          "url": "https://www.20min.ch/story/finanzschlacht-nationalrat-lehnt-bundesbudget-ab-droht-jetzt-ein-shutdown-103678432",
+          "published_at": "2026-12-03T17:15:24+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "RTS (französisch): Le Conseil national refuse le budget 2027",
+          "url": "https://www.rts.ch/info/suisse/2026/article/budget-2027-le-national-rejette-le-projet-a-113-voix-contre-65-29436823.html",
+          "published_at": "2026-12-03T17:27:22+01:00",
+          "updated_at": "2026-12-03T17:44:35+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-03-evening/politik-budget-2027-nein-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: ein Parlamentssaal-Pult mit einem dicken, geschlossenen Ordner und einer Waage, deren Schalen mit Münzen ungleich beladen sind.",
+        "caption": "Symbolbild zum abgelehnten Bundesbudget",
+        "credit": "Front News",
+        "status": "ready"
+      },
+      "lead": true
+    },
+    {
+      "id": "politik-olympia-2038",
+      "section": "Politik",
+      "headline": "Olympia 2038: Parlament bewilligt 200 Millionen Franken",
+      "summary": "Der Bund kann die geplanten Olympischen und Paralympischen Winterspiele 2038 in der Schweiz mit bis zu 200 Millionen Franken unterstützen. Nach dem Ständerat am Mittwoch hat am Donnerstag auch der Nationalrat die letzten Differenzen beim Planungsbeschluss ausgeräumt. Festgehalten ist unter anderem, dass die Unterstützung umfassende Transparenz über Einnahmen und Finanzflüsse voraussetzt und der Bundesrat nur teuerungsbedingte Mehrkosten nachträglich beantragen kann; eine Minderheit aus SP und Grünen verwies auf Umweltbelastungen. Der Beschluss untersteht nicht dem fakultativen Referendum; einen Zuschlag des IOC erwarten die Initianten im Frühling.",
+      "sources": [
+        {
+          "name": "Parlament.ch (SDA-Meldung): Bundesbeitrag für Olympische Spiele 2038 unter Dach",
+          "url": "https://www.parlament.ch/de/services/news/Seiten/2026/20261203090543325194158159026_bsd053.aspx",
+          "published_at": "2026-12-03T09:05:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "NZZ (Paywall möglich): Das Parlament sagt Ja zu den Olympischen Winterspielen 2038",
+          "url": "https://www.nzz.ch/schweiz/das-parlament-sagt-ja-zu-den-olympischen-winterspielen-2038-im-fruehling-koennte-die-schweiz-den-zuschlag-erhalten-ld.10081900",
+          "published_at": "2026-12-03T16:54:55+01:00",
+          "updated_at": "2026-12-03T17:41:01+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-03-evening/politik-olympia-2038-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: verschneite Berggipfel, davor eine brennende Fackel und ein Paar Skier sowie ein Eishockeystock.",
+        "caption": "Symbolbild zu den Winterspielen 2038",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "politik-jungparteien-wahl",
+      "section": "Politik",
+      "headline": "Fünf Jungparteien stellen sich gegen das SVP-Bundesratsticket",
+      "summary": "Juso, Junge Grüne, Junge GLP, Junge EVP und Junge Mitte haben in einem gemeinsamen Appell das Parlament aufgefordert, bei der Bundesratswahl vom 9. Dezember weder Thomas Aeschi noch Michael Graber zu wählen. Den beiden Kandidaten fehlten nach ihrer Ansicht die Eigenschaften, für die gesamte Bevölkerung zu regieren; sie sprechen sich für eine Wahl ausserhalb des offiziellen Tickets aus. Die SVP-Fraktion hat Fraktionschef Aeschi (ZG) und Nationalrat Graber (VS) offiziell für die Nachfolge von Guy Parmelin nominiert. Die Fraktionen führen in diesen Tagen ihre Hearings durch.",
+      "sources": [
+        {
+          "name": "Watson: 5 Jungparteien wollen weder Aeschi noch Graber im Bundesrat",
+          "url": "https://www.watson.ch/schweiz/bundesrat/485075811-5-schweizer-jungparteien-wollen-weder-aeschi-noch-graber-im-bundesrat",
+          "published_at": "2026-12-03T09:12:25+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Tages-Anzeiger (Paywall möglich): Fünf Jungparteien vereint gegen SVP-Ticket",
+          "url": "https://www.tagesanzeiger.ch/bundesratswahl-jungparteien-lehnen-svp-ticket-geschlossen-ab-138022537198",
+          "published_at": null,
+          "updated_at": null
+        },
+        {
+          "name": "SRF-Ticker: Fünf Jungparteien rufen zur wilden Wahl auf",
+          "url": "https://www.srf.ch/news/schweiz/bundesratswahl-vom-9-dezember-fuenf-jungparteien-rufen-zur-wilden-wahl-auf",
+          "published_at": "2026-12-03T07:24:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-03-evening/politik-jungparteien-wahl-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: fünf leere farbige Sprechblasen über einer Wahlurne, in die ein unbeschrifteter Stimmzettel gesteckt wird.",
+        "caption": "Symbolbild zur Bundesratswahl",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "politik-osze-eroeffnung",
+      "section": "Politik",
+      "headline": "OSZE-Ministerrat in Lugano eröffnet",
+      "summary": "Bundesrat Ignazio Cassis hat am Donnerstag als amtierender OSZE-Vorsitzender den 33. Ministerrat der Organisation in Lugano eröffnet. Er rief die 57 Teilnehmerstaaten auf, Verantwortung zu übernehmen und den politischen Willen für die Handlungsfähigkeit der OSZE aufzubringen. Als Erfolg des Schweizer Vorsitzjahres nannte die OSZE die Einigung auf die Budgets 2026 und 2027 nach fünf Jahren Blockade. Offen ist weiterhin, wer den Vorsitz ab 2027 übernimmt; Österreich, Norwegen, Armenien und Aserbaidschan haben sich bereit erklärt, Beschlüsse erfordern Einstimmigkeit.",
+      "sources": [
+        {
+          "name": "OSZE (englisch): 33rd OSCE Ministerial Council opens in Lugano",
+          "url": "https://www.osce.org/chairpersonship/670176",
+          "published_at": null,
+          "updated_at": null
+        },
+        {
+          "name": "Watson: Schweiz eröffnet OSZE-Ministerkonferenz in Lugano",
+          "url": "https://www.watson.ch/schweiz/international/992934516-schweiz-eroeffnet-osze-ministerkonferenz-in-lugano-das-willst-du-wissen",
+          "published_at": "2026-12-03T07:40:55+01:00",
+          "updated_at": "2026-12-03T09:09:59+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-03-evening/politik-osze-eroeffnung-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: ein langer Konferenztisch mit Mikrofonen und Wassergläsern vor einem See mit Bergen im Hintergrund.",
+        "caption": "Symbolbild zum OSZE-Ministerrat in Lugano",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "politik-raumfahrtgesetz",
+      "section": "Politik",
+      "headline": "Erstes Schweizer Raumfahrtgesetz verabschiedet",
+      "summary": "Nach dem Nationalrat hat am Donnerstag auch der Ständerat dem ersten Schweizer Raumfahrtgesetz oppositionslos zugestimmt. Das Gesetz regelt erstmals Bewilligung und Aufsicht des Betriebs von Schweizer Satelliten, Haftungsfragen und schafft ein nationales Register für Weltraumgegenstände. Bisher fehlte dem Bund eine Grundlage, um Satellitenbetrieb zu bewilligen oder unerwünschte Aktivitäten zu unterbinden; in der Schweiz sind rund 250 Firmen, Start-ups und Hochschulen in der Raumfahrt tätig. Die Vorlage ist bereit für die Schlussabstimmung.",
+      "sources": [
+        {
+          "name": "Parlament.ch (SDA-Meldung): Parlament winkt erstes Schweizer Raumfahrtgesetz durch",
+          "url": "https://www.parlament.ch/de/services/news/Seiten/2026/20261203095720813194158159026_bsd068.aspx",
+          "published_at": "2026-12-03T09:57:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "swissinfo.ch (französisch): Le Parlement soutient la «loi spatiale» suisse",
+          "url": "https://www.swissinfo.ch/fre/le-parlement-soutient-la-%22loi-spatiale%22-suisse/92480412",
+          "published_at": "2026-12-03T09:54:25+01:00",
+          "updated_at": "2026-12-03T09:55:56+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-03-evening/politik-raumfahrtgesetz-1024-r01.jpg",
+        "alt": "KI-generiertes, fotorealistisch wirkendes Symbolbild: ein kleiner, unbeschrifteter Satellit mit Solarpaneelen im Orbit über der Erde.",
+        "caption": "Symbolbild zum Raumfahrtgesetz",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wirtschaft-abnehmspritzen",
+      "section": "Wirtschaft",
+      "headline": "Abnehmspritzen sind neu der teuerste Wirkstoff der Grundversicherung",
+      "summary": "Der Wirkstoff Semaglutid, der in Abnehmspritzen und Diabetesmedikamenten steckt, hat 2025 die Grundversicherung 196 Millionen Franken gekostet, über 28 Prozent mehr als im Vorjahr. Damit löst er laut dem am Donnerstag veröffentlichten Arzneimittelreport der Helsana ein Krebsmedikament an der Spitze ab; die gesamten Medikamentenkosten erreichten 9,5 Milliarden Franken. Rund 75'000 Personen nutzten 2025 ein GLP-1-Medikament, 2020 waren es rund 8000; etwa die Hälfte bricht die Therapie im ersten Jahr ab. Mit weiteren Anbietern und erwarteten Tabletten dürfte die Zahl der Behandelten weiter steigen.",
+      "sources": [
+        {
+          "name": "SRF: Rekord – Abnehmspritzen führen Schweizer Medikamentenkosten an",
+          "url": "https://www.srf.ch/news/wirtschaft/fast-200-millionen-franken-rekord-abnehmspritzen-fuehren-schweizer-medikamentenkosten-an",
+          "published_at": "2026-12-03T11:40:30+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "NZZ (Paywall möglich): Abnehmspritzen kosten die Prämienzahler fast 200 Millionen Franken",
+          "url": "https://www.nzz.ch/schweiz/abnehmspritzen-ueberholen-ein-krebsmedikament-bei-den-kosten-jeder-zweite-bricht-die-therapie-im-ersten-jahr-ab-ld.10081860",
+          "published_at": "2026-12-03T15:28:27+01:00",
+          "updated_at": "2026-12-03T17:15:46+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-03-evening/wirtschaft-abnehmspritzen-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: ein Injektions-Pen neben einem Massband und einem Stapel Münzen.",
+        "caption": "Symbolbild zu den Medikamentenkosten",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wirtschaft-molecular-partners",
+      "section": "Wirtschaft",
+      "headline": "Molecular Partners streicht 50 Stellen, drei Kaderleute gehen",
+      "summary": "Das Biotechnologieunternehmen Molecular Partners mit Sitz in Schlieren ZH baut weitere 50 Stellen ab und zählt danach noch 65 Angestellte; vor drei Jahren waren es fast 170. Das Konsultationsverfahren ist laut Firma abgeschlossen. Zudem verlassen Finanzchef Robert Hendriks, Forschungschef Martin Steegmaier und Personalchefin Renate Gloggner die Geschäftsleitung per Ende Jahr. Die Kosten der Umstrukturierung will das Unternehmen später beziffern.",
+      "sources": [
+        {
+          "name": "NZZ (Paywall möglich): Molecular Partners kämpft ums Überleben",
+          "url": "https://www.nzz.ch/wirtschaft/die-zuercher-biotechfirma-molecular-partners-kaempft-ums-ueberleben-ld.10081912",
+          "published_at": "2026-12-03T13:21:55+01:00",
+          "updated_at": "2026-12-03T14:18:09+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-03-evening/wirtschaft-molecular-partners-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: ein Labor mit Reagenzgläsern und Mikroskop, mehrere Laborstühle stehen leer.",
+        "caption": "Symbolbild zum Stellenabbau in der Biotechbranche",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-zuerich-sozialhilfe",
+      "section": "Zürich & Regionen",
+      "headline": "Zürcher Sozialhilfe: Rund 300 Fehlzahlungen nach Softwarewechsel",
+      "summary": "Nach der Einführung der Software Citysoftnet Anfang 2025 hat die Stadt Zürich bis Ende November 2025 rund 300 Zahlungen an falsche Empfänger geleistet, wie aus einer am Donnerstag publizierten Antwort des Stadtrats hervorgeht. Von 218'000 Zahlungen über insgesamt 115 Millionen Franken gingen laut NZZ rund 285'000 Franken an die falsche Stelle, teils an unterstützte Personen statt an Krankenkassen; in einem Fall wurden 75'000 Franken falsch ausbezahlt. Der Stadtrat nennt Fehleingaben als Ursache, die das System unzureichend verhindert habe, und will das Geld zurückfordern. Der Kredit von 26,4 Millionen Franken werde eingehalten, die Software laufe inzwischen stabil.",
+      "sources": [
+        {
+          "name": "NZZ (Paywall möglich): Fast 300'000 Franken falsch ausgezahlt",
+          "url": "https://www.nzz.ch/zuerich/zuercher-sozialhilfe-software-verursacht-300-000-franken-fehlzahlungen-ld.10081863",
+          "published_at": "2026-12-03T16:13:55+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "inside-it.ch: Citysoftnet führt zu Fehlzahlungen von über 280'000 Franken",
+          "url": "https://www.inside-it.ch/citysoftnet-fuehrt-zu-fehlzahlungen-von-ueber-280000-franken-20261203",
+          "published_at": "2026-12-03T12:44:55+01:00",
+          "updated_at": "2026-12-03T16:41:45+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-03-evening/regionen-zuerich-sozialhilfe-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: ein Computerbildschirm mit Warnsymbol, aus dem Geldscheine in falsche Richtungen fliegen.",
+        "caption": "Symbolbild zu den Fehlzahlungen der Sozialhilfe",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-crans-montana-video",
+      "section": "Zürich & Regionen",
+      "headline": "Crans-Montana: Videoaufnahmen zu Hocker vor Notausgang vorgelegt",
+      "summary": "Bei der Einvernahme von Jessica Moretti, Miteigentümerin der Bar «Le Constellation», haben die Walliser Staatsanwältinnen am Mittwoch Aufnahmen der Überwachungskameras aus den Tagen vor dem Brand vorgelegt. Laut RTS und weiteren Quellen zeigen sie, wie sie einen Hocker vor einem Notausgang wegschiebt und wieder hinstellt; in der Brandnacht stand ein Hocker vor diesem Ausgang. Moretti soll von einer «Unachtsamkeit» gesprochen haben; es gilt die Unschuldsvermutung. Die Gemeinde Crans-Montana entschied zudem, dass die Fotos der 41 Todesopfer vor der Bar bleiben dürfen, wie es Angehörige gefordert hatten.",
+      "sources": [
+        {
+          "name": "SRF: Neue Bilder einer Überwachungskamera belasten Jessica Moretti",
+          "url": "https://www.srf.ch/news/dialog/brandkatastrophe-crans-montana-neue-bilder-einer-ueberwachungskamera-belasten-jessica-moretti",
+          "published_at": "2026-12-03T12:25:42+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "20 Minuten: Neues Video zu Barhocker",
+          "url": "https://www.20min.ch/story/brandkatastrophe-neues-video-barhocker-bringt-jessica-moretti-in-erklaerungsnot-103678182",
+          "published_at": "2026-12-03T07:57:37+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "SRF: Fotos der Brandopfer dürfen vor der Bar bleiben",
+          "url": "https://www.srf.ch/news/dialog/katastrophe-von-crans-montana-fotos-der-brandopfer-duerfen-vor-bar-le-constellation-bleiben",
+          "published_at": "2026-12-03T16:46:41+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-03-evening/regionen-crans-montana-video-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: ein Richterhammer neben Aktenordnern auf einem Tisch, an der Wand eine Überwachungskamera.",
+        "caption": "Symbolbild zur Strafuntersuchung",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "gesellschaft-kirche-standards",
+      "section": "Gesellschaft",
+      "headline": "Katholische Kirche verschärft Regeln gegen Missbrauch",
+      "summary": "Die Schweizer Bischofskonferenz, die Römisch-Katholische Zentralkonferenz und die Ordensgemeinschaften haben erstmals nationale Mindeststandards gegen Missbrauch und Vertuschung beschlossen, die ab 1. Januar 2027 gelten. Vorgeschrieben sind unter anderem Meldestellen in allen Bistümern, zwingende Referenzen bei jeder Anstellung, Strafregisterauszüge alle fünf Jahre und Strafanzeigen bei Offizialdelikten innert 30 Tagen. Vertuschung und Untätigkeit gelten neu ausdrücklich als kirchenrechtliche Straftaten. Die Statuten für ein geplantes nationales kirchliches Strafgericht liegen zur Genehmigung beim Vatikan.",
+      "sources": [
+        {
+          "name": "SRF: Katholische Kirche in der Schweiz verschärft Missbrauchsregeln",
+          "url": "https://www.srf.ch/news/schweiz/neue-meldestellen-katholische-kirche-in-der-schweiz-verschaerft-missbrauchsregeln",
+          "published_at": "2026-12-03T16:52:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "RTS (französisch): L'Eglise catholique prend des mesures",
+          "url": "https://www.rts.ch/info/suisse/2026/article/eglise-catholique-nouvelles-mesures-contre-les-abus-en-suisse-29436348.html",
+          "published_at": "2026-12-03T12:33:14+01:00",
+          "updated_at": "2026-12-03T12:41:57+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-03-evening/gesellschaft-kirche-standards-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: ein schlichter Kirchturm hinter einem Schutzschild und einem Ordner mit Richtlinien.",
+        "caption": "Symbolbild zu den neuen kirchlichen Schutzstandards",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "verkehr-fahrplan-2027",
+      "section": "Verkehr & Wetter",
+      "headline": "Fahrplan 2027: Mehr Sitzplätze und neue Auslandverbindungen",
+      "summary": "Am 13. Dezember tritt der neue Fahrplan in Kraft. Im Inland gibt es unter anderem mehr Sitzplätze auf der Linie IR75 Luzern–Zürich, modernere Züge zwischen Zürich und Schaffhausen, eine testweise Direktverbindung Zürich–Bern Europaplatz sowie zusätzliche Nachtverbindungen Zürich–Chur am Wochenende. International fahren ab April wieder drei TGV täglich von Lausanne über Genf nach Paris und ab Juli am Wochenende ein direkter TGV von Basel nach Brüssel. Laut SBB kommen auch 2027 zahlreiche Baustellen hinzu.",
+      "sources": [
+        {
+          "name": "NZZ (Paywall möglich): Das ändert sich mit dem neuen SBB-Fahrplan",
+          "url": "https://www.nzz.ch/schweiz/direkt-nach-bruessel-und-ans-meer-das-aendert-sich-mit-dem-neuen-sbb-fahrplan-ld.10081917",
+          "published_at": "2026-12-03T10:44:07+01:00",
+          "updated_at": "2026-12-03T11:07:11+01:00"
+        },
+        {
+          "name": "20 Minuten: Fahrplan 2027 – das ändert sich auf deiner Strecke",
+          "url": "https://www.20min.ch/story/sbb-fahrplan-2027-das-aendert-sich-auf-deiner-strecke-und-im-ausland-103678256",
+          "published_at": "2026-12-03T10:06:59+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-03-evening/verkehr-fahrplan-2027-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: ein generischer Zug auf Schienen, die sich in mehrere Richtungen verzweigen, darüber ein Kalenderblatt ohne Beschriftung.",
+        "caption": "Symbolbild zum Fahrplanwechsel",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-blanc-kreuzband",
+      "section": "Sport",
+      "headline": "Malorie Blanc fällt mit Kreuzbandriss für die Saison aus",
+      "summary": "Die Walliser Skirennfahrerin Malorie Blanc hat sich im Super-G-Training in Copper Mountain (USA) eine komplexe Verletzung am rechten Knie mit Riss des vorderen Kreuzbandes zugezogen, wie Swiss-Ski am Donnerstag mitteilte. Die 22-Jährige kehrt für eine Operation in die Schweiz zurück und verpasst damit die Saison einschliesslich der Heim-WM in Crans-Montana. Blanc hatte dort Anfang Jahr im Super-G ihren ersten Weltcupsieg gefeiert. Die Speedfahrerinnen starten nächste Woche in Beaver Creek in die Saison.",
+      "sources": [
+        {
+          "name": "SRF Sport: Blanc erleidet Kreuzbandriss im Training",
+          "url": "https://www.srf.ch/sport/ski-alpin/weltcup-frauen/operation-in-der-schweiz-blanc-erleidet-kreuzbandriss-im-training",
+          "published_at": "2026-12-03T08:17:54+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Blick: Malorie Blanc – Kreuzbandriss nach Trainingssturz",
+          "url": "https://www.blick.ch/sport/ski/malorie-blanc-kreuzbandriss-nach-trainingssturz/4lmbw87",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-03-evening/sport-blanc-kreuzband-1024-r01.jpg",
+        "alt": "KI-generiertes, fotorealistisch wirkendes Symbolbild: ein Paar Rennskier und ein Skihelm liegen im Schnee neben einer Piste.",
+        "caption": "Symbolbild zur Verletzung im Skisport",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    }
+  ],
+  "handoff": {
+    "edition_id": "2026-12-03-evening",
+    "revision": 1,
+    "research_completed_at": "2026-12-03T17:49:38+01:00",
+    "ready_at": "2026-12-03T17:53:30+01:00",
+    "content_hash": "sha256:8d29507a6009aec349636a57043ce4c77afb96a968a0a3712f0979bff385e3a7",
+    "image_rights": {
+      "politik-budget-2027-nein": {
+        "rights": "ai_generated_own"
+      },
+      "politik-olympia-2038": {
+        "rights": "ai_generated_own"
+      },
+      "politik-jungparteien-wahl": {
+        "rights": "ai_generated_own"
+      },
+      "politik-osze-eroeffnung": {
+        "rights": "ai_generated_own"
+      },
+      "politik-raumfahrtgesetz": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-abnehmspritzen": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-molecular-partners": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-zuerich-sozialhilfe": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-crans-montana-video": {
+        "rights": "ai_generated_own"
+      },
+      "gesellschaft-kirche-standards": {
+        "rights": "ai_generated_own"
+      },
+      "verkehr-fahrplan-2027": {
+        "rights": "ai_generated_own"
+      },
+      "sport-blanc-kreuzband": {
+        "rights": "ai_generated_own"
+      }
+    },
+    "media": {
+      "politik-budget-2027-nein": {
+        "path": "media/politik-budget-2027-nein-1024-r01.jpg",
+        "sha256": "fb0eba6f93f7dc3198f263c3f5367e0368f459192f5b5960eac0260540434fb6",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-03T17:53:30+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-03T17:51:38+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/2754d3bef6985f514c8eb8c6460e93624a8fc79b06034fb6ab88413f35e6d55d.jpg",
+        "original_sha256": "2754d3bef6985f514c8eb8c6460e93624a8fc79b06034fb6ab88413f35e6d55d",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style, 4:3. A wooden lectern with a thick closed binder and a large balance scale with unevenly stacked coins on its two pans, a red rejection stamp shape without letters beside it. No real people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-olympia-2038": {
+        "path": "media/politik-olympia-2038-1024-r01.jpg",
+        "sha256": "872afe127ffd8bcb78ff95d33751a2377698e9950be4118faff88aae3d40dc8a",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-03T17:53:30+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-03T17:51:43+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/4f617ca9400be17a7e1fa090edb95946d48e4856b4e5cac2403dfb748901e92a.jpg",
+        "original_sha256": "4f617ca9400be17a7e1fa090edb95946d48e4856b4e5cac2403dfb748901e92a",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style, 4:3. Snowy alpine mountain peaks, in front a lit ceremonial torch, a pair of skis and an ice hockey stick, gentle snowfall. No rings, no real people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-jungparteien-wahl": {
+        "path": "media/politik-jungparteien-wahl-1024-r01.jpg",
+        "sha256": "bc9669e824bcc5576b8fc368de8345482195d7cf78870c7c9003924b01ac1689",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-03T17:53:30+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-03T17:51:49+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/3fc31344fa3d0825449a78c66b39ef1ddb4566da2812b882c5e8aaf09fdcd44c.jpg",
+        "original_sha256": "3fc31344fa3d0825449a78c66b39ef1ddb4566da2812b882c5e8aaf09fdcd44c",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style, 4:3. Five empty speech bubbles in different colours floating above a ballot box, one blank ballot paper being dropped in. No real people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-osze-eroeffnung": {
+        "path": "media/politik-osze-eroeffnung-1024-r01.jpg",
+        "sha256": "f6d0cf902a6012e0406339de63d92a0f8c9d97d281bbe8e1bce270c11cef5c0c",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-03T17:53:30+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-03T17:51:58+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/124c97cc56d1bf3142cee16a87ca2c2c3d1d9095c055bbd411f38d279bae2ab4.jpg",
+        "original_sha256": "124c97cc56d1bf3142cee16a87ca2c2c3d1d9095c055bbd411f38d279bae2ab4",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style, 4:3. A long conference table with microphones and water glasses, large window behind showing a generic lake with green hills and mountains. No real people, no faces, no flags, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-raumfahrtgesetz": {
+        "path": "media/politik-raumfahrtgesetz-1024-r01.jpg",
+        "sha256": "89246727a871d873fcb5008cc69dd2b9aa88f653201df79bb1f6203ea0e4abc5",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-03T17:53:30+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-03T17:51:59+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/cbb2e163f196950e49183ac35ddd0a55c28e99410c595aac0c2222fb5ad34e42.jpg",
+        "original_sha256": "cbb2e163f196950e49183ac35ddd0a55c28e99410c595aac0c2222fb5ad34e42",
+        "reused": false,
+        "style": "photo-realistic",
+        "prompt": "Photorealistic symbolic image, 4:3, natural lighting. A small generic cube satellite with unfolded solar panels in low Earth orbit, the curved blue Earth with clouds below and the black space background. No markings, no flags, no text, no letters, no numbers, no logos, no people.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-abnehmspritzen": {
+        "path": "media/wirtschaft-abnehmspritzen-1024-r01.jpg",
+        "sha256": "e92ab0fe30ca889f4a7db0bd9f5433286ddfcc6e0f07b84a2a5ff59e4d237378",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-03T17:53:30+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-03T17:52:11+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/3b23ecdce05730593acf549d60b81114cae248de817e80352fc81b9fd09ac71d.jpg",
+        "original_sha256": "3b23ecdce05730593acf549d60b81114cae248de817e80352fc81b9fd09ac71d",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style, 4:3. A generic medical injection pen lying next to a coiled measuring tape and a growing stack of coins with an upward arrow shape. No real people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-molecular-partners": {
+        "path": "media/wirtschaft-molecular-partners-1024-r01.jpg",
+        "sha256": "b4c91f5ee6907446c8547a0451b85f882e1c8f699c67481e3d52a9def5778906",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-03T17:53:30+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-03T17:52:17+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/c6e66225fdb6caf792987742e4230c92873def7a9b3768cb2ac9966db7904ff5.jpg",
+        "original_sha256": "c6e66225fdb6caf792987742e4230c92873def7a9b3768cb2ac9966db7904ff5",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style, 4:3. A biotech laboratory bench with test tubes, pipettes and a microscope, several empty lab stools pushed back, a cardboard box on one stool. No real people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-zuerich-sozialhilfe": {
+        "path": "media/regionen-zuerich-sozialhilfe-1024-r01.jpg",
+        "sha256": "8355709d75582d32baaea5682cfc845d1c8644c8c351ade776fa229096a7a037",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-03T17:53:30+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-03T17:52:25+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/d31dc95cf079a25e3d87a30cee64f2396e508fafe4deebe39cce9f99a853575b.jpg",
+        "original_sha256": "d31dc95cf079a25e3d87a30cee64f2396e508fafe4deebe39cce9f99a853575b",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style, 4:3. An office computer monitor showing a generic warning triangle icon, banknotes flying out of the screen in several wrong directions, arrows pointing astray. No real people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-crans-montana-video": {
+        "path": "media/regionen-crans-montana-video-1024-r01.jpg",
+        "sha256": "dfa39c2920f7a8978669c19c0a7607905ca7d12956afab89c213f8d4276a20a3",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-03T17:53:30+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-03T17:52:32+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/759982d4799156d73f6a4a52df293ab8a6e56f3f237edcea933041d49c0d1e55.jpg",
+        "original_sha256": "759982d4799156d73f6a4a52df293ab8a6e56f3f237edcea933041d49c0d1e55",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style, 4:3. A wooden judge's gavel next to a closed case file folder and a small generic security camera icon on a desk. No real people, no faces, no fire, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "gesellschaft-kirche-standards": {
+        "path": "media/gesellschaft-kirche-standards-1024-r01.jpg",
+        "sha256": "4b037e60f8c76abaf7cd5f603e66bc994ea80dc11c41c62b80f5b9370391c4d5",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-03T17:53:30+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-03T17:52:38+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/0df1210a8c88d1756f03c16561efef338b0b9d8b7a2884c3f0e6a4c8da595b53.jpg",
+        "original_sha256": "0df1210a8c88d1756f03c16561efef338b0b9d8b7a2884c3f0e6a4c8da595b53",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style, 4:3. A simple generic church steeple silhouette behind a large protective shield shape, a closed document folder with a checklist icon in the foreground. No real people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "verkehr-fahrplan-2027": {
+        "path": "media/verkehr-fahrplan-2027-1024-r01.jpg",
+        "sha256": "1e5ea05649947cfe6fc75c3c348880e7890120ecef6a7f3bfb35320cadf80f23",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-03T17:53:30+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-03T17:52:46+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/6b9f55b26df3f13513db85a5f50f09c5492e04e8ad61b44f3748275f0248b869.jpg",
+        "original_sha256": "6b9f55b26df3f13513db85a5f50f09c5492e04e8ad61b44f3748275f0248b869",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style, 4:3. A generic modern passenger train without markings on railway tracks that branch into several directions across a stylised map of Europe, a blank calendar page above. No real people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-blanc-kreuzband": {
+        "path": "media/sport-blanc-kreuzband-1024-r01.jpg",
+        "sha256": "4d69fed720f94f24210693dfe00f91ae9f77ba8035f369fe1dffaffb7575398f",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-03T17:53:30+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-03T17:52:47+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/05ff20eba544e46a3dcc9ee0100a35291ad7c9a0df95898e720a025225e13120.jpg",
+        "original_sha256": "05ff20eba544e46a3dcc9ee0100a35291ad7c9a0df95898e720a025225e13120",
+        "reused": false,
+        "style": "photo-realistic",
+        "prompt": "Photorealistic symbolic image, 4:3, natural daylight. A pair of racing skis and a plain ski helmet lying in fresh snow at the edge of an empty groomed ski slope, blurred snowy pine trees in the background. No people, no brand markings, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      }
+    }
+  }
+}
