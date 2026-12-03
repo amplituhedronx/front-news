@@ -1,0 +1,521 @@
+{
+  "schema_version": "1.0",
+  "edition": "morning",
+  "published_at": "2026-12-03T06:55:29+01:00",
+  "language": "de-CH",
+  "publish": true,
+  "items": [
+    {
+      "id": "politik-osze-lugano",
+      "section": "Politik",
+      "headline": "OSZE-Ministerrat in Lugano: Suche nach neuem Vorsitz im Zentrum",
+      "summary": "Am Donnerstag und Freitag treffen sich in Lugano Vertreterinnen und Vertreter der 57 OSZE-Staaten zum jährlichen Ministerrat, dem Abschluss des Schweizer Vorsitzes unter Aussenminister Ignazio Cassis. Hauptthema ist der Vorsitz der kommenden Jahre, über den sich die Mitglieder bisher nicht einigen konnten; beworben haben sich Österreich, Norwegen, Armenien und Aserbaidschan. Am Vorabend telefonierte Cassis laut EDA mit dem russischen Aussenminister Sergej Lawrow über die Lage der Organisation und die Vorbereitung des Treffens. Lawrow und US-Aussenminister Marco Rubio haben ihre Teilnahme gemäss Le Temps abgesagt, eine gemeinsame Schlusserklärung gilt als unwahrscheinlich.",
+      "sources": [
+        {
+          "name": "Keystone-SDA via swissinfo.ch: Cassis und Lawrow haben sich über OSZE ausgetauscht",
+          "url": "https://www.swissinfo.ch/ger/bundesrat-cassis-und-lawrow-haben-sich-%C3%BCber-osze-ausgetauscht/92477227",
+          "published_at": "2026-12-02T17:16:58+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Le Temps (deutsche Fassung, Paywall möglich): Nachfolge für den Schweizer OSZE-Vorsitz als grösste Herausforderung",
+          "url": "https://www.letemps.ch/de/schweiz/einen-nachfolger-fur-den-schweizer-osze-vorsitz-zu-finden-wird-zur-grossten-herausforderung-der-konferenz-von-lugano",
+          "published_at": "2026-12-02T18:44:22+01:00",
+          "updated_at": "2026-12-03T06:47:26+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-03-morning/politik-osze-lugano-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: ein runder Konferenztisch mit leeren Stühlen und farbigen Fähnchen ohne Zeichen, dahinter eine weisse Taube und eine Europakarte.",
+        "caption": "Symbolbild zum OSZE-Ministerrat",
+        "credit": "Front News",
+        "status": "ready"
+      },
+      "lead": true
+    },
+    {
+      "id": "politik-jsvp-junge-tat",
+      "section": "Politik",
+      "headline": "Junge SVP Luzern: Parteipräsident Fiechter legt Chats als Belege vor",
+      "summary": "Im Streit um eine mutmassliche Unterwanderung der Jungen SVP Luzern durch die rechtsextreme Gruppierung Junge Tat hat JSVP-Schweiz-Präsident Nils Fiechter gegenüber SRF Chat-Screenshots und Mailauszüge aus rund einem halben Jahr gezeigt. Daraus soll laut Fiechter hervorgehen, dass Personen aus dem Umfeld der Jungen Tat zu Anlässen der Luzerner Sektion eingeladen wurden. An der ausserordentlichen Generalversammlung vom Dienstag war zudem der Vorwurf erhoben worden, der abgesetzte Kantonalpräsident Joel Bucher habe selbst eine Zentralschweizer Sektion der Jungen Tat geleitet. Bucher bestreitet die Vorwürfe entschieden.",
+      "sources": [
+        {
+          "name": "SRF: JSVP-Präsident legt Beweise für Unterwanderung vor",
+          "url": "https://www.srf.ch/news/schweiz/affaere-um-die-junge-tat-jsvp-praesident-legt-beweise-fuer-unterwanderung-vor",
+          "published_at": null,
+          "updated_at": null
+        },
+        {
+          "name": "20 Minuten: Fiechter legt Chats als Beweis für Unterwanderung vor",
+          "url": "https://www.20min.ch/story/luzerner-sektion-jsvp-und-junge-tat-fiechter-legt-beweise-fuer-unterwanderung-vor-103677946",
+          "published_at": "2026-12-02T20:26:14+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-03-morning/politik-jsvp-junge-tat-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: ein Smartphone mit leeren Chatblasen neben ausgedruckten E-Mails, die mit einer Lupe untersucht werden.",
+        "caption": "Symbolbild zu den vorgelegten Chats",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "politik-thomas-burgener",
+      "section": "Politik",
+      "headline": "Früherer Walliser Staatsrat Thomas Burgener gestorben",
+      "summary": "Der frühere Walliser SP-Staatsrat und Nationalrat Thomas Burgener ist in der Nacht auf den 1. Dezember nach kurzer schwerer Krankheit im Alter von 72 Jahren gestorben. Der Anwalt und Notar aus Visp sass ab 1997 im Nationalrat und gehörte von 1999 bis 2009 der Walliser Regierung an, wo er unter anderem die Neuorganisation des Spitalwesens leitete. Seit 2019 präsidierte er die Lungenliga Schweiz, die unter seiner Führung die 2022 angenommene Initiative «Kinder ohne Tabak» mittrug. Bis Ende Jahr führt Vizepräsidentin Monica von Toggenburg die Lungenliga, am 1. Januar 2027 übernimmt wie geplant Michael Jordi.",
+      "sources": [
+        {
+          "name": "Keystone-SDA via swissinfo.ch: Alt-Nationalrat und Lungenliga-Präsident Burgener ist gestorben",
+          "url": "https://www.swissinfo.ch/ger/lungenliga-pr%c3%a4sident-thomas-burgener-ist-gestorben/92477285",
+          "published_at": "2026-12-02T20:13:59+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Le Temps (deutsche Fassung): Ehemaliger Walliser SP-Staatsrat Thomas Burgener gestorben",
+          "url": "https://www.letemps.ch/de/schweiz/wallis/der-ehemalige-walliser-sp-staatsrat-thomas-burgener-ist-im-alter-von-72-jahren-gestorben",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-03-morning/politik-thomas-burgener-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: eine brennende Kerze, eine weisse Lilie und ein Hut auf einem Tisch vor Bergsilhouetten.",
+        "caption": "Symbolbild zum Tod von Thomas Burgener",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wirtschaft-ubs-grassley",
+      "section": "Wirtschaft",
+      "headline": "US-Senator stellt Banklizenz der UBS infrage",
+      "summary": "Der republikanische US-Senator Charles Grassley hat das US-Finanzministerium aufgefordert, die Vergabe der nationalen Banklizenz an die UBS zu überprüfen, die die Bank im März erhalten hatte. Grassley, Vorsitzender des Justizausschusses im Senat, wirft der UBS vor, die Untersuchung zu möglichen früheren Nazi-Konten bei der Credit Suisse zu behindern; er wandte sich an Finanzminister Scott Bessent und den internen Prüfer des Ministeriums. Die UBS weist den Vorwurf mangelnder Kooperation zurück: Vertreter hätten freiwillig unter Eid ausgesagt, Hunderte Nachfragen beantwortet und im Lizenzverfahren keine Informationen zurückgehalten. Das Finanzministerium hat sich bisher nicht geäussert.",
+      "sources": [
+        {
+          "name": "NZZ (Paywall möglich): Senator Grassley stellt die neue US-Bankenlizenz der UBS infrage",
+          "url": "https://www.nzz.ch/wirtschaft/grassley-gefaehrdet-das-kerngeschaeft-einflussreicher-senator-stellt-die-neue-us-bankenlizenz-der-ubs-infrage-ld.10081370",
+          "published_at": "2026-12-03T01:40:12+01:00",
+          "updated_at": "2026-12-03T06:36:14+01:00"
+        },
+        {
+          "name": "n-tv: Streit um Nazi-Konten – US-Senator stellt Banklizenz der UBS infrage",
+          "url": "https://www.n-tv.de/wirtschaft/US-Senator-stellt-Banklizenz-der-UBS-infrage-id31604447.html",
+          "published_at": "2026-12-02T22:17:22+01:00",
+          "updated_at": "2026-12-02T22:25:12+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-03-morning/wirtschaft-ubs-grassley-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: eine generische Bankfassade mit Säulen unter einer Lupe, davor Archivschachteln und ein Dokument mit leerem Siegel.",
+        "caption": "Symbolbild zur Überprüfung der US-Banklizenz",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "gesellschaft-datenschutz-ki",
+      "section": "Gesellschaft",
+      "headline": "Umfrage: Viele teilen sensible Daten mit KI-Diensten trotz Misstrauen",
+      "summary": "Rund 40 Prozent der Schweizer Bevölkerung haben laut einer Umfrage im Auftrag von Comparis wenig oder kein Vertrauen in den Datenschutz von KI-Anwendungen. Trotzdem gab fast ein Drittel der 1033 im Oktober befragten 16- bis 74-Jährigen an, bereits Gesundheitsdaten mit KI-Diensten geteilt zu haben; 27 Prozent luden eigene Fotos, Videos oder Sprachaufnahmen hoch. Bei den 16- bis 35-Jährigen teilt fast die Hälfte solche Daten, bei den 56- bis 74-Jährigen weniger als jede sechste Person. Nur 42 Prozent glauben, dass die Gesetze ihre Daten schützen, während digitales Banking (73 Prozent) und digitale Behördenangebote (61 Prozent) hohes Vertrauen geniessen.",
+      "sources": [
+        {
+          "name": "Keystone-SDA via swissinfo.ch: Trotz Skepsis teilen viele persönliche Daten mit KI-Diensten",
+          "url": "https://www.swissinfo.ch/ger/trotz-skepsis%3A-viele-teilen-pers%C3%B6nliche-daten-mit-ki-diensten/92478935",
+          "published_at": "2026-12-02T17:00:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Comparis-Medienmitteilung (Presseportal): Datenpreisgabe trotz Misstrauen gegenüber KI",
+          "url": "https://www.presseportal.ch/de/pm/100003671/100943982",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-03-morning/gesellschaft-datenschutz-ki-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: ein Vorhängeschloss vor einem Chatfenster, umgeben von Symbolen für Herz, Foto und Mikrofon.",
+        "caption": "Symbolbild zum Datenschutz bei KI-Diensten",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-zuerich-velorouten",
+      "section": "Zürich & Regionen",
+      "headline": "Zürcher Gemeinderat will Schleichverkehr auf Velorouten unterbinden",
+      "summary": "Der Zürcher Gemeinderat hat am Mittwochabend ein Postulat der Grünen überwiesen, das bauliche Massnahmen gegen motorisierten Durchgangsverkehr auf den Velovorzugsrouten verlangt, etwa modale Filter, Diagonalsperren oder Filterbewilligungen. Anwohnende sowie Zubringer-, Liefer- und Rettungsdienste sollen weiterhin zufahren können; unterstützt wurde der Vorstoss von SP und GLP. FDP, SVP und Mitte lehnten ihn ab und verwiesen auf Kosten, das gesamte Verkehrssystem und Tempo 50 auf den Hauptachsen. Von den bis 2031 geforderten mindestens 50 Kilometern Vorzugsrouten sind laut NZZ bisher 7,7 Kilometer umgesetzt; der Stadtrat muss die Massnahmen nun prüfen.",
+      "sources": [
+        {
+          "name": "Keystone-SDA via swissinfo.ch: Zürcher Parlament will Schleichverkehr auf Velorouten stoppen",
+          "url": "https://www.swissinfo.ch/ger/z%C3%BCrcher-parlament-will-schleichverkehr-auf-velorouten-stoppen/92478306",
+          "published_at": "2026-12-02T20:44:11+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "NZZ (Paywall möglich): Zürcher Linke wollen Durchgangsverkehr von Velovorzugsrouten verbannen",
+          "url": "https://www.nzz.ch/zuerich/zuercher-linke-wollen-durchgangsverkehr-von-velovorzugsrouten-verbannen-ld.10079735",
+          "published_at": "2026-12-03T05:05:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-03-morning/regionen-zuerich-velorouten-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: eine Quartierstrasse mit grünem Velostreifen und Pollern, die Autos den Durchgang versperren, ein Velofahrer ohne Gesicht fährt durch.",
+        "caption": "Symbolbild zu den Zürcher Velovorzugsrouten",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-zuerich-welle-textil",
+      "section": "Zürich & Regionen",
+      "headline": "Stadt Zürich: Surfwelle wird geprüft, Textilsammlung geht an ERZ",
+      "summary": "Der Zürcher Gemeinderat hat den Stadtrat beauftragt, die Machbarkeit einer stehenden Welle zum Surfen im Limmatkanal vertieft abzuklären; eine ursprüngliche Motion für einen Baukredit wurde dafür in ein Postulat umgewandelt. SP, GLP und Mitte unterstützten das Anliegen, Grüne, SVP und AL lehnten es mit Verweis auf Natur und Nutzungsdruck an der Limmat ab. In derselben Sitzung bewilligte das Parlament mit 62 zu 59 Stimmen einen Kredit von 3,8 Millionen Franken, mit dem Entsorgung + Recycling Zürich die Sammlung von Alttextilien selbst übernimmt. Vorgesehen sind unter anderem 240 barrierefreie Container und zwei Elektro-Lastwagen; Bürgerliche und GLP kritisierten die Kosten.",
+      "sources": [
+        {
+          "name": "Keystone-SDA via swissinfo.ch: Stadtzürcher Parlament verlangt Prüfung einer stehenden Welle",
+          "url": "https://www.swissinfo.ch/ger/stadtz%c3%bcrcher-parlament-verlangt-pr%c3%bcfung-einer-stehenden-welle/92478644",
+          "published_at": "2026-12-02T21:28:43+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Keystone-SDA via swissinfo.ch: Zürich organisiert Textilsammlung für 3,8 Millionen Franken neu",
+          "url": "https://www.swissinfo.ch/ger/z%C3%BCrich-organisiert-textilsammlung-f%C3%BCr-3,8-millionen-franken-neu/92478132",
+          "published_at": "2026-12-02T20:00:57+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-03-morning/regionen-zuerich-welle-textil-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: eine stilisierte Flusswelle mit einem Surfbrett, am Ufer ein Altkleidercontainer mit einem gefalteten Pullover.",
+        "caption": "Symbolbild zu Surfwelle und Textilsammlung",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "gesellschaft-clooney-dreh",
+      "section": "Zürich & Regionen",
+      "headline": "George Clooney dreht in der Zürcher Altstadt",
+      "summary": "Der US-Schauspieler George Clooney hat am Mittwoch in der Zürcher Altstadt Filmszenen gedreht, unter anderem am Rennweg, auf dem Lindenhof und bei der Münsterbrücke. Laut Medienberichten war auch die Schauspielerin Annette Bening am Set, die Crew hatte am Münzplatz Zelte für Maske und Catering aufgebaut. Offiziell bestätigt ist das Projekt nicht; Berichten zufolge deutet vieles auf das Drama «In Love» hin.",
+      "sources": [
+        {
+          "name": "SRF: George Clooney dreht in Zürichs Altstadt",
+          "url": "https://www.srf.ch/news/schweiz/hollywood-in-der-schweiz-george-clooney-dreht-in-zuerichs-altstadt",
+          "published_at": null,
+          "updated_at": null
+        },
+        {
+          "name": "20 Minuten: George Clooney dreht in der Zürcher Altstadt",
+          "url": "https://www.20min.ch/story/george-clooney-dreht-in-zuerich-hollywoodstar-filmt-mitten-in-der-altstadt-103677654",
+          "published_at": "2026-12-02T13:21:08+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-03-morning/gesellschaft-clooney-dreh-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: eine Filmkamera auf Stativ, eine leere Filmklappe und ein Regiestuhl auf einer verschneiten Altstadtgasse.",
+        "caption": "Symbolbild zu Dreharbeiten in der Altstadt",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-cup-achtelfinal",
+      "section": "Sport",
+      "headline": "Cup-Achtelfinals: YB schlägt Basel 4:0, Sion und Luzern scheitern",
+      "summary": "Die Young Boys haben den FC Basel im Achtelfinal des Schweizer Cups mit 4:0 besiegt, nachdem Basels Kazeem Olaigbe bereits in der 8. Minute nach VAR-Konsultation die Rote Karte gesehen hatte. Challenge-League-Leader Stade-Lausanne-Ouchy warf Sion mit 3:2 aus dem Wettbewerb, Wil gewann 2:1 gegen Luzern, und Thun setzte sich in Yverdon dank drei Toren von Noah Christoffersson mit 3:2 nach Verlängerung durch. Lugano siegte in St. Gallen nach Rückstand. In den Viertelfinals vom 2. bis 4. Februar trifft Brühl auf YB, SLO auf Thun und Wil auf Lugano; der Sieger der Partie Xamax–Servette vom Donnerstag empfängt Lausanne-Sport.",
+      "sources": [
+        {
+          "name": "SRF Sport: SLO schockt Sion, Christoffersson rettet Thun, Wil schlägt Luzern",
+          "url": "https://www.srf.ch/sport/fussball/schweizer-cup/achtelfinals-schweizer-cup-slo-schockt-sion-christoffersson-rettet-thun-wil-schlaegt-luzern",
+          "published_at": null,
+          "updated_at": null
+        },
+        {
+          "name": "SRF Sport: Auslosung der Cup-Viertelfinals",
+          "url": "https://www.srf.ch/sport/fussball/schweizer-cup/auslosung-cup-viertelfinals-yb-und-lugano-mit-losglueck-westschweizer-derby-gegner-gesucht",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-03-morning/sport-cup-achtelfinal-1024-r01.jpg",
+        "alt": "KI-generiertes symbolisches Bild im Fotostil: ein weisser Fussball auf Rasen in einem leeren, generischen Stadion unter Flutlicht.",
+        "caption": "Symbolbild zu den Cup-Achtelfinals",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-ponti-bronze",
+      "section": "Sport",
+      "headline": "Kurzbahn-WM: Noè Ponti gewinnt Bronze über 50 m Schmetterling",
+      "summary": "Noè Ponti hat an der Kurzbahn-WM in Peking über 50 m Schmetterling die Bronzemedaille gewonnen. Der 25-jährige Tessiner schlug nach 21,45 Sekunden an, hinter Jegor Kornew (21,31) und dem US-Amerikaner Ilya Kharun (21,36); als Titelverteidiger verpasste er seine Bestzeit um 13 Hundertstel. Es ist Pontis siebte WM-Medaille auf der Kurzbahn. Antoine Viquerat schwamm über 100 m Brust Schweizer Rekord, schied aber im Halbfinal aus.",
+      "sources": [
+        {
+          "name": "SRF Sport: Ponti schwimmt zu Bronze, Viquerat im Halbfinal draussen",
+          "url": "https://www.srf.ch/sport/mehr-sport/schwimmen/kurzbahn-wm-in-peking-2-tag-ponti-schwimmt-zu-bronze-viquerat-im-halbfinal-draussen",
+          "published_at": null,
+          "updated_at": null
+        },
+        {
+          "name": "20 Minuten: Ponti holt in Peking Bronze über 50 m Schmetterling",
+          "url": "https://www.20min.ch/story/peking-ponti-feiert-wm-bronze-ueber-50-m-schmetterling-103677657",
+          "published_at": "2026-12-02T13:37:38+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-03-morning/sport-ponti-bronze-1024-r01.jpg",
+        "alt": "KI-generiertes symbolisches Bild im Fotostil: ein leeres Hallenschwimmbecken mit Bahnleinen, im Vordergrund eine Bronzemedaille auf einem Startblock.",
+        "caption": "Symbolbild zur Kurzbahn-WM",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    }
+  ],
+  "handoff": {
+    "edition_id": "2026-12-03-morning",
+    "revision": 1,
+    "research_completed_at": "2026-12-03T06:51:55+01:00",
+    "ready_at": "2026-12-03T06:55:29+01:00",
+    "content_hash": "sha256:a10c52d9075a2b978ffeb12218495dd913d455cf44029fe8826a827fc9b940bc",
+    "image_rights": {
+      "politik-osze-lugano": {
+        "rights": "ai_generated_own"
+      },
+      "politik-jsvp-junge-tat": {
+        "rights": "ai_generated_own"
+      },
+      "politik-thomas-burgener": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-ubs-grassley": {
+        "rights": "ai_generated_own"
+      },
+      "gesellschaft-datenschutz-ki": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-zuerich-velorouten": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-zuerich-welle-textil": {
+        "rights": "ai_generated_own"
+      },
+      "gesellschaft-clooney-dreh": {
+        "rights": "ai_generated_own"
+      },
+      "sport-cup-achtelfinal": {
+        "rights": "ai_generated_own"
+      },
+      "sport-ponti-bronze": {
+        "rights": "ai_generated_own"
+      }
+    },
+    "media": {
+      "politik-osze-lugano": {
+        "path": "media/politik-osze-lugano-1024-r01.jpg",
+        "sha256": "1b6517ff937a6de2bb8ec4181c612117c2df5cba7b80f73689254218b0c49d72",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-03T06:55:29+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-03T06:52:45+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/11dee33f4bb60db1bdc358bb4a628591be6d726b456dc95ae8b0cc268e16ae49.jpg",
+        "original_sha256": "11dee33f4bb60db1bdc358bb4a628591be6d726b456dc95ae8b0cc268e16ae49",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style, 4:3. A large round conference table seen from above with many empty chairs, small abstract unmarked flags as plain coloured rectangles, a white dove and a stylised outline map of Europe in the background. No real people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-jsvp-junge-tat": {
+        "path": "media/politik-jsvp-junge-tat-1024-r01.jpg",
+        "sha256": "a7b6d25b1092b26d27e1ba579209e8ff6379a6292eefc0def18c707f3866e996",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-03T06:55:29+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-03T06:52:47+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/72e2ed76c0572388f9637f58075c96008d3e95a4ec607458e47e1ac38c0ecf90.jpg",
+        "original_sha256": "72e2ed76c0572388f9637f58075c96008d3e95a4ec607458e47e1ac38c0ecf90",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style, 4:3. A smartphone showing abstract blank chat bubbles, next to printed email pages and a large magnifying glass examining them, on a desk. No real people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-thomas-burgener": {
+        "path": "media/politik-thomas-burgener-1024-r01.jpg",
+        "sha256": "00349b21db797cab0bfc028ca72913a6f6eb8eb1e2a7e984ff138aea0d714840",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-03T06:55:29+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-03T06:52:56+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/319b55f5d68da6f98bd60f64fb1780bdf57b1f7ddf4c9901fe5d0181c2954081.jpg",
+        "original_sha256": "319b55f5d68da6f98bd60f64fb1780bdf57b1f7ddf4c9901fe5d0181c2954081",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style, 4:3. A respectful memorial still life: a lit white candle, a single white lily and a classic felt hat resting on a table, soft alpine mountain silhouette in the background. No real people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-ubs-grassley": {
+        "path": "media/wirtschaft-ubs-grassley-1024-r01.jpg",
+        "sha256": "84cd3b42b0d976f915cc5e446ef5e0047ac4ed473f8dde657811412de2cbc1e6",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-03T06:55:29+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-03T06:53:00+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/0c52d315f47fcc9fe9e8c2d7f0a5a691c110e65c59eb553859524a6e793f36b3.jpg",
+        "original_sha256": "0c52d315f47fcc9fe9e8c2d7f0a5a691c110e65c59eb553859524a6e793f36b3",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style, 4:3. A generic classical bank building facade with columns, a large magnifying glass hovering over it, archive boxes and an official document with a blank wax seal in the foreground. No real people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "gesellschaft-datenschutz-ki": {
+        "path": "media/gesellschaft-datenschutz-ki-1024-r01.jpg",
+        "sha256": "f411cd00e010627dcd1c8ab1667bdeb283cdab86103c758ccffce47433ba6578",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-03T06:55:29+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-03T06:53:09+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/0ba569fc3d3edc82894f4021bb93479917817518f1ef70e50e4df2eeb28381fb.jpg",
+        "original_sha256": "0ba569fc3d3edc82894f4021bb93479917817518f1ef70e50e4df2eeb28381fb",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style, 4:3. A large padlock in front of an abstract AI chat window, surrounded by simple icons for a heart (health data), a photo frame and a microphone, data streams flowing into the window. No real people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-zuerich-velorouten": {
+        "path": "media/regionen-zuerich-velorouten-1024-r01.jpg",
+        "sha256": "0e96e95b32075c492300faa5e4ab871486121ec3b3758acb363a0c2c3980ec1a",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-03T06:55:29+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-03T06:53:22+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/22c7ba31c1db99829d979639c5f7317047a0c7bef77fe56e6f6a261c44c01af8.jpg",
+        "original_sha256": "22c7ba31c1db99829d979639c5f7317047a0c7bef77fe56e6f6a261c44c01af8",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style, 4:3. A quiet residential street with a wide green-painted bicycle lane, a row of bollards blocking car through-traffic, a simple faceless cyclist silhouette riding through while a car turns away. No real people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-zuerich-welle-textil": {
+        "path": "media/regionen-zuerich-welle-textil-1024-r01.jpg",
+        "sha256": "a84db8a4b65ec34d2bce270d9e0b10d470ac8626e050bbc6140eec2a4ed00560",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-03T06:55:29+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-03T06:53:22+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/026993df4cabf65221975f3ba1d0b34c5b9d35f5cd843a2ebbceb3b51af3b4d0.jpg",
+        "original_sha256": "026993df4cabf65221975f3ba1d0b34c5b9d35f5cd843a2ebbceb3b51af3b4d0",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style, 4:3. A stylised standing river wave with a lone surfboard floating on it, and on the riverbank a simple clothing recycling container with a folded sweater beside it. No real people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "gesellschaft-clooney-dreh": {
+        "path": "media/gesellschaft-clooney-dreh-1024-r01.jpg",
+        "sha256": "a8ab0cf5da67631e0967c19e1df25ac4605b7e49e1b1ff3a8958efbcc028e970",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-03T06:55:29+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-03T06:53:35+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/211be92f1be2a085eb98bebfc8a827537b84de77769d7497a8ea7cd696303a83.jpg",
+        "original_sha256": "211be92f1be2a085eb98bebfc8a827537b84de77769d7497a8ea7cd696303a83",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style, 4:3. A professional film camera on a tripod, a blank clapperboard and a director's chair on a cobblestone lane with generic snowy old-town rooftops and warm winter lights. No real people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-cup-achtelfinal": {
+        "path": "media/sport-cup-achtelfinal-1024-r01.jpg",
+        "sha256": "a9bb2790c33daeeb6a887ca4a4cf99da4f753be26c29dcd931e3f79c9721172a",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-03T06:55:29+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-03T06:53:31+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/5a4546d54d8c003bb74a5a68ffee6b1fd0ad96bc126594a83209f6d56da661ea.jpg",
+        "original_sha256": "5a4546d54d8c003bb74a5a68ffee6b1fd0ad96bc126594a83209f6d56da661ea",
+        "reused": false,
+        "style": "photo-realistic",
+        "prompt": "Photorealistic, natural light, 4:3, editorial stock-photo look. A white football resting on freshly cut green grass in an empty generic stadium at night under bright floodlights, shallow depth of field, empty stands blurred in the background. No real people, no faces, no text, no letters, no numbers, no logos. No flags, no club colours.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-ponti-bronze": {
+        "path": "media/sport-ponti-bronze-1024-r01.jpg",
+        "sha256": "259f7dcfd82d421922bc0b1d0d5001aecf68ebc20794bc233882b73c63c5e3db",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-03T06:55:29+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-03T06:53:43+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/75f6d0120244b72d8f92819f0d754d3981fba27367bb6e5d2548b1d096f0b61a.jpg",
+        "original_sha256": "75f6d0120244b72d8f92819f0d754d3981fba27367bb6e5d2548b1d096f0b61a",
+        "reused": false,
+        "style": "photo-realistic",
+        "prompt": "Photorealistic, natural light, 4:3, editorial stock-photo look. An empty indoor competition swimming pool with lane ropes and calm blue water, a bronze medal with a plain ribbon lying on the edge of a starting block in the foreground, shallow depth of field. No real people, no faces, no text, no letters, no numbers, no logos. No flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      }
+    }
+  }
+}
