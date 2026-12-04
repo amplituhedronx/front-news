@@ -1,0 +1,562 @@
+{
+  "schema_version": "1.0",
+  "edition": "morning",
+  "published_at": "2026-12-04T07:05:33+01:00",
+  "language": "de-CH",
+  "publish": true,
+  "items": [
+    {
+      "id": "wirtschaft-roche-hackerangriff",
+      "section": "Wirtschaft",
+      "headline": "Hackergruppe behauptet Datendiebstahl bei Roche",
+      "summary": "Die Hackergruppe Inception gibt an, beim Basler Pharmakonzern Roche Daten von rund drei Millionen Patientinnen und Patienten sowie von Mitarbeitenden, medizinischem Fachpersonal und Partnern erbeutet zu haben. Den Eintrag stellte die Gruppe laut den CH-Media-Zeitungen bereits am Montag ins Darknet und drohte mit einer Veröffentlichung der Daten am Freitag. Roche bestätigt, Kenntnis von Berichten über einen möglichen Cybersecurity-Vorfall zu haben und interne sowie externe IT-Sicherheitsfachleute beigezogen zu haben; einen Datenabfluss bestätigt das Unternehmen bisher nicht. Die Versorgung mit Medikamenten und Diagnostiklösungen sei weiterhin sichergestellt, weitere Informationen sollen zu gegebener Zeit folgen.",
+      "sources": [
+        {
+          "name": "20 Minuten: Gruppe will Roche gehackt haben",
+          "url": "https://www.20min.ch/story/inception-daten-von-3-millionen-patienten-gruppe-will-roche-gehackt-haben-103678604",
+          "published_at": "2026-12-03T20:39:49+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "NZZ (Paywall möglich), Meldungen Wirtschaft: Roche prüft Berichte über Cyberangriff",
+          "url": "https://www.nzz.ch/wirtschaft/wirtschaft-die-neuesten-meldungen-ld.10075772",
+          "published_at": null,
+          "updated_at": "2026-12-03T21:34:03+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-04-morning/wirtschaft-roche-hackerangriff-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: ein abstraktes Computernetzwerk, in dem ein Roboterarm ein gesprungenes Vorhängeschloss an einem Server bearbeitet.",
+        "caption": "Symbolbild zum mutmasslichen Hackerangriff auf Roche",
+        "credit": "Front News",
+        "status": "ready"
+      },
+      "lead": true
+    },
+    {
+      "id": "politik-bundesratswahl-romands",
+      "section": "Politik",
+      "headline": "Bundesratswahl: Streit um Westschweizer Vertretung hält an",
+      "summary": "Wenige Tage vor der Wahl der Nachfolge von Bundesrat Guy Parmelin am 9. Dezember dreht sich die Debatte weiter um die fehlende Westschweizer Kandidatur auf dem SVP-Ticket mit Thomas Aeschi und Michael Graber. Wieder im Gespräch ist der Berner Regierungspräsident Pierre Alain Schnegg, ein französischsprachiger Bernjurassier; die Waadtländer FDP-Nationalrätin Jacqueline de Quattro sagte, er werde in der Westschweiz nicht als Romand wahrgenommen, was die frankophone Delegation des bernischen Grossen Rats als falsch und verletzend zurückweist. Zudem löste SVP-Nationalrat Andreas Glarner Kritik aus, weil er in einem Interview mit der «Weltwoche» unzufriedene Romands mit «Muslimen» verglich, die «immer am Klagen und am Jammern» seien. Schnegg selbst äussert sich nicht zu allfälligen Ambitionen.",
+      "sources": [
+        {
+          "name": "SRF: Streit um Schneggs Identität – wer gilt als Romand?",
+          "url": "https://www.srf.ch/news/schweiz/vertretung-im-bundesrat-streit-um-schneggs-identitaet-wer-gilt-als-romand",
+          "published_at": "2026-12-04T05:48:52+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Blick: Glarner vergleicht die Romands mit nörgelnden Muslimen",
+          "url": "https://www.blick.ch/politik/svp-glarner-vergleicht-die-romands-mit-noergelnden-muslimen/tnkcs2j",
+          "published_at": null,
+          "updated_at": null
+        },
+        {
+          "name": "admin.ch: Bundesratswahl vom 9. Dezember 2026",
+          "url": "https://www.admin.ch/en/federal-council-elections-9-december-2026",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-04-morning/politik-bundesratswahl-romands-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: zwei leere Stühle vor einem stilisierten halbrunden Ratssaal mit Wahlzetteln.",
+        "caption": "Symbolbild zur Bundesratswahl",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "politik-visa-russen",
+      "section": "Politik",
+      "headline": "Schweiz will Visavergabe an Russen weiter einschränken",
+      "summary": "Am Treffen der EU-Innenministerinnen und -minister in Brüssel haben sich die Schengen-Staaten am Donnerstag für restriktivere Visaregeln für russische Staatsangehörige ausgesprochen. Bundesrat Beat Jans, der wegen der Schengen-Assoziierung teilnahm, äusserte die grundsätzliche Unterstützung der Schweiz und kündigte an, die Schweizer Vergabepraxis vor allem bei Touristenvisa weiter zu verschärfen; der Bundesrat prüft zusätzliche Reduktionen. Laut dem irischen Innenminister Jim O'Callaghan soll die Zahl der Visa begrenzt werden, zudem sind Einschränkungen für Personen mit nicht-biometrischen Pässen und Einreiseverbote für Sicherheitsrisiken über das Schengener Informationssystem vorgesehen. Am Treffen wurde ausserdem bekannt, dass sich das Reisegenehmigungssystem ETIAS auf Ende 2027 verzögert.",
+      "sources": [
+        {
+          "name": "EJPD: Bundesrat Beat Jans am Treffen der EU-Innenminister in Brüssel",
+          "url": "https://www.ejpd.admin.ch/de/newnsb/mjaBCLvqxFfp",
+          "published_at": null,
+          "updated_at": null
+        },
+        {
+          "name": "Nau.ch (Keystone-SDA): Schweiz und EU wollen restriktivere Visa-Regeln für Russen",
+          "url": "https://www.nau.ch/news/europa/schweiz-und-eu-wollen-restriktivere-visa-regeln-fur-russen-67210690",
+          "published_at": "2026-12-03T12:59:12+01:00",
+          "updated_at": "2026-12-03T13:06:24+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-04-morning/politik-visa-russen-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: ein leeres Abfluggate in einer Flughafenhalle, draussen ein unmarkiertes Flugzeug, eine Anzeigetafel ohne Schrift.",
+        "caption": "Symbolbild zur Visapolitik im Schengen-Raum",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wirtschaft-strompreise-dunkelflaute",
+      "section": "Wirtschaft",
+      "headline": "Dunkelflaute treibt Strompreise in Europa in die Höhe",
+      "summary": "Die Grosshandelspreise für Strom sind am Donnerstag in Europa stark gestiegen; in Deutschland kostete die Megawattstunde in den Abendstunden knapp 1000 Euro, so viel wie zuletzt vor rund 20 Jahren. Auch in der Schweiz ist Strom derzeit sehr teuer. Grund ist laut SRF eine sogenannte Dunkelflaute: Der Wind ist im Lauf des Tages weitgehend eingeschlafen, die gut 30'000 Windräder in Deutschland lieferten kaum Strom, und nach Sonnenuntergang fällt auch die Solarproduktion weg. Zusätzlich treiben wenig gefüllte deutsche Gasspeicher, hohe Gaspreise und die vergleichsweise kalte Witterung mit entsprechend hoher Nachfrage die Preise.",
+      "sources": [
+        {
+          "name": "SRF: Warum Europas Strompreise gerade durch die Decke gehen",
+          "url": "https://www.srf.ch/news/wirtschaft/situation-dunkelflaute-warum-europas-strompreise-gerade-durch-die-decke-gehen",
+          "published_at": "2026-12-03T19:55:21+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "photo",
+        "src": "assets/editions/2026-12-04-morning/wirtschaft-strompreise-dunkelflaute-1024-r01.jpg",
+        "alt": "Foto: verschneites Feld bei Nacht, im Hintergrund Windkraftanlagen mit roten Warnlichtern vor dunklem Himmel.",
+        "caption": "Windpark bei Nacht (Symbolbild, Aufnahme aus Deutschland 2012)",
+        "credit": "Windradfreak / Wikimedia Commons, CC BY-SA 3.0 DE",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-bernexpo-festhalle",
+      "section": "Zürich & Regionen",
+      "headline": "Bernexpo verkauft Anteile an der neuen Festhalle",
+      "summary": "Die Betreiberin der 2025 eröffneten Berner Festhalle, Bernexpo, ist finanziell unter Druck und hatte im Frühling ihre Gläubiger um Aufschub gebeten. Die Stadt Bern gewährt mehr Zeit für Mieten und Gebühren und wandelt Schulden von gut einer Million Franken in ein Überbrückungsdarlehen um, wie sie diese Woche mitteilte. Laut Recherchen von SRF hat Bernexpo zudem Aktien der Messepark AG verkauft, zu der auch die Festhalle gehört: Das Energieunternehmen BKW erhöhte seinen Anteil von 10 auf 12 Prozent, was rund 1,4 Millionen Franken einbringt. Die BKW erklärte, dies helfe Bernexpo, ihre Liquidität sicherzustellen.",
+      "sources": [
+        {
+          "name": "SRF: Bernexpo in Schieflage – neuer Festhalle stand das Wasser bis zum Hals",
+          "url": "https://www.srf.ch/news/schweiz/bernexpo-in-schieflage-neuer-berner-festhalle-stand-das-wasser-bis-zum-hals",
+          "published_at": "2026-12-04T05:56:28+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "photo",
+        "src": "assets/editions/2026-12-04-morning/regionen-bernexpo-festhalle-1024-r01.jpg",
+        "alt": "Foto: die Festhalle der Bernexpo in Bern, ein grosser quaderförmiger Bau mit hellbrauner Lamellenfassade und einem langen Vordach.",
+        "caption": "Die Festhalle der Bernexpo in Bern (Aufnahme Juli 2025)",
+        "credit": "Urs Schönholzer / Wikimedia Commons, CC BY 4.0",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-disney-zuerich",
+      "section": "Zürich & Regionen",
+      "headline": "Disney plant Büros in der Zürcher Fraumünsterpost",
+      "summary": "Der Unterhaltungskonzern Disney will offenbar neue Büros in der Fraumünsterpost in der Zürcher Innenstadt beziehen. Das geht laut «Tages-Anzeiger» aus einem Baugesuch hervor; die Flächen bieten Platz für rund 190 Arbeitsplätze, die Miete dürfte gemäss der Zeitung bei rund 3 Millionen Franken liegen. Disney betreibt in Zürich seit 2008 ein Forschungslabor, das eng mit der ETH zusammenarbeitet und Technologien für Film und Freizeitparks entwickelt. Im selben Gebäude plant bereits das KI-Unternehmen Anthropic Büros.",
+      "sources": [
+        {
+          "name": "Tages-Anzeiger (Paywall): Disney plant Büros in Zürichs Fraumünsterpost",
+          "url": "https://www.tagesanzeiger.ch/disney-plant-in-zuerich-bueros-in-der-fraumuensterpost-260007498069",
+          "published_at": "2026-12-04T05:42:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-04-morning/regionen-disney-zuerich-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: ein historisches Steingebäude an einem Fluss, aus dessen Fenstern Laptops und leuchtende Netzwerklinien ragen.",
+        "caption": "Symbolbild zu neuen Tech-Büros in Zürich",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-burgunderblutalge",
+      "section": "Zürich & Regionen",
+      "headline": "Burgunderblutalge färbt Ufer von Mittellandseen rot",
+      "summary": "In mehreren Mittellandseen, darunter der Zürichsee und der Hallwilersee, steht die Burgunderblutalge derzeit in starker Blüte. Das Cyanobakterium sammelt sich bei windstillem Wetter an der Wasseroberfläche und bildet rötliche Schlieren, Flocken oder Teppiche; laut «Tages-Anzeiger» ist die Blüte eine Folge des heissen und trockenen Sommers. Weil dabei Giftstoffe freigesetzt werden können, empfiehlt der Kanton Zürich, nur in klarem Wasser zu schwimmen, Verfärbungen zu meiden, kein Seewasser zu schlucken und danach zu duschen. Mögliche Folgen eines Kontakts sind Hautreizungen, Übelkeit oder allergische Reaktionen; auch für Hunde gelten die Ansammlungen als gefährlich.",
+      "sources": [
+        {
+          "name": "Tages-Anzeiger (Paywall): Giftige Bakterien färben Schweizer Seeufer blutrot",
+          "url": "https://www.tagesanzeiger.ch/zuerichsee-burgunderblutalge-faerbt-seeufer-rot-517056408750",
+          "published_at": "2026-12-04T05:47:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Zürich24: Rote Algen im Zürichsee – das sollten Schwimmer wissen",
+          "url": "https://www.zuerich24.ch/articles/423180-rote-algen-im-zuerichsee-das-sollten-schwimmer-wissen",
+          "published_at": null,
+          "updated_at": null
+        },
+        {
+          "name": "Kanton Zürich: Informationen zu Blaualgen",
+          "url": "https://www.zh.ch/de/gesundheit/lebensmittel-gebrauchsgegenstaende/gebrauchsgegenstaende/bade-duschwasser/blaualgen.html",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "photo",
+        "src": "assets/editions/2026-12-04-morning/regionen-burgunderblutalge-1024-r01.jpg",
+        "alt": "Foto unter dem Mikroskop: fadenförmige, schlaufenartig gebogene Zellketten der Burgunderblutalge auf hellem Hintergrund.",
+        "caption": "Burgunderblutalge (Planktothrix rubescens) unter dem Mikroskop",
+        "credit": "Kristian Peters / Wikimedia Commons, CC BY-SA 3.0",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "gesellschaft-gosnow-skilager",
+      "section": "Gesellschaft",
+      "headline": "Rekord bei Schneesportlagern über GoSnow",
+      "summary": "Über die Plattform GoSnow.ch der Schneesportinitiative Schweiz sind für die Wintersaison 2026/27 insgesamt 403 Schneesportlager mit 19'717 Schülerinnen und Schülern gebucht, so viele wie noch nie seit der ersten Lagersaison 2015/16. Im Vorjahr waren es rund 17'500 Teilnehmende, was einem Plus von etwa 10 Prozent entspricht. Auffällig ist der Trend zu grösseren Lagern: 24 Lager zählen 100 oder mehr Teilnehmende, das grösste 340, und die durchschnittliche Lagergrösse steigt auf rund 49 Personen. Die meisten Lager stammen aus den Kantonen Bern und Genf, beliebtester Lagerkanton bleibt das Wallis vor Bern und Graubünden.",
+      "sources": [
+        {
+          "name": "Tages-Anzeiger (Paywall): Über 19'000 Schulkinder fahren mit GoSnow ins Skilager",
+          "url": "https://www.tagesanzeiger.ch/gosnow-rekord-mit-403-skilagern-in-der-wintersaison-2026-27-354742770763",
+          "published_at": "2026-12-03T18:33:40+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "sportbiz: Neuer Rekord – GoSnow bringt über 19'000 Kinder ins Schneesportlager",
+          "url": "https://sportbiz.ch/news/neuer-rekord-gosnow-bringt-uber-19000-kinder-ins-schneesportlager/",
+          "published_at": "2026-12-03T00:00:00+01:00",
+          "updated_at": "2026-12-03T15:49:18+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-04-morning/gesellschaft-gosnow-skilager-1024-r01.jpg",
+        "alt": "KI-generiertes Symbolbild im Fotostil: tiefer Pulverschnee auf einer leeren Skipiste unter blauem Himmel, verschneite Tannen und allgemeine Berge.",
+        "caption": "Symbolbild zu Schneesportlagern",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-cup-viertelfinal",
+      "section": "Sport",
+      "headline": "Servette komplettiert Cup-Viertelfinals – Brühl empfängt YB",
+      "summary": "Servette hat sich als letztes Team für die Viertelfinals des Schweizer Cups qualifiziert: Die Genfer gewannen am Donnerstag beim Challenge-League-Klub Xamax mit 3:0, nach zwei Toren von Samuel Mraz (13., 24.) und einem von Jesper Karlsson (33.). Die anschliessende Auslosung ergab die Partien Brühl gegen die Young Boys, Stade-Lausanne-Ouchy gegen Thun, Wil gegen Lugano sowie Servette gegen Lausanne-Sport. Der Promotion-League-Klub Brühl hatte im Achtelfinal Aarau ausgeschaltet.",
+      "sources": [
+        {
+          "name": "SRF Sport: Servette sorgt früh für klare Verhältnisse und ist weiter",
+          "url": "https://www.srf.ch/sport/fussball/schweizer-cup/letzter-cup-achtelfinal-servette-sorgt-frueh-fuer-klare-verhaeltnisse-und-ist-weiter",
+          "published_at": "2026-12-03T22:20:36+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "SRF Sport: Auslosung der Cup-Viertelfinals",
+          "url": "https://www.srf.ch/sport/fussball/schweizer-cup/auslosung-cup-viertelfinals-yb-und-lugano-mit-losglueck-lausanne-trifft-auf-servette",
+          "published_at": "2026-12-03T22:20:30+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-04-morning/sport-cup-viertelfinal-1024-r01.jpg",
+        "alt": "KI-generiertes Symbolbild im Fotostil: ein weisser Fussball auf Rasen in einem leeren, generischen Stadion unter Flutlicht.",
+        "caption": "Symbolbild zum Schweizer Cup",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-beaver-creek-abgesagt",
+      "section": "Sport",
+      "headline": "Erste Männer-Abfahrt in Beaver Creek wegen Neuschnee abgesagt",
+      "summary": "Der Speed-Auftakt der Ski-Weltcup-Männer verzögert sich erneut: Die für Donnerstag geplante Abfahrt auf der «Birds of Prey» in Beaver Creek (USA) wurde nach zwei Verschiebungen um je eine Stunde um 18 Uhr Schweizer Zeit abgesagt. Nach starkem Schneefall in der Nacht gelang es den Organisatoren nicht, die Piste rechtzeitig rennbereit zu machen; bereits in Copper Mountain hatte Schneefall das Programm am vergangenen Samstag beeinträchtigt. Die Speed-Saison soll nun am Freitag um 19 Uhr Schweizer Zeit mit einer Abfahrt in Beaver Creek beginnen, bei voraussichtlich besserem Wetter.",
+      "sources": [
+        {
+          "name": "SRF Sport: Speed-Auftakt erneut vertagt – Abfahrt in Beaver Creek abgesagt",
+          "url": "https://www.srf.ch/sport/ski-alpin/weltcup-maenner/zu-viel-neuschnee-speed-auftakt-erneut-vertagt-abfahrt-in-beaver-creek-abgesagt",
+          "published_at": "2026-12-03T18:22:03+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-04-morning/sport-beaver-creek-abgesagt-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: rote und blaue Torstangen auf einer steilen, leeren Piste im Nebel.",
+        "caption": "Symbolbild zum Ski-Weltcup",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    }
+  ],
+  "handoff": {
+    "edition_id": "2026-12-04-morning",
+    "revision": 1,
+    "research_completed_at": "2026-12-04T06:58:56+01:00",
+    "ready_at": "2026-12-04T07:05:33+01:00",
+    "content_hash": "sha256:07aa661c8d1452f67e6b56b33168035b51c5cfc2bca9ff82356675aea7817d30",
+    "image_rights": {
+      "wirtschaft-roche-hackerangriff": {
+        "rights": "ai_generated_own"
+      },
+      "politik-bundesratswahl-romands": {
+        "rights": "ai_generated_own"
+      },
+      "politik-visa-russen": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-strompreise-dunkelflaute": {
+        "rights": "licensed",
+        "license": "CC BY-SA 3.0 de",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+        "attribution": "Windradfreak at German Wikipedia – https://commons.wikimedia.org/wiki/File:Windpark_Neudorf_-_Bei_Nacht.JPG",
+        "verified_at": "2026-12-04T07:04:49+01:00"
+      },
+      "regionen-bernexpo-festhalle": {
+        "rights": "licensed",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "attribution": "Urs Schönholzer – https://commons.wikimedia.org/wiki/File:Festhalle_Bernexpo_Bern_-_pic1.jpg",
+        "verified_at": "2026-12-04T07:04:49+01:00"
+      },
+      "regionen-disney-zuerich": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-burgunderblutalge": {
+        "rights": "licensed",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "attribution": "Kristian Peters (korseby.net) – https://commons.wikimedia.org/wiki/File:Planktothrix_rubescens.jpeg",
+        "verified_at": "2026-12-04T07:04:49+01:00"
+      },
+      "gesellschaft-gosnow-skilager": {
+        "rights": "ai_generated_own"
+      },
+      "sport-cup-viertelfinal": {
+        "rights": "ai_generated_own"
+      },
+      "sport-beaver-creek-abgesagt": {
+        "rights": "ai_generated_own"
+      }
+    },
+    "media": {
+      "wirtschaft-roche-hackerangriff": {
+        "path": "media/wirtschaft-roche-hackerangriff-1024-r01.jpg",
+        "sha256": "6b4cc3b33e4df7963e73ba495efae9064ef4944cf99426f509529e6cc563cb64",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-04T07:05:32+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-02T17:53:19+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/9ccfe2d0530b63720949e260131ba71cb396675dbc2f132a0ae85897b2d7c0f7.jpg",
+        "original_sha256": "9ccfe2d0530b63720949e260131ba71cb396675dbc2f132a0ae85897b2d7c0f7",
+        "reused": true,
+        "reused_from": {
+          "edition_id": "2026-12-02-evening",
+          "handoff_file": "2026-12-02-evening/r01.json",
+          "item_id": "gesellschaft-ki-cyberangriffe"
+        },
+        "reuse_note": "existing AI illustration reused because image generation was unavailable in this run (GenerateImage returned failed_precondition); original file hash re-verified against the provenance recorded in the source edition",
+        "style": "flat illustration",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style, 4:3. An abstract computer network of connected nodes, a stylised robot-like cursor probing a cracked padlock on a server rack. No real people, no faces, no text, no letters, no numbers, no logos."
+      },
+      "politik-bundesratswahl-romands": {
+        "path": "media/politik-bundesratswahl-romands-1024-r01.jpg",
+        "sha256": "0a4a540c5667aaef5544913f45dce714d9b829732c461ca38ac114a3988896c5",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-04T07:05:32+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-02T06:55:16+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/bab230743291dd33c148622ee00a8156fa93079611c96eaa2b8287f24c60df0e.jpg",
+        "original_sha256": "bab230743291dd33c148622ee00a8156fa93079611c96eaa2b8287f24c60df0e",
+        "reused": true,
+        "reused_from": {
+          "edition_id": "2026-12-02-morning",
+          "handoff_file": "2026-12-02-morning/r01.json",
+          "item_id": "politik-br-wahl-hearings-fdp-glp"
+        },
+        "reuse_note": "existing AI illustration reused because image generation was unavailable in this run (GenerateImage returned failed_precondition); original file hash re-verified against the provenance recorded in the source edition",
+        "style": "flat illustration",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style, 4:3. Two empty modern chairs facing a stylised semicircular parliament chamber, a few blank folded ballot papers floating above. No real people, no faces, no text, no letters, no numbers, no logos, no flags with text."
+      },
+      "politik-visa-russen": {
+        "path": "media/politik-visa-russen-1024-r01.jpg",
+        "sha256": "1cdaf395f3ede3d0c8df4206b2c75bb091174d92b9c6d969f958965580dedcd4",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-04T07:05:32+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-11-23",
+        "original_generated_at_note": "date only; the GenerateImage tool returned no generation timestamp (generated shortly before the encode during the 2026-11-23 morning run, Europe/Zurich)",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/673af23c2c7e3451bbb61759bbd88cbe4faf4b8ba0cc0cbf7c6907d88e720413.jpg",
+        "original_sha256": "673af23c2c7e3451bbb61759bbd88cbe4faf4b8ba0cc0cbf7c6907d88e720413",
+        "reused": true,
+        "reused_from": {
+          "edition_id": "2026-11-23-morning",
+          "handoff_file": "2026-11-23-morning/r01.json",
+          "item_id": "verkehr-belgien-streik-swiss-fluege"
+        },
+        "reuse_note": "existing AI illustration reused because image generation was unavailable in this run (GenerateImage returned failed_precondition); original file hash re-verified against the provenance recorded in the source edition",
+        "style": "flat illustration",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern style, 4:3. An airport departure hall with an empty boarding gate, a parked passenger airplane without markings seen through the window on a grey day, a blank departure board with only red and grey blocks. No real people, no faces, no text, no letters, no numbers, no logos, no flags."
+      },
+      "wirtschaft-strompreise-dunkelflaute": {
+        "path": "media/wirtschaft-strompreise-dunkelflaute-1024-r01.jpg",
+        "sha256": "56e9b771c6802a886106cbad9e7d1a9e718e1c57f0420ef332097de7998d383e",
+        "license": "CC BY-SA 3.0 de",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+        "attribution": "Windradfreak at German Wikipedia",
+        "source": "Wikimedia Commons",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Windpark_Neudorf_-_Bei_Nacht.JPG",
+        "source_file_url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Windpark_Neudorf_-_Bei_Nacht.JPG",
+        "source_sha1": "743e4db8e58960aeb34e14d1fc16cd98311d1d02",
+        "source_sha1_note": "matches the sha1 reported by the Wikimedia Commons API for the original upload",
+        "source_date": "2012-01-29",
+        "license_verified_at": "2026-12-04T07:04:49+01:00",
+        "license_verification": "Commons API extmetadata (LicenseShortName, LicenseUrl, Artist) and file description page",
+        "modification": "resized to 1024 px width, re-encoded as JPEG q85; no other changes; derivative shared under the same licence",
+        "created_at": "2026-12-04T07:05:33+01:00",
+        "created_at_meaning": "save/encode time of this derivative file",
+        "reused": false,
+        "credit": "Windradfreak / Wikimedia Commons, CC BY-SA 3.0 DE",
+        "image_rights": "licensed"
+      },
+      "regionen-bernexpo-festhalle": {
+        "path": "media/regionen-bernexpo-festhalle-1024-r01.jpg",
+        "sha256": "c16665824489f7d2da0429580896b570ef230fdf6ea6392e2e563e6496a2a47e",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "attribution": "Urs Schönholzer",
+        "source": "Wikimedia Commons",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Festhalle_Bernexpo_Bern_-_pic1.jpg",
+        "source_file_url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Festhalle_Bernexpo_Bern_-_pic1.jpg",
+        "source_sha1": "1b17d0866039296ca2cd94d20db249daffe58bd0",
+        "source_sha1_note": "matches the sha1 reported by the Wikimedia Commons API for the original upload",
+        "source_date": "2025-07-26",
+        "license_verified_at": "2026-12-04T07:04:49+01:00",
+        "license_verification": "Commons API extmetadata (LicenseShortName, LicenseUrl, Artist) and file description page",
+        "modification": "resized to 1024 px width, re-encoded as JPEG q85; no other changes",
+        "created_at": "2026-12-04T07:05:33+01:00",
+        "created_at_meaning": "save/encode time of this derivative file",
+        "reused": false,
+        "credit": "Urs Schönholzer / Wikimedia Commons, CC BY 4.0",
+        "image_rights": "licensed"
+      },
+      "regionen-disney-zuerich": {
+        "path": "media/regionen-disney-zuerich-1024-r01.jpg",
+        "sha256": "d23f7e6db621a46fa113b7944b743d4d191ec92c83be26d878a622729c63f704",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-04T07:05:33+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-11-26",
+        "original_generated_at_note": "date only; the GenerateImage tool returned no generation timestamp (generated shortly before the encode during the 2026-11-26 morning run, Europe/Zurich)",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/120462649e3a560e6299495157039685c3885ec23b97520533eb505718f9f562.jpg",
+        "original_sha256": "120462649e3a560e6299495157039685c3885ec23b97520533eb505718f9f562",
+        "reused": true,
+        "reused_from": {
+          "edition_id": "2026-11-26-morning",
+          "handoff_file": "2026-11-26-morning/r01.json",
+          "item_id": "wirtschaft-anthropic-zuerich"
+        },
+        "reuse_note": "existing AI illustration reused because image generation was unavailable in this run (GenerateImage returned failed_precondition); original file hash re-verified against the provenance recorded in the source edition",
+        "style": "flat illustration",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern style, 4:3. A historic stone city building beside a river with modern laptops and glowing abstract network lines emerging from its windows, symbolising a technology company moving into an old building. Generic architecture, not a specific real building. No real people, no faces, no text, no letters, no numbers, no logos, no flags."
+      },
+      "regionen-burgunderblutalge": {
+        "path": "media/regionen-burgunderblutalge-1024-r01.jpg",
+        "sha256": "3fea20e8c604a7d3c39158e92aded13dc9d7985a9673ee6c249da23a00d05267",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "attribution": "Kristian Peters (korseby.net)",
+        "source": "Wikimedia Commons",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Planktothrix_rubescens.jpeg",
+        "source_file_url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Planktothrix_rubescens.jpeg",
+        "source_sha1": "b984c1c903c268f6bbb7f6fd6d909d1b71c5b73c",
+        "source_sha1_note": "matches the sha1 reported by the Wikimedia Commons API for the original upload",
+        "source_date": "2009",
+        "license_verified_at": "2026-12-04T07:04:49+01:00",
+        "license_verification": "Commons API extmetadata (LicenseShortName, LicenseUrl, Artist) and file description page",
+        "modification": "resized to 1024 px width, re-encoded as JPEG q85; no other changes; derivative shared under the same licence",
+        "created_at": "2026-12-04T07:05:33+01:00",
+        "created_at_meaning": "save/encode time of this derivative file",
+        "reused": false,
+        "credit": "Kristian Peters / Wikimedia Commons, CC BY-SA 3.0",
+        "image_rights": "licensed"
+      },
+      "gesellschaft-gosnow-skilager": {
+        "path": "media/gesellschaft-gosnow-skilager-1024-r01.jpg",
+        "sha256": "fe93aa4738608422f6eb0511883aa0466facd82ff856071a87b1d85e8326f2d3",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-04T07:05:33+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-11-27",
+        "original_generated_at_note": "date only; the GenerateImage tool returned no generation timestamp (generated shortly before the encode during the 2026-11-27 morning run, Europe/Zurich)",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/e73fad7fcb57d4d8c00fb30581d017a1d48c655fd26a9c2a724c35fc8383fffd.jpg",
+        "original_sha256": "e73fad7fcb57d4d8c00fb30581d017a1d48c655fd26a9c2a724c35fc8383fffd",
+        "reused": true,
+        "reused_from": {
+          "edition_id": "2026-11-27-morning",
+          "handoff_file": "2026-11-27-morning/r01.json",
+          "item_id": "wetter-schnee-alpen-skisaison"
+        },
+        "reuse_note": "existing AI illustration reused because image generation was unavailable in this run (GenerateImage returned failed_precondition); original file hash re-verified against the provenance recorded in the source edition",
+        "style": "photo-like AI image (symbolic)",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own",
+        "prompt": "Photorealistic symbolic stock-style photograph, natural light, shallow depth of field, 4:3. Deep fresh powder snow on an empty alpine ski slope under a blue sky, a snow groomer in the far distance, snow-covered fir trees, generic mountains, no recognisable peak. No real people, no faces, no text, no letters, no numbers, no logos, no flags."
+      },
+      "sport-cup-viertelfinal": {
+        "path": "media/sport-cup-viertelfinal-1024-r01.jpg",
+        "sha256": "a9bb2790c33daeeb6a887ca4a4cf99da4f753be26c29dcd931e3f79c9721172a",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-04T07:05:33+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-03T06:53:31+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/5a4546d54d8c003bb74a5a68ffee6b1fd0ad96bc126594a83209f6d56da661ea.jpg",
+        "original_sha256": "5a4546d54d8c003bb74a5a68ffee6b1fd0ad96bc126594a83209f6d56da661ea",
+        "reused": true,
+        "reused_from": {
+          "edition_id": "2026-12-03-morning",
+          "handoff_file": "2026-12-03-morning/r01.json",
+          "item_id": "sport-cup-achtelfinal"
+        },
+        "reuse_note": "existing AI illustration reused because image generation was unavailable in this run (GenerateImage returned failed_precondition); original file hash re-verified against the provenance recorded in the source edition",
+        "style": "photo-realistic",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own",
+        "prompt": "Photorealistic, natural light, 4:3, editorial stock-photo look. A white football resting on freshly cut green grass in an empty generic stadium at night under bright floodlights, shallow depth of field, empty stands blurred in the background. No real people, no faces, no text, no letters, no numbers, no logos. No flags, no club colours."
+      },
+      "sport-beaver-creek-abgesagt": {
+        "path": "media/sport-beaver-creek-abgesagt-1024-r01.jpg",
+        "sha256": "8578f8a55d39025e03c2fa3001591ad5f639d89398afd7821267022171f17597",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-04T07:05:33+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-11-21",
+        "original_generated_at_note": "date only; the GenerateImage tool returned no generation timestamp (generated shortly before the encode during the 2026-11-21 evening run, Europe/Zurich)",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/833211a182f42e2dd3091fc59bf76eaf23c3137d5d9b5b49838854f5474f5e12.jpg",
+        "original_sha256": "833211a182f42e2dd3091fc59bf76eaf23c3137d5d9b5b49838854f5474f5e12",
+        "reused": true,
+        "reused_from": {
+          "edition_id": "2026-11-21-evening",
+          "handoff_file": "2026-11-21-evening/r01.json",
+          "item_id": "sport-ski-slalom-gurgl-rast"
+        },
+        "reuse_note": "existing AI illustration reused because image generation was unavailable in this run (GenerateImage returned failed_precondition); original file hash re-verified against the provenance recorded in the source edition",
+        "style": "flat illustration",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern style, 4:3. Alternating red and blue slalom poles on a steep empty ski slope in light fog, ski tracks carved in the snow, snowy fir trees on the side. No real people, no faces, no text, no letters, no numbers, no logos, no flags."
+      }
+    }
+  }
+}
