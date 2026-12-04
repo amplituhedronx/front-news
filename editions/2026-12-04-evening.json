@@ -1,0 +1,591 @@
+{
+  "schema_version": "1.0",
+  "edition": "evening",
+  "published_at": "2026-12-04T17:59:01+01:00",
+  "language": "de-CH",
+  "publish": true,
+  "items": [
+    {
+      "id": "politik-asylstrategie",
+      "section": "Politik",
+      "headline": "Bundesrat legt Asylstrategie 2027 mit vorgelagerter Prüfung vor",
+      "summary": "Justizminister Beat Jans hat am Freitag ein Gesetzespaket zur Asylstrategie 2027 in die Vernehmlassung geschickt, die bis im März dauert. Kernstück ist eine höchstens zweijährige Testphase in den Bundesasylzentren: Bei bestimmten Gruppen, etwa Personen aus EU- und Efta-Staaten oder aus Ländern mit tiefer Anerkennungsquote, soll ein Abklärungsgespräch klären, ob überhaupt ein Asylverfahren eröffnet wird; laut Jans dürfte die Testphase frühestens 2029 starten. Zudem sollen Vorbereitungs- und Durchsetzungshaft ausgeweitet und die vorläufige Aufnahme sowie der Status S als «individueller» beziehungsweise «kollektiver Schutz» bezeichnet werden. Die GLP begrüsst die Stossrichtung, die SVP hält das Paket für wirkungslos, SP und Flüchtlingshilfe begrüssen die Integrationsmassnahmen, kritisieren aber die Vorprüfung.",
+      "sources": [
+        {
+          "name": "SRF: Beat Jans legt Asylpaket vor",
+          "url": "https://www.srf.ch/news/schweiz/asylstrategie-2027-verfahren-sicherheit-integration-beat-jans-legt-asylpaket-vor",
+          "published_at": "2026-12-04T16:56:04+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "20 Minuten: Reaktionen der Parteien auf die Asylstrategie",
+          "url": "https://www.20min.ch/story/asylstrategie-2027-svp-zerpflueckt-asylplan-von-jans-linke-applaudieren-103678989",
+          "published_at": "2026-12-04T17:38:47+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-04-evening/politik-asylstrategie-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: ein stilisiertes Regierungsgebäude, davor ein Weg mit Fussspuren, der zu einem Schalter mit Aktenstapel und Stempel führt.",
+        "caption": "Symbolbild zur neuen Asylstrategie des Bundes",
+        "credit": "Front News",
+        "status": "ready"
+      },
+      "lead": true
+    },
+    {
+      "id": "politik-mindestfranchise",
+      "section": "Politik",
+      "headline": "Mindestfranchise soll auf 400 Franken steigen",
+      "summary": "Der Bundesrat hat dem Parlament eine Änderung des Krankenversicherungsgesetzes überwiesen, mit der die Mindestfranchise für Erwachsene von 300 auf 400 Franken pro Jahr steigen soll. Es wäre die erste Erhöhung seit 2004. Neu soll ein Mechanismus die Höhe automatisch anpassen: Sinkt der Kostenbeteiligungsanteil der Versicherten unter 13,5 Prozent, steigt die Mindestfranchise, liegt er über 14 Prozent, sinkt sie. Kinder bleiben von der Franchise befreit; bürgerliche Parteien sprechen von mehr Eigenverantwortung, linke Parteien warnen vor einer Mehrbelastung für Kranke.",
+      "sources": [
+        {
+          "name": "SRF: Bundesrat will Mindestfranchise auf 400 Franken erhöhen",
+          "url": "https://www.srf.ch/news/schweiz/krankenkassen-bundesrat-will-mindestfranchise-auf-400-franken-im-jahr-erhoehen",
+          "published_at": "2026-12-04T12:45:21+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "NZZ (Paywall möglich): Mindestfranchise und neuer Anpassungsmechanismus",
+          "url": "https://www.nzz.ch/schweiz/bundesrat-will-mindestfranchise-auf-400-franken-erhoehen-ld.10082911",
+          "published_at": "2026-12-04T13:11:12+01:00",
+          "updated_at": "2026-12-04T13:11:56+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-04-evening/politik-mindestfranchise-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: ein Stethoskop neben einem Sparschwein und einigen Münzen.",
+        "caption": "Symbolbild zur Krankenkassen-Franchise",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "politik-kampfjets-f35",
+      "section": "Politik",
+      "headline": "Bundesrat sieht keinen Nutzen im längeren Betrieb alter Kampfjets",
+      "summary": "In einem Bericht auf Verlangen des Nationalrats kommt der Bundesrat zum Schluss, dass ein Weiterbetrieb der F/A-18 und F-5 Tiger über die geplante Nutzungsdauer hinaus die termingerechte Einführung des F-35 gefährden würde. Die Infrastruktur reiche nicht für mehrere Flotten parallel, zudem würden bis 2029 über 150 Luftwaffen-Angestellte in den USA auf den F-35 umgeschult. Ein Weiterbetrieb der F/A-18 von 2031 bis 2034 würde rund eine halbe Milliarde Franken kosten; die Ausserdienststellung könnte bei Lieferverzögerungen aber bis 2034 verschoben werden. Die F-5 Tiger sollen wie geplant spätestens Ende 2027 ausser Dienst gehen.",
+      "sources": [
+        {
+          "name": "NZZ (Paywall möglich): Bundesrat warnt vor Weiterbetrieb alter Kampfjets",
+          "url": "https://www.nzz.ch/schweiz/der-bundesrat-warnt-fliegen-der-fa-18-und-der-f-5-tiger-laenger-gefaehrdet-das-die-einfuehrung-des-f-35der-bundesrat-warnt-fliegen-die-alten-kampfjets-laenger-gefaehrdet-das-die-einfuehrung-des-f-35-ld.10082887",
+          "published_at": "2026-12-04T16:40:23+01:00",
+          "updated_at": "2026-12-04T17:04:56+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-04-evening/politik-kampfjets-f35-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: zwei stilisierte Kampfflugzeuge, ein älteres und ein modernes, über abstrakten Bergen.",
+        "caption": "Symbolbild zur Kampfjet-Planung der Luftwaffe",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "politik-lottogewinne-steuern",
+      "section": "Politik",
+      "headline": "Lottomillionäre: Bundesrat legt Gesetz vor, lehnt es aber selbst ab",
+      "summary": "Geldspielgewinne über einer Million Franken sollen künftig dort besteuert werden, wo die Gewinnerin oder der Gewinner bei Fälligkeit des Gewinns wohnt, und getrennt vom übrigen Einkommen. Heute ist der Wohnsitz am 31. Dezember massgebend, was einen Umzug in einen steuergünstigeren Kanton ermöglicht. Der Bundesrat setzt damit eine 2024 überwiesene Motion des früheren SP-Ständerats Roberto Zanetti um, empfiehlt die Vorlage aber nicht zur Annahme. Er begründet dies mit einem ungünstigen Kosten-Nutzen-Verhältnis, da im Schnitt nur 24 Personen pro Jahr mehr als eine Million gewinnen; nun entscheidet das Parlament.",
+      "sources": [
+        {
+          "name": "Nau.ch/Keystone-SDA: Parlament entscheidet über Besteuerung hoher Lottogewinne",
+          "url": "https://www.nau.ch/politik/bundeshaus/parlament-kann-uber-besteuerung-hoher-lottogewinne-entscheiden-67211577",
+          "published_at": "2026-12-04T13:21:54+01:00",
+          "updated_at": "2026-12-04T13:28:51+01:00"
+        },
+        {
+          "name": "Tages-Anzeiger (Paywall möglich): Massnahmen gegen Steuerflucht von Lottomillionären",
+          "url": "https://www.tagesanzeiger.ch/lottogewinn-bundesrat-schlaegt-massnahmen-gegen-steuerflucht-vor-266896955250",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-04-evening/politik-lottogewinne-steuern-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: eine Lottotrommel mit Kugeln ohne Zahlen, Münzen, ein Haus und eine Umzugskiste.",
+        "caption": "Symbolbild zur Besteuerung von Lottogewinnen",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "politik-bundesratswahl-svp-ticket",
+      "section": "Politik",
+      "headline": "Bundesratswahl: Ueli Maurer stützt SVP-Ticket, Blocher bleibt bei Kritik",
+      "summary": "Fünf Tage vor der Ersatzwahl für Guy Parmelin hat sich alt Bundesrat Ueli Maurer hinter das offizielle SVP-Zweierticket mit Thomas Aeschi und Michael Graber gestellt. Er bedauerte, dass die Westschweiz nicht berücksichtigt sei, bezeichnete das Ticket aber als «sehr gut» und kritisierte Roger Köppel für dessen Äusserungen. Christoph Blocher bekräftigte in seiner Sendung, er habe «nur die Wahrheit gesagt»; eine Wahl des Berner Regierungsrats Pierre Alain Schnegg wäre aus seiner Sicht kein Konkordanzbruch. Die Vereinigte Bundesversammlung wählt am 9. Dezember.",
+      "sources": [
+        {
+          "name": "NZZ (Paywall möglich): Ueli Maurer kritisiert Roger Köppel",
+          "url": "https://www.nzz.ch/schweiz/svp-bundesratsticket-kritik-reigen-jetzt-rueffelt-ueli-maurer-roger-koeppel-ld.10083047",
+          "published_at": "2026-12-04T12:59:22+01:00",
+          "updated_at": "2026-12-04T17:16:23+01:00"
+        },
+        {
+          "name": "20 Minuten: Blocher zur Schnegg-Frage",
+          "url": "https://www.20min.ch/story/svp-bundesratskrach-blocher-doppelt-nach-schnegg-wahl-waere-kein-konkordanzbruch-103678914",
+          "published_at": "2026-12-04T12:51:49+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-04-evening/politik-bundesratswahl-svp-ticket-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: eine Wahlurne mit Stimmzetteln, zwei leere Stühle und ein Megafon vor einem abstrakten Parlamentssaal.",
+        "caption": "Symbolbild zur Bundesratswahl vom 9. Dezember",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "politik-europarat-klima",
+      "section": "Politik",
+      "headline": "Europarat verlangt von der Schweiz mehr Klimaschutz",
+      "summary": "Das Ministerkomitee des Europarats fordert die Schweiz im Nachgang zum Urteil des Europäischen Gerichtshofs für Menschenrechte zur Klage der Klimaseniorinnen zu zusätzlichen Massnahmen auf. Die Behörden müssten darlegen, wie sie die Emissionsziele bis 2030 erreichen wollen; mit den bisherigen Plänen bestehe das Risiko, das Ziel zu verfehlen. Das Komitee begrüsste den externen Expertenbericht zur Schweizer Klimapolitik, verlangt aber genauere Angaben zur Kontrolle. Die Klimaseniorinnen forderten den Bundesrat zu raschem Handeln auf.",
+      "sources": [
+        {
+          "name": "SRF: Europarat fordert mehr Einsatz beim Klimaschutz",
+          "url": "https://www.srf.ch/news/schweiz/nach-egmr-urteil-europarat-fordert-schweiz-zu-mehr-einsatz-beim-klimaschutz-auf",
+          "published_at": "2026-12-04T17:24:56+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "RTS (französisch): Le Conseil de l'Europe et l'action climatique suisse",
+          "url": "https://www.rts.ch/info/suisse/2026/article/inaction-climatique-le-conseil-de-l-europe-fustige-la-suisse-29437823.html",
+          "published_at": "2026-12-04T17:26:33+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-04-evening/politik-europarat-klima-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: ein Globus mit Thermometer, eine Waage, Berge mit Gletscher und ein Briefumschlag.",
+        "caption": "Symbolbild zur Klimapolitik der Schweiz",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "politik-junge-svp-luzern",
+      "section": "Politik",
+      "headline": "Luzerner SVP verhängt Aufnahmesperre nach Ausschlüssen bei der Jungpartei",
+      "summary": "Nach dem Ausschluss von 16 Luzerner Mitgliedern der Jungen SVP wegen mutmasslicher Nähe zur rechtsextremen Gruppierung «Junge Tat» grenzt sich die SVP des Kantons Luzern in einer Mitteilung von jeglichem Extremismus ab. Sie hat die Namensliste von der Jungen SVP Schweiz erhalten und prüft nun, wer davon einer Ortspartei angehört; für Nichtmitglieder gilt eine kantonale Aufnahmesperre. JSVP-Präsident Nils Fiechter sagte gegenüber SRF, man habe ein halbes Jahr ermittelt. Die Betroffenen bestreiten eine Nähe zur Jungen Tat.",
+      "sources": [
+        {
+          "name": "SRF: Luzerner SVP grenzt sich von Junger Tat ab",
+          "url": "https://www.srf.ch/news/schweiz/affaere-um-junge-tat-luzerner-svp-grenzt-sich-in-mitteilung-von-junger-tat-ab",
+          "published_at": "2026-12-04T13:19:10+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "SRF: Interview mit JSVP-Präsident Nils Fiechter",
+          "url": "https://www.srf.ch/news/schweiz/jsvp-chef-ueber-junge-tat-fiechter-hier-wurde-eine-rote-linie-ueberschritten",
+          "published_at": "2026-12-04T16:39:20+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-04-evening/politik-junge-svp-luzern-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: leere Stühle in einem Raum, eine geschlossene Tür und eine Schere.",
+        "caption": "Symbolbild zu den Parteiausschlüssen in Luzern",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-marihuana-flughafen",
+      "section": "Zürich & Regionen",
+      "headline": "Eine Tonne Marihuana am Flughafen Zürich sichergestellt",
+      "summary": "Mitarbeitende des Bundesamts für Zoll und Grenzsicherheit haben Ende November in einer Frachtsendung aus Bangkok eine grosse Menge vakuumverpacktes Marihuana entdeckt. Die Lieferung war als Metallbehälter deklariert. Insgesamt wurde rund eine Tonne sichergestellt, wie die Kantonspolizei Zürich am Freitag mitteilte; beteiligt waren auch Fedpol und thailändische Behörden. Die weiteren Ermittlungen führen die Kantonspolizei und die auf organisierte Kriminalität spezialisierte Staatsanwaltschaft II.",
+      "sources": [
+        {
+          "name": "20 Minuten: Zoll entdeckt Marihuana in Frachtsendung",
+          "url": "https://www.20min.ch/story/flughafen-zuerich-zoll-macht-spektakulaeren-drogenfund-103678985",
+          "published_at": "2026-12-04T14:39:38+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "NZZ (Paywall möglich), Meldungen Polizei: Tonne Marihuana sichergestellt",
+          "url": "https://www.nzz.ch/zuerich/eine-tonne-marihuana-am-flughafen-zuerich-sichergestellt-ld.10041727",
+          "published_at": null,
+          "updated_at": "2026-12-04T13:50:13+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-04-evening/regionen-marihuana-flughafen-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: Frachtbehälter auf einem Förderband, eine Lupe, ein Spürhund-Umriss und eine offene Kiste mit grünen Blättern.",
+        "caption": "Symbolbild zum Drogenfund im Frachtverkehr",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-obwalden-budget",
+      "section": "Zürich & Regionen",
+      "headline": "Obwalden startet ohne gültiges Budget ins Jahr 2027",
+      "summary": "Der Obwaldner Kantonsrat hat das Budget 2027 am Donnerstag per Stichentscheid des Ratspräsidenten an die Regierung zurückgewiesen. Der Voranschlag sah bei rund 385 Millionen Franken Aufwand ein Plus von 2,3 Millionen vor, das aber nur dank der Auflösung von 16 Millionen Franken Reserven zustande kam. Bis ein rechtskräftiges Budget vorliegt, darf der Kanton nur zwingende Ausgaben wie Löhne tätigen; Lohnerhöhungen sind nicht zulässig. Die vorberatende Kommission hatte die Finanzlage als «besorgniserregend» bezeichnet und die Rückweisung beantragt.",
+      "sources": [
+        {
+          "name": "SRF: Obwalden startet ohne gültiges Budget ins 2027",
+          "url": "https://www.srf.ch/news/schweiz/kantonsfinanzen-obwalden-startet-ohne-gueltiges-budget-ins-2027",
+          "published_at": "2026-12-04T14:56:09+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-04-evening/regionen-obwalden-budget-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: ein mit Schloss verschlossenes Buch, ein Taschenrechner und ein Stift vor Bergen und einem See.",
+        "caption": "Symbolbild zum Obwaldner Budget",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-hagel-gebaeudeversicherung",
+      "section": "Zürich & Regionen",
+      "headline": "Zürcher Hagelschäden: Erst vier Prozent der Fälle abgeschlossen",
+      "summary": "Gut drei Monate nach dem Hagelzug vom 28. August hat die Gebäudeversicherung des Kantons Zürich erst rund vier Prozent der etwa 30'000 Schadensfälle vollständig abgeschlossen. Die Schadensumme wird auf 600 Millionen Franken geschätzt; es ist das grösste Ereignis in der Geschichte der Versicherung. Bei rund tausend erledigten Fällen pro Woche dürfte es bis Anfang April dauern, bis alle Betroffenen Bescheid erhalten; zusätzliches Personal wurde eingestellt. Nicht mehr reparierbare Photovoltaikanlagen werden neu, auch rückwirkend, voll ersetzt; die Prämien sollen nicht steigen, da Rückversicherer fast die Hälfte der Kosten tragen.",
+      "sources": [
+        {
+          "name": "NZZ (Paywall möglich): Hagel-Betroffene warten noch Monate auf Geld",
+          "url": "https://www.nzz.ch/zuerich/betroffene-des-grossen-zuercher-hagelsturms-muessen-noch-monate-auf-geld-warten-ld.10083163",
+          "published_at": "2026-12-04T13:59:53+01:00",
+          "updated_at": "2026-12-04T14:13:43+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-04-evening/regionen-hagel-gebaeudeversicherung-1024-r01.jpg",
+        "alt": "KI-generiertes, fotoähnliches Symbolbild: grosse Hagelkörner auf einem Dach mit Solarpanels unter bewölktem Himmel; keine Aufnahme eines realen Ortes.",
+        "caption": "Symbolbild zu Hagelschäden an Gebäuden",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "gesellschaft-gletscherleiche-uri",
+      "section": "Gesellschaft",
+      "headline": "Gletscherleiche vom Hüfifirn: Polizei sucht Hinweise zur Identität",
+      "summary": "Die Kantonspolizei Uri bittet die Öffentlichkeit um Mithilfe, um einen Mann zu identifizieren, dessen stark mumifizierte Leiche im August am Hüfifirn bei Unterschächen geborgen wurde. Laut Polizei stammt der Tote frühestens aus dem Jahr 1925 und spätestens aus der Mitte der 1950er-Jahre; er könnte bis zu 100 Jahre im Eis gelegen haben. Er trug Knickerbocker aus Lodenstoff, wollene Kniestrümpfe und genagelte Bergschuhe, zudem wurden ein Portemonnaie mit Münzen und ein Steigeisen gefunden. Aus der Schweiz und dem Ausland sind erste Hinweise eingegangen, die nun geprüft werden.",
+      "sources": [
+        {
+          "name": "20 Minuten: Gletscherleiche von Uri gibt Rätsel auf",
+          "url": "https://www.20min.ch/story/huefifirn-gletscherleiche-von-uri-gibt-der-polizei-weiterhin-raetsel-auf-103679019",
+          "published_at": "2026-12-04T15:01:58+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-04-evening/gesellschaft-gletscherleiche-uri-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: ein Gletscher mit Spalten, darauf alte genagelte Bergschuhe, ein Eispickel und ein altes Portemonnaie.",
+        "caption": "Symbolbild zum Gletscherfund im Kanton Uri",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-biathlon-hochfilzen",
+      "section": "Sport",
+      "headline": "Biathlon: Lydia Mettler mit Karriere-Bestresultat in Hochfilzen",
+      "summary": "Die Glarnerin Lydia Mettler hat im Weltcup-Sprint über 7,5 Kilometer in Hochfilzen (Österreich) mit Rang 14 ihr bisher bestes Weltcupresultat erzielt. Grundlage war eine fehlerfreie Leistung am Schiessstand; die 29-Jährige war 2022 vom Langlauf zum Biathlon gewechselt. Den Sieg holte die Italienerin Lisa Vittozzi 2,4 Sekunden vor der Norwegerin Maren Kirkeeide, bei den Männern gewann der Norweger Einar Hedegart den Sprint über 10 Kilometer. Swiss-Ski verzeichnete bei den Frauen zwei Top-20-Plätze.",
+      "sources": [
+        {
+          "name": "SRF Sport: Vittozzi siegt, Mettler mit Bestresultat",
+          "url": "https://www.srf.ch/sport/mehr-sport/biathlon/biathlon-weltcup-in-hochfilzen-vittozzi-faengt-kirkeeide-noch-ab-mettler-mit-bestresultat",
+          "published_at": "2026-12-04T15:49:46+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-04-evening/sport-biathlon-hochfilzen-1024-r01.jpg",
+        "alt": "KI-generiertes, fotoähnliches Symbolbild: ein Biathlongewehr auf einer Ablage neben Langlaufski im Schnee, im Hintergrund unscharfe Zielscheiben; keine Sportlerinnen abgebildet.",
+        "caption": "Symbolbild zum Biathlon-Weltcup",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    }
+  ],
+  "handoff": {
+    "edition_id": "2026-12-04-evening",
+    "revision": 1,
+    "research_completed_at": "2026-12-04T17:53:58+01:00",
+    "ready_at": "2026-12-04T17:59:01+01:00",
+    "content_hash": "sha256:3d8a2f30feb081ef2d7a14aa8754196aa239de52b90fa649a26e83e041d2ca6f",
+    "image_rights": {
+      "politik-asylstrategie": {
+        "rights": "ai_generated_own"
+      },
+      "politik-mindestfranchise": {
+        "rights": "ai_generated_own"
+      },
+      "politik-kampfjets-f35": {
+        "rights": "ai_generated_own"
+      },
+      "politik-lottogewinne-steuern": {
+        "rights": "ai_generated_own"
+      },
+      "politik-bundesratswahl-svp-ticket": {
+        "rights": "ai_generated_own"
+      },
+      "politik-europarat-klima": {
+        "rights": "ai_generated_own"
+      },
+      "politik-junge-svp-luzern": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-marihuana-flughafen": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-obwalden-budget": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-hagel-gebaeudeversicherung": {
+        "rights": "ai_generated_own"
+      },
+      "gesellschaft-gletscherleiche-uri": {
+        "rights": "ai_generated_own"
+      },
+      "sport-biathlon-hochfilzen": {
+        "rights": "ai_generated_own"
+      }
+    },
+    "media": {
+      "politik-asylstrategie": {
+        "path": "media/politik-asylstrategie-1024-r01.jpg",
+        "sha256": "98772060b73803e6219ba2acea900a51aefeeb4aea1c8976b7547ec819c5b8c5",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-04T17:59:01+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-04T17:54:14+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/7d3bc697fae44be803cef08431641d938f4c7a727388054f91e9ad3f9aa0c53b.jpg",
+        "original_sha256": "7d3bc697fae44be803cef08431641d938f4c7a727388054f91e9ad3f9aa0c53b",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. An abstract stylised Swiss federal building silhouette in the background with a long winding path of footprints leading to a simple reception desk with a document stack and a stamp. No real people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-mindestfranchise": {
+        "path": "media/politik-mindestfranchise-1024-r01.jpg",
+        "sha256": "611c0ff297bcd66911d12e9bc9b53a2d4b049bd91c3c66d46c3bbedb04b04b5f",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-04T17:59:01+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-04T17:54:53+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/8f9bb6a18d0f096c1d91a9d6200a68dad69c340f611def8b860ce4d4ea179a9c.jpg",
+        "original_sha256": "8f9bb6a18d0f096c1d91a9d6200a68dad69c340f611def8b860ce4d4ea179a9c",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A stethoscope lying next to a piggy bank and a few coins on a desk, a simple health insurance card shape without any writing. No real people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-kampfjets-f35": {
+        "path": "media/politik-kampfjets-f35-1024-r01.jpg",
+        "sha256": "05776ffa945ab1f4734fce34c64a23db4940836422614a6f4de88022a2b503d2",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-04T17:59:01+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-04T17:54:58+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/72e9e7fa7d8890b82aff614ca383d6ec8099481089c76ed2f64278a9ab6617ac.jpg",
+        "original_sha256": "72e9e7fa7d8890b82aff614ca383d6ec8099481089c76ed2f64278a9ab6617ac",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. Two generic stylised fighter jet silhouettes, one older and one modern stealth-shaped, flying over abstract mountain shapes, a calendar-like timeline bar beneath them without numbers. No real people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-lottogewinne-steuern": {
+        "path": "media/politik-lottogewinne-steuern-1024-r01.jpg",
+        "sha256": "87d8b399e4c171663ff2a7c3eacc34e6c04d3e7d1ba240a560336cd894b636b4",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-04T17:59:01+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-04T17:55:16+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/96e2517257dc1ea26f71b240faf3a0d051e515f2843581946ef3c2cf6861bcea.jpg",
+        "original_sha256": "96e2517257dc1ea26f71b240faf3a0d051e515f2843581946ef3c2cf6861bcea",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. Colourful lottery balls without numbers rolling out of a drum toward a small house icon and a moving box, coins scattered around. No real people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-bundesratswahl-svp-ticket": {
+        "path": "media/politik-bundesratswahl-svp-ticket-1024-r01.jpg",
+        "sha256": "9796f5813acc0b6e8738e9d607a955989e06b804ff6b5537186431dea4471ab7",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-04T17:59:01+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-04T17:55:19+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/4eade5afc9f26dadeeb7d2365e2caa33296e533165d01420912a85a5f107bd49.jpg",
+        "original_sha256": "4eade5afc9f26dadeeb7d2365e2caa33296e533165d01420912a85a5f107bd49",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A ballot box with paper ballots and two empty chairs in front of an abstract parliament hall with rows of seats, a megaphone in the corner. No real people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-europarat-klima": {
+        "path": "media/politik-europarat-klima-1024-r01.jpg",
+        "sha256": "65ee0025bd914472b47c5229351af6c6a45c1aa924c671b852a7d81e640f1adb",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-04T17:59:01+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-04T17:55:41+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/5f557b2c6b693d199d0a0a2b9c44fe778c13de906d944d129f0de8ca1b841636.jpg",
+        "original_sha256": "5f557b2c6b693d199d0a0a2b9c44fe778c13de906d944d129f0de8ca1b841636",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A globe with a thermometer and a balance scale, abstract alpine glacier in the background, an envelope symbolising a formal request. No real people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-junge-svp-luzern": {
+        "path": "media/politik-junge-svp-luzern-1024-r01.jpg",
+        "sha256": "331a3121fe1d0171bc6b2b221b6e63271c1b6db8a8082aa84312089d5b9fd6c8",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-04T17:59:01+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-04T17:56:23+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/a2e42b5c40d7a1375e0887dbdcef2300bc82e32543269cad8283aa33d5e278b9.jpg",
+        "original_sha256": "a2e42b5c40d7a1375e0887dbdcef2300bc82e32543269cad8283aa33d5e278b9",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A party membership card being cut by scissors, a line of empty chairs and a closed door, abstract conference room. No real people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-marihuana-flughafen": {
+        "path": "media/regionen-marihuana-flughafen-1024-r01.jpg",
+        "sha256": "69243b319d6ded1c587cfce512e5f67da5a164131b2f8c88c0cfba04f657579f",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-04T17:59:01+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-04T17:56:27+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/99b2bb887f15ebd0ab2bcc953d12c5021b37bbf5ac0c13a2cf1a253d978a4cf9.jpg",
+        "original_sha256": "99b2bb887f15ebd0ab2bcc953d12c5021b37bbf5ac0c13a2cf1a253d978a4cf9",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. Airport cargo area with generic metal containers on a conveyor, a customs magnifying glass and a sniffer dog silhouette, green leaf symbols inside an opened box. No real people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-obwalden-budget": {
+        "path": "media/regionen-obwalden-budget-1024-r01.jpg",
+        "sha256": "6e75583c98b79832d14ef0ceef4670dd1d8546d41d79a1f0bb9802e85725f040",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-04T17:59:01+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-04T17:56:27+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/f6100b00af6bdd9c06531fd1d15395b203d79841473b9c0d40626c0af915f826.jpg",
+        "original_sha256": "f6100b00af6bdd9c06531fd1d15395b203d79841473b9c0d40626c0af915f826",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A closed ledger book with a padlock, a calculator and a pen on a table, abstract central Swiss mountains and a lake in the background. No real people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-hagel-gebaeudeversicherung": {
+        "path": "media/regionen-hagel-gebaeudeversicherung-1024-r01.jpg",
+        "sha256": "f8f3fbb45ff51b24af55b356e7014c3252a5ece2f6212eff95c03eab90b57728",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-04T17:59:01+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-04T17:57:00+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/acea1d7ddb0cace56dc344b8e29710bbe8e54cf368286ae6f089f29e2a3cd136.jpg",
+        "original_sha256": "acea1d7ddb0cace56dc344b8e29710bbe8e54cf368286ae6f089f29e2a3cd136",
+        "reused": false,
+        "style": "photo-like realistic",
+        "prompt": "Realistic photo-like image, natural light, shallow depth of field, generic scene. Close-up of large hailstones lying on a dented generic rooftop with solar panels showing small cracks, overcast sky. Not a specific building or place. No real people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "gesellschaft-gletscherleiche-uri": {
+        "path": "media/gesellschaft-gletscherleiche-uri-1024-r01.jpg",
+        "sha256": "2e735037a3749be3da7912462f6a9e728945e114259d77d79d4dfca285e4eedb",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-04T17:59:01+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-04T17:57:02+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/66e56e3a4c650f2b40b93247294878345408397415f64da6b3645e60b56e4dfb.jpg",
+        "original_sha256": "66e56e3a4c650f2b40b93247294878345408397415f64da6b3645e60b56e4dfb",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A high alpine glacier with crevasses under a clear sky, an old pair of nailed hiking boots, an old wooden ice axe and a vintage coin purse lying on the ice. No real people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-biathlon-hochfilzen": {
+        "path": "media/sport-biathlon-hochfilzen-1024-r01.jpg",
+        "sha256": "d3e8f20c195c2539ff13776823bc22b46a2846a38324bcb64bb3ec4fe5469806",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-04T17:59:01+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-04T17:57:05+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/069b4ae1c17785748378d96a21c79dc1051d5bafbfb73827d7299387c55ed7e2.jpg",
+        "original_sha256": "069b4ae1c17785748378d96a21c79dc1051d5bafbfb73827d7299387c55ed7e2",
+        "reused": false,
+        "style": "photo-like realistic",
+        "prompt": "Realistic photo-like image, natural light, shallow depth of field, generic scene. Biathlon equipment in snow: a modern biathlon rifle resting on a rack next to cross-country skis and poles, a shooting range with black and white round targets blurred in the background, winter forest. No athletes. No real people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      }
+    }
+  }
+}
