@@ -1,0 +1,591 @@
+{
+  "schema_version": "1.0",
+  "edition": "morning",
+  "published_at": "2026-12-05T07:01:02+01:00",
+  "language": "de-CH",
+  "publish": true,
+  "items": [
+    {
+      "id": "politik-osze-lugano",
+      "section": "Politik",
+      "headline": "OSZE-Ministerrat in Lugano endet ohne Vorsitz für 2027",
+      "summary": "Das Ministertreffen der Organisation für Sicherheit und Zusammenarbeit in Europa (OSZE) ist am Freitag in Lugano zu Ende gegangen, ohne dass sich die 57 Teilnehmerstaaten auf einen Vorsitz für 2027 einigen konnten. Bundesrat Ignazio Cassis, der die OSZE dieses Jahr präsidiert, kündigte weitere Gespräche in Wien bis Ende Jahr an. Staatssekretär Alexandre Fasel warnte, ohne Vorsitz gebe es keinen Ständigen Rat und keine Entscheide mehr. Am Rand der Konferenz kam es laut Tessiner Kantonspolizei bei einer unbewilligten Demonstration zu Sprayereien und Sachbeschädigungen, aber zu keinen Zusammenstössen; die Polizei zieht insgesamt eine positive Bilanz.",
+      "sources": [
+        {
+          "name": "Nau.ch (Keystone-SDA): OSZE-Bilanz durch blockierte Nachfolge getrübt",
+          "url": "https://www.nau.ch/politik/bundeshaus/osze-bilanz-der-schweiz-durch-blockierte-nachfolgelosung-getrubt-67211669",
+          "published_at": "2026-12-04T18:52:00+01:00",
+          "updated_at": "2026-12-04T18:55:26+01:00"
+        },
+        {
+          "name": "SRF: Schmierereien bei Demo, überwiegend positive Bilanz",
+          "url": "https://www.srf.ch/news/schweiz/osze-konferenz-in-lugano-schmierereien-bei-demo-ueberwiegend-positive-bilanz",
+          "published_at": null,
+          "updated_at": "2026-12-04T20:48:47+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-05-morning/politik-osze-lugano-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: ein runder Konferenztisch mit leeren Stühlen und Mikrofonen, vorne ein leerer Vorsitzplatz mit Hammer, im Fenster ein See mit Bergen.",
+        "caption": "Symbolbild zum offenen OSZE-Vorsitz",
+        "credit": "Front News",
+        "status": "ready"
+      },
+      "lead": true
+    },
+    {
+      "id": "politik-bundesratswahl-debatte",
+      "section": "Politik",
+      "headline": "Bundesratswahl: Parteien positionieren sich zum SVP-Ticket",
+      "summary": "In der SRF-«Arena» vor der Bundesratswahl vom 9. Dezember haben die Parteien ihre Haltung zum SVP-Zweierticket mit Thomas Aeschi und Michael Graber dargelegt. Grüne und Grünliberale wollen keinen der beiden wählen, die Grünen treten mit Nationalrätin Delphine Klopfenstein-Broggini selbst an; die FDP will sich ans offizielle Ticket halten, die Mitte will bei den Anhörungen den Vorfall mit der Bundespolizei von 2024 thematisieren. SVP-Präsident Marcel Dettling stellte sich hinter die Nominierten und drohte der SP für den Fall einer wilden Wahl mit einer Retourkutsche. Gleichzeitig steht der mögliche Sprengkandidat Pierre Alain Schnegg in der Kritik, weil seine Berner Direktion der Familie eines Tötungsopfers die Opferhilfe wegen «leichten Mitverschuldens» kürzte; die Direktion verweist auf das Opferhilfegesetz und den Grundsatz der Rechtsgleichheit.",
+      "sources": [
+        {
+          "name": "SRF: «Arena» zur Bundesratswahl",
+          "url": "https://www.srf.ch/news/schweiz/bundesratswahl/arena-zur-bundesratswahl-svp-dettling-droht-sp-bei-wilder-wahl-mit-retourkutsche",
+          "published_at": null,
+          "updated_at": "2026-12-04T23:11:31+01:00"
+        },
+        {
+          "name": "20 Minuten: Familie von Tötungsopfer kritisiert Schnegg",
+          "url": "https://www.20min.ch/story/svp-politiker-werden-verhoehnt-familie-von-mordopfer-kritisiert-schnegg-103676515",
+          "published_at": "2026-12-04T20:50:43+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-05-morning/politik-bundesratswahl-debatte-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: drei leere Rednerpulte in einem Fernsehstudio, davor eine Wahlurne mit Stimmzetteln.",
+        "caption": "Symbolbild zur Debatte vor der Bundesratswahl",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wirtschaft-wef-praesidium",
+      "section": "Wirtschaft",
+      "headline": "Christine Lagarde wird Präsidentin des WEF",
+      "summary": "Der Stiftungsrat des Weltwirtschaftsforums (WEF) hat am Freitag die Präsidentin der Europäischen Zentralbank, Christine Lagarde, zur neuen Präsidentin gewählt. Die 70-jährige Französin sitzt seit 2008 im Stiftungsrat und soll das Amt laut SRF voraussichtlich in der zweiten Märzhälfte 2027 antreten. Sie folgt auf Roche-Vizepräsident André Hoffmann und Blackrock-Chef Larry Fink, die das Forum seit dem Abgang von Gründer Klaus Schwab gemeinsam leiten. Das nächste Jahrestreffen findet vom 18. bis 22. Januar 2027 in Davos statt.",
+      "sources": [
+        {
+          "name": "SRF: Christine Lagarde wird neue Präsidentin des WEF",
+          "url": "https://www.srf.ch/news/wirtschaft/neue-spitze-fuers-wef-christine-lagarde-wird-neue-praesidentin-des-wef",
+          "published_at": null,
+          "updated_at": "2026-12-04T21:16:50+01:00"
+        },
+        {
+          "name": "watson: EZB-Chefin Lagarde wird WEF-Präsidentin",
+          "url": "https://www.watson.ch/wirtschaft/banken/429352669-ezb-chefin-christine-lagarde-wird-neue-wef-praesidentin",
+          "published_at": "2026-12-04T18:41:00+01:00",
+          "updated_at": "2026-12-04T19:01:14+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-05-morning/wirtschaft-wef-praesidium-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: ein leerer Chefsessel an einem langen Sitzungstisch, durch grosse Fenster verschneite Berge, auf dem Tisch ein Staffelstab.",
+        "caption": "Symbolbild zum Führungswechsel beim WEF",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wirtschaft-ahv-steuer",
+      "section": "Wirtschaft",
+      "headline": "13. AHV-Rente erhöht bei vielen die Steuerprogression",
+      "summary": "Ende Jahr wird die 13. AHV-Rente erstmals ausbezahlt; rund 2,6 Millionen Rentnerinnen und Rentner erhalten dadurch mehr Geld. Laut der Eidgenössischen Steuerverwaltung geraten grundsätzlich alle Steuerpflichtigen, die sie erhalten, in eine höhere Progression, ausser wer weiterhin keine Einkommenssteuer zahlt oder bereits den Höchstsatz erreicht hat. Wie stark die Mehrbelastung ausfällt, hängt laut Bundesamt für Sozialversicherungen von Haushalt und weiteren Einkommen ab. Unter dem Strich bleibt laut BSV trotz höherer Steuer mehr Geld übrig; gemäss 20 Minuten fliesst im Schnitt rund ein Fünftel an den Fiskus.",
+      "sources": [
+        {
+          "name": "20 Minuten: 13. AHV-Rente und Steuerprogression",
+          "url": "https://www.20min.ch/story/13-ahv-rente-im-schnitt-gehen-21-prozent-an-den-fiskus-103664665",
+          "published_at": "2026-12-05T04:53:10+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-05-morning/wirtschaft-ahv-steuer-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: ein offenes Couvert mit Banknoten und Münzen, daneben ein leeres Steuerformular, ein Taschenrechner und eine Hand, die einige Münzen wegnimmt.",
+        "caption": "Symbolbild zur Besteuerung der 13. AHV-Rente",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-jugendstreik-bern",
+      "section": "Zürich & Regionen",
+      "headline": "Unbewilligte Jugendstreik-Demo in Bern",
+      "summary": "In Bern haben sich am Freitagabend 200 bis 300 Personen an einer unbewilligten Demonstration aus dem Umfeld der Jugendstreik-Bewegung beteiligt. Die Polizei begleitete den Umzug vom Europaplatz bis zur Schützenmatte und verhinderte am Bahnhofplatz den Durchgang in die Innenstadt; nach 21 Uhr war die Kundgebung zu Ende. Es wurde Pyrotechnik gezündet, an der Laupenstrasse kam es laut Kantonspolizei zu einer Sachbeschädigung mit Farbbeuteln, und zahlreiche Tram- und Buslinien von Bernmobil waren eingeschränkt. Die Organisatoren protestierten nach eigenen Angaben gegen «Kriegsrhetorik» und das Bildungssystem und kündigten weitere Kundgebungen an.",
+      "sources": [
+        {
+          "name": "watson (SDA): Jugendstreik-Demo in Bern",
+          "url": "https://www.watson.ch/schweiz/gesellschaft-politik/488334459-mehrere-hundert-personen-an-unbewilligter-jugendstreik-demo-in-bern",
+          "published_at": "2026-12-04T23:13:58+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Nau.ch: Jugendstreik schränkt ÖV in Bern ein",
+          "url": "https://www.nau.ch/news/schweiz/jugendstreik-legt-ov-in-bern-lahm-67211683",
+          "published_at": "2026-12-04T19:19:49+01:00",
+          "updated_at": "2026-12-04T19:20:20+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-05-morning/regionen-jugendstreik-bern-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: ein Megafon auf Pflastersteinen neben Tramschienen und einer Strassensperre, an einer Laterne lehnen leere Schilder, Abendstimmung.",
+        "caption": "Symbolbild zur Kundgebung in Bern",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "gesellschaft-fussfesseln-geburt",
+      "section": "Gesellschaft",
+      "headline": "Schwangere Inhaftierte mit Fussfesseln ins Lausanner Spital gebracht",
+      "summary": "Eine hochschwangere Frau in Untersuchungshaft ist mit Fussfesseln in die Notaufnahme der Geburtenabteilung des CHUV in Lausanne gebracht worden, wie «24 heures» und 20 Minuten berichten. Internationale Standards zur Behandlung weiblicher Gefangener, zu denen sich die Schweiz verpflichtet hat, verbieten das Fesseln von Frauen während der Geburt. Die Frau wurde zunächst in ihre Zelle zurückgebracht und brachte später im Spital ihr Kind zur Welt; ihr Wunsch, der ebenfalls inhaftierte Vater dürfe dabei sein, wurde abgelehnt. Ihre Anwältin kritisiert das Vorgehen der Behörden.",
+      "sources": [
+        {
+          "name": "20 Minuten: Hochschwangere in Fussfesseln in den Gebärsaal",
+          "url": "https://www.20min.ch/story/lausanne-beamte-bringen-hochschwangere-in-fussfesseln-in-den-gebaersaal-103679156",
+          "published_at": "2026-12-04T20:41:51+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-05-morning/gesellschaft-fussfesseln-geburt-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: ein leeres Spitalbett mit gefalteter Babydecke, daneben auf dem Boden geöffnete Fussfesseln.",
+        "caption": "Symbolbild zu Fesselungen bei inhaftierten Schwangeren",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "gesellschaft-eurodreams-rente",
+      "section": "Gesellschaft",
+      "headline": "EuroDreams: 50'000 Franken pro Monat für 30 Jahre",
+      "summary": "Eine Person aus der Schweiz hat am Donnerstagabend den Hauptgewinn bei der Lotterie EuroDreams geknackt, wie Swisslos mitteilt. Der Gewinn wird nicht auf einmal, sondern als monatliche Rente von 50'000 Franken während 30 Jahren ausbezahlt, insgesamt 18 Millionen Franken. Die erhöhte Rente war eine Sonderaktion seit dem 15. Oktober; nun fällt sie auf die üblichen 22'222 Franken pro Monat zurück. Es ist laut Loterie Romande erst der dritte Hauptgewinn in der Schweiz seit der Einführung von EuroDreams 2023.",
+      "sources": [
+        {
+          "name": "20 Minuten: Schweizer gewinnt EuroDreams-Rente",
+          "url": "https://www.20min.ch/story/urodreams-person-aus-der-schweiz-gewinnt-18-millionen-franken-103678950",
+          "published_at": "2026-12-04T18:04:16+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-05-morning/gesellschaft-eurodreams-rente-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: bunte Lottokugeln rollen aus einer Lostrommel, daneben ein Stapel Kalenderblätter und ein Glas mit Münzen.",
+        "caption": "Symbolbild zur Lotterie-Monatsrente",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wetter-waermstes-jahr",
+      "section": "Verkehr & Wetter",
+      "headline": "MeteoSchweiz: 2026 wird wohl das wärmste Jahr seit Messbeginn",
+      "summary": "Laut MeteoSchweiz dürfte 2026 das wärmste Jahr seit Messbeginn 1864 werden, und zwar ohne Einfluss des Wetterphänomens El Niño. Die beste Schätzung liegt bei 7,8 Grad im landesweiten Mittel, 0,4 Grad über dem bisherigen Rekordjahr 2022; nur ein unerwartet kalter Dezember könnte dies noch verhindern. Wesentlich trug der Rekord-Hitzesommer bei, von Juli bis September erreichten alle Monate den zweithöchsten Wert seit Messbeginn. Das Sommerhalbjahr von April bis September war zudem das trockenste seit Messbeginn, mit nur wenig mehr als der Hälfte des üblichen Niederschlags.",
+      "sources": [
+        {
+          "name": "MeteoSchweiz-Blog: 2026 voraussichtlich wärmstes Jahr",
+          "url": "https://www.meteoschweiz.admin.ch/ueber-uns/meteoschweiz-blog/de/2026/12/2026-voraussichtlich-waermstes-jahr-der-messgeschichte.html",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-05-morning/wetter-waermstes-jahr-1024-r01.jpg",
+        "alt": "KI-generiertes, fotorealistisch wirkendes Symbolbild: ein Thermometer an einem Holzpfosten in einer trockenen, schneefreien Alpwiese, im Hintergrund Berge mit wenig Schnee. Keine Aufnahme eines realen Ortes.",
+        "caption": "Symbolbild zum warmen Jahr 2026",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-odermatt-beaver-creek",
+      "section": "Sport",
+      "headline": "Odermatt gewinnt Abfahrt in Beaver Creek, Rogentin Dritter",
+      "summary": "Marco Odermatt hat am Freitag die erste Männer-Abfahrt der Saison auf der «Birds of Prey» in Beaver Creek gewonnen, nachdem das Rennen am Donnerstag wegen Neuschnee abgesagt worden war. Es ist sein 55. Weltcupsieg; damit überholt er Hermann Maier und schliesst in der ewigen Bestenliste zu Vreni Schneider auf. Zweiter wurde der Österreicher Marco Schwarz, Stefan Rogentin wurde Dritter und egalisierte sein bestes Abfahrtsresultat. Bereits in den letzten 23 Männer-Abfahrten stand jeweils mindestens ein Schweizer auf dem Podest; am Samstag folgt in Beaver Creek ein Super-G.",
+      "sources": [
+        {
+          "name": "SRF: Odermatt siegt, Rogentin Dritter",
+          "url": "https://www.srf.ch/sport/ski-alpin/weltcup-maenner/abfahrt-in-beaver-creek-odermatt-siegt-rogentin-dritter-schweizer-podest-serie-haelt-an",
+          "published_at": null,
+          "updated_at": "2026-12-04T21:05:33+01:00"
+        },
+        {
+          "name": "Le Temps: Marco Odermatt gewinnt in Beaver Creek",
+          "url": "https://www.letemps.ch/sport/ski-snowboard/vainqueur-de-la-descente-de-beaver-creek-marco-odermatt-rappelle-qui-est-le-patron",
+          "published_at": "2026-12-04T21:47:57+01:00",
+          "updated_at": "2026-12-04T22:20:17+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-05-morning/sport-odermatt-beaver-creek-1024-r01.jpg",
+        "alt": "KI-generiertes, fotorealistisch wirkendes Symbolbild: Abfahrtsski und ein Skihelm liegen im Schnee, im Hintergrund unscharfe Tore und eine steile Piste, ohne Personen. Keine Aufnahme des Rennens.",
+        "caption": "Symbolbild zum Abfahrtsrennen in Beaver Creek",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-handball-em",
+      "section": "Sport",
+      "headline": "Handball-EM: Schweizerinnen starten mit Sieg",
+      "summary": "Die Schweizer Handballerinnen haben ihr erstes Spiel an der Europameisterschaft in Cluj-Napoca gegen Nordmazedonien mit 30:23 gewonnen. Das Team von Trainer Knut Ove Joa tat sich lange schwer, lag nach 14 Minuten 4:7 zurück und stand in der 40. Minute bei 17:17. Danach setzte es sich ab, auch dank elf Paraden von Torhüterin Lea Schüpbach; Nuria Bucher (8 Tore) und Daphne Gautschi (7) trafen am häufigsten. Am Sonntag um 20 Uhr trifft die Schweiz auf Titelverteidiger Norwegen.",
+      "sources": [
+        {
+          "name": "SRF: Schweizerinnen glückt der EM-Auftakt",
+          "url": "https://www.srf.ch/sport/mehr-sport/handball/handball-em-der-frauen-trotz-vieler-fehler-den-schweizerinnen-glueckt-der-em-auftakt",
+          "published_at": null,
+          "updated_at": "2026-12-04T21:43:57+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-05-morning/sport-handball-em-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: ein Handball fliegt auf ein Tor mit Netz in einer Halle zu.",
+        "caption": "Symbolbild zur Handball-EM der Frauen",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-niederreiter-nashville",
+      "section": "Sport",
+      "headline": "Niederreiter wechselt zurück zu den Nashville Predators",
+      "summary": "Eishockeyspieler Nino Niederreiter verlässt die Winnipeg Jets per sofort und kehrt in der NHL zu den Nashville Predators zurück. Der 34-jährige Bündner wird gegen den russischen Verteidiger Ilja Ljubuschkin getauscht und wird wieder Teamkollege von Roman Josi. Niederreiter war in Winnipeg zuletzt wenig zum Einsatz gekommen und hatte seinen Unmut öffentlich gemacht. Für Nashville hatte er bereits in der Saison 2022/23 in 56 Spielen 18 Tore und 10 Assists erzielt.",
+      "sources": [
+        {
+          "name": "SRF: Niederreiter wird Teamkollege von Josi",
+          "url": "https://www.srf.ch/sport/eishockey/nhl/trade-zu-nashville-niederreiter-wird-teamkollege-von-josi",
+          "published_at": null,
+          "updated_at": "2026-12-05T00:23:31+01:00"
+        },
+        {
+          "name": "watson: Niederreiter kehrt zu Nashville zurück",
+          "url": "https://www.watson.ch/sport/eishockey/250622839-nino-niederreiter-verlaesst-winnipeg-und-kehrt-zu-nashville-zurueck",
+          "published_at": "2026-12-05T06:34:33+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-05-morning/sport-niederreiter-nashville-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: zwei gekreuzte Eishockeystöcke über einem Puck, daneben zwei schlichte Trikots, die getauscht werden.",
+        "caption": "Symbolbild zum NHL-Transfer",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-schach-wm",
+      "section": "Sport",
+      "headline": "Schach-WM in Genf: Sindarov führt nach neuntem Remis",
+      "summary": "An der Schach-Weltmeisterschaft in Genf hat die neunte Partie zwischen Titelverteidiger Gukesh und Herausforderer Javokhir Sindarov am Freitag mit einem Remis geendet. Gukesh überraschte mit Schwarz mit der Modernen Verteidigung und stand zeitweise klar besser, die Partie endete aber nach Fehlern auf beiden Seiten unentschieden. Sindarov führt damit 5,5:3,5. Der Wettkampf ist auf 14 Partien angesetzt.",
+      "sources": [
+        {
+          "name": "ChessBase: WM 2026, Partie 9 in Genf",
+          "url": "https://de.chessbase.com/post/wm-2026-partie-9",
+          "published_at": null,
+          "updated_at": null
+        },
+        {
+          "name": "SRF: Weitere Sport-News mit Schach-WM",
+          "url": "https://www.srf.ch/sport/mehr-sport/weitere-sport-news-futsal-team-minerva-in-cl-viertelfinal-remis-bei-schach-wm",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-05-morning/sport-schach-wm-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: ein Schachbrett mit Figuren in einer Mittelspielstellung und eine Schachuhr, im Hintergrund ein See mit Bergen.",
+        "caption": "Symbolbild zur Schach-Weltmeisterschaft",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    }
+  ],
+  "handoff": {
+    "edition_id": "2026-12-05-morning",
+    "revision": 1,
+    "research_completed_at": "2026-12-05T06:58:17+01:00",
+    "ready_at": "2026-12-05T07:01:02+01:00",
+    "content_hash": "sha256:ef9454a69f8a1003238f3241c010dd2115afece0b52ecd8d7a57f2cd27b07209",
+    "image_rights": {
+      "politik-osze-lugano": {
+        "rights": "ai_generated_own"
+      },
+      "politik-bundesratswahl-debatte": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-wef-praesidium": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-ahv-steuer": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-jugendstreik-bern": {
+        "rights": "ai_generated_own"
+      },
+      "gesellschaft-fussfesseln-geburt": {
+        "rights": "ai_generated_own"
+      },
+      "gesellschaft-eurodreams-rente": {
+        "rights": "ai_generated_own"
+      },
+      "wetter-waermstes-jahr": {
+        "rights": "ai_generated_own"
+      },
+      "sport-odermatt-beaver-creek": {
+        "rights": "ai_generated_own"
+      },
+      "sport-handball-em": {
+        "rights": "ai_generated_own"
+      },
+      "sport-niederreiter-nashville": {
+        "rights": "ai_generated_own"
+      },
+      "sport-schach-wm": {
+        "rights": "ai_generated_own"
+      }
+    },
+    "media": {
+      "politik-osze-lugano": {
+        "path": "media/politik-osze-lugano-1024-r01.jpg",
+        "sha256": "4943d1debda95ef3ceb3d8fd70aae3030be333d7f753adbf91bb72dc17169252",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-05T07:01:01+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-05T06:58:32+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/42615b1a695b66eaf7da1566ac868c581aaf65201bcd45e4a607eb715c743cdb.jpg",
+        "original_sha256": "42615b1a695b66eaf7da1566ac868c581aaf65201bcd45e4a607eb715c743cdb",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A large round conference table with many empty chairs and microphones, one prominent empty chairperson seat at the head with a gavel lying in front of it, a lakeside with mountains faintly in the window background. No real people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-bundesratswahl-debatte": {
+        "path": "media/politik-bundesratswahl-debatte-1024-r01.jpg",
+        "sha256": "ae290e8ff090077217c489c3f167d0c1986443f45eddbb02cdf5363757c47396",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-05T07:01:01+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-05T06:58:29+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/f144d8a60dfa9b47f8759ffd4a9941b566cc2fecbfe19ec1f319e5d256078c98.jpg",
+        "original_sha256": "f144d8a60dfa9b47f8759ffd4a9941b566cc2fecbfe19ec1f319e5d256078c98",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. Three empty lecterns in a television debate studio facing each other, with a stylised ballot box and a few ballot papers in the foreground, warm studio lights. No real people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-wef-praesidium": {
+        "path": "media/wirtschaft-wef-praesidium-1024-r01.jpg",
+        "sha256": "67a1a5f5031bb218268a605087108acd7f38ab99503e547e0e7cca8899cf2ef6",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-05T07:01:01+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-05T06:58:43+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/b8fa26b51d9d6b4cff1dd182b7faf45e63780f393155fbd7bd4274e3a17dc137.jpg",
+        "original_sha256": "b8fa26b51d9d6b4cff1dd182b7faf45e63780f393155fbd7bd4274e3a17dc137",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. An empty executive chair at the head of a long meeting table in a generic modern congress hall, snowy alpine mountains visible through large windows, a relay baton lying on the table symbolising a handover. No real people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-ahv-steuer": {
+        "path": "media/wirtschaft-ahv-steuer-1024-r01.jpg",
+        "sha256": "9cafef405a74bc8b9d53a53db30a0fd4fb734d2eb78ff4e536127099b3db40ae",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-05T07:01:01+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-05T06:58:46+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/272b11cedf9f221ad924653828997c24df9694d6728ff89f94802983a45152d9.jpg",
+        "original_sha256": "272b11cedf9f221ad924653828997c24df9694d6728ff89f94802983a45152d9",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. An open pension envelope with banknotes and coins, next to a blank tax form, a calculator and a small slice of the coins being taken away by a stylised hand, muted blue and beige palette. No real people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-jugendstreik-bern": {
+        "path": "media/regionen-jugendstreik-bern-1024-r01.jpg",
+        "sha256": "1c42da86e6afd607b81c1f5008ec8af5e92cb12cdcc10c70fe63472a2bd401a0",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-05T07:01:01+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-05T06:58:56+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/ebc9558b65ba77b335f8183b7a3f9ba48eabb5975e1c8fbd4cdf8dbbf6dcbce9.jpg",
+        "original_sha256": "ebc9558b65ba77b335f8183b7a3f9ba48eabb5975e1c8fbd4cdf8dbbf6dcbce9",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A megaphone lying on cobblestones next to tram rails and a closed street barrier, a few abstract blank protest placards leaning against a lamppost, evening city mood. No real people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "gesellschaft-fussfesseln-geburt": {
+        "path": "media/gesellschaft-fussfesseln-geburt-1024-r01.jpg",
+        "sha256": "3999b35f0ea11d1dbfe249f39d085ae146b69645152a3f286e577166c8fe7763",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-05T07:01:02+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-05T06:58:55+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/7646ca28e658d660c81c166b3046780c708acb43a1d3a5794a3ac71ec5aaf7a3.jpg",
+        "original_sha256": "7646ca28e658d660c81c166b3046780c708acb43a1d3a5794a3ac71ec5aaf7a3",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. An empty hospital delivery bed with a folded baby blanket, and on the floor beside it an open pair of metal leg restraints, soft clinical colors. No real people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "gesellschaft-eurodreams-rente": {
+        "path": "media/gesellschaft-eurodreams-rente-1024-r01.jpg",
+        "sha256": "9b2ae18b95fd0f1fe64e34329f043e2dc6ec7a5b29d23c0731f0ba2d5a28a6cf",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-05T07:01:02+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-05T06:59:10+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/4412931bbe69a48ba6352b8116d07144743e1273024ffbfb6289aae74642e271.jpg",
+        "original_sha256": "4412931bbe69a48ba6352b8116d07144743e1273024ffbfb6289aae74642e271",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. Colourful lottery balls rolling out of a lottery drum next to a tall stack of monthly calendar pages and a jar of coins, symbolising a monthly lottery annuity. No real people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wetter-waermstes-jahr": {
+        "path": "media/wetter-waermstes-jahr-1024-r01.jpg",
+        "sha256": "08e0624512142cd74b090d31c84117a2841e39c8835d7c85defa12ad5c869db6",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-05T07:01:02+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-05T06:59:08+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/4431f044c518f318ac3fa91de889cc27f432e0123fc66ec2c7d381e3111767d0.jpg",
+        "original_sha256": "4431f044c518f318ac3fa91de889cc27f432e0123fc66ec2c7d381e3111767d0",
+        "reused": false,
+        "style": "photo-like realistic",
+        "prompt": "Realistic photo-like image, natural light, shallow depth of field, generic scene. A simple outdoor thermometer mounted on a weathered wooden post in a dry, brownish alpine meadow without snow in early winter, low winter sun, bare mountains with only a thin line of snow on the highest peaks in the distance. No real people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-odermatt-beaver-creek": {
+        "path": "media/sport-odermatt-beaver-creek-1024-r01.jpg",
+        "sha256": "ef8895ab1a357a832c243db19208d61a9bdabd3d42a1e3b47f18d624d51fe787",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-05T07:01:02+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-05T06:59:18+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/65ba106aa996b50ddfa6a001d1683f260d5d886bac9d4d215ae0af7b688c14a4.jpg",
+        "original_sha256": "65ba106aa996b50ddfa6a001d1683f260d5d886bac9d4d215ae0af7b688c14a4",
+        "reused": false,
+        "style": "photo-like realistic",
+        "prompt": "Realistic photo-like image, natural light, shallow depth of field, generic scene. Downhill racing skis and a ski racing helmet lying in fresh snow at the finish area of a ski race slope, blurred red and blue race gates and a steep icy piste in the background, clear cold morning, no athletes. No real people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-handball-em": {
+        "path": "media/sport-handball-em-1024-r01.jpg",
+        "sha256": "1acfbaf3aeba7b3925181bef4e638327afd4a99cf26a848ced1ebaa5d1ebaf96",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-05T07:01:02+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-05T06:59:19+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/4f8ac66d3ff27621857f7e7a9fde6adcaceda0fc96baee47a785690728fdc48d.jpg",
+        "original_sha256": "4f8ac66d3ff27621857f7e7a9fde6adcaceda0fc96baee47a785690728fdc48d",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A handball ball flying towards a handball goal with a net in an indoor arena, court lines on the floor, red and white color accents. No real people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-niederreiter-nashville": {
+        "path": "media/sport-niederreiter-nashville-1024-r01.jpg",
+        "sha256": "12707b1ab55679149ef96171e774470d153d910be5508413df526b8d7f24d8e6",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-05T07:01:02+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-05T06:59:29+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/3349b28e3230f2b798bc47d07d1ea1cd72bf931e84ec78bf639df6f374145315.jpg",
+        "original_sha256": "3349b28e3230f2b798bc47d07d1ea1cd72bf931e84ec78bf639df6f374145315",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. Two ice hockey sticks crossing over a puck on ice, with two plain hockey jerseys without any marks hanging side by side, one being swapped for the other, arrow-like motion lines. No real people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-schach-wm": {
+        "path": "media/sport-schach-wm-1024-r01.jpg",
+        "sha256": "11c9adb9ad6eebadf905782d8cc3e58d2be2964fa91784e452e3393fbaf31260",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-05T07:01:02+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-05T06:59:31+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/3827f553b2b5fb51fb9c3c1576a2a8cd39e52d7f97d7a5dbd14376845d36dcb3.jpg",
+        "original_sha256": "3827f553b2b5fb51fb9c3c1576a2a8cd39e52d7f97d7a5dbd14376845d36dcb3",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A chessboard in a tense middle-game position with a chess clock beside it, a calm lake and mountains faintly in the background, elegant dark blue and gold palette. No real people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      }
+    }
+  }
+}
