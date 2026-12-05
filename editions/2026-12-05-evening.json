@@ -1,0 +1,609 @@
+{
+  "schema_version": "1.0",
+  "edition": "evening",
+  "published_at": "2026-12-05T18:16:52+01:00",
+  "language": "de-CH",
+  "publish": true,
+  "items": [
+    {
+      "id": "politik-svp-bucher-kandidatur",
+      "section": "Politik",
+      "headline": "Luzerner SVP stoppt Kantonsratskandidatur von Ex-JSVP-Präsident Bucher",
+      "summary": "Der frühere Präsident der Jungen SVP Luzern, Joel Bucher, darf 2027 nicht für die SVP für den Luzerner Kantonsrat kandidieren. Die Wahlkampfkommission des Wahlkreises Sursee teilte mit, das nötige Vertrauensverhältnis für eine weitere Zusammenarbeit im Wahlkampf fehle. Hintergrund sind die Vorwürfe, die rechtsextreme Gruppierung Junge Tat habe die Luzerner Jungpartei gezielt unterwandert; die Junge SVP Schweiz hatte deshalb mehrere Luzerner Mitglieder ausgeschlossen, darunter Bucher. Die Junge SVP Luzern akzeptiert diese Ausschlüsse nicht, die Kantonalpartei hatte sich zuvor öffentlich von politischem Extremismus abgegrenzt.",
+      "sources": [
+        {
+          "name": "SRF: Ex-JSVP-Präsident Bucher verliert Unterstützung der SVP",
+          "url": "https://www.srf.ch/news/schweiz/rechtsextreme-und-jsvp-ex-jsvp-praesident-bucher-verliert-unterstuetzung-der-svp",
+          "published_at": "2026-12-05T09:47:46+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Tages-Anzeiger (Abo): Luzerner SVP stoppt Kantonsratskandidatur von Joel Bucher",
+          "url": "https://www.tagesanzeiger.ch/joel-bucher-svp-sursee-stoppt-kantonsratskandidatur-715778701427",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-05-evening/politik-svp-bucher-kandidatur-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: ein leerer Wahlkampfstand auf einem Dorfplatz, ein leeres Plakat wird abgenommen, daneben ein Klemmbrett mit durchgestrichener Liste, im Hintergrund grüne Hügel.",
+        "caption": "Symbolbild zur gestoppten Kandidatur",
+        "credit": "Front News",
+        "status": "ready"
+      },
+      "lead": true
+    },
+    {
+      "id": "wirtschaft-karakash-alv",
+      "section": "Wirtschaft",
+      "headline": "Jean-Nathanaël Karakash präsidiert künftig die Aufsicht der Arbeitslosenversicherung",
+      "summary": "Der Bundesrat hat den früheren Neuenburger Staatsrat Jean-Nathanaël Karakash zum Präsidenten der Aufsichtskommission für den Ausgleichsfonds der Arbeitslosenversicherung gewählt. Er tritt das Amt am 1. Januar 2027 an. Erstmals führt damit eine Person ausserhalb der Bundesverwaltung die dreigliedrige Kommission, die über die finanzielle Stabilität der Arbeitslosenversicherung wacht und weitreichende Budgetkompetenzen hat. Karakash war von 2013 bis 2021 Neuenburger Wirtschafts- und Sozialdirektor und sass bereits von 2017 bis 2021 in der Kommission; er folgt auf Boris Zürcher, der sie bis 2024 als Leiter der Direktion für Arbeit präsidierte.",
+      "sources": [
+        {
+          "name": "SECO: Karakash zum Präsidenten der Aufsichtskommission der ALV ernannt",
+          "url": "https://www.seco.admin.ch/de/newnsb/S8VcGMVYo9Gi",
+          "published_at": null,
+          "updated_at": null
+        },
+        {
+          "name": "RTS: Assurance chômage, le Conseil fédéral nomme Jean-Nathanaël Karakash",
+          "url": "https://www.rts.ch/info/suisse/2026/article/assurance-chomage-le-conseil-federal-nomme-jean-nathanael-karakash-29438302.html",
+          "published_at": "2026-12-05T13:17:46+01:00",
+          "updated_at": "2026-12-05T13:34:57+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-05-evening/wirtschaft-karakash-alv-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: ein grosses Sicherheitsnetz unter einer Reihe von Bürotischen und Aktenkoffern, daneben eine Waage und ein Tresor.",
+        "caption": "Symbolbild zur Arbeitslosenversicherung",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wirtschaft-rechenzentrum-gland",
+      "section": "Wirtschaft",
+      "headline": "Rechenzentrum in Gland: Weniger Arbeitsplätze als in der Industriezone vorgesehen",
+      "summary": "Das Rechenzentrum des US-Unternehmens Stack in Gland VD beschäftigt laut einer Recherche von RTS rund 30 Personen. Für die Industriezone Les Avouillons hatte der Kanton 100 Arbeitsplätze pro Hektare empfohlen, was für die Fläche des Zentrums rund 230 Stellen entspräche. Die Anlage mit rund 80'000 Servern verbraucht jährlich etwa 314 Millionen Kilowattstunden Strom, ungefähr so viel wie die ganze Gemeinde mit 14'000 Einwohnerinnen und Einwohnern. Der Direktor verweist darauf, dass für Unterhalt und Betrieb bevorzugt lokale Dienstleister beigezogen würden.",
+      "sources": [
+        {
+          "name": "SRF (RTS-Recherche): Rechenzentrum in Gland, Versprechen und Realität",
+          "url": "https://www.srf.ch/news/dialog/kosten-nutzen-rechnung-rechenzentrum-in-gland-kluft-zwischen-versprechen-und-realitaet",
+          "published_at": "2026-12-05T10:39:53+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-05-evening/wirtschaft-rechenzentrum-gland-1024-r01.jpg",
+        "alt": "KI-generiertes, fotorealistisches Symbolbild: ein langer Gang in einem allgemeinen Rechenzentrum mit Serverschränken und blauen Statuslichtern; keine Aufnahme des betreffenden Gebäudes.",
+        "caption": "Symbolbild zu Rechenzentren",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-flughafen-messer",
+      "section": "Zürich & Regionen",
+      "headline": "Zwei Männer bei Streit am Flughafen Zürich mit Messer verletzt",
+      "summary": "Bei einer Auseinandersetzung zwischen Mitarbeitenden im Bereich Fracht West am Flughafen Zürich sind am Freitag gegen 16.50 Uhr zwei Männer verletzt worden. Die Patrouillen der Kantonspolizei Zürich trafen zwei Schweizer im Alter von 31 und 33 Jahren mit mehreren Stichverletzungen an. Die Polizei verhaftete wegen dringenden Tatverdachts einen 20-jährigen Montenegriner. Tatablauf und Hintergründe des Streits sind Gegenstand der laufenden Ermittlungen.",
+      "sources": [
+        {
+          "name": "NZZ: Zwei Männer mit Messer am Flughafen Zürich verletzt",
+          "url": "https://www.nzz.ch/zuerich/zwei-maenner-mit-messer-am-flughafen-zuerich-verletzt-tatverdaechtiger-verhaftet-ld.10041727",
+          "published_at": null,
+          "updated_at": "2026-12-05T16:15:57+01:00"
+        },
+        {
+          "name": "Swissinfo (Keystone-SDA): Messerangriff am Flughafen Zürich",
+          "url": "https://www.swissinfo.ch/ger/zwei-m%C3%A4nner-bei-messerangriff-am-flughafen-z%C3%BCrich-verletzt/92492392",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-05-evening/regionen-flughafen-messer-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: Frachtcontainer und ein Ladefahrzeug auf einem Flughafenvorfeld in der Dämmerung, im Vordergrund ein Absperrband und blaues Licht.",
+        "caption": "Symbolbild zur Auseinandersetzung im Frachtbereich",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-staefa-ermittlungen",
+      "section": "Zürich & Regionen",
+      "headline": "Stäfa: Angeschossener Mann stand wegen Kokainhandels vor Gericht",
+      "summary": "Der 50-jährige Mann, der am Dienstagabend in der Nähe des Bahnhofs Stäfa vor einer Kindertagesstätte angeschossen wurde, ist den Strafverfolgungsbehörden bekannt. Wie der «Tages-Anzeiger» und «20 Minuten» berichten, stand der frühere Gastronom vor gut einem Jahr vor dem Bezirksgericht Meilen, weil er den Handel mit rund 60 Kilogramm Kokain mitorganisiert haben soll. Das Gericht sprach ihn schuldig, das Urteil wurde jedoch weitergezogen und ist nicht rechtskräftig. Der Mann wurde am Bein verletzt, die Täterschaft ist weiterhin flüchtig.",
+      "sources": [
+        {
+          "name": "20 Minuten: Angeschossener von Stäfa stand wegen Kokainhandels vor Gericht",
+          "url": "https://www.20min.ch/story/staefa-zh-angeschossener-von-staefa-stand-wegen-kokainhandels-vor-gericht-103679491",
+          "published_at": "2026-12-05T17:44:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Tages-Anzeiger (Abo): Angeschossener Mann war in Kokainhandel verstrickt",
+          "url": "https://www.tagesanzeiger.ch/staefa-angeschossener-mann-war-in-kokainhandel-verstrickt-505047047755",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-05-evening/regionen-staefa-ermittlungen-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: ein leerer Bahnhofsperron am See bei Nacht mit Laternen, einem Markierungskegel und einer Lupe.",
+        "caption": "Symbolbild zu den Ermittlungen in Stäfa",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "gesellschaft-missbrauch-verjaehrt",
+      "section": "Gesellschaft",
+      "headline": "Berner Oberland: Missbrauchsfall verjährt nach jahrelanger Untätigkeit der Staatsanwaltschaft",
+      "summary": "Im Berner Oberland sind praktisch alle einem Mann vorgeworfenen sexuellen Übergriffe an seiner jüngeren Stiefschwester verjährt, weil das Verfahren liegen blieb. Laut Recherchen von «Berner Zeitung» und «Bund» blieb der zuständige Staatsanwalt nach der Anzeige der jungen Frau rund dreieinhalb Jahre untätig. Das Berner Obergericht rügte die Verfahrensverschleppung. Verfolgt werden kann gemäss den Berichten nur noch ein einzelner Vorwurf.",
+      "sources": [
+        {
+          "name": "Der Bund (Abo): Missbrauchsfall verjährt wegen untätiger Staatsanwaltschaft",
+          "url": "https://www.derbund.ch/verjaehrung-staatsanwaltschaft-oberland-laesst-missbrauchsfall-liegen-986480012207",
+          "published_at": null,
+          "updated_at": null
+        },
+        {
+          "name": "Berner Zeitung (Abo): Der Staatsanwalt bleibt untätig, bis es zu spät ist",
+          "url": "https://www.bernerzeitung.ch/bern-staatsanwalt-laesst-missbrauchsfall-verjaehren-557465883072",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-05-evening/gesellschaft-missbrauch-verjaehrt-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: ein hoher Stapel verstaubter Akten neben einer abgelaufenen Sanduhr, dahinter eine Waage.",
+        "caption": "Symbolbild zur Verjährung",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "verkehr-gotthard-stau",
+      "section": "Verkehr & Wetter",
+      "headline": "Bis 13 Kilometer Stau vor dem Gotthard-Südportal",
+      "summary": "Wegen des verlängerten Feiertagswochenendes im Tessin und in Italien hat sich am Samstag vor dem Südportal des Gotthard-Strassentunnels ein Stau von bis zu 13 Kilometern gebildet. Der katholische Feiertag Mariä Empfängnis fällt auf Dienstag, den 8. Dezember, viele nutzen den Montag als Brückentag. Gemäss TCS gab es bereits seit den frühen Morgenstunden starken Verkehr auf der Süd-Nord-Achse im Tessin, die Wartezeit betrug zeitweise mehr als zwei Stunden. Mit weiterem Reiseverkehr ist zum Ende des langen Wochenendes zu rechnen.",
+      "sources": [
+        {
+          "name": "SRF: Bis 13 Kilometer Stau am Gotthard",
+          "url": "https://www.srf.ch/news/schweiz/stundenlange-wartezeit-katholischer-feiertag-im-sueden-bis-13-kilometer-stau-am-gotthard",
+          "published_at": "2026-12-05T14:21:54+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "blue News (Keystone-SDA): Bereits 13 Kilometer Stau am Gotthard-Südportal",
+          "url": "https://www.bluewin.ch/de/news/wirtschaft/bereits-13-kilometer-stau-am-gotthard-suedportal-li.3699605",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-05-evening/verkehr-gotthard-stau-1024-r01.jpg",
+        "alt": "KI-generiertes, fotorealistisches Symbolbild: eine Autokolonne auf einer Autobahn in einem verschneiten Alpental vor einem Tunnelportal; keine Aufnahme des Ereignisses.",
+        "caption": "Symbolbild zum Reiseverkehr in den Süden",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-frauen-nati-wm-playoff",
+      "section": "Sport",
+      "headline": "Frauen-Nati verpasst die WM 2027 nach 1:1 in Wien",
+      "summary": "Die Schweizer Fussballerinnen haben die Qualifikation für die WM 2027 in Brasilien verpasst. Nach dem 0:1 im Hinspiel in Bern kamen sie im Playoff-Rückspiel in Wien gegen Österreich nicht über ein 1:1 hinaus. Riola Xhemaili brachte die Schweiz in der 66. Minute per Penalty in Führung, Eileen Campbell glich in der 81. Minute aus. Kurz vor Schluss verschoss Sydney Schertenleib einen weiteren Penalty.",
+      "sources": [
+        {
+          "name": "Nau.ch: Penalty verschossen, Schweizer Nati scheitert im WM-Playoff",
+          "url": "https://www.nau.ch/sport/fussball/penalty-verschossen-schweizer-nati-scheitert-im-wm-playoff-67211764",
+          "published_at": "2026-12-05T18:08:18+01:00",
+          "updated_at": "2026-12-05T18:12:40+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-05-evening/sport-frauen-nati-wm-playoff-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: ein Fussball auf dem Mittelpunkt eines beleuchteten, leeren Stadionrasens bei Nacht.",
+        "caption": "Symbolbild zum WM-Playoff der Frauen",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-miggiano-verletzung",
+      "section": "Sport",
+      "headline": "Abfahrer Alessio Miggiano mit komplexer Knieverletzung",
+      "summary": "Alessio Miggiano hat sich beim Sturz in der Weltcup-Abfahrt von Beaver Creek eine komplexe Verletzung am linken Knie zugezogen, wie Swiss-Ski mitteilte. Der 23-jährige Zürcher musste mit dem Rettungsschlitten abtransportiert werden und reist für weitere Abklärungen in die Schweiz zurück. Ihm droht ein längerer Ausfall im Winter der Heim-WM. Zur genauen Diagnose und zur Dauer der Pause machte der Verband noch keine Angaben.",
+      "sources": [
+        {
+          "name": "SRF: Komplexe Knieverletzung, Miggiano droht lange Pause",
+          "url": "https://www.srf.ch/sport/ski-alpin/weltcup-maenner/nach-sturz-in-beaver-creek-komplexe-knieverletzung-miggiano-droht-lange-pause",
+          "published_at": "2026-12-05T07:21:34+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Watson: Sportnews-Ticker, Miggiano mit komplexer Knieverletzung",
+          "url": "https://www.watson.ch/sport/sport-news/195933263-sportnews-ticker-isack-hadjar-faehrt-erstmals-auf-die-pole",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-05-evening/sport-miggiano-verletzung-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: Rennski, ein Helm und ein Rettungsschlitten auf einer verschneiten Rennpiste mit Sicherheitsnetzen.",
+        "caption": "Symbolbild zur Verletzung im Skiweltcup",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-gremaud-big-air",
+      "section": "Sport",
+      "headline": "Mathilde Gremaud gewinnt auch den Big Air in Peking",
+      "summary": "Freestyle-Skifahrerin Mathilde Gremaud hat acht Tage nach ihrem Sieg in Innsbruck auch den zweiten Big-Air-Weltcup des Winters gewonnen. Die Freiburgerin setzte sich in Peking mit 180,50 Punkten und 8,25 Punkten Vorsprung vor der Chinesin Liu Mengting durch. Entscheidend war ihr erster Sprung, für den sie 94,50 Punkte erhielt. Es war ihr 11. Weltcupsieg im Big Air und der 17. insgesamt.",
+      "sources": [
+        {
+          "name": "SRF: Gremaud doppelt in Peking nach",
+          "url": "https://www.srf.ch/sport/mehr-sport/ski-freestyle/2-saisonsieg-im-big-air-gremaud-doppelt-in-peking-nach",
+          "published_at": "2026-12-05T08:14:51+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Blick: Gremaud springt in Peking der Konkurrenz davon",
+          "url": "https://www.blick.ch/sport/wintersport/ski-freestyle/big-air-gremaud-springt-in-peking-der-konkurrenz-davon/zh02hxk",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-05-evening/sport-gremaud-big-air-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: eine gesichtslose Silhouette eines Freestyle-Skifahrers in der Luft über einer Big-Air-Schanze vor einer nächtlichen Stadtsilhouette.",
+        "caption": "Symbolbild zum Big-Air-Weltcup",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-ponti-bronze",
+      "section": "Sport",
+      "headline": "Noè Ponti holt zweite Bronzemedaille an der Kurzbahn-WM",
+      "summary": "Schwimmer Noè Ponti hat an der Kurzbahn-WM in Peking über 100 m Delfin die Bronzemedaille gewonnen. Der Tessiner schlug nach 47,91 Sekunden an, geschlagen nur vom Franzosen Maxime Grousset (47,80) und vom Ungarn Hubert Kos (47,83). Den Titel von 2024 konnte er damit nicht verteidigen. Für Ponti ist es nach Bronze über 50 m Delfin die zweite Medaille an diesen Titelkämpfen.",
+      "sources": [
+        {
+          "name": "SRF: Keine Titelverteidigung, aber Bronze für Ponti",
+          "url": "https://www.srf.ch/sport/mehr-sport/schwimmen/kurzbahn-wm-in-peking-5-tag-keine-titelverteidigung-aber-bronze-fuer-ponti-ueber-die-100-m",
+          "published_at": "2026-12-05T12:24:07+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "blue News: Ponti mit starkem Finish erneut zu WM-Bronze",
+          "url": "https://www.bluewin.ch/de/sport/ponti-mit-starkem-finish-erneut-zu-wm-bronze-li.3699698",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-05-evening/sport-ponti-bronze-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: ein Schwimmbecken von oben mit Leinen, Spritzwasser in einer Bahn und eine Bronzemedaille am Beckenrand.",
+        "caption": "Symbolbild zur Kurzbahn-WM",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-guerdat-jaeggi",
+      "section": "Sport",
+      "headline": "Steve Guerdat als bester Reiter des Jahres geehrt, Emely Jäggi gewinnt Weltcupfinal",
+      "summary": "Der Weltreiterverband FEI hat Springreiter Steve Guerdat an einer Gala in China als besten Athleten des Jahres ausgezeichnet. Der Jurassier hatte im August in Aachen mit der Stute Dynamix ohne Abwurf WM-Gold gewonnen und ist der erste Springreiter mit Einzeltiteln an Olympischen Spielen, Welt- und Europameisterschaften. Im Sportschiessen gewann die 18-jährige Solothurnerin Emely Jäggi in Rom den Weltcupfinal im Dreistellungsmatch mit dem Kleinkalibergewehr über 50 m. Im Final erzielte sie mit 361,8 Punkten einen Juniorinnen-Weltrekord.",
+      "sources": [
+        {
+          "name": "SRF: Grosse Ehre für Guerdat, Jäggi triumphiert beim Weltcupfinal",
+          "url": "https://www.srf.ch/sport/mehr-sport/weitere-sport-news-grosse-ehre-fuer-guerdat-jaeggi-triumphiert-beim-weltcupfinal",
+          "published_at": "2026-12-05T16:31:36+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Blick: Guerdat mit wichtigem Reitsport-Preis geehrt",
+          "url": "https://www.blick.ch/sport/reiten/guerdat-mit-wichtigem-reitsport-preis-geehrt/f7jtm4n",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-05-evening/sport-guerdat-jaeggi-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: Silhouette eines Springpferdes über einem Hindernis, daneben eine Schiessscheibe und ein goldener Pokal.",
+        "caption": "Symbolbild zu Reit- und Schiesssport",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    }
+  ],
+  "handoff": {
+    "edition_id": "2026-12-05-evening",
+    "revision": 1,
+    "research_completed_at": "2026-12-05T18:16:41+01:00",
+    "ready_at": "2026-12-05T18:16:52+01:00",
+    "content_hash": "sha256:749702b6c3135756d69c66e0b2d1f61fa6d78dbd3b506f3a16fe8fcc1174c76d",
+    "image_rights": {
+      "politik-svp-bucher-kandidatur": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-karakash-alv": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-rechenzentrum-gland": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-flughafen-messer": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-staefa-ermittlungen": {
+        "rights": "ai_generated_own"
+      },
+      "gesellschaft-missbrauch-verjaehrt": {
+        "rights": "ai_generated_own"
+      },
+      "verkehr-gotthard-stau": {
+        "rights": "ai_generated_own"
+      },
+      "sport-frauen-nati-wm-playoff": {
+        "rights": "ai_generated_own"
+      },
+      "sport-miggiano-verletzung": {
+        "rights": "ai_generated_own"
+      },
+      "sport-gremaud-big-air": {
+        "rights": "ai_generated_own"
+      },
+      "sport-ponti-bronze": {
+        "rights": "ai_generated_own"
+      },
+      "sport-guerdat-jaeggi": {
+        "rights": "ai_generated_own"
+      }
+    },
+    "media": {
+      "politik-svp-bucher-kandidatur": {
+        "path": "media/politik-svp-bucher-kandidatur-1024-r01.jpg",
+        "sha256": "fe7e2e2292b041cb57257495cc2b738ae1399e673bf186a649d40938ad73f16b",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-05T18:16:52+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-05T17:57:25+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/29bb32b03e32798aab09fa100a688348e207ed0fe387e7e76d79d7b0390f341b.jpg",
+        "original_sha256": "29bb32b03e32798aab09fa100a688348e207ed0fe387e7e76d79d7b0390f341b",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. An empty campaign stand in a small town square with a blank election poster being taken down from a board, a crossed-out blank candidate list on a clipboard, green rolling hills of central Switzerland in the background. No real people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-karakash-alv": {
+        "path": "media/wirtschaft-karakash-alv-1024-r01.jpg",
+        "sha256": "6826f3a9b3bb75f03600d22683fc8a2b0210caef32ae7c77764360fe5325cbc2",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-05T18:16:52+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-05T17:57:23+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/d4de861df63e8c3a17962178c9cc1475c2ca4076f9fb8cf4bca03d73e1195ac8.jpg",
+        "original_sha256": "d4de861df63e8c3a17962178c9cc1475c2ca4076f9fb8cf4bca03d73e1195ac8",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A large stylised safety net stretched under a row of small office desks and briefcases, with a balance scale and a fund vault symbol, calm blue and green tones. No real people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-rechenzentrum-gland": {
+        "path": "media/wirtschaft-rechenzentrum-gland-1024-r01.jpg",
+        "sha256": "1e168390563e067d343436f8010fb5789b173a984e6b62b5eb60dacf88e2bde7",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-05T18:16:52+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-05T17:57:37+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/8412258610e8c2af4d30ff5c227f9bb3bd153e0ff7ef1f280963d2ea65b62205.jpg",
+        "original_sha256": "8412258610e8c2af4d30ff5c227f9bb3bd153e0ff7ef1f280963d2ea65b62205",
+        "reused": false,
+        "style": "photo-like realistic",
+        "prompt": "Realistic photo-like image, natural light, generic scene. Long aisle inside a generic modern data center with rows of black server racks, small blue and green status lights, cool blue lighting, polished floor, cable trays overhead, slight perspective depth. No real people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-flughafen-messer": {
+        "path": "media/regionen-flughafen-messer-1024-r01.jpg",
+        "sha256": "d3be459eb3622a354b82f6ede314fdddae38aa9dff5a5d2e51cd33285387cc07",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-05T18:16:52+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-05T17:57:41+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/0967f141720165ced6e50f2fef6128ca719dbe90c244e8ce951c08437c8030a4.jpg",
+        "original_sha256": "0967f141720165ced6e50f2fef6128ca719dbe90c244e8ce951c08437c8030a4",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. An airport cargo area at dusk with stacked air freight containers and a parked cargo loader, police tape barrier in the foreground and a blue police light glow, no people. No real people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-staefa-ermittlungen": {
+        "path": "media/regionen-staefa-ermittlungen-1024-r01.jpg",
+        "sha256": "7aa861b4d13ad0035ea09d5e8ad2930395a2f937f29e6df8d82af5da9f830302",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-05T18:16:52+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-05T17:57:53+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/0c30a291eb60b254033a6b261fdda5b5aee1c4ee211f95b9ff69bd42ad3a72fb.jpg",
+        "original_sha256": "0c30a291eb60b254033a6b261fdda5b5aee1c4ee211f95b9ff69bd42ad3a72fb",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A quiet small lakeside railway station platform at night with street lamps, an evidence marker cone on the ground and a magnifying glass symbol, lake and hills in the background, no people. No real people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "gesellschaft-missbrauch-verjaehrt": {
+        "path": "media/gesellschaft-missbrauch-verjaehrt-1024-r01.jpg",
+        "sha256": "f2e925bcaec1719666b2acde27c5683bd538f4dea856713d980a6d6586054e71",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-05T18:16:52+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-05T17:57:56+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/fc71cdec81e0f7ee7ca5a79cddc89da838303c84f985bb7605c8029da6a12665.jpg",
+        "original_sha256": "fc71cdec81e0f7ee7ca5a79cddc89da838303c84f985bb7605c8029da6a12665",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A tall stack of dusty case files on a desk next to an hourglass whose sand has fully run out, a justice scale in the background, muted grey and amber tones. No real people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "verkehr-gotthard-stau": {
+        "path": "media/verkehr-gotthard-stau-1024-r01.jpg",
+        "sha256": "87c4ff55b854cd97ff489b4afb66d1b40b9b8fe62e869f83842c6ccfc8744700",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-05T18:16:52+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-05T17:58:11+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/51d83d34db845ea1705bd982e5ed0162fbf85c35489359c37c48327426544c82.jpg",
+        "original_sha256": "51d83d34db845ea1705bd982e5ed0162fbf85c35489359c37c48327426544c82",
+        "reused": false,
+        "style": "photo-like realistic",
+        "prompt": "Realistic photo-like image, natural light, generic scene. A long queue of generic cars on a two-lane motorway winding through a snowy alpine valley towards a tunnel portal in the mountains, winter afternoon light, red brake lights, snow-covered slopes. Number plates not visible or blank. No real people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-frauen-nati-wm-playoff": {
+        "path": "media/sport-frauen-nati-wm-playoff-1024-r01.jpg",
+        "sha256": "46a59e565cf26af45aba70a9b2dd1dc8b468e37d152f6afdcebfeb5baa74b26c",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-05T18:16:52+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-05T17:58:11+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/8867def32ea76c338dd5c307b25135695e77d0169351bfb12fad7b97598f85c5.jpg",
+        "original_sha256": "8867def32ea76c338dd5c307b25135695e77d0169351bfb12fad7b97598f85c5",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A football lying on the centre spot of a floodlit stadium pitch at night, empty goal in the background, cold winter air with breath-like mist, red and white accents. No real people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-miggiano-verletzung": {
+        "path": "media/sport-miggiano-verletzung-1024-r01.jpg",
+        "sha256": "a5bc3707f1db9a9f0651cfcef6860fea8819ce14e4c9c6716273b550126f0001",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-05T18:16:52+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-05T17:58:26+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/ba916d1fdf0bc5bccc1bae1c71fa31025bcff3ae1550f77f0ff0ac209d15d3bd.jpg",
+        "original_sha256": "ba916d1fdf0bc5bccc1bae1c71fa31025bcff3ae1550f77f0ff0ac209d15d3bd",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A pair of downhill racing skis and a helmet lying beside a rescue sled on a snowy race slope with safety netting, blue sky, mountains in background. No real people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-gremaud-big-air": {
+        "path": "media/sport-gremaud-big-air-1024-r01.jpg",
+        "sha256": "863bbd25fa0c51238983680fa8ce4a5ca4a84b122ab148e262ab02e8562d830e",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-05T18:16:52+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-05T17:58:24+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/493a8e781cf1ed792a015acf75944327c84024500e47769597697127b78d153e.jpg",
+        "original_sha256": "493a8e781cf1ed792a015acf75944327c84024500e47769597697127b78d153e",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A freestyle skier silhouette flying high above a big air ramp at night with city skyline lights below, stylised, faceless, colourful lights. No real people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-ponti-bronze": {
+        "path": "media/sport-ponti-bronze-1024-r01.jpg",
+        "sha256": "1161f338444a34a0cb15e9e31568166d6ed4efee7848ee46c130dd1886e60abc",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-05T18:16:52+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-05T17:58:35+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/fec545da94d0853d7445b341f2793cffb47720103598c3363ddcd16b97ed72bd.jpg",
+        "original_sha256": "fec545da94d0853d7445b341f2793cffb47720103598c3363ddcd16b97ed72bd",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A swimming pool with lane ropes seen from above, a butterfly-stroke splash pattern in one lane and a bronze medal with ribbon lying on the pool edge. No real people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-guerdat-jaeggi": {
+        "path": "media/sport-guerdat-jaeggi-1024-r01.jpg",
+        "sha256": "8321b3749f523b7f28f323537122901744d5ba55057525978ff9fe571ff5e86c",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-05T18:16:52+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-05T17:58:39+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/a81ea339da225e1f8bd3fa64b9e9666a7e1ba63a48cd14db05a2d2d33130b834.jpg",
+        "original_sha256": "a81ea339da225e1f8bd3fa64b9e9666a7e1ba63a48cd14db05a2d2d33130b834",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A show jumping horse silhouette clearing a colourful obstacle next to a small-bore rifle target with a bullseye and a golden trophy, split composition. No real people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      }
+    }
+  }
+}
