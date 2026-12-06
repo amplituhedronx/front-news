@@ -1,0 +1,565 @@
+{
+  "schema_version": "1.0",
+  "edition": "morning",
+  "published_at": "2026-12-06T07:00:26+01:00",
+  "language": "de-CH",
+  "publish": true,
+  "items": [
+    {
+      "id": "politik-bundesratswahl-ticket",
+      "section": "Politik",
+      "headline": "Bundesratswahl: Parmelin enttäuscht über SVP-Ticket, Pläne für Sprengkandidatur",
+      "summary": "Der abtretende Bundesrat Guy Parmelin bezeichnet das SVP-Ticket mit den Deutschschweizern Thomas Aeschi (ZG) und Michael Graber (VS) in einem Interview mit der «SonntagsZeitung» als Enttäuschung. Er bedauert, dass weder die Kandidatin noch der Kandidat aus der Romandie berücksichtigt wurden, und sagt, es sei Sache aller Parteien, eine Untervertretung der Westschweiz möglichst rasch zu beheben; eine Wahlempfehlung gibt er nicht ab. Laut Recherchen der «SonntagsZeitung» arbeiten mehrere Gruppen im Parlament, offenbar auch mit Beteiligung von SVP-Mitgliedern, an Plänen für eine Wahl ausserhalb des offiziellen Tickets; genannt werden unter anderem Pierre Alain Schnegg, Marco Chiesa und Céline Amaudruz. Die Vereinigte Bundesversammlung wählt Parmelins Nachfolge am Mittwoch, 9. Dezember.",
+      "sources": [
+        {
+          "name": "20 Minuten: Parmelin «ist enttäuscht» über SVP-Ticket ohne Romandie",
+          "url": "https://www.20min.ch/story/bundesratswahl-parmelin-ist-enttaeuscht-ueber-svp-ticket-ohne-romandie-103679874",
+          "published_at": "2026-12-06T00:50:07+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "20 Minuten: Aufstand gegen das SVP-Ticket – Sprengkandidatur im Gespräch",
+          "url": "https://www.20min.ch/story/bundesratswahl-aufstand-gegen-das-svp-ticket-sprengkandidatur-im-gespraech-103679876",
+          "published_at": "2026-12-06T03:40:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "RTS: Guy Parmelin regrette un ticket exclusivement alémanique",
+          "url": "https://www.rts.ch/info/suisse/2026/article/udc-guy-parmelin-regrette-un-ticket-exclusivement-alemanique-29438682.html",
+          "published_at": "2026-12-06T01:37:44+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-06-morning/politik-bundesratswahl-ticket-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: zwei leere Stühle vor einem stilisierten Parlamentssaal mit leeren Sitzen, davor eine Wahlurne mit losen leeren Stimmzetteln.",
+        "caption": "Symbolbild zur Bundesratswahl",
+        "credit": "Front News",
+        "status": "ready"
+      },
+      "lead": true
+    },
+    {
+      "id": "wirtschaft-reifen-lieferverzug",
+      "section": "Wirtschaft",
+      "headline": "Kundschaft von Reifendirekt.ch klagt über wochenlangen Lieferverzug",
+      "summary": "Kundinnen und Kunden des Onlinehändlers Reifendirekt.ch warten nach eigenen Angaben seit Wochen auf bestellte Winterreifen, wie «20 Minuten» berichtet. Ein Taxifahrer schildert, er habe am 6. November Winterpneus für rund 378 Franken bestellt und seither weder die Ware noch einen konkreten Lieferstatus erhalten; Anfragen per Mail, Telefon und Kontaktformular seien unbeantwortet geblieben. In Bewertungen auf Google und Trustpilot berichten weitere Kunden von verspäteten oder unvollständigen Lieferungen und von einem KI-Kundendienst, über den kein Mensch erreichbar sei. Eine Anfrage der Zeitung beantwortete das Unternehmen nicht.",
+      "sources": [
+        {
+          "name": "20 Minuten: «Ich warte seit Wochen auf meine Winterreifen»",
+          "url": "https://www.20min.ch/story/reifendirektch-ich-warte-seit-wochen-auf-meine-winterreifen-103679452",
+          "published_at": "2026-12-06T04:46:46+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-06-morning/wirtschaft-reifen-lieferverzug-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: ein Stapel Winterreifen in einem leeren Lagerraum neben einem Paket mit Uhrsymbol und einem Smartphone, draussen fällt Schnee.",
+        "caption": "Symbolbild zum Lieferverzug bei Winterreifen",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-just-eat-streik",
+      "section": "Zürich & Regionen",
+      "headline": "Just-Eat-Kuriere streiken erneut in Zürich und im Glattal",
+      "summary": "In Zürich und im Glattal haben am Samstag laut der Gewerkschaft Syndicom über 50 Kurierinnen und Kuriere des Lieferdienstes Just Eat gestreikt, mehr als die Hälfte der dortigen Belegschaft. Sie trugen ihren Protest vor eine McDonald’s-Filiale in Zürich-Oerlikon, weil die Restaurantkette ein wichtiger Partner von Just Eat ist. Die Kuriere verlangen Verhandlungen über einen Sozialplan, eine Abgangsentschädigung von sechs Monatslöhnen und einen Fonds von einer Million Franken für Härtefälle und Weiterbildung. Just Eat stellt auf selbständige Kuriere um und baut in der Schweiz 373 Stellen ab, darunter 193 von rund 700 festangestellten Kurieren.",
+      "sources": [
+        {
+          "name": "swissinfo.ch (Keystone-SDA): Just-Eat-Kuriere streiken erneut in Zürich und im Glattal",
+          "url": "https://www.swissinfo.ch/ger/just-eat-kuriere-streiken-erneut-in-z%c3%bcrich-und-im-glattal/92493779",
+          "published_at": "2026-12-05T21:23:25+01:00",
+          "updated_at": "2026-12-05T21:25:35+01:00"
+        },
+        {
+          "name": "Tages-Anzeiger (Abo): Über 50 Just-Eat-Kuriere streikten in Zürich und im Glattal",
+          "url": "https://www.tagesanzeiger.ch/just-eat-streik-kuriere-protestieren-bei-mcdonalds-zuerich-752353394532",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-06-morning/regionen-just-eat-streik-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: Liefer-Rucksäcke und Velos auf einem Stadtplatz in der Abenddämmerung, daneben leere Protestschilder.",
+        "caption": "Symbolbild zum Streik der Essenskuriere",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-lausanne-demo",
+      "section": "Zürich & Regionen",
+      "headline": "Lausanne: Friedliche Kundgebung gegen Polizeigewalt",
+      "summary": "Rund 800 Personen haben am Samstagnachmittag in Lausanne gegen Rassismus und Polizeigewalt demonstriert; die Zahl stammt von der Polizei, die Organisatoren sprachen von über 1500 Teilnehmenden. Aufgerufen hatte die Coalition romande antiraciste (CORA). Anders als bei mehreren Kundgebungen der letzten Wochen verlief der Umzug von der Place Chauderon bis vor das Polizeigebäude ohne Zwischenfälle. Redner forderten unter anderem ein Verbot der Bauchlage bei Festnahmen, eine Quittung nach jeder Polizeikontrolle und eine unabhängige Beschwerdestelle.",
+      "sources": [
+        {
+          "name": "RTS: Lausanne, manifestation contre les violences policières",
+          "url": "https://www.rts.ch/info/regions/vaud/2026/article/lausanne-manifestation-contre-les-violences-policieres-29438475.html",
+          "published_at": "2026-12-05T18:44:00+01:00",
+          "updated_at": "2026-12-05T20:58:40+01:00"
+        },
+        {
+          "name": "Le Temps: Quelque 800 personnes manifestent contre les violences policières à Lausanne",
+          "url": "https://www.letemps.ch/suisse/vaud/quelque-800-personnes-manifestent-contre-les-violences-policieres-a-lausanne",
+          "published_at": "2026-12-05T20:28:38+01:00",
+          "updated_at": "2026-12-05T20:47:06+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-06-morning/regionen-lausanne-demo-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: ein ruhiger Demonstrationszug als ferne Silhouetten mit leeren Transparenten in einer Seestadt, im Vordergrund Blumen und Kerzen.",
+        "caption": "Symbolbild zur Kundgebung in Lausanne",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-kapo-verkehrskontrollen",
+      "section": "Zürich & Regionen",
+      "headline": "Kantonspolizei Zürich stoppt bei Nachtkontrollen neun fahrunfähige Lenker",
+      "summary": "Die Kantonspolizei Zürich hat in der Nacht auf Samstag an mehreren Standorten im ganzen Kanton über 250 Fahrzeuge kontrolliert. Neun Lenkerinnen und Lenker waren fahrunfähig, sieben unter Alkohol- und zwei unter Betäubungsmitteleinfluss. Fünf Personen wurde der Führerausweis vorsorglich abgenommen. Weitere Verzeigungen und Bussen gab es unter anderem wegen fehlender Sicherheitsgurte, technischer Mängel und Verstössen gegen das Ausländer- und Integrationsgesetz.",
+      "sources": [
+        {
+          "name": "Kanton Zürich: Verkehrskontrollen mit Schwerpunkt Fahrfähigkeit",
+          "url": "https://www.zh.ch/de/news-uebersicht/medienmitteilungen/2026/12/261205j_ktzuerich_fahrfaehigkeit.html",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-06-morning/regionen-kapo-verkehrskontrollen-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: eine nächtliche Strasse mit Leitkegeln, einem leuchtenden Signalstab und Autoscheinwerfern.",
+        "caption": "Symbolbild zu Verkehrskontrollen",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "gesellschaft-wetten-dass-bagger",
+      "section": "Gesellschaft",
+      "headline": "Schweizer Baggerfahrer wird Wettkönig bei «Wetten, dass..?»",
+      "summary": "Der Schweizer Baggerfahrer Marcel Hirter hat die erste Ausgabe von «Wetten, dass..?» mit den Moderatoren Bill und Tom Kaulitz gewonnen. In Halle an der Saale lochte er mit einem an der Baggerschaufel befestigten Billardqueue innert vier Minuten vier Kugeln ein. Das Publikum wählte ihn zum Wettkönig, dotiert mit 50'000 Euro. Wettpate war Zehnkampf-Weltmeister Leo Neugebauer; Hirter hatte den Bagger rund 800 Kilometer weit ins Studio transportiert.",
+      "sources": [
+        {
+          "name": "Nau.ch: «Wetten, dass..?» – Schweizer Marcel Hirter wird Wettkönig",
+          "url": "https://www.nau.ch/people/welt/wetten-dass-schweizer-marcel-hirter-wird-wettkonig-67211948",
+          "published_at": "2026-12-05T23:30:31+01:00",
+          "updated_at": "2026-12-06T00:07:18+01:00"
+        },
+        {
+          "name": "20 Minuten: Schweizer gewinnt «Wetten, dass..?» mit Bagger-Wette",
+          "url": "https://www.20min.ch/story/kaulitz-premiere-schweizer-gewinnt-wetten-dass-mit-bagger-wette-103679875",
+          "published_at": "2026-12-06T02:30:05+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-06-morning/gesellschaft-wetten-dass-bagger-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: ein gelber Bagger auf einer TV-Bühne stösst mit der Schaufel eine Kugel auf einem Billardtisch, Scheinwerfer und Konfetti.",
+        "caption": "Symbolbild zur Baggerwette",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wetter-hochnebel",
+      "section": "Verkehr & Wetter",
+      "headline": "Hochnebel im Flachland, Sonne in den Bergen",
+      "summary": "Über dem Mittelland und auf der Alpennordseite hält sich laut MeteoSchweiz auch am Sonntag hartnäckiger Hochnebel; oberhalb von rund 1000 Metern ist es sonnig. Im Flachland bleiben die Temperaturen um den Gefrierpunkt, in Zürich prognostiziert MeteoSchweiz Werte zwischen minus 1 und 0 Grad. Am Montag und Dienstag bleibt es in Zürich trocken bei Höchstwerten von 1 bis 2 Grad. Für Mittwoch erwartet der Wetterdienst in Zürich Niederschlag und Höchstwerte um 5 Grad.",
+      "sources": [
+        {
+          "name": "MeteoSchweiz: Lokalprognose Zürich",
+          "url": "https://www.meteoschweiz.admin.ch/lokalprognose/zuerich/8001.html",
+          "published_at": null,
+          "updated_at": null
+        },
+        {
+          "name": "Nau.ch: Für Sonne musst du am Wochenende hoch hinaus",
+          "url": "https://www.nau.ch/news/schweiz/wetter-fur-sonne-musst-du-am-wochenende-hoch-hinaus-67211458",
+          "published_at": "2026-12-04T18:04:45+01:00",
+          "updated_at": "2026-12-04T21:54:07+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-06-morning/wetter-hochnebel-1024-r01.jpg",
+        "alt": "KI-generiertes, fotoähnliches Symbolbild: ein Nebelmeer über einem Tal, gesehen von einem verschneiten, sonnigen Hang mit kahlen Bäumen und Holzzaun, dahinter verschneite Alpen.",
+        "caption": "Symbolbild zum Nebelmeer",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-odermatt-super-g",
+      "section": "Sport",
+      "headline": "Odermatt im Super-G von Beaver Creek Zweiter",
+      "summary": "Einen Tag nach seinem Abfahrtssieg ist Marco Odermatt im Super-G von Beaver Creek auf Rang 2 gefahren, 0,17 Sekunden hinter dem Österreicher Raphael Haaser. Für Haaser war es im 111. Weltcuprennen der erste Sieg, Dritter wurde Vincent Kriechmayr. Odermatt sagte, er sei am Limit gefahren, ein Fehler sei einer zu viel gewesen. Franjo von Allmen wurde Fünfter, Stefan Rogentin Neunter; am Sonntag folgt ein Riesenslalom.",
+      "sources": [
+        {
+          "name": "SRF: Odermatt verhindert als Zweiter österreichischen Dreifachsieg",
+          "url": "https://www.srf.ch/sport/ski-alpin/weltcup-maenner/super-g-in-beaver-creek-odermatt-verhindert-als-zweiter-oesterreichischen-dreifachsieg",
+          "published_at": "2026-12-05T19:32:37+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "NZZ: Nur Haaser schneller als Odermatt",
+          "url": "https://www.nzz.ch/sport/super-g-in-beaver-creek-nur-haaser-schneller-als-odermatt-ld.10084268",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-06-morning/sport-odermatt-super-g-1024-r01.jpg",
+        "alt": "KI-generiertes, fotoähnliches Symbolbild: ein Paar Rennski und Skistöcke im Schnee neben einer präparierten Rennpiste mit Sicherheitsnetzen und Nadelwald.",
+        "caption": "Symbolbild zum Super-G",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-super-league-runde",
+      "section": "Sport",
+      "headline": "Super League: YB siegt in Vaduz, FCZ und Lugano trennen sich 1:1",
+      "summary": "Die Young Boys haben in der 16. Runde der Super League beim FC Vaduz 1:0 gewonnen; das Tor erzielte Edimilson Fernandes mit einem abgefälschten Schuss in der 26. Minute. Der FC Zürich und Leader Lugano spielten im Letzigrund 1:1, Kelechi Ihendu traf für den FCZ, Renato Steffen glich in der 76. Minute aus. YB liegt damit nur noch einen Punkt hinter Lugano. Thun und Luzern trennten sich 3:3.",
+      "sources": [
+        {
+          "name": "SRF: YB jubelt auch in Vaduz",
+          "url": "https://www.srf.ch/sport/fussball/super-league/16-runde-in-der-super-league-fernandes-abgefaelschter-schuss-reicht-yb-jubelt-auch-in-vaduz",
+          "published_at": "2026-12-05T22:23:58+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "SRF: Lugano spielt beim FCZ 1:1",
+          "url": "https://www.srf.ch/sport/fussball/super-league/16-runde-der-super-league-steffen-vom-ungluecksraben-zum-helden-lugano-spielt-beim-fcz-1-1",
+          "published_at": "2026-12-05T22:35:07+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-06-morning/sport-super-league-runde-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: ein Fussball auf dem Anstosspunkt eines nächtlich beleuchteten Stadionrasens.",
+        "caption": "Symbolbild zur Super League",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-unihockey-wm",
+      "section": "Sport",
+      "headline": "Unihockey-WM: Schweiz verliert Auftakt gegen Finnland 2:7",
+      "summary": "Die Schweizer Unihockey-Nationalmannschaft ist mit einer 2:7-Niederlage gegen Gastgeber Finnland in die Weltmeisterschaft in Tampere gestartet. Die Finnen führten nach dem ersten Drittel 3:0 und zogen bis auf 7:0 davon. Erst in der Schlussminute trafen Pascal Schmuki und Janis Lauber für die Schweiz. Im anderen Spiel der Gruppe A gewann Lettland gegen Norwegen.",
+      "sources": [
+        {
+          "name": "SRF: Finnland zeigt der Nati zum WM-Start die Grenzen auf",
+          "url": "https://www.srf.ch/sport/mehr-sport/unihockey/unihockey-wm-in-tampere-finnland-zeigt-der-nati-zum-wm-start-die-grenzen-auf",
+          "published_at": "2026-12-05T20:22:22+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Unihockey.ch: Finnland bezwingt die Schweiz deutlich",
+          "url": "https://unihockey.ch/nationalteams/mnner-a/news/finnland-bezwingt-die-schweiz-deutlich-28763/",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-06-morning/sport-unihockey-wm-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: Unihockeystöcke und ein gelochter Ball auf einem Hallenboden vor einem leeren Tor.",
+        "caption": "Symbolbild zur Unihockey-WM",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-national-league-eishockey",
+      "section": "Sport",
+      "headline": "National League: ZSC Lions verlieren 1:5 gegen Langnau, Davos weiter sieglos",
+      "summary": "Leader ZSC Lions hat in der National League zu Hause 1:5 gegen die SCL Tigers verloren, es war erst die dritte Saisonniederlage der Zürcher. Für Langnau trafen unter anderem Julian Schmutz und Jérôme Bachofner; drei der fünf Tigers-Torschützen spielten früher beim ZSC. Der HC Davos verlor beim SC Bern und kassierte die sechste Niederlage in Serie. Zug gewann in Lausanne.",
+      "sources": [
+        {
+          "name": "SRF: Seltene Niederlage für die Lions – Davos weiter in der Krise",
+          "url": "https://www.srf.ch/sport/eishockey/national-league/national-league-am-samstag-seltene-niederlage-fuer-die-lions-davos-weiter-in-der-krise",
+          "published_at": "2026-12-05T23:01:08+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Tages-Anzeiger (Abo): ZSC-Debakel gegen Langnau",
+          "url": "https://www.tagesanzeiger.ch/zsc-lions-1-5-gegen-scl-tigers-nach-einbruch-im-schlussdrittel-706069729549",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-06-morning/sport-national-league-eishockey-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: ein Puck und zwei gekreuzte Hockeystöcke auf dem Eis vor einem leeren Tor.",
+        "caption": "Symbolbild zur National League",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    }
+  ],
+  "handoff": {
+    "edition_id": "2026-12-06-morning",
+    "revision": 1,
+    "research_completed_at": "2026-12-06T06:56:42+01:00",
+    "ready_at": "2026-12-06T07:00:26+01:00",
+    "content_hash": "sha256:f1334dc08e4063b8abea239be0e2ab6eec227a8f97235a2c7d72f163a8593ad2",
+    "image_rights": {
+      "politik-bundesratswahl-ticket": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-reifen-lieferverzug": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-just-eat-streik": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-lausanne-demo": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-kapo-verkehrskontrollen": {
+        "rights": "ai_generated_own"
+      },
+      "gesellschaft-wetten-dass-bagger": {
+        "rights": "ai_generated_own"
+      },
+      "wetter-hochnebel": {
+        "rights": "ai_generated_own"
+      },
+      "sport-odermatt-super-g": {
+        "rights": "ai_generated_own"
+      },
+      "sport-super-league-runde": {
+        "rights": "ai_generated_own"
+      },
+      "sport-unihockey-wm": {
+        "rights": "ai_generated_own"
+      },
+      "sport-national-league-eishockey": {
+        "rights": "ai_generated_own"
+      }
+    },
+    "media": {
+      "politik-bundesratswahl-ticket": {
+        "path": "media/politik-bundesratswahl-ticket-1024-r01.jpg",
+        "sha256": "a2f04c191e20d2ac584b2c1806894f0a031d86fabd3057e4a0b466883cc67c9f",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-06T07:00:25+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-06T06:57:15+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/a901a138a152ed275c734c513c523e7b14ce092673830a2e4cc1046a09ccf455.jpg",
+        "original_sha256": "a901a138a152ed275c734c513c523e7b14ce092673830a2e4cc1046a09ccf455",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. Two empty chairs facing a stylised parliament hemicycle with many small empty seats, a large ballot box in the foreground with blank ballot papers, and a few extra blank ballot cards floating apart, red and white muted tones. No real people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-reifen-lieferverzug": {
+        "path": "media/wirtschaft-reifen-lieferverzug-1024-r01.jpg",
+        "sha256": "eb7722db1ff736ebe79ad5e6ee9d7624eb2d2f9f6caa00b2150413290c30a062",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-06T07:00:25+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-06T06:57:15+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/86f424238789415ac8f5a4f057680d531377b916282c21c7f1bcaecc2f8e8adb.jpg",
+        "original_sha256": "86f424238789415ac8f5a4f057680d531377b916282c21c7f1bcaecc2f8e8adb",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A stack of winter car tyres sitting in an empty warehouse corner next to a delivery parcel with a clock symbol, a smartphone showing a blank chat bubble, light snowfall outside a window. No real people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-just-eat-streik": {
+        "path": "media/regionen-just-eat-streik-1024-r01.jpg",
+        "sha256": "155aca9195a0a4943b9ca2fa3af3524ce065c43d32d1730846ce1e51f4c8d945",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-06T07:00:25+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-06T06:57:36+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/26cf5c1667e15f46e4edc6ba267de9f0f93ef25e46e4720fc0ce138588a0de75.jpg",
+        "original_sha256": "26cf5c1667e15f46e4edc6ba267de9f0f93ef25e46e4720fc0ce138588a0de75",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. Several insulated food delivery backpacks and bicycles parked together on a city square at dusk, blank protest placards leaning against them, tram wires in the background, orange and blue tones. No real people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-lausanne-demo": {
+        "path": "media/regionen-lausanne-demo-1024-r01.jpg",
+        "sha256": "64a151349e91e28645064667795547256677bd9d43760f73984df6884105159f",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-06T07:00:25+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-06T06:57:29+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/0fd80e057efee27d1f8c404ebac1ead152a44ac6ec4f358a28dcd317378f7b1a.jpg",
+        "original_sha256": "0fd80e057efee27d1f8c404ebac1ead152a44ac6ec4f358a28dcd317378f7b1a",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A peaceful street march seen as abstract silhouettes from far away walking through a hilly lakeside town street, blank banners held high, flowers and candles on the ground in the foreground, calm evening colors. No real people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-kapo-verkehrskontrollen": {
+        "path": "media/regionen-kapo-verkehrskontrollen-1024-r01.jpg",
+        "sha256": "4128608cb59eccecc3c4c738575fbfad44a6ca3afc1a74cf2882438080b9083e",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-06T07:00:25+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-06T06:57:41+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/a51695dcf4e9b25424a89feaff196e27563dca4b0276dc9e79be6f82b689c4b5.jpg",
+        "original_sha256": "a51695dcf4e9b25424a89feaff196e27563dca4b0276dc9e79be6f82b689c4b5",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A night road checkpoint scene with a generic police traffic cone line, a signal baton glowing, a breath test device and car headlights in the dark, cool blue tones. No real people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "gesellschaft-wetten-dass-bagger": {
+        "path": "media/gesellschaft-wetten-dass-bagger-1024-r01.jpg",
+        "sha256": "142ef3fa52e6b17cf32b2eccee47fb6a92f1f3a6bb5499b66ffb2c9a4de42b03",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-06T07:00:25+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-06T06:57:50+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/8035871b338fa5cd6eca08a402f8882914c8ae6d05f551cd7955444cba68500f.jpg",
+        "original_sha256": "8035871b338fa5cd6eca08a402f8882914c8ae6d05f551cd7955444cba68500f",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A yellow excavator on a brightly lit TV studio stage carefully pushing a billiard ball into a pocket of a large billiard table with its bucket, spotlights and confetti, festive colors. No real people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wetter-hochnebel": {
+        "path": "media/wetter-hochnebel-1024-r01.jpg",
+        "sha256": "6fe1bc4d98123ca29eaeb73ad980b826c996db533a5cccf51476488ee0394960",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-06T07:00:25+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-06T06:58:02+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/f8172606f10daae2b43dcbc2c5f054a37eb9fa1154a08ceb9c2fad2f7160ff9f.jpg",
+        "original_sha256": "f8172606f10daae2b43dcbc2c5f054a37eb9fa1154a08ceb9c2fad2f7160ff9f",
+        "reused": false,
+        "style": "photo-like",
+        "prompt": "Realistic photo-like image, natural light, documentary-style composition but generic and symbolic. A wide sea of fog filling a Swiss lowland valley seen from a sunny snowy hillside in early December, a few bare trees and a wooden fence in the foreground, distant snowy Alps under a clear blue sky. No real people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-odermatt-super-g": {
+        "path": "media/sport-odermatt-super-g-1024-r01.jpg",
+        "sha256": "d10a39d3e2b956e4e66b940d7d32af0d6d9a10ddd2e56354c356775e6f552abb",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-06T07:00:26+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-06T06:58:03+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/b9d643644ba94bb9c429ce7b9ba5bee0518fda389683d5e75b23fc52bc50c0a5.jpg",
+        "original_sha256": "b9d643644ba94bb9c429ce7b9ba5bee0518fda389683d5e75b23fc52bc50c0a5",
+        "reused": false,
+        "style": "photo-like",
+        "prompt": "Realistic photo-like image, natural light, documentary-style composition but generic and symbolic. Close-up of a pair of racing skis and ski poles stuck in fresh snow beside a groomed race slope with blue course markings dye lines and safety nets, conifer forest, bright winter sun. No real people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-super-league-runde": {
+        "path": "media/sport-super-league-runde-1024-r01.jpg",
+        "sha256": "9ec291c814c53d7de2ef5f85574c9ec4d2b7df41ca73f627d1cd7542d55fda9c",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-06T07:00:26+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-06T06:58:12+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/8a40d2c30945b59e48e65dcf62ad1237fa266d7355f5da6fcd51902772be307e.jpg",
+        "original_sha256": "8a40d2c30945b59e48e65dcf62ad1237fa266d7355f5da6fcd51902772be307e",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A football on the centre spot of a floodlit stadium pitch at night, empty goal in the background, wintry breath-like mist, green and white tones. No real people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-unihockey-wm": {
+        "path": "media/sport-unihockey-wm-1024-r01.jpg",
+        "sha256": "aababb74019a598fe4023655da24fefab125be7907fcefed0eb3bf95e61cad60",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-06T07:00:26+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-06T06:58:17+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/a4097d70fa0b77cb79621718f7fbc128f8bfae3eec63b752a067d507c49507a0.jpg",
+        "original_sha256": "a4097d70fa0b77cb79621718f7fbc128f8bfae3eec63b752a067d507c49507a0",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. Floorball sticks and a white perforated plastic ball on an indoor sports court with low rink boards, an empty goal, Nordic blue and white arena colors. No real people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-national-league-eishockey": {
+        "path": "media/sport-national-league-eishockey-1024-r01.jpg",
+        "sha256": "8c39c9d8fb10538108b0fe37be64d65f1b72ea95116403a497e5c38a74a16bb6",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-06T07:00:26+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-06T06:58:23+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/84c689a28bd253cfbe5e979f36fff18e1654d378c397448eb9ad3af8a5121937.jpg",
+        "original_sha256": "84c689a28bd253cfbe5e979f36fff18e1654d378c397448eb9ad3af8a5121937",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. An ice hockey puck and two crossed hockey sticks on fresh ice in front of an empty goal net, arena lights reflected on the ice, cool blue tones. No real people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      }
+    }
+  }
+}
