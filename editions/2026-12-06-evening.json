@@ -1,0 +1,627 @@
+{
+  "schema_version": "1.0",
+  "edition": "evening",
+  "published_at": "2026-12-06T17:54:20+01:00",
+  "language": "de-CH",
+  "publish": true,
+  "items": [
+    {
+      "id": "politik-graber-rueckzug",
+      "section": "Politik",
+      "headline": "Bundesratswahl: Michael Graber zieht Kandidatur zurück",
+      "summary": "Der Walliser SVP-Nationalrat Michael Graber hat am Sonntagmittag in einer Videobotschaft auf Instagram seinen Verzicht auf die Bundesratskandidatur bekanntgegeben. Zuvor hatte der «SonntagsBlick» ein Video aus dem Jahr 2016 veröffentlicht, das Graber bei einer Auseinandersetzung mit seinem damaligen Schwager an einem Familienfest zeigt; Graber sagt, er habe damals seinen Vater vor einem Angriff mit einer Axt geschützt, seine Worte danach seien aber deplatziert gewesen. Der frühere Schwager widerspricht dieser Darstellung. Als offizieller SVP-Kandidat bleibt vorerst Fraktionschef Thomas Aeschi; die SVP-Fraktion will am Montag über eine Ersatzkandidatur beraten, die FDP verlangt weiterhin eine echte Auswahl. Die Bundesversammlung wählt die Nachfolge von Guy Parmelin am Mittwoch, 9. Dezember.",
+      "sources": [
+        {
+          "name": "SRF: Michael Graber zieht Bundesratskandidatur zurück – das Wichtigste",
+          "url": "https://www.srf.ch/news/schweiz/parmelin-nachfolge-michael-graber-zieht-bundesratskandidatur-zurueck-das-wichtigste",
+          "published_at": "2026-12-06T16:26:02+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "NZZ: Graber zieht Kandidatur zurück – Schnegg rückt in den Fokus (Paywall möglich)",
+          "url": "https://www.nzz.ch/schweiz/der-svp-nationalrat-michael-graber-zieht-die-bundesratskandidatur-zurueck-nun-rueckt-schnegg-in-den-fokus-ld.10084502",
+          "published_at": "2026-12-06T12:07:02+01:00",
+          "updated_at": "2026-12-06T17:24:57+01:00"
+        },
+        {
+          "name": "RTS: Michael Graber retire sa candidature au Conseil fédéral",
+          "url": "https://www.rts.ch/info/suisse/2026/article/conseil-federal-michael-graber-retire-sa-candidature-29438853.html",
+          "published_at": "2026-12-06T13:18:27+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-06-evening/politik-graber-rueckzug-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: eine Stuhlreihe vor einem stilisierten Parlamentssaal, ein Stuhl ist zur Seite gezogen und leer, davor eine Wahlurne.",
+        "caption": "Symbolbild zur Bundesratswahl",
+        "credit": "Front News",
+        "status": "ready"
+      },
+      "lead": true
+    },
+    {
+      "id": "politik-junge-tat-jsvp-zuerich",
+      "section": "Politik",
+      "headline": "Junge Tat wollte offenbar auch die Junge SVP Zürich beeinflussen",
+      "summary": "Laut einer Sprachnachricht, über die der «SonntagsBlick» berichtet, wollte der Anführer der rechtsextremen Gruppierung Junge Tat Ende 2025 einen Wunschkandidaten an die Spitze der Jungen SVP des Kantons Zürich bringen. Dafür sollten sich Mitglieder seines Gruppenchats bis zum Frühling bei der Zürcher Jungpartei anmelden. Der Plan scheiterte: Im April 2026 wurde die bisherige Präsidentin Naemi Dimmeler wiedergewählt; der betreffende Kandidat bestreitet, Mitglied der Jungen Tat zu sein. JSVP-Präsident Nils Fiechter sagt, man habe damals Hinweise erhalten, aber nichts abschliessend beweisen können; zuvor hatte die JSVP in Luzern Mitglieder wegen Nähe zur Jungen Tat ausgeschlossen.",
+      "sources": [
+        {
+          "name": "20 Minuten: Junge Tat hatte auch Zürcher JSVP im Visier",
+          "url": "https://www.20min.ch/story/sprachnachricht-junge-tat-wollte-auch-die-zuercher-abteilung-der-jsvp-unterwandern-103679879",
+          "published_at": "2026-12-06T12:26:05+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Tages-Anzeiger: Junge Tat wollte Wahl der Jungen SVP Zürich beeinflussen (Paywall möglich)",
+          "url": "https://www.tagesanzeiger.ch/junge-tat-wollte-junge-svp-zuerich-unterwandern-215406408975",
+          "published_at": "2026-12-06T10:37:53+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-06-evening/politik-junge-tat-jsvp-zuerich-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: ein Smartphone mit einer abstrakten Sprachnachricht neben einem Mitgliederausweis unter einer Lupe.",
+        "caption": "Symbolbild zur Unterwanderung von Jungparteien",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "politik-syrien-wegweisung-bvger",
+      "section": "Politik",
+      "headline": "Bundesverwaltungsgericht rügt Abklärungen des SEM zu Wegweisungen nach Syrien",
+      "summary": "Das Bundesverwaltungsgericht hat in einem Urteil vom 15. Oktober 2026 (D-5927/2026) die Beschwerde eines Syrers gegen den Vollzug seiner Wegweisung gutgeheissen. Das Staatssekretariat für Migration habe die Sicherheitslage in der Herkunftsregion Hama als stabil bezeichnet, ohne dies ausreichend zu begründen; die Entscheidgrundlage sei «offensichtlich untauglich». Der Fall geht zur Neubeurteilung an das SEM zurück. Die NZZ berichtet, dass Rückführungen nach Syrien trotz der Bemühungen des Bundes weiterhin stocken; Bundesrat Beat Jans hatte am Freitag die Asylstrategie 2027 vorgestellt.",
+      "sources": [
+        {
+          "name": "NZZ: Die Schweiz will Syrer ausschaffen – doch ein Gericht pfeift den Bund zurück (Paywall möglich)",
+          "url": "https://www.nzz.ch/schweiz/die-schweiz-will-syrer-ausschaffen-doch-ein-gericht-pfeift-den-bund-zurueck-ld.10082174",
+          "published_at": "2026-12-06T05:30:00+01:00",
+          "updated_at": "2026-12-06T16:01:57+01:00"
+        },
+        {
+          "name": "Bundesverwaltungsgericht: Urteil D-5927/2026 vom 15. Oktober 2026 (PDF)",
+          "url": "https://bvger.weblaw.ch/pdf/D-5927-2026_2026-10-15_b126b5d5-8848-429d-870d-d7d101d63cab.pdf",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-06-evening/politik-syrien-wegweisung-bvger-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: ein Richterhammer auf einem Stapel leerer Akten neben einer Waage, im Hintergrund ein Koffer.",
+        "caption": "Symbolbild zum Asylrecht",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wirtschaft-syngenta-stellenabbau",
+      "section": "Wirtschaft",
+      "headline": "Syngenta streicht laut Bericht 80 Stellen in der Schweiz",
+      "summary": "Der Agrarchemiekonzern Syngenta baut in der Schweiz laut dem «Tages-Anzeiger» mindestens 80 Stellen ab, davon 55 am Hauptsitz in Basel. Als Hintergrund nennt der Bericht unter anderem einen geringeren Pestizidbedarf der Landwirtschaft nach dem heissen Sommer sowie Schulden aus der Übernahme durch Chemchina im Jahr 2017. Im schottischen Grangemouth schliesst Syngenta zudem bis Ende 2027 ein Werk mit fast 400 Beschäftigten. Für das kommende Jahr ist laut dem Bericht ein weiteres Sparprogramm geplant; Basel soll Hauptsitz bleiben.",
+      "sources": [
+        {
+          "name": "Tages-Anzeiger: Syngenta streicht 80 Stellen in der Schweiz (Paywall möglich)",
+          "url": "https://www.tagesanzeiger.ch/syngenta-80-stellen-weniger-in-der-schweiz-55-in-basel-408425723006",
+          "published_at": "2026-12-06T16:03:20+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "BBC: Syngenta confirms Grangemouth site closure",
+          "url": "https://www.bbc.com/news/articles/c5kg7dwr0gl7o",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-06-evening/wirtschaft-syngenta-stellenabbau-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: ein trockenes, rissiges Feld mit welken Pflanzen vor einem modernen Bürogebäude, davor ein leerer Bürostuhl und ein Karton.",
+        "caption": "Symbolbild zum Stellenabbau in der Agrarchemie",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-wangen-bruettisellen",
+      "section": "Zürich & Regionen",
+      "headline": "Wangen-Brüttisellen: 82-Jährige stirbt, zwei Männer verhaftet",
+      "summary": "In Wangen-Brüttisellen ist am Sonntagvormittag eine 82-jährige Schweizerin nach einem mutmasslichen Tötungsdelikt gestorben. Kurz nach 10.40 Uhr meldete ein Mann der Kantonspolizei Zürich, seine Frau liege tot im Bett; die Frau wurde vor Ort reanimiert und starb im Spital. Die Polizei verhaftete zwei Schweizer im Alter von 41 und 86 Jahren wegen dringenden Tatverdachts. Die genauen Umstände klären Kantonspolizei und Staatsanwaltschaft ab.",
+      "sources": [
+        {
+          "name": "Kantonspolizei Zürich: Frau tödlich verletzt – zwei Tatverdächtige verhaftet",
+          "url": "https://www.zh.ch/de/news-uebersicht/medienmitteilungen/2026/12/261206j_wangen_bruettisellen_toetvers.html",
+          "published_at": null,
+          "updated_at": null
+        },
+        {
+          "name": "swissinfo.ch (Keystone-SDA): 82-Jährige stirbt nach Tötungsdelikt in Wangen-Brüttisellen",
+          "url": "https://www.swissinfo.ch/ger/82-j%c3%a4hrige-stirbt-nach-t%c3%b6tungsdelikt-in-wangen-br%c3%bcttisellen-zh/92495986",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-06-evening/regionen-wangen-bruettisellen-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: ein Polizeiauto mit Blaulicht vor einem allgemeinen Wohnhaus in der Dämmerung, im Vordergrund Absperrband.",
+        "caption": "Symbolbild zu einem Polizeieinsatz",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-zuerich-raserunfall",
+      "section": "Zürich & Regionen",
+      "headline": "Zürich-Oerlikon: Mutmasslicher Raserunfall, drei Festnahmen",
+      "summary": "In der Nacht auf Sonntag kurz nach 2 Uhr hat ein Auto mutmasslich mit massiv überhöhter Geschwindigkeit an der Einmündung der Friesstrasse in die Schaffhauserstrasse die Kontrolle verloren. Laut Stadtpolizei Zürich überquerte es beide Tramspuren, beschädigte Pfosten, einen Hydranten, eine Hauswand und die Treppe eines Bistros und prallte gegen ein parkiertes Auto. Die Insassen flüchteten zu Fuss; zwei wurden in der Nähe festgenommen, später auch der mutmassliche Lenker, ein 32-jähriger Schweizer. Die Staatsanwaltschaft hat ein Verfahren wegen eines Raserdelikts eröffnet; die Schaffhauserstrasse war mehrere Stunden gesperrt.",
+      "sources": [
+        {
+          "name": "20 Minuten: Drei Festnahmen nach mutmasslichem Raserunfall in Zürich",
+          "url": "https://www.20min.ch/story/zuerich-drei-festnahmen-nach-mutmasslichem-raserunfall-103679991",
+          "published_at": "2026-12-06T14:35:30+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Tages-Anzeiger: Autoinsassen flüchteten nach Kollision (Paywall möglich)",
+          "url": "https://www.tagesanzeiger.ch/zuerich-friesstrasse-raser-crasht-in-bistro-drei-festnahmen-328311377519",
+          "published_at": "2026-12-06T14:28:37+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-06-evening/regionen-zuerich-raserunfall-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: eine nächtliche Kreuzung mit Tramgleisen, ein umgekippter Hydrant und ein verbogener Pfosten auf dem Trottoir.",
+        "caption": "Symbolbild zu einem Verkehrsunfall",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-zuerich-kokainabgabe",
+      "section": "Zürich & Regionen",
+      "headline": "Stadt Zürich prüft kokaingestützte Behandlung für Crack-Abhängige",
+      "summary": "Nach Genf prüft auch die Stadt Zürich eine kokaingestützte Behandlung von Crack-Abhängigen im Rahmen einer klinischen Studie. Ein Sprecher des Sozialdepartements sagte, die Abklärungen dauerten noch an, ein Startdatum gebe es nicht. In Genf erhalten ab 2027 im Rahmen eines Pilotprojekts rund ein Dutzend Personen unter Aufsicht am Universitätsspital Zugang zu kokainhaltigen E-Zigaretten. In Chur ist laut der Bündner Regierung derzeit kein entsprechendes Angebot vorgesehen.",
+      "sources": [
+        {
+          "name": "20 Minuten: Auch Zürich prüft Kokain-Verschreibung gegen Crack-Epidemie",
+          "url": "https://www.20min.ch/story/kokain-abgabe-nach-genf-prueft-auch-zuerich-eine-behandlung-103679906",
+          "published_at": "2026-12-06T10:09:19+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Tages-Anzeiger: Stadt Zürich prüft Kokainabgabe an Cracksüchtige (Paywall möglich)",
+          "url": "https://www.tagesanzeiger.ch/kokainabgabe-stadt-zuerich-prueft-studie-fuer-crack-suechtige-646859631376",
+          "published_at": "2026-12-06T16:02:27+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-06-evening/regionen-zuerich-kokainabgabe-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: ein medizinischer Behandlungstisch mit Stethoskop, leerem Rezeptblock und einem E-Zigaretten-Gerät auf einem Tablett.",
+        "caption": "Symbolbild zur Suchtbehandlung",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "gesellschaft-samichlausschwimmen",
+      "section": "Gesellschaft",
+      "headline": "358 Teilnehmende am Zürcher Samichlausschwimmen",
+      "summary": "Beim 25. Zürcher Samichlausschwimmen sind am Sonntag 358 Schwimmerinnen und Schwimmer mit Samichlausmützen die Limmat hinabgeschwommen. Die Strecke war 120 Meter lang, das Wasser rund 8 Grad kalt. Start war beim Flussbad Oberer Letten; im Ziel gab es Tee und Gerstensuppe. Der Startort des Anlasses wechselt jedes Jahr.",
+      "sources": [
+        {
+          "name": "swissinfo.ch (Keystone-SDA): 358 Chläuse schwimmen die Limmat hinab",
+          "url": "https://www.swissinfo.ch/ger/358-chl%c3%a4use-schwimmen-mit-samichlausm%c3%bctze-die-limmat-hinab/92496634",
+          "published_at": "2026-12-06T17:14:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Tages-Anzeiger: 358 Chläuse schwimmen die Limmat hinab (Paywall möglich)",
+          "url": "https://www.tagesanzeiger.ch/samichlausschwimmen-zuerich-358-chlaeuse-trotzen-8-grad-458266989174",
+          "published_at": "2026-12-06T17:48:14+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-06-evening/gesellschaft-samichlausschwimmen-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: viele rote Samichlausmützen treiben auf einem kalten Fluss, daneben ein Flussbad mit Holzsteg und Teetassen.",
+        "caption": "Symbolbild zum Samichlausschwimmen",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wetter-hochnebel-bise",
+      "section": "Verkehr & Wetter",
+      "headline": "Wetter: Hochnebel und Kälte im Flachland, mildere Luft ab Donnerstag",
+      "summary": "Ein Hochdruckgebiet über Mitteleuropa führt laut MeteoSchweiz mit schwacher Bise feuchtkalte, neblige Luft in die Schweiz; in der Höhe ist es trocken und in mittleren Lagen recht mild. In der Deutschschweiz liegen die Temperaturen am Montag und Dienstag zwischen etwa minus 3 und plus 1 Grad, auf der Alpensüdseite steigen sie tagsüber auf 8 bis 9 Grad. Ab Dienstag zieht sich das Hoch zurück, der Kaltluftsee wird flacher und in der Höhe zieht feuchtere Luft auf. Für Donnerstag erwartet MeteoSchweiz in der Deutschschweiz Höchstwerte um 7 Grad.",
+      "sources": [
+        {
+          "name": "MeteoSchweiz: Allgemeine Lage",
+          "url": "https://www.meteoschweiz.admin.ch/service-und-publikationen/applikationen/allgemeine-lage.html",
+          "published_at": null,
+          "updated_at": "2026-12-06T16:43:00+01:00"
+        },
+        {
+          "name": "MeteoSchweiz: 8-Tage-Übersicht",
+          "url": "https://www.meteoschweiz.admin.ch/service-und-publikationen/applikationen/8-tage-uebersicht.html",
+          "published_at": null,
+          "updated_at": "2026-12-06T17:41:00+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-06-evening/wetter-hochnebel-bise-1024-r01.jpg",
+        "alt": "KI-generiertes, fotorealistisches Symbolbild: ein Nebelmeer über einer Ebene, von einem sonnigen, bereiften Hang mit kahlen Bäumen aus gesehen.",
+        "caption": "Symbolbild zur Hochnebellage",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-schlumpf-marathon-rekord",
+      "section": "Sport",
+      "headline": "Fabienne Schlumpf läuft Schweizer Marathonrekord und Olympia-Limite",
+      "summary": "Fabienne Schlumpf hat am Valencia-Marathon in 2:22:17 Stunden einen neuen Schweizer Rekord aufgestellt und wurde Zehnte. Die 36-jährige Zürcher Oberländerin verbesserte ihre eigene Bestmarke aus dem Jahr 2023 um 2:13 Minuten und unterbot die Olympia-Limite für Los Angeles 2028. Bei den Männern lief Matthias Kyburz in 2:07:24 Stunden auf Rang 12. Siegerin wurde Agnes Ngetich aus Kenia.",
+      "sources": [
+        {
+          "name": "SRF: Schlumpf mit Schweizer Rekord und Olympia-Limite",
+          "url": "https://www.srf.ch/sport/leichtathletik/valencia-marathon-schlumpf-mit-schweizer-rekord-und-olympia-limite",
+          "published_at": "2026-12-06T11:12:09+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Swiss Athletics: Schlumpf glänzt mit Verbesserung des Schweizer Rekords",
+          "url": "https://www.swiss-athletics.ch/newsroom/artikel/schlumpf-glaenzt-mit-verbesserung-des-schweizer-rekords-im-marathon-1/",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-06-evening/sport-schlumpf-marathon-rekord-1024-r01.jpg",
+        "alt": "KI-generiertes, fotorealistisches Symbolbild: ein Paar Laufschuhe und eine leere Startnummer auf nassem Asphalt in einem Zielbereich.",
+        "caption": "Symbolbild zum Marathon",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-kurzbahn-wm-lagenstaffel",
+      "section": "Sport",
+      "headline": "Kurzbahn-WM: Lagenstaffel mit Schweizer Rekord auf Rang 7",
+      "summary": "Zum Abschluss der Kurzbahn-WM in Peking hat die Schweizer 4x100-m-Lagenstaffel mit Thierry Bollin, Antoine Viquerat, Noè Ponti und Antonio Djakovic den siebten Platz belegt. Das Quartett schwamm im Final 3:21,02 Minuten und verbesserte den erst im Vorlauf aufgestellten Landesrekord nochmals um 0,41 Sekunden. Ponti brachte die Staffel auf der Schmetterlingsstrecke zwischenzeitlich auf Rang 3. Auf Bronze fehlten am Ende 2,65 Sekunden; es siegten die USA.",
+      "sources": [
+        {
+          "name": "SRF: Lagen-Staffel senkt Schweizer Rekord und wird Siebte",
+          "url": "https://www.srf.ch/sport/mehr-sport/schwimmen/schlusstag-an-der-kurzbahn-wm-lagen-staffel-senkt-schweizer-rekord-und-wird-siebte",
+          "published_at": "2026-12-06T13:25:44+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "blue News (Keystone-SDA): Schweizer Rekord und Platz 7 der Lagenstaffel",
+          "url": "https://www.bluewin.ch/de/sport/schweizer-rekord-und-platz-7-der-lagenstaffel-li.3700721",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-06-evening/sport-kurzbahn-wm-lagenstaffel-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: ein Hallenbad mit Leinen und Startblöcken, am Beckenrand Badekappe, Schwimmbrille und eine Stoppuhr.",
+        "caption": "Symbolbild zur Kurzbahn-WM",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-unihockey-wm-lettland",
+      "section": "Sport",
+      "headline": "Unihockey-WM: Schweiz spielt 4:4 gegen Lettland",
+      "summary": "Die Schweizer Unihockey-Nationalmannschaft hat an der WM in Tampere im zweiten Gruppenspiel 4:4 gegen Lettland gespielt. Nach einem frühen 0:2-Rückstand brachte Noël Seiler die Schweiz in der 57. Minute erstmals in Führung. 48 Sekunden vor Schluss glich Lettland ohne Torhüter aus. Im letzten Gruppenspiel trifft die Schweiz am Montag um 16 Uhr auf Norwegen.",
+      "sources": [
+        {
+          "name": "SRF: Schweizer zeigen Moral, spielen aber nur remis",
+          "url": "https://www.srf.ch/sport/mehr-sport/unihockey/unihockey-wm-in-tampere-schweizer-zeigen-moral-drehen-die-partie-spielen-aber-nur-remis",
+          "published_at": "2026-12-06T16:22:49+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Blick: Unihockey-WM – Schweiz spielt 4:4 gegen Lettland",
+          "url": "https://www.blick.ch/sport/unihockey/unihockey-wm-schweiz-spielt-44-gegen-lettland/rdw75v5",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-06-evening/sport-unihockey-wm-lettland-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: zwei gekreuzte Unihockeystöcke über einem gelochten Ball auf einem Hallenboden vor einem leeren Tor.",
+        "caption": "Symbolbild zur Unihockey-WM",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    }
+  ],
+  "handoff": {
+    "edition_id": "2026-12-06-evening",
+    "revision": 1,
+    "research_completed_at": "2026-12-06T17:51:08+01:00",
+    "ready_at": "2026-12-06T17:54:20+01:00",
+    "content_hash": "sha256:82814c01d9b9073e7388b217536c2109ec4d8681b89556e6b6c2be5a7e497d99",
+    "image_rights": {
+      "politik-graber-rueckzug": {
+        "rights": "ai_generated_own"
+      },
+      "politik-junge-tat-jsvp-zuerich": {
+        "rights": "ai_generated_own"
+      },
+      "politik-syrien-wegweisung-bvger": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-syngenta-stellenabbau": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-wangen-bruettisellen": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-zuerich-raserunfall": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-zuerich-kokainabgabe": {
+        "rights": "ai_generated_own"
+      },
+      "gesellschaft-samichlausschwimmen": {
+        "rights": "ai_generated_own"
+      },
+      "wetter-hochnebel-bise": {
+        "rights": "ai_generated_own"
+      },
+      "sport-schlumpf-marathon-rekord": {
+        "rights": "ai_generated_own"
+      },
+      "sport-kurzbahn-wm-lagenstaffel": {
+        "rights": "ai_generated_own"
+      },
+      "sport-unihockey-wm-lettland": {
+        "rights": "ai_generated_own"
+      }
+    },
+    "media": {
+      "politik-graber-rueckzug": {
+        "path": "media/politik-graber-rueckzug-1024-r01.jpg",
+        "sha256": "271d0465411a9e47ce2d5d2896eef8f1df78022094319add05fb9f2185e013a9",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-06T17:54:20+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-06T17:51:37+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/27a63d5fbe9e91464848a1afdbaa93c44e308ea77aa49cacf2de2983ad8bebd9.jpg",
+        "original_sha256": "27a63d5fbe9e91464848a1afdbaa93c44e308ea77aa49cacf2de2983ad8bebd9",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A row of chairs in front of a stylised parliament hemicycle, one chair being pulled away and left empty, a ballot box with blank ballot papers in the foreground, muted red and white tones. No real people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-junge-tat-jsvp-zuerich": {
+        "path": "media/politik-junge-tat-jsvp-zuerich-1024-r01.jpg",
+        "sha256": "bcb58c3160bf882e3d867eb1329275065205e5d687294187c27bcae95d829793",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-06T17:54:20+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-06T17:51:33+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/567cd1e5b10913cf1df34bc59f9a67f9c0502a79bfaa54987514041563d144e5.jpg",
+        "original_sha256": "567cd1e5b10913cf1df34bc59f9a67f9c0502a79bfaa54987514041563d144e5",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A smartphone showing an abstract voice-message waveform bubble, next to an abstract membership card with a magnifying glass over it, dark blue and grey tones. No real people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-syrien-wegweisung-bvger": {
+        "path": "media/politik-syrien-wegweisung-bvger-1024-r01.jpg",
+        "sha256": "6de112db1a80ec48422b7335bc10323ed5b581108489626f0a5920e35f1f4b87",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-06T17:54:20+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-06T17:51:47+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/6e2eae1d0f322100702df3603a6c544cfa699d8ca59afb4a485b28a3be44d9ae.jpg",
+        "original_sha256": "6e2eae1d0f322100702df3603a6c544cfa699d8ca59afb4a485b28a3be44d9ae",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A judge's gavel resting on a stack of blank case files beside a stylised scale of justice, a small suitcase in the background, calm beige and slate blue tones. No real people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-syngenta-stellenabbau": {
+        "path": "media/wirtschaft-syngenta-stellenabbau-1024-r01.jpg",
+        "sha256": "724c708ce3f8581f910b8437e90ab93b2562790aaa6b995046ed394c8335998d",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-06T17:54:20+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-06T17:51:49+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/4efde89849a7ec81656b67247a8af80d0732b5df12182b5e999410c2802fe648.jpg",
+        "original_sha256": "4efde89849a7ec81656b67247a8af80d0732b5df12182b5e999410c2802fe648",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A dry cracked field with a few wilted crop plants in front of a stylised modern office building, an empty office chair and a cardboard box in the foreground, warm ochre and green tones. No real people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-wangen-bruettisellen": {
+        "path": "media/regionen-wangen-bruettisellen-1024-r01.jpg",
+        "sha256": "9e7b248d8e2713337a4e98d9ae617a2ead5c7ec144389458c94711de61c89837",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-06T17:54:20+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-06T17:51:57+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/ccec1fdfa49a38f09f705a793130df07555bc611e50b7f3774a34dc018141dae.jpg",
+        "original_sha256": "ccec1fdfa49a38f09f705a793130df07555bc611e50b7f3774a34dc018141dae",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A police patrol car silhouette parked in front of a generic apartment building at dusk with blue light glow, crime scene barrier tape in the foreground, muted blue and grey tones. No real people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-zuerich-raserunfall": {
+        "path": "media/regionen-zuerich-raserunfall-1024-r01.jpg",
+        "sha256": "48c0cd4b83357a4664d5a535d5245313903f40294fc42bff9f601f68acb7cebd",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-06T17:54:20+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-06T17:52:03+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/30ed05b3330b50a8e128445f763996b82536268850cdc50be0a12f55baeb82bd.jpg",
+        "original_sha256": "30ed05b3330b50a8e128445f763996b82536268850cdc50be0a12f55baeb82bd",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A city intersection at night with tram tracks, a toppled red fire hydrant and a bent bollard on the sidewalk, faint motion streaks suggesting excessive speed, muted night colors. No real people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-zuerich-kokainabgabe": {
+        "path": "media/regionen-zuerich-kokainabgabe-1024-r01.jpg",
+        "sha256": "6f58043de11b084045b197174521532f30da5eb19000c59d3c516ad76b9b2aab",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-06T17:54:20+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-06T17:52:17+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/4c4bcc4b55b355a62516050090887f13dad66a57733f7c9bbdc96230bde8c295.jpg",
+        "original_sha256": "4c4bcc4b55b355a62516050090887f13dad66a57733f7c9bbdc96230bde8c295",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A clinical consultation room with a medical desk, a stethoscope, a blank prescription pad and a generic e-cigarette device placed on a tray, soft teal and white tones. No real people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "gesellschaft-samichlausschwimmen": {
+        "path": "media/gesellschaft-samichlausschwimmen-1024-r01.jpg",
+        "sha256": "fcf5f6c5c55bdaa11897e6c238ad5985eceb128815e9bfe8f14adb13becf02aa",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-06T17:54:20+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-06T17:52:15+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/ad8ee6e259fef436245b18b91eae98101a903519178e180ed95ab819e20df8d0.jpg",
+        "original_sha256": "ad8ee6e259fef436245b18b91eae98101a903519178e180ed95ab819e20df8d0",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. Many red Santa Claus hats floating on a cold river in winter, steam rising from the water, a riverside bath with wooden decking, cups of hot tea on a table, red and icy blue tones. No real people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wetter-hochnebel-bise": {
+        "path": "media/wetter-hochnebel-bise-1024-r01.jpg",
+        "sha256": "4e5989137f65bdf9a555825fc0f1b950f6c42723b7196491914039b37eac3edf",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-06T17:54:20+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-06T17:52:25+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/4b8732ec68982267699394a8d7aa2c9dfe1991340c1163ad9aa8383440b588f4.jpg",
+        "original_sha256": "4b8732ec68982267699394a8d7aa2c9dfe1991340c1163ad9aa8383440b588f4",
+        "reused": false,
+        "style": "photo-like",
+        "prompt": "Realistic photo-like image, natural light, shallow depth of field, editorial stock photography look. A sea of low stratus fog covering a wide lowland valley seen from a sunny hillside above, frosty grass and bare trees in the foreground, blue sky above the fog layer, crisp winter afternoon. No real people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-schlumpf-marathon-rekord": {
+        "path": "media/sport-schlumpf-marathon-rekord-1024-r01.jpg",
+        "sha256": "3a779a9665bf17b3f7bf9111df949e8b81d8bb55f739c16284984d3efd945cab",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-06T17:54:20+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-06T17:52:27+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/6e27352f73fcc69633abd13edb407da1a94dbb886a972797fbf6a9b3a74f8804.jpg",
+        "original_sha256": "6e27352f73fcc69633abd13edb407da1a94dbb886a972797fbf6a9b3a74f8804",
+        "reused": false,
+        "style": "photo-like",
+        "prompt": "Realistic photo-like image, natural light, shallow depth of field, editorial stock photography look. Close-up of a pair of lightweight running shoes and a race bib without numbers lying on wet asphalt at a marathon finish area, blurred barriers in the background, rainy morning light. No real people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-kurzbahn-wm-lagenstaffel": {
+        "path": "media/sport-kurzbahn-wm-lagenstaffel-1024-r01.jpg",
+        "sha256": "00aea9a6e74fbef705e45260e799efbb724b40ad3e57f9aee1be4672522def84",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-06T17:54:20+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-06T17:52:36+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/304da1bcf8d1460a06cc05bb74523e9223c7506aeb007b865a5d80170546c33c.jpg",
+        "original_sha256": "304da1bcf8d1460a06cc05bb74523e9223c7506aeb007b865a5d80170546c33c",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. An indoor short-course swimming pool with lane ropes, starting blocks and a swimmer's cap and goggles on the edge, a stylised stopwatch, bright aqua tones. No real people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-unihockey-wm-lettland": {
+        "path": "media/sport-unihockey-wm-lettland-1024-r01.jpg",
+        "sha256": "5bdb360df294ec5d3c399a791e55fc4536367577ae095cc1c93e997da403f147",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-06T17:54:20+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-06T17:52:39+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/e19b305f56a34e53708e443b38016954a7e97bfe061333e5d3cea21da7c26684.jpg",
+        "original_sha256": "e19b305f56a34e53708e443b38016954a7e97bfe061333e5d3cea21da7c26684",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. Two floorball sticks crossing over a white perforated plastic ball on an indoor court with low rink boards and an empty goal, red and white plus dark red and white colour accents. No real people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      }
+    }
+  }
+}
