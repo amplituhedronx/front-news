@@ -1,0 +1,553 @@
+{
+  "schema_version": "1.0",
+  "edition": "evening",
+  "published_at": "2026-12-07T17:57:04+01:00",
+  "language": "de-CH",
+  "publish": true,
+  "items": [
+    {
+      "id": "politik-svp-ticket-chiesa",
+      "section": "Politik",
+      "headline": "Bundesratswahl: SVP schickt Aeschi und Chiesa ins Rennen",
+      "summary": "Die SVP-Fraktion hat am Montag den Tessiner Ständerat und früheren Parteipräsidenten Marco Chiesa als Ersatz für den zurückgetretenen Michael Graber nominiert. Damit besteht das offizielle Zweierticket für die Nachfolge von Bundesrat Guy Parmelin aus Fraktionschef Thomas Aeschi und Chiesa. Der Berner Regierungsratspräsident Pierre Alain Schnegg, der als möglicher Kandidat gehandelt worden war, steht laut seinem Mediensprecher auch für eine Wahl ausserhalb des Tickets nicht zur Verfügung. Chiesa bezeichnet sich als Brückenbauer zwischen den Sprachregionen; bei einer Wahl wären mit ihm und Ignazio Cassis zwei Tessiner im Bundesrat, während aus der Westschweiz weiterhin Kritik am Ticket ohne Romand zu hören ist. Die Vereinigte Bundesversammlung wählt am Mittwoch, 9. Dezember.",
+      "sources": [
+        {
+          "name": "SRF: Neues Zweierticket steht – Schnegg nicht für wilde Wahl verfügbar (Ticker)",
+          "url": "https://www.srf.ch/news/schweiz/neues-zweierticket-steht-pierre-alain-schnegg-steht-fuer-wilde-wahl-nicht-zur-verfuegung",
+          "published_at": "2026-12-07T16:27:40+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "RTS: Marco Chiesa et Thomas Aeschi candidats UDC (en direct)",
+          "url": "https://www.rts.ch/info/suisse/2026/minute-par-minute/29439601.html",
+          "published_at": "2026-12-07T17:10:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-07-evening/politik-svp-ticket-chiesa-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: zwei leere Holzstühle nebeneinander auf einer Bühne vor einem roten Vorhang im Scheinwerferlicht.",
+        "caption": "Symbolbild zum SVP-Zweierticket für die Bundesratswahl",
+        "credit": "Front News",
+        "status": "ready"
+      },
+      "lead": true
+    },
+    {
+      "id": "politik-bilaterale-eintretensdebatte",
+      "section": "Politik",
+      "headline": "EU-Verträge: Nationalrat hat die Eintretensdebatte begonnen",
+      "summary": "Der Nationalrat hat am Montagnachmittag die Beratung des EU-Vertragspakets («Bilaterale III») aufgenommen; für den ersten Tag ist eine Sitzung bis längstens kurz vor Mitternacht angesetzt. Die Mehrheit der Aussenpolitischen Kommission empfiehlt Eintreten: Sprecher Fabian Molina (SP) sagte, die Verträge lägen im fundamentalen Interesse des Landes und sicherten den bilateralen Weg. Eine SVP-Minderheit um Thomas Aeschi beantragt Nichteintreten; Roland Rino Büchel (SVP) sagte, die Vorlage binde die Schweiz an die EU und künftig setze die EU Recht. Wegen zahlreicher Zwischenfragen mahnte Nationalratspräsidentin Katja Christ zu kurzen Antworten; insgesamt sind sechs Sitzungstage über zwei Wochen reserviert.",
+      "sources": [
+        {
+          "name": "NZZ: Der Nationalrat eröffnet die Debatte über die neuen EU-Verträge (Abo kann nötig sein)",
+          "url": "https://www.nzz.ch/schweiz/der-nationalrat-eroeffnet-den-showdown-ueber-die-neuen-eu-vertraege-ld.10085452",
+          "published_at": "2026-12-07T16:17:16+01:00",
+          "updated_at": "2026-12-07T17:33:54+01:00"
+        },
+        {
+          "name": "20 Minuten: Ticker zur EU-Debatte im Nationalrat",
+          "url": "https://www.20min.ch/story/neue-eu-vertraege-eu-schlacht-jetzt-tobt-der-kampf-im-nationalrat-103677695",
+          "published_at": "2026-12-07T14:53:08+01:00",
+          "updated_at": "2026-12-07T17:22:23+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-07-evening/politik-bilaterale-eintretensdebatte-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: leerer halbrunder Ratssaal mit Rednerpult, Mikrofon und einem Stapel dicker Ordner.",
+        "caption": "Symbolbild zur Debatte über das EU-Vertragspaket",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "politik-aktionsplan-ok",
+      "section": "Politik",
+      "headline": "Bundesrat verabschiedet Aktionsplan gegen organisierte Kriminalität",
+      "summary": "Der Bundesrat hat den ersten Nationalen Aktionsplan zur Bekämpfung der organisierten Kriminalität gutgeheissen, den zuvor auch die Konferenz der kantonalen Justiz- und Polizeidirektoren verabschiedet hatte. Er umfasst 29 Massnahmen mit festen Zuständigkeiten und Fristen, die Bund, Kantone und Gemeinden von 2027 bis 2031 umsetzen sollen. Dazu gehören eine nationale Lagebeurteilung durch das Fedpol, Meldepflichten und erleichterte präventive Polizeikontrollen in den Kantonen sowie geplante Gesetzesänderungen etwa bei Geldwäscherei und Beweissicherung. Justizminister Beat Jans verwies auf Drogenhandel, Sprengstoffanschläge auf Bankomaten und Gewalt zwischen rivalisierenden Gruppen.",
+      "sources": [
+        {
+          "name": "SRF: 29 Massnahmen – Schweiz verschärft Kampf gegen organisierte Kriminalität",
+          "url": "https://www.srf.ch/news/schweiz/29-massnahmen-schweiz-verschaerft-kampf-gegen-organisierte-kriminalitaet",
+          "published_at": "2026-12-07T10:57:10+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "20 Minuten: Bund will mit 29 Massnahmen gegen Geldwäscher und Drogenringe vorgehen",
+          "url": "https://www.20min.ch/story/medienkonferenz-neuer-aktionsplan-bundesrat-sagt-kriminellen-banden-den-kampf-an-103679899",
+          "published_at": "2026-12-07T09:59:27+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-07-evening/politik-aktionsplan-ok-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: eine Lupe über einem abstrakten Netzwerk aus verbundenen Punkten, daneben ein Vorhängeschloss und ein Ordner.",
+        "caption": "Symbolbild zum Aktionsplan gegen organisierte Kriminalität",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wirtschaft-freihandel-uk",
+      "section": "Wirtschaft",
+      "headline": "Schweiz und Grossbritannien unterzeichnen erneuertes Freihandelsabkommen",
+      "summary": "Bundespräsident Guy Parmelin und der britische Premierminister Andy Burnham haben in London das modernisierte Freihandelsabkommen zwischen der Schweiz und dem Vereinigten Königreich unterzeichnet. Laut dem Wirtschaftsdepartement WBF sichert es die bisherigen Präferenzen im Warenhandel und schafft neue Regeln für Dienstleistungen, Investitionen, die Mobilität von Dienstleistungserbringern und den digitalen Handel. Kurzfristige Aufträge von Schweizer Firmen in Grossbritannien sollen einfacher werden. Fertig ausgehandelt worden war das Abkommen am 13. Juli 2026.",
+      "sources": [
+        {
+          "name": "SRF: Parmelin trifft Burnham und unterzeichnet Freihandelsabkommen",
+          "url": "https://www.srf.ch/news/schweiz/downingstreet-london-parmelin-trifft-burnham-und-unterzeichnet-freihandelsabkommen",
+          "published_at": "2026-12-07T13:43:04+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "20 Minuten: Neues Freihandelsabkommen mit Grossbritannien unterzeichnet",
+          "url": "https://www.20min.ch/story/parmelin-in-london-neues-freihandelsabkommen-mit-grossbritannien-unterzeichnet-103680835",
+          "published_at": "2026-12-07T12:04:57+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-07-evening/wirtschaft-freihandel-uk-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: zwei Containerschiffe kreuzen sich auf ruhigem Wasser, im Hintergrund treffen sich zwei Brückenhälften.",
+        "caption": "Symbolbild zum Freihandel zwischen der Schweiz und Grossbritannien",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wirtschaft-arbeitslosigkeit-november",
+      "section": "Wirtschaft",
+      "headline": "Arbeitslosenquote steigt im November auf 3,1 Prozent",
+      "summary": "Die Zahl der registrierten Arbeitslosen ist im November gegenüber dem Vormonat um 3025 auf 144'040 gestiegen, wie das Staatssekretariat für Wirtschaft (Seco) mitteilte. Die Arbeitslosenquote erhöhte sich damit um 0,1 Prozentpunkte auf 3,1 Prozent; im Vergleich zum Vorjahresmonat sind 5180 Personen mehr arbeitslos. Saisonbereinigt blieb die Quote bei 3,1 Prozent, und die Jugendarbeitslosigkeit sank leicht auf 3,1 Prozent. Regional am höchsten liegen die Quoten in Genf (5,3 Prozent) und der Waadt (4,9 Prozent), am tiefsten in Appenzell Innerrhoden und Uri mit unter einem Prozent.",
+      "sources": [
+        {
+          "name": "Seco: Die Lage auf dem Arbeitsmarkt November 2026 (Medienmitteilung)",
+          "url": "https://www.seco.admin.ch/de/newnsb/lq0JQQiEl1l5",
+          "published_at": null,
+          "updated_at": null
+        },
+        {
+          "name": "swissinfo.ch (Keystone-SDA): Arbeitslosenquote steigt im November leicht auf 3,1 Prozent",
+          "url": "https://www.swissinfo.ch/ger/arbeitslosenquote-steigt-im-november-leicht-auf-3,1-prozent/92498627",
+          "published_at": "2026-12-07T09:24:18+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Le Temps: Le taux de chômage en Suisse grimpe à 3,1% en novembre",
+          "url": "https://www.letemps.ch/economie/le-taux-de-chomage-en-suisse-grimpe-a-3-1-en-novembre",
+          "published_at": "2026-12-07T14:10:53+01:00",
+          "updated_at": "2026-12-07T14:15:04+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-07-evening/wirtschaft-arbeitslosigkeit-november-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: Bürotisch mit leerem Stuhl, eine Kartonschachtel mit Pflanze und ein abstrakter Aufwärtspfeil auf einer Wandtafel.",
+        "caption": "Symbolbild zur Entwicklung der Arbeitslosigkeit",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wirtschaft-sbb-lohnrunde",
+      "section": "Wirtschaft",
+      "headline": "SBB-Lohnverhandlungen gescheitert – Schiedsgericht entscheidet",
+      "summary": "Die SBB und die Gewerkschaften und Personalverbände haben sich in zwei Verhandlungsrunden nicht auf die Lohnmassnahmen 2027 für die GAV-Angestellten von SBB und SBB Cargo Schweiz geeinigt. Die SBB bot nach eigenen Angaben insgesamt 1,5 Prozent für generelle und individuelle Erhöhungen an, was die Lohnsumme um rund 45 Millionen Franken pro Jahr erhöhen würde. Die Arbeitnehmerseite hatte ursprünglich 3 Prozent und zuletzt 2,1 Prozent gefordert; beide Seiten bedauern das Scheitern. Nun entscheidet ein Schiedsgericht über die Lohnmassnahmen.",
+      "sources": [
+        {
+          "name": "SRF: Schiedsgericht entscheidet – SBB-Lohnverhandlungen sind gescheitert",
+          "url": "https://www.srf.ch/news/schweiz/schiedsgericht-entscheidet-sbb-lohnverhandlungen-sind-gescheitert",
+          "published_at": "2026-12-07T16:44:17+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-07-evening/wirtschaft-sbb-lohnrunde-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: Verhandlungstisch mit zwei leeren Stühlen und einer Waage, im Fenster dahinter ein roter Zug.",
+        "caption": "Symbolbild zur Lohnrunde bei der SBB",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-zuerich-tramunfall",
+      "section": "Zürich & Regionen",
+      "headline": "Zürich: Rentnerin bei Tramunfall in Kreis 9 gestorben",
+      "summary": "Am Montagmorgen kurz vor 10.45 Uhr ist an der Haltestelle Siemens im Zürcher Kreis 9 eine Rentnerin bei einem Tramunfall ums Leben gekommen. Laut Stadtpolizei geriet die Frau aus noch ungeklärten Gründen zwischen das Perron und ein losfahrendes Tram der Linie 3 und wurde rund 15 Meter mitgeschleift. Die Berufsfeuerwehr musste das Fahrzeug anheben; trotz sofortiger Reanimation starb die Frau am Unfallort. Staatsanwaltschaft und Stadtpolizei untersuchen den Unfallhergang.",
+      "sources": [
+        {
+          "name": "NZZ: Polizeimeldungen – Fussgängerin in Zürich von Tram mitgeschleift (Abo kann nötig sein)",
+          "url": "https://www.nzz.ch/zuerich/fussgaengerin-in-zuerich-von-tram-mitgeschleift-und-toedlich-verletzt-ld.10041727",
+          "published_at": null,
+          "updated_at": "2026-12-07T17:26:59+01:00"
+        },
+        {
+          "name": "Tages-Anzeiger: Fussgängerin von Tram 15 Meter mitgeschleift (Abo kann nötig sein)",
+          "url": "https://www.tagesanzeiger.ch/zuerich-fussgaengerin-stirbt-bei-tramunfall-737809619964",
+          "published_at": "2026-12-07T13:20:35+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-07-evening/regionen-zuerich-tramunfall-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: menschenleere Haltestelle in der Abenddämmerung mit Laterne, nasser Fahrbahn und einem Schienenfahrzeug in der Ferne.",
+        "caption": "Symbolbild zum Tramunfall in Zürich",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-hohenrain-trinkwasser",
+      "section": "Zürich & Regionen",
+      "headline": "Hohenrain LU: Erhöhte Bleiwerte im Trinkwasser einer Schule",
+      "summary": "Im Heilpädagogischen Zentrum Hohenrain sind in vier Gebäuden deutlich erhöhte Bleiwerte im Trinkwasser gemessen worden, teilweise klar über dem Höchstwert von fünf Mikrogramm pro Liter. Rund 100 der etwa 200 Kinder könnten belastetes Wasser getrunken haben; der Kanton Luzern stellte die Wasserzufuhr in den betroffenen Gebäuden am Freitagabend vorsorglich ab und stellt Flaschenwasser bereit. Die Ursache ist noch unklar, mögliche gesundheitliche Folgen werden mit Fachleuten abgeklärt. Der Schulbetrieb läuft weiter; nach weiteren Analysen in dieser Woche wird über die Sanierung der Leitungen entschieden.",
+      "sources": [
+        {
+          "name": "SRF: Rund 100 Kinder könnten belastetes Wasser getrunken haben",
+          "url": "https://www.srf.ch/news/schweiz/kanton-luzern-rund-100-kinder-koennten-belastetes-wasser-getrunken-haben",
+          "published_at": "2026-12-07T13:38:45+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-07-evening/regionen-hohenrain-trinkwasser-1024-r01.jpg",
+        "alt": "KI-generiertes, fotorealistisch wirkendes Symbolbild: ein alter Wasserhahn über einem Spülbecken, daneben ein Trinkglas und verschlossene Wasserflaschen; keine Aufnahme aus Hohenrain.",
+        "caption": "Symbolbild zur Trinkwasserbelastung in Hohenrain",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-spital-thun",
+      "section": "Zürich & Regionen",
+      "headline": "Spital Thun: Auch stellvertretender Chefarzt der Chirurgie kündigt",
+      "summary": "Die Spitalgruppe STS hat am Montag bekanntgegeben, dass auch Maximilian von Pichler, stellvertretender Chefarzt der Chirurgischen Klinik des Spitals Thun, gekündigt hat. Der Leiter der Klinik hatte bereits Ende November gekündigt; interimistisch übernimmt Lukas Brügger vom Inselspital die Leitung. Auslöser der Turbulenzen war die Freistellung des Orthopädie-Chefarztes Rolf Hess am 18. November wegen «unüberbrückbarer Differenzen», die zu Protesten und einem offenen Brief von Mitarbeitenden führte. Hess hatte im August bei der Berner Gesundheitsdirektion eine Aufsichtsbeschwerde mit Vorwürfen gegen die Chirurgie eingereicht.",
+      "sources": [
+        {
+          "name": "SRF: Machtkampf nach Rauswurf – auch stellvertretender Chefarzt kündigt",
+          "url": "https://www.srf.ch/news/schweiz/machtkampf-nach-rauswurf-spital-thun-auch-stellvertretender-chefarzt-kuendigt",
+          "published_at": "2026-12-07T13:10:20+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-07-evening/regionen-spital-thun-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: leerer Spitalkorridor mit einem weissen Arztkittel an einem Garderobenständer und einer offenen Tür am Ende.",
+        "caption": "Symbolbild zu den Abgängen am Spital Thun",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "gesellschaft-finma-warnung",
+      "section": "Gesellschaft",
+      "headline": "Finma warnt vor gefälschten Mails und Anrufen in ihrem Namen",
+      "summary": "Die Eidgenössische Finanzmarktaufsicht Finma warnt vor Betrügern, die sich per E-Mail oder Telefon als ihre Mitarbeitende oder sogar als Mitglieder der Geschäftsleitung ausgeben. Dabei wird teils die echte Nummer der Finma-Zentrale (031 327 91 00) auf dem Display angezeigt, obwohl Betrüger anrufen («Spoofing»); andere geben vor, für eine «internationale Finma» mit Büros im Ausland zu arbeiten. Die Finma stellt klar, dass sie keine Niederlassungen im Ausland hat, keine Privatpersonen kontaktiert und nicht an Angeboten beteiligt ist, verlorenes Geld zurückzuholen.",
+      "sources": [
+        {
+          "name": "20 Minuten: Vorsicht, wenn dich diese Nummer anruft",
+          "url": "https://www.20min.ch/story/dreiste-betrugsmasche-031-327-91-00-vorsicht-wenn-dich-diese-nummer-anruft-103680793",
+          "published_at": "2026-12-07T11:17:07+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Le Temps: La Finma met en garde contre des emails et des appels frauduleux",
+          "url": "https://www.letemps.ch/cyber/cybersecurite/l-autorite-federale-de-surveillance-des-marches-financiers-met-en-garde-contre-des-emails-et-des-appels-frauduleux",
+          "published_at": "2026-12-07T09:39:43+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-07-evening/gesellschaft-finma-warnung-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: ein Smartphone mit eingehendem Anruf und Warndreieck, daneben ein Briefumschlag mit Angelhaken.",
+        "caption": "Symbolbild zu Betrugsversuchen im Namen der Finma",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wetter-schnee-flachland",
+      "section": "Verkehr & Wetter",
+      "headline": "Wetterwechsel: Schnee bis ins Flachland, viel Neuschnee in den Bergen",
+      "summary": "Nach der Hochdrucklage bringt eine erste Störung laut SRF Meteo am Mittwochmorgen Schnee bis in tiefe Lagen; auf noch kalten Böden können Regen oder Schneeregen gefrieren und Strassen glatt machen. Im Tagesverlauf frischt der Südwestwind auf, die Schneefallgrenze steigt rasch auf 900 bis 1200 Meter. Bis Freitag bleibt es nass, oberhalb von etwa 1300 Metern fallen besonders am Alpennordhang 30 bis 80 Zentimeter Neuschnee. Starker Wind sorgt für Verwehungen, und der Neuschnee auf ungünstiger Unterlage erhöht die Lawinengefahr; am Samstag dürfte es aufklaren.",
+      "sources": [
+        {
+          "name": "SRF Meteo: Flocken im Flachland – viel Schnee in den Bergen",
+          "url": "https://www.srf.ch/meteo/meteo-stories/wetterwechsel-flocken-im-flachland-viel-schnee-in-den-bergen",
+          "published_at": "2026-12-07T17:31:16+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-07-evening/wetter-schnee-flachland-1024-r01.jpg",
+        "alt": "KI-generiertes, fotorealistisch wirkendes Symbolbild: verschneite Voralpenwiese mit Holzzaun und Tannen bei leichtem Schneefall; keine Aufnahme eines bestimmten Ortes.",
+        "caption": "Symbolbild zum Wintereinbruch",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    }
+  ],
+  "handoff": {
+    "edition_id": "2026-12-07-evening",
+    "revision": 1,
+    "research_completed_at": "2026-12-07T17:53:51+01:00",
+    "ready_at": "2026-12-07T17:57:04+01:00",
+    "content_hash": "sha256:86544bc5b53c2d760dea81e22e3eead0acc1760a2836cf927856a8c0881b298f",
+    "image_rights": {
+      "politik-svp-ticket-chiesa": {
+        "rights": "ai_generated_own"
+      },
+      "politik-bilaterale-eintretensdebatte": {
+        "rights": "ai_generated_own"
+      },
+      "politik-aktionsplan-ok": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-freihandel-uk": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-arbeitslosigkeit-november": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-sbb-lohnrunde": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-zuerich-tramunfall": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-hohenrain-trinkwasser": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-spital-thun": {
+        "rights": "ai_generated_own"
+      },
+      "gesellschaft-finma-warnung": {
+        "rights": "ai_generated_own"
+      },
+      "wetter-schnee-flachland": {
+        "rights": "ai_generated_own"
+      }
+    },
+    "media": {
+      "politik-svp-ticket-chiesa": {
+        "path": "media/politik-svp-ticket-chiesa-1024-r01.jpg",
+        "sha256": "bcab2f872df14d0cc712f056ff5ba4743f981b5252641a20745792a5a9844e2d",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-07T17:57:04+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-07T17:54:33+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/f3d4137cc62464fcefd15d667f729c6304aa02f6dac818564df57cb77f5065fb.jpg",
+        "original_sha256": "f3d4137cc62464fcefd15d667f729c6304aa02f6dac818564df57cb77f5065fb",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. Two empty wooden chairs side by side on a stage in front of a muted red curtain, a small mountain silhouette and a palm leaf motif subtly on one chair cushion, soft spotlight from above. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-bilaterale-eintretensdebatte": {
+        "path": "media/politik-bilaterale-eintretensdebatte-1024-r01.jpg",
+        "sha256": "757256673eb64200bf1b190f7769286091e18da0d2fa0a9437701f9ae9c254a4",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-07T17:57:04+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-07T17:54:34+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/8755140f7f7b8e9a1a16d5623ae3fa388a734724ebdf71d72800e2ab36ff0299.jpg",
+        "original_sha256": "8755140f7f7b8e9a1a16d5623ae3fa388a734724ebdf71d72800e2ab36ff0299",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A long parliament-like debating hall seen from the back rows, empty curved desks, a single microphone on a lectern in the center, a large stack of thick blank binders beside it, evening lamps glowing, muted blue and beige tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-aktionsplan-ok": {
+        "path": "media/politik-aktionsplan-ok-1024-r01.jpg",
+        "sha256": "3301d3f4b4580467da096bfa2dec91b71e6a9c3bcb6cad099e35ae9118513754",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-07T17:57:04+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-07T17:54:43+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/2985e75611a9db3bb05051370c2a6fa0363e5af0b4d663559d8904cba45822ff.jpg",
+        "original_sha256": "2985e75611a9db3bb05051370c2a6fa0363e5af0b4d663559d8904cba45822ff",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A magnifying glass over an abstract network map of connected dots and lines, a few nodes highlighted in amber, a padlock and a folder in the corner, dark blue and grey tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-freihandel-uk": {
+        "path": "media/wirtschaft-freihandel-uk-1024-r01.jpg",
+        "sha256": "0e4a8683c5bf79420a311de993cbe62b5b4d4a8b2ea8becca28f3a087a35bedc",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-07T17:57:04+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-07T17:54:48+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/f1a3d17f68aacae52a3860485ac84939b2b95e3e6374629605e8b5a262fc9fed.jpg",
+        "original_sha256": "f1a3d17f68aacae52a3860485ac84939b2b95e3e6374629605e8b5a262fc9fed",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. Two cargo ships passing each other on calm water with stacked colorful containers, two bridge halves meeting in the background sky, muted teal and brick red. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-arbeitslosigkeit-november": {
+        "path": "media/wirtschaft-arbeitslosigkeit-november-1024-r01.jpg",
+        "sha256": "cc9b6e5d3cf205cbf1c80676deec8f3d4ba2f7bd4c4e722b343ef7612fdc0d6b",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-07T17:57:04+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-07T17:54:54+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/c167998402395ecf5100bbbf4707ac36288a2397e092ad0c737bf4bd1b527bf8.jpg",
+        "original_sha256": "c167998402395ecf5100bbbf4707ac36288a2397e092ad0c737bf4bd1b527bf8",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. An office desk with an empty chair, a cardboard box with a plant, a simple rising line arrow drawn abstractly on a whiteboard without any digits, cool grey and muted orange tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-sbb-lohnrunde": {
+        "path": "media/wirtschaft-sbb-lohnrunde-1024-r01.jpg",
+        "sha256": "8f2682b8d33d487748b8421671a6d57e10361def34312254f2680a726f8b982b",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-07T17:57:04+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-07T17:55:01+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/6554916da08dab17a8aac5e1bafc5fe97cdd8b09e88d053411439593e218cf4d.jpg",
+        "original_sha256": "6554916da08dab17a8aac5e1bafc5fe97cdd8b09e88d053411439593e218cf4d",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A negotiation table with two empty chairs facing each other, a balance scale in the center, a stylized red passenger train passing in the window behind, muted red and grey tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-zuerich-tramunfall": {
+        "path": "media/regionen-zuerich-tramunfall-1024-r01.jpg",
+        "sha256": "e2a1f6358622b5ebd282c6660a7590d9617e0dd9f6b1fcffa2c78655d1c6330c",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-07T17:57:04+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-07T17:55:04+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/2247e894c62d20485f9ab027842f0812167a19b7b84dd8025dbbceff6220170b.jpg",
+        "original_sha256": "2247e894c62d20485f9ab027842f0812167a19b7b84dd8025dbbceff6220170b",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A calm empty city tram stop platform at dusk with a generic blue and white tram in the distance, a single lantern, wet pavement reflections, quiet somber mood, no people. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-hohenrain-trinkwasser": {
+        "path": "media/regionen-hohenrain-trinkwasser-1024-r01.jpg",
+        "sha256": "ad89e0506ce470840334dc6a7121d063364d4eebc18bef3a49b5bda469dd08fa",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-07T17:57:04+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-07T17:55:15+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/7b583912aed0051ff093fd561e4f677d64992e10f27016af31a0de36c76cbcf3.jpg",
+        "original_sha256": "7b583912aed0051ff093fd561e4f677d64992e10f27016af31a0de36c76cbcf3",
+        "reused": false,
+        "style": "photo-style realistic",
+        "prompt": "Photorealistic, natural light, realistic photo-like symbolic image. Close-up of an old chrome water tap above a stainless steel sink with a clear drinking glass beside it, and a few sealed plastic water bottles on the counter, neutral background, shallow depth of field. No people, no text, no labels, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-spital-thun": {
+        "path": "media/regionen-spital-thun-1024-r01.jpg",
+        "sha256": "2ecb2b2747f0b1b84020a7d8c77ea6d49c82e73c9946b59844163f3f601f56bb",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-07T17:57:04+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-07T17:55:15+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/7c60f136092f1d19f9e487e738181c41b762af3fff1c58795b50e48972a2b7e0.jpg",
+        "original_sha256": "7c60f136092f1d19f9e487e738181c41b762af3fff1c58795b50e48972a2b7e0",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A generic hospital corridor with an empty desk, a white coat hanging on a coat stand, an open door at the end letting in light, muted mint green and white tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "gesellschaft-finma-warnung": {
+        "path": "media/gesellschaft-finma-warnung-1024-r01.jpg",
+        "sha256": "6c69a0586431970170a1f0176306180adac6bf948a2d9c8616c5bcefb193f224",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-07T17:57:04+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-07T17:55:24+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/a7ff1cd4a284225a543da86dff332d037577bedfac80b1a44420fcf5cae0bac7.jpg",
+        "original_sha256": "a7ff1cd4a284225a543da86dff332d037577bedfac80b1a44420fcf5cae0bac7",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A smartphone lying on a table showing an incoming call screen with only an abstract icon and a warning triangle symbol, an envelope with a fish hook beside it, muted purple and grey tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wetter-schnee-flachland": {
+        "path": "media/wetter-schnee-flachland-1024-r01.jpg",
+        "sha256": "eecd3a56663160fee328a3bae7881247f19502504725bc5ad1bc4886b0780e53",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-07T17:57:04+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-07T17:55:27+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/4f5be6df16b5d1b3bb805d6711412fbb6db87e5d41dfd084f0c56ef98be5161a.jpg",
+        "original_sha256": "4f5be6df16b5d1b3bb805d6711412fbb6db87e5d41dfd084f0c56ef98be5161a",
+        "reused": false,
+        "style": "photo-style realistic",
+        "prompt": "Photorealistic, natural light, realistic photo-like symbolic image. Realistic photo-like landscape: generic snowy pre-alpine meadow with a wooden fence and a few fir trees under grey winter sky, light snowfall, distant snow-covered hills, no recognisable buildings. No people, no text, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      }
+    }
+  }
+}
