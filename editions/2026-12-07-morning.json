@@ -1,0 +1,597 @@
+{
+  "schema_version": "1.0",
+  "edition": "morning",
+  "published_at": "2026-12-07T06:57:02+01:00",
+  "language": "de-CH",
+  "publish": true,
+  "items": [
+    {
+      "id": "politik-svp-ersatzkandidatur",
+      "section": "Politik",
+      "headline": "Bundesratswahl: SVP-Fraktion berät heute über Ersatz für Graber",
+      "summary": "Nach dem Rückzug von Michael Graber will die SVP-Fraktion am Montag in einer ausserordentlichen Sitzung über eine Ersatzkandidatur für das Zweierticket beraten; Ziel seien zwei valable Kandidaten, sagt Vizepräsident Franz Grüter. Neben Fraktionschef Thomas Aeschi werden als mögliche zweite Kandidaten der Berner Regierungsrat Pierre Alain Schnegg und der Tessiner frühere Parteipräsident Marco Chiesa genannt; Chiesa sagte gegenüber «20 Minuten», er stehe zur Verfügung, wenn die Fraktion ihn wolle. Mehrere Parteien fordern laut RTS eine neue Kandidatur, viele Stimmen wünschen sich eine Person aus der Romandie, und die Grünen halten an ihrer eigenen Kandidatur fest. Die Vereinigte Bundesversammlung wählt die Nachfolge von Guy Parmelin am Mittwoch, 9. Dezember.",
+      "sources": [
+        {
+          "name": "SRF: SVP will an Zweierticket festhalten – Fraktionssitzung heute (Ticker)",
+          "url": "https://www.srf.ch/news/schweiz/nach-graber-rueckzug-svp-will-an-zweierticket-festhalten-fraktionssitzung-heute",
+          "published_at": "2026-12-07T06:42:54+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "20 Minuten: Marco Chiesa als möglicher zweiter Kandidat",
+          "url": "https://www.20min.ch/story/zweiter-favorit-nun-soll-chiesa-ran-er-kann-mit-anderen-loesungen-finden-103680433",
+          "published_at": "2026-12-06T19:01:53+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "RTS: Les partis accentuent la pression sur l'UDC",
+          "url": "https://www.rts.ch/info/suisse/2026/article/conseil-federal-les-partis-mettent-la-pression-sur-l-udc-29438974.html",
+          "published_at": "2026-12-06T20:57:17+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-07-morning/politik-svp-ersatzkandidatur-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: ein Sitzungstisch mit leeren Stühlen und zwei Namenskärtchen ohne Schrift, eines davon leer und umgedreht.",
+        "caption": "Symbolbild zur Kandidatensuche der SVP-Fraktion",
+        "credit": "Front News",
+        "status": "ready"
+      },
+      "lead": true
+    },
+    {
+      "id": "politik-bilaterale-nationalrat",
+      "section": "Politik",
+      "headline": "Nationalrat beginnt Debatte über die Bilateralen III",
+      "summary": "Ab Montag berät der Nationalrat das EU-Vertragspaket Bilaterale III; vorgesehen sind bis zu sechs Sitzungstage bis Mitte Dezember. Die Aussenpolitische Kommission hat das Paket mit 15 zu 9 Stimmen gutgeheissen und bevorzugt das fakultative Referendum mit einfachem Volksmehr, während Ständerat und Staatspolitische Kommission ein Ständemehr verlangen; strittig sind zudem Lohnschutz, Zuwanderung und Schutzklausel. Die SVP lehnt das Paket grundsätzlich ab und warnt vor einem Souveränitätsverlust, die Befürworter sehen geregelte Beziehungen zur EU als strategische Notwendigkeit. Parallel behandelt der Ständerat am Montag das Stromabkommen; abgeschlossen wird das Dossier im Parlament voraussichtlich erst im Frühjahr.",
+      "sources": [
+        {
+          "name": "Parlament.ch (SDA): Nationalrat berät über sechs Tage das EU-Vertragspaket",
+          "url": "https://www.parlament.ch/de/services/news/Seiten/2026/20261203093037807194158159026_bsd061.aspx",
+          "published_at": "2026-12-03T09:30:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "SRF: Bilaterale III – das Wichtigste zum Vertragspaket",
+          "url": "https://www.srf.ch/news/schweiz/nationalrat-vor-monsterdebatte-bilaterale-iii-das-wichtigste-zum-vertragspaket-schweiz-eu",
+          "published_at": "2026-12-07T06:11:09+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Tages-Anzeiger: SVP stellt 121 Anträge in der EU-Debatte (Paywall)",
+          "url": "https://www.tagesanzeiger.ch/bilaterale-iii-svp-stellt-121-antraege-im-nationalrat-722226814408",
+          "published_at": "2026-12-07T06:00:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-07-morning/politik-bilaterale-nationalrat-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: zwei Brückenhälften, die sich über einem Fluss annähern, daneben ein Stapel Vertragsdokumente ohne Schrift.",
+        "caption": "Symbolbild zur Debatte über das EU-Vertragspaket",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "politik-page-russlandreise",
+      "section": "Politik",
+      "headline": "Moskau sagt Besuch von Ex-Nationalratspräsident Page kurzfristig ab",
+      "summary": "Der damalige Nationalratspräsident Pierre-André Page (SVP/FR) hätte vom 23. bis 29. November auf Einladung von Duma-Präsident Wjatscheslaw Wolodin offiziell nach Russland reisen sollen, wie RTS berichtet. Die Parlamentsdienste hatten von der Reise abgeraten, das Aussendepartement EDA unterstützte hingegen den Dialog und knüpfte Bedingungen an den Besuch. Die Duma zog die Einladung am Vorabend der Reise zurück; Page führt dies auf die zu früh kommunizierten Bedingungen zurück, das EDA weist diese Deutung zurück. Den Inhalt der Bedingungen legten weder Page noch das EDA offen, die russische Botschaft äusserte sich gegenüber RTS nicht.",
+      "sources": [
+        {
+          "name": "RTS: Moscou annule au dernier moment la visite de Pierre-André Page",
+          "url": "https://www.rts.ch/info/suisse/2026/article/diplomatie-moscou-annule-la-visite-de-pierre-andre-page-29438955.html",
+          "published_at": "2026-12-06T19:00:14+01:00",
+          "updated_at": "2026-12-06T21:02:23+01:00"
+        },
+        {
+          "name": "SRF: Russland-Reise von Ex-Nationalratspräsident abgesagt (Ukraine-Übersicht)",
+          "url": "https://www.srf.ch/news/international/ukraine/krieg-in-der-ukraine-russland-reise-von-ex-nationalratspraesident-abgesagt",
+          "published_at": "2026-12-07T06:08:39+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-07-morning/politik-page-russlandreise-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: ein Flugticket ohne Schrift, das von einem Stempelkreuz durchgestrichen ist, daneben ein Koffer.",
+        "caption": "Symbolbild zur abgesagten Parlamentsreise",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wirtschaft-post-paketflut",
+      "section": "Wirtschaft",
+      "headline": "Post verarbeitet im Advent über 450'000 Pakete pro Tag",
+      "summary": "Im Paketzentrum der Post in Frauenfeld TG, das schweizweit am meisten Sendungen verarbeitet, werden derzeit täglich mehr als 450'000 Pakete erfasst und sortiert. Das sind laut SRF rund 130'000 mehr als üblich. Der Betrieb läuft fast rund um die Uhr; die Sortierung stoppt nur am frühen Morgen für anderthalb Stunden, um die Sendungen zu verladen. Das Zentrum wird derzeit weiter ausgebaut.",
+      "sources": [
+        {
+          "name": "SRF: Adventsstress bei der Post – 450'000 Pakete pro Tag",
+          "url": "https://www.srf.ch/news/schweiz/weihnachtsgeschaeft-450-000-pakete-pro-tag-adventsstress-bei-der-post-voll-im-gang",
+          "published_at": "2026-12-07T06:42:42+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-07-morning/wirtschaft-post-paketflut-1024-r01.jpg",
+        "alt": "KI-generiertes, fotorealistisches Symbolbild: unbeschriftete Kartonpakete auf einem Förderband in einer allgemeinen Logistikhalle, keine Personen.",
+        "caption": "Symbolbild zum Paketaufkommen im Advent",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-zuerich-budget",
+      "section": "Zürich & Regionen",
+      "headline": "Zürcher Kantonsrat startet Budgetdebatte mit über 100 Anträgen",
+      "summary": "Der Zürcher Kantonsrat beginnt am Montag die Beratung des Budgets 2027; die Parlamentsdienste rechnen mit rund 17 Stunden Debatte an drei Tagen. Die Finanzkommission sieht einen Überschuss von 367 Millionen Franken vor, will dafür aber Kürzungen von 137 Millionen, unter anderem bei nicht ausgeschöpften Krediten, bei Anstellungsbedingungen sowie bei Universität und ZHAW; die linke Ratsseite lehnt diese Kürzungen ab. Die SVP beantragt zudem, die Prämienverbilligung für Einwohnerinnen und Einwohner der Stadt Zürich um 20 Millionen zu senken. Der Steuerfuss bleibt bei 95 Prozent; für Finanzdirektor Ernst Stocker (SVP) ist es die letzte Budgetdebatte.",
+      "sources": [
+        {
+          "name": "swissinfo.ch (Keystone-SDA): Zürcher Kantonsrat entscheidet über Sparmassnahmen",
+          "url": "https://www.swissinfo.ch/ger/z%c3%bcrcher-kantonsrat-entscheidet-%c3%bcber-sparmassnahmen/92497648",
+          "published_at": "2026-12-07T04:30:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Tages-Anzeiger: Die Zürcher Finanzen in sechs Grafiken (Paywall)",
+          "url": "https://www.tagesanzeiger.ch/budget-2027-zuerich-kantonsrat-beraet-ueber-100-antraege-313601556410",
+          "published_at": "2026-12-07T06:06:39+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-07-morning/regionen-zuerich-budget-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: ein Ratssaal mit Pulten, darüber eine Waage mit Münzstapeln und ein Taschenrechner.",
+        "caption": "Symbolbild zur Zürcher Budgetdebatte",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-kispi-areal",
+      "section": "Zürich & Regionen",
+      "headline": "Altes Kispi-Areal: Zahnmedizin-Neubau frühestens ab 2031",
+      "summary": "Der Neubau des Zentrums für Zahnmedizin der Universität Zürich auf dem Areal des ehemaligen Kinderspitals in Zürich-Hottingen startet frühestens 2031, die Inbetriebnahme ist für 2037 geplant. Das geht aus einer Antwort des Regierungsrats an die kantonsrätliche Aufsichtskommission für Bildung und Gesundheit hervor, die die Verschiebung kritisiert hatte. Bis dahin sollen auf dem Areal Asylsuchende untergebracht werden; wegen eines hängigen Rekurses laut «Tages-Anzeiger» aber frühestens ab dem zweiten Quartal 2028. Der Kanton stellt zudem eine weitere Nutzung des Areals in Aussicht.",
+      "sources": [
+        {
+          "name": "Tages-Anzeiger: Massive Verzögerungen auf dem alten Kispi-Areal (Paywall)",
+          "url": "https://www.tagesanzeiger.ch/kispi-areal-zuerich-zahnmedizin-baut-fruehestens-ab-2031-504639443194",
+          "published_at": "2026-12-07T06:06:35+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Kanton Zürich: Regierungsratsbeschluss Nr. 1281/2026 zum Neubau Zentrum für Zahnmedizin (PDF)",
+          "url": "https://www.zh.ch/bin/zhweb/publish/regierungsratsbeschluss-unterlagen./2026/1281/RRB-2026-1281.pdf",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-07-morning/regionen-kispi-areal-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: ein leeres Grundstück mit Bauzaun und Baukran in der Ferne, davor ein Kalender ohne Schrift.",
+        "caption": "Symbolbild zur Verzögerung auf dem Kispi-Areal",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-weiningen-postauto",
+      "section": "Zürich & Regionen",
+      "headline": "Weiningen TG: Auto prallt in Postauto – Lenker schwer verletzt",
+      "summary": "In der Nacht auf Sonntag ist ein 23-jähriger Autofahrer in Weiningen TG auf der Frauenfelderstrasse in Richtung Herdern in einer Linkskurve auf die Gegenfahrbahn geraten. Sein Auto kollidierte dort mit einem entgegenkommenden Postauto. Der Autofahrer wurde schwer verletzt ins Spital gebracht, der Chauffeur und die Fahrgäste blieben unverletzt. Die Kantonspolizei Thurgau klärt die Unfallursache ab; der Sachschaden beträgt einige zehntausend Franken.",
+      "sources": [
+        {
+          "name": "20 Minuten: Auto kracht in Postauto – 23-Jähriger schwer verletzt",
+          "url": "https://www.20min.ch/story/weiningen-23-jaehriger-bei-unfall-mit-postauto-schwer-verletzt-103680061",
+          "published_at": "2026-12-06T17:13:35+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-07-morning/regionen-weiningen-postauto-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: eine nächtliche Landstrasse in einer Kurve mit Warndreieck und blauem Licht, ohne Fahrzeuge oder Personen im Detail.",
+        "caption": "Symbolbild zum Verkehrsunfall im Thurgau",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "gesellschaft-fuehrhundeschule",
+      "section": "Gesellschaft",
+      "headline": "Personelle Turbulenzen an der grössten Führhundeschule der Schweiz",
+      "summary": "An der Stiftung Schweizerische Schule für Blindenführhunde in Allschwil BL haben innert anderthalb Jahren sechs Führhunde-Ausbildnerinnen und -Ausbildner die Schule verlassen, einer Person wurde gekündigt. Eine interne Organisationsanalyse, die SRF vorliegt, stellt eine über Jahre gewachsene personelle und kulturelle Instabilität fest. Laut der Analyse besteht das Risiko, dass weitere Schlüsselpersonen und Know-how verloren gehen und die Ausbildungsqualität sinkt. Auch Führhundhalter berichten von einem verschlechterten Arbeitsklima.",
+      "sources": [
+        {
+          "name": "SRF: Personelle Turbulenzen an der grössten Schweizer Führhundeschule",
+          "url": "https://www.srf.ch/news/schweiz/blindenfuehrhunde-personelle-turbulenzen-an-der-groessten-schweizer-fuehrhundeschule",
+          "published_at": "2026-12-07T06:13:10+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-07-morning/gesellschaft-fuehrhundeschule-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: ein Labrador mit Führgeschirr auf einem Gehweg, die Person ist nur angedeutet und ohne Gesicht.",
+        "caption": "Symbolbild zur Ausbildung von Blindenführhunden",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "gesellschaft-solidaritaetsbeitrag-zh",
+      "section": "Gesellschaft",
+      "headline": "Zürich zahlt Solidaritätsbeiträge an Opfer von Zwangsmassnahmen",
+      "summary": "Seit Ende April 2026 können Opfer fürsorgerischer Zwangsmassnahmen und Fremdplatzierungen im Kanton Zürich einen einmaligen Beitrag von 25'000 Franken beantragen. Laut Staatsarchivar Beat Gnädinger haben rund 300 Personen ein Gesuch eingereicht, etwa 200 Gesuche sind bearbeitet und ausbezahlt. Im Kanton Schaffhausen, einem der ersten Kantone mit solchen Beiträgen, gingen seit Anfang 2026 rund 100 Gesuche ein, 91 wurden bewilligt. Ein Betroffener schildert gegenüber SRF seine Kindheit in einem Heim und auf einem Bauernhof.",
+      "sources": [
+        {
+          "name": "SRF: Ehemaliges Verdingkind erzählt",
+          "url": "https://www.srf.ch/news/schweiz/ehemaliges-verdingkind-erzaehlt-es-ist-ein-schoener-betrag-der-wenigstens-etwas-hilft",
+          "published_at": "2026-12-06T17:06:36+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-07-morning/gesellschaft-solidaritaetsbeitrag-zh-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: ein alter Aktenschrank mit offenen Schubladen und vergilbten Dossiers ohne Schrift.",
+        "caption": "Symbolbild zur Aufarbeitung fürsorgerischer Zwangsmassnahmen",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-odermatt-56-sieg",
+      "section": "Sport",
+      "headline": "Odermatt gewinnt Riesenslalom und ist alleiniger Schweizer Rekordsieger",
+      "summary": "Marco Odermatt hat den Riesenslalom von Beaver Creek mit 0,64 Sekunden Vorsprung auf Lucas Pinheiro Braathen gewonnen. Mit seinem 56. Weltcupsieg überholte er Vreni Schneider und ist nun alleiniger Schweizer Rekordsieger im Weltcup. Es war sein erster Riesenslalom-Sieg seit Adelboden vor knapp elf Monaten und sein drittes Rennen in drei Tagen. Loïc Meillard fuhr als Dritter ebenfalls aufs Podest.",
+      "sources": [
+        {
+          "name": "SRF Sport: Odermatt holt im Riesenslalom den 56. Weltcupsieg",
+          "url": "https://www.srf.ch/sport/ski-alpin/weltcup-maenner/riesenslalom-in-beaver-creek-odermatt-schlaegt-im-riesen-zurueck-und-holt-den-56-weltcupsieg",
+          "published_at": "2026-12-06T22:09:46+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-07-morning/sport-odermatt-56-sieg-1024-r01.jpg",
+        "alt": "KI-generiertes, fotorealistisches Symbolbild: rote und blaue Riesenslalom-Tore auf einer präparierten Skipiste im Sonnenlicht, ohne Personen.",
+        "caption": "Symbolbild zum Riesenslalom-Sieg",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-em-quali-auslosung",
+      "section": "Sport",
+      "headline": "EM-Qualifikation: Schweiz trifft auf Dänemark und Schottland",
+      "summary": "Die Schweizer Nationalmannschaft spielt in der Qualifikation für die EM 2028 in Gruppe J gegen Dänemark, Schottland, Lettland und Malta. Das ergab die Auslosung am Sonntagabend in Belfast; Topfgegner wie Spanien, Frankreich oder England blieben dem Team von Murat Yakin erspart. Gegen Schottland gewann die Schweiz im Herbst in der Nations League beide Spiele (3:0 und 4:0). Die zwölf Gruppensieger und acht besten Gruppenzweiten qualifizieren sich direkt für die Endrunde in England, Schottland, Wales und Irland.",
+      "sources": [
+        {
+          "name": "SRF Sport: Schweiz trifft auf Dänen und Schotten",
+          "url": "https://www.srf.ch/sport/fussball/em-qualifikation/auslosung-em-qualifikation-krachernationen-umgangen-schweiz-trifft-auf-daenen-und-schotten",
+          "published_at": "2026-12-06T19:02:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-07-morning/sport-em-quali-auslosung-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: eine Glasschale mit Loskugeln und ein runder Fussball auf einem Rasen.",
+        "caption": "Symbolbild zur Auslosung der EM-Qualifikation",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-national-league-davos-zsc",
+      "section": "Sport",
+      "headline": "Davos beendet Niederlagenserie gegen ZSC – Kloten neu Letzter",
+      "summary": "Der HC Davos hat nach sechs Niederlagen in Folge wieder gewonnen und den Leader ZSC Lions zuhause 4:3 geschlagen; für die Zürcher war es die erste Auswärtsniederlage der Saison. Kloten verlor in Lugano 1:5 und ist neu Tabellenletzter der National League. Freiburg setzte sich gegen Ambri-Piotta knapp durch. In der Super League gewann der FC St. Gallen am Sonntag 3:1 gegen GC.",
+      "sources": [
+        {
+          "name": "SRF Sport: Davos fügt dem ZSC die erste Auswärtspleite zu",
+          "url": "https://www.srf.ch/sport/eishockey/national-league/national-league-am-sonntag-davos-fuegt-dem-zsc-die-1-auswaertspleite-zu-kloten-neu-letzter",
+          "published_at": "2026-12-06T18:30:39+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "SRF Sport: St. Gallen schlägt GC 3:1",
+          "url": "https://www.srf.ch/sport/fussball/super-league/3-1-sieg-gegen-gc-st-gallen-behaelt-im-duell-der-cup-verlierer-die-oberhand",
+          "published_at": "2026-12-06T18:25:26+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-07-morning/sport-national-league-davos-zsc-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: ein Eishockeystock und ein Puck auf Eis vor einem leeren Tor.",
+        "caption": "Symbolbild zur National League",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    }
+  ],
+  "handoff": {
+    "edition_id": "2026-12-07-morning",
+    "revision": 1,
+    "research_completed_at": "2026-12-07T06:54:50+01:00",
+    "ready_at": "2026-12-07T06:57:02+01:00",
+    "content_hash": "sha256:d359914cbb4c3795fa265001f2a3759b35d40f5d1d674e1eb37128fac7dffabd",
+    "image_rights": {
+      "politik-svp-ersatzkandidatur": {
+        "rights": "ai_generated_own"
+      },
+      "politik-bilaterale-nationalrat": {
+        "rights": "ai_generated_own"
+      },
+      "politik-page-russlandreise": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-post-paketflut": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-zuerich-budget": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-kispi-areal": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-weiningen-postauto": {
+        "rights": "ai_generated_own"
+      },
+      "gesellschaft-fuehrhundeschule": {
+        "rights": "ai_generated_own"
+      },
+      "gesellschaft-solidaritaetsbeitrag-zh": {
+        "rights": "ai_generated_own"
+      },
+      "sport-odermatt-56-sieg": {
+        "rights": "ai_generated_own"
+      },
+      "sport-em-quali-auslosung": {
+        "rights": "ai_generated_own"
+      },
+      "sport-national-league-davos-zsc": {
+        "rights": "ai_generated_own"
+      }
+    },
+    "media": {
+      "politik-svp-ersatzkandidatur": {
+        "path": "media/politik-svp-ersatzkandidatur-1024-r01.jpg",
+        "sha256": "eb273ed4554a963fe40b2a4eb9d0042fb4f2c812720f6d808adf1743caf9d156",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-07T06:57:02+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-07T06:55:12+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/0e2e64405507ee9ee4e647ef8eb24e8e64669352b3f1989cf60cb1b284615cc5.jpg",
+        "original_sha256": "0e2e64405507ee9ee4e647ef8eb24e8e64669352b3f1989cf60cb1b284615cc5",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A long meeting table with empty chairs seen from above, two blank name place cards, one of them turned over, a pen and papers, muted green and grey tones. No real people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-bilaterale-nationalrat": {
+        "path": "media/politik-bilaterale-nationalrat-1024-r01.jpg",
+        "sha256": "d9c7e05fb15588008638a84e5c6a97a074a77ddf198aa7399b30d14b12e418b2",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-07T06:57:02+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-07T06:55:18+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/b289b38fd4117157bdc2659d9e9ffbf4cfb77e454fefbc11505d104dd795a280.jpg",
+        "original_sha256": "b289b38fd4117157bdc2659d9e9ffbf4cfb77e454fefbc11505d104dd795a280",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. Two halves of a bridge reaching toward each other over a river with a small gap in between, a stack of blank treaty documents with a ribbon in the foreground, muted blue, red and white tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-page-russlandreise": {
+        "path": "media/politik-page-russlandreise-1024-r01.jpg",
+        "sha256": "1f9c2d2a63d719edb669730475e3f31c81bad2157614eec2bea0e50d18d1c4ce",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-07T06:57:02+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-07T06:55:22+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/2df64e763f998dcbdbdd20366c7580580e77b843a974f1275be17a70d323e62c.jpg",
+        "original_sha256": "2df64e763f998dcbdbdd20366c7580580e77b843a974f1275be17a70d323e62c",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A blank airline ticket crossed out by a large rubber-stamp X, next to a closed travel suitcase and an empty diplomatic meeting table with two chairs, muted beige and dark red tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-post-paketflut": {
+        "path": "media/wirtschaft-post-paketflut-1024-r01.jpg",
+        "sha256": "9de29a761f5cf9771fed10c376ba9c51b4d36387fb292a3d693f0e35ead20f74",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-07T06:57:02+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-07T06:55:28+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/3f58c441c1a5a177f469967e33b8673d578bb9aa698b7ddb641912fbf21f1b97.jpg",
+        "original_sha256": "3f58c441c1a5a177f469967e33b8673d578bb9aa698b7ddb641912fbf21f1b97",
+        "reused": false,
+        "style": "photo-realistic",
+        "prompt": "Photorealistic photograph style, natural light, shallow depth of field. Many plain brown cardboard parcels moving on a long conveyor belt in a generic modern logistics sorting hall, motion blur, warm industrial lighting. No people, no faces, no text, no labels, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-zuerich-budget": {
+        "path": "media/regionen-zuerich-budget-1024-r01.jpg",
+        "sha256": "6b2a568d03e196a2fda5072c57e68dd007187c409667cd6f4889a2a1299f6b0a",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-07T06:57:02+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-07T06:55:35+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/e8821bde71a7445511d7d34530d88416018cd49ff82457292557fedb624f3e51.jpg",
+        "original_sha256": "e8821bde71a7445511d7d34530d88416018cd49ff82457292557fedb624f3e51",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A balance scale with stacks of coins on both sides, a calculator and a thick blank budget folder on a wooden council desk, stylised rows of parliament desks in the background, muted blue and white tones. No real people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-kispi-areal": {
+        "path": "media/regionen-kispi-areal-1024-r01.jpg",
+        "sha256": "93a4b9b56da1615d7dc6fde6c4991f9188208820a821aa1bffdadc7631787da4",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-07T06:57:02+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-07T06:55:39+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/a2b69c86594d38f7f2165f617e634bf83498244ed5b32b6bd1227648bea714d8.jpg",
+        "original_sha256": "a2b69c86594d38f7f2165f617e634bf83498244ed5b32b6bd1227648bea714d8",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. An empty fenced building plot with old generic buildings and trees, a construction crane far in the background standing idle, a large hourglass in the foreground, muted green and ochre tones. No real people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-weiningen-postauto": {
+        "path": "media/regionen-weiningen-postauto-1024-r01.jpg",
+        "sha256": "6a2868be9475511a4d92b73e7d35778be863b4fe1f5689366f01449befa0084a",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-07T06:57:02+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-07T06:55:54+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/9583bbe47fa635a4a3fe0db8b32a38915b1af3171a9ee3fe41342584c16f718a.jpg",
+        "original_sha256": "9583bbe47fa635a4a3fe0db8b32a38915b1af3171a9ee3fe41342584c16f718a",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A curving rural road at night with a red warning triangle on the asphalt and a soft blue emergency light glow, bare trees, dark blue tones. No vehicles in detail, no real people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "gesellschaft-fuehrhundeschule": {
+        "path": "media/gesellschaft-fuehrhundeschule-1024-r01.jpg",
+        "sha256": "764fcac0e5d4d315dabcf4e176f1a67d99a6688c6fcf140b659be89b08d1822e",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-07T06:57:02+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-07T06:55:54+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/faea4208ac6d0430beeb27f5eceb9f33e2dbbd9d8c72ab15e032bd832d3760c4.jpg",
+        "original_sha256": "faea4208ac6d0430beeb27f5eceb9f33e2dbbd9d8c72ab15e032bd832d3760c4",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A golden labrador wearing a white guide-dog harness walking on a city sidewalk, only a hand holding the harness handle visible, a tactile paving strip on the ground, warm muted tones. No faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "gesellschaft-solidaritaetsbeitrag-zh": {
+        "path": "media/gesellschaft-solidaritaetsbeitrag-zh-1024-r01.jpg",
+        "sha256": "c2ed5fef549bb00cce94c996402eddb7c65a566b76e7af428f3b081f1b4978cc",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-07T06:57:02+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-07T06:56:06+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/b2fff3d726cac5da279795f25d6ca04cd323fb2077ded926a3262eac876e33e4.jpg",
+        "original_sha256": "b2fff3d726cac5da279795f25d6ca04cd323fb2077ded926a3262eac876e33e4",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. An old wooden archive filing cabinet with drawers pulled open, yellowed blank folders and index cards, soft light falling on it, muted sepia and brown tones. No real people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-odermatt-56-sieg": {
+        "path": "media/sport-odermatt-56-sieg-1024-r01.jpg",
+        "sha256": "4090c89829b0e34cc445fcbae3a2abc78afdf79cb5c0e2172b727123da94b6b6",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-07T06:57:02+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-07T06:56:05+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/ef7c203c3a075d8c9ec705ed652b7ebe19c027c5db4b8d47b27511174b282fdd.jpg",
+        "original_sha256": "ef7c203c3a075d8c9ec705ed652b7ebe19c027c5db4b8d47b27511174b282fdd",
+        "reused": false,
+        "style": "photo-realistic",
+        "prompt": "Photorealistic photograph style. Red and blue giant slalom gates on a freshly groomed steep ski slope in bright winter sunshine, snow spray in the air, conifer forest and blue sky in the background. No people, no faces, no text, no banners, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-em-quali-auslosung": {
+        "path": "media/sport-em-quali-auslosung-1024-r01.jpg",
+        "sha256": "1ac77356458f3d53f9f3951d755c4fd0c55744acd325cb3ac77eed4451b2aa67",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-07T06:57:02+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-07T06:56:51+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/c4a67634bebfab1fdb20499a673920bf1c0c9b7f89392b1d8c0f04619bcce520.jpg",
+        "original_sha256": "c4a67634bebfab1fdb20499a673920bf1c0c9b7f89392b1d8c0f04619bcce520",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A glass bowl filled with plain white draw balls, one ball opened revealing a blank slip, next to a classic round black-and-white association football (soccer ball) lying on green grass, muted green and white tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-national-league-davos-zsc": {
+        "path": "media/sport-national-league-davos-zsc-1024-r01.jpg",
+        "sha256": "3c6ab32ff8cf9ae099f739665df673b9fe4aecaba07e34b9df8e42bb706c915b",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-07T06:57:02+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-07T06:56:17+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/966649b13e8ba72f8e57680708f204129addb552f30a2129453aa40f3b05c9f8.jpg",
+        "original_sha256": "966649b13e8ba72f8e57680708f204129addb552f30a2129453aa40f3b05c9f8",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. An ice hockey stick and a black puck on scratched ice in front of an empty hockey goal net, cool blue and white tones with a touch of red. No real people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      }
+    }
+  }
+}
