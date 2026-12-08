@@ -1,0 +1,553 @@
+{
+  "schema_version": "1.0",
+  "edition": "evening",
+  "published_at": "2026-12-08T18:00:16+01:00",
+  "language": "de-CH",
+  "publish": true,
+  "items": [
+    {
+      "id": "politik-van-de-graaf-abwahl",
+      "section": "Politik",
+      "headline": "Parlament verweigert Bundesrichterin van de Graaf die Wiederwahl",
+      "summary": "Die Vereinigte Bundesversammlung hat die Schwyzer Bundesrichterin Beatrice van de Graaf (SVP) am Dienstag nicht für die Amtsperiode 2027 bis 2032 bestätigt: Sie erhielt 107 Stimmen, nötig gewesen wären 120. Hintergrund ist ihre Liebesbeziehung mit Bundesrichter Yves Donzallaz, die das Bundesgericht Anfang November als unerlaubte «dauernde Lebensgemeinschaft» eingestuft hatte; Donzallaz trat nicht mehr zur Wiederwahl an. Die Gegner der Wiederwahl, darunter Manfred Bühler (SVP/BE), sprachen von einer schweren Amtspflichtverletzung, während Teile von SP und Grünen darauf verwiesen, ihre richterliche Arbeit sei nie kritisiert worden; die Gerichtskommission hatte die Wiederwahl mit 9 zu 7 Stimmen empfohlen. Es ist erst das zweite Mal, dass ein amtierendes Mitglied des Bundesgerichts nicht wiedergewählt wird; van de Graaf scheidet Ende Jahr aus.",
+      "sources": [
+        {
+          "name": "SRF: Beatrice van de Graaf als Bundesrichterin nicht wiedergewählt",
+          "url": "https://www.srf.ch/news/schweiz/nach-liebesaffaere-am-gericht-beatrice-van-de-graaf-als-bundesrichterin-nicht-wiedergewaehlt",
+          "published_at": "2026-12-08T12:08:09+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "NZZ: Das Vertrauen entzogen (Abo kann nötig sein)",
+          "url": "https://www.nzz.ch/schweiz/liebesaffaere-am-bundesgericht-beatrice-van-de-graaf-nicht-wiedergewaehlt-ld.10086148",
+          "published_at": "2026-12-08T10:15:12+01:00",
+          "updated_at": "2026-12-08T14:31:09+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-08-evening/politik-van-de-graaf-abwahl-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: leerer Richterstuhl hinter einer Holzbank mit Richterhammer, daneben eine Urne mit Stimmzetteln.",
+        "caption": "Symbolbild zur Wiederwahl am Bundesgericht",
+        "credit": "Front News",
+        "status": "ready"
+      },
+      "lead": true
+    },
+    {
+      "id": "politik-budget-staenderat",
+      "section": "Politik",
+      "headline": "Ständerat nimmt Budget 2027 einstimmig an – Nationalrat wieder am Zug",
+      "summary": "Nach dem Nein des Nationalrats von letzter Woche hat der Ständerat den Bundesvoranschlag 2027 am Dienstag einstimmig gutgeheissen. Er stockte die Mittel für die Rüstung um 101 Millionen Franken und für die Landwirtschaft auf, unter anderem 84,6 Millionen für Direktzahlungen; im Asylbereich kürzte er wegen tieferer prognostizierter Gesuchszahlen insgesamt 88 Millionen Franken. Finanzministerin Karin Keller-Sutter warnte vor einer weiteren Blockade, weil das Parlament bei einer Ablehnung seine Budgetverantwortung an den Bundesrat abgebe. Lehnt der Nationalrat erneut ab, muss der Bundesrat noch in der nächsten Sessionswoche ein Übergangsbudget vorlegen.",
+      "sources": [
+        {
+          "name": "SRF: Ständerat sagt Ja zu Budget 2027",
+          "url": "https://www.srf.ch/news/schweiz/ringen-ums-bundesbudget-2027-staenderat-sagt-ja-zu-budget-2027-nationalrat-wieder-am-zug",
+          "published_at": "2026-12-08T15:46:28+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "NZZ: Der Ständerat nimmt das Budget 2027 einstimmig an (Abo kann nötig sein)",
+          "url": "https://www.nzz.ch/wirtschaft/eine-bruecke-zum-nationalrat-bilden-der-staenderat-nimmt-das-budget-2027-einstimmig-an-ld.10086211",
+          "published_at": "2026-12-08T16:02:06+01:00",
+          "updated_at": "2026-12-08T16:47:17+01:00"
+        },
+        {
+          "name": "Le Temps: Le Conseil des Etats approuve le budget 2027 (französisch)",
+          "url": "https://www.letemps.ch/suisse/le-conseil-des-etats-approuve-le-budget-2027-et-ajoute-101-millions-pour-l-armement-en-coupant-dans-l-asile",
+          "published_at": "2026-12-08T16:36:13+01:00",
+          "updated_at": "2026-12-08T16:37:27+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-08-evening/politik-budget-staenderat-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: offenes Kassenbuch mit Münzstapeln und Taschenrechner, daneben Symbole für Landwirtschaft, Armee und Wohnen.",
+        "caption": "Symbolbild zum Bundesbudget 2027",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "politik-bundesratswahl-mitte",
+      "section": "Politik",
+      "headline": "Bundesratswahl: Mitte will vom SVP-Ticket wählen, Kritik aus der Romandie",
+      "summary": "Vor der Wahl der Nachfolge von Bundesrat Guy Parmelin am Mittwoch haben sich Thomas Aeschi, Marco Chiesa und die grüne Kandidatin Delphine Klopfenstein Broggini den Hearings der Fraktionen gestellt. Die Mitte-Fraktion erklärte, sie sei bereit, vom offiziellen SVP-Zweierticket zu wählen, gebe aber keine Empfehlung ab; Fraktionschefin Yvonne Bürgin kritisierte, die Romandie und eine Frau fehlten und der Nominationsprozess sei chaotisch gewesen. Aus der Westschweiz, vor allem von links, kam Kritik, dass kein Romand nominiert wurde; Befürworter verweisen darauf, dass mit Chiesa die italienischsprachige Schweiz vertreten sei. Die Vereinigte Bundesversammlung wählt am 9. Dezember.",
+      "sources": [
+        {
+          "name": "SRF-Ticker: Mitte-Fraktion bereit, vom Ticket zu wählen",
+          "url": "https://www.srf.ch/news/schweiz/bundesratsersatzwahl-mitte-fraktion-bereit-vom-ticket-zu-waehlen-ohne-empfehlung",
+          "published_at": "2026-12-08T16:56:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "20 Minuten: Romands verärgert über Chiesa-Nomination",
+          "url": "https://www.20min.ch/story/bundesratswahl-sehr-sehr-hart-romandie-wuetend-ueber-nomination-von-chiesa-103681290",
+          "published_at": "2026-12-08T10:20:38+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-08-evening/politik-bundesratswahl-mitte-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: halbrunder Parlamentssaal mit leeren Pulten, im Vordergrund eine Wahlurne und zwei leere Stühle.",
+        "caption": "Symbolbild zur Bundesratswahl",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wirtschaft-trafigura-gewinn",
+      "section": "Wirtschaft",
+      "headline": "Rohstoffhändler Trafigura meldet Rekordgewinn von 8,3 Milliarden Dollar",
+      "summary": "Der in Genf verankerte Rohstoffhändler Trafigura hat für sein Geschäftsjahr von Oktober 2025 bis September 2026 einen Reingewinn von 8,3 Milliarden Dollar ausgewiesen, mehr als im bisherigen Rekordjahr 2023 mit 7,4 Milliarden. Als Treiber gelten die starken Preisschwankungen am Ölmarkt infolge des Iran-Kriegs und der Störungen in der Strasse von Hormuz, die Händler zu einer Neuorganisation von Lieferketten zwangen. Laut NZZ verzeichnet auch Glencore im Ölhandel aussergewöhnliche Erträge. Die meisten anderen grossen Händler legen ihre Zahlen erst in den kommenden Monaten vor.",
+      "sources": [
+        {
+          "name": "NZZ: Trafigura und Glencore machen aussergewöhnliche Gewinne (Abo kann nötig sein)",
+          "url": "https://www.nzz.ch/wirtschaft/profiteure-der-oelkrise-die-schweizer-rohstoffhaendler-trafigura-und-glencore-machen-aussergewoehnliche-gewinne-ld.10086179",
+          "published_at": "2026-12-08T16:58:12+01:00",
+          "updated_at": "2026-12-08T17:33:29+01:00"
+        },
+        {
+          "name": "Le Temps: Trafigura bat son record (französisch, Abo kann nötig sein)",
+          "url": "https://www.letemps.ch/economie/je-suis-fier-de-la-maniere-dont-nous-avons-traverse-cette-periode-de-volatilite-extraordinaire-trafigura-bat-son-record-et-publie-un-benefice-de-8-3-milliards-de-dollars-en-2026",
+          "published_at": "2026-12-08T12:00:27+01:00",
+          "updated_at": "2026-12-08T17:53:39+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-08-evening/wirtschaft-trafigura-gewinn-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: Öltanker auf dem Meer in der Abenddämmerung, daneben ein steigendes Balkendiagramm aus Ölfässern.",
+        "caption": "Symbolbild zum Ölhandel",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-uster-ruecktritt",
+      "section": "Zürich & Regionen",
+      "headline": "Polizeiaffäre Uster: Stadträtin Beatrice Caviezel tritt zurück",
+      "summary": "Die Ustermer Sicherheitsvorsteherin Beatrice Caviezel (GLP) tritt per Ende Januar 2027 zurück und übernimmt damit nach eigenen Worten die Verantwortung für die Vorkommnisse bei der Stadtpolizei. Die Ergebnisse externer Untersuchungen hätten sie erschüttert, das Ausmass sei grösser als für möglich gehalten, schrieb sie in einer persönlichen Erklärung. In der Affäre geht es um Überschreitungen von Finanzkompetenzen im Umfang von mehreren hunderttausend Franken, unter anderem für einen Geländewagen, Strassensperren, eine App und Einsatzhosen. Der Stadtrat stellt die Resultate der drei Untersuchungen am Mittwoch an einer Medienkonferenz vor.",
+      "sources": [
+        {
+          "name": "SRF: Ustermer Stadträtin Caviezel tritt zurück",
+          "url": "https://www.srf.ch/news/schweiz/polizeiaffaere-ustermer-stadtraetin-caviezel-tritt-zurueck",
+          "published_at": "2026-12-08T16:27:12+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Tages-Anzeiger: Stadträtin von Uster tritt zurück (Abo kann nötig sein)",
+          "url": "https://www.tagesanzeiger.ch/uster-stadtraetin-beatrice-caviezel-tritt-zurueck-694185301450",
+          "published_at": "2026-12-08T08:33:27+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-08-evening/regionen-uster-ruecktritt-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: leerer Bürotisch mit geschlossener Mappe, Brille und Schlüsselbund, der Bürostuhl ist zurückgeschoben.",
+        "caption": "Symbolbild zum Rücktritt in Uster",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-poeschwies-urteil",
+      "section": "Zürich & Regionen",
+      "headline": "Fall Brian Keller: Obergericht spricht zwei Pöschwies-Aufseher frei",
+      "summary": "Das Zürcher Obergericht hat zwei Aufseher der Justizvollzugsanstalt Pöschwies vom Vorwurf unrechtmässiger Gewaltanwendung gegen Brian Keller freigesprochen. Es ging um einen Vorfall vom April 2019, als der damals isolierte und gefesselte Häftling bei einem abgebrochenen Hofgang zu Boden gebracht und mit mehreren Stössen fixiert wurde. Die Verteidigung verwies auf frühere Gewaltausbrüche und Drohungen, Kellers Anwalt sprach dagegen von ungerechtfertigten Schlägen gegen einen Wehrlosen. Das Gericht beurteilte die eingesetzte Gewalt als notwendig und verhältnismässig.",
+      "sources": [
+        {
+          "name": "SRF: Freisprüche für Aufseher nach Schlägen gegen Brian Keller",
+          "url": "https://www.srf.ch/news/schweiz/zuercher-obergericht-freisprueche-fuer-aufseher-nach-schlaegen-gegen-brian-keller",
+          "published_at": "2026-12-08T16:32:36+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "NZZ: Warum die Schläge zweier Pöschwies-Aufseher rechtens waren (Abo kann nötig sein)",
+          "url": "https://www.nzz.ch/zuerich/warum-die-schlaege-zweier-poeschwies-aufseher-gegen-brian-keller-rechtens-waren-ld.10086450",
+          "published_at": "2026-12-08T15:58:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-08-evening/regionen-poeschwies-urteil-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: Waage der Justiz neben Aktenstapel und Richterhammer, im Hintergrund eine hohe Mauer mit Stacheldraht.",
+        "caption": "Symbolbild zum Urteil des Obergerichts",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-greenpeace-migros-m",
+      "section": "Zürich & Regionen",
+      "headline": "Greenpeace bekennt sich zum Diebstahl von Migros-Buchstaben in Zürich",
+      "summary": "Aktivistinnen und Aktivisten von Greenpeace haben nach eigenen Angaben zweimal ein orangefarbenes «M» an der Migros-Filiale bei der Zürcher Duttweilerbrücke entfernt und durch ein Banner ersetzt. Die Organisation wirft dem Detailhändler vor, mit seinem Sortiment, etwa beim Fleisch, eigene Interessen über die Gesundheit von Mensch und Umwelt zu stellen, und verlangt ein Treffen mit CEO Mario Irminger. Die Migros bestätigte die Aktion; für den ersten Diebstahl hat sie Anzeige erstattet, weitere Schritte werden geprüft. Der Schriftzug wurde nach dem ersten Vorfall rasch wieder ergänzt.",
+      "sources": [
+        {
+          "name": "20 Minuten: Greenpeace outet sich – Migros reagiert",
+          "url": "https://www.20min.ch/story/zuerich-geklautes-migros-m-greenpeace-aktivisten-outen-sich-103681229",
+          "published_at": "2026-12-08T07:50:01+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Tages-Anzeiger: Umweltaktivisten haben das Migros-M geklaut (Abo kann nötig sein)",
+          "url": "https://www.tagesanzeiger.ch/greenpeace-aktivisten-stehlen-migros-m-in-zuerich-260902984365",
+          "published_at": "2026-12-08T09:20:10+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-08-evening/regionen-greenpeace-migros-m-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: orangefarbenes Lastenvelo mit einem grossen orangen Block vor einer Gebäudefassade bei Nacht, an der ein Schriftzeichen fehlt.",
+        "caption": "Symbolbild zur Protestaktion",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-st-gallen-brand",
+      "section": "Zürich & Regionen",
+      "headline": "Neun Verletzte bei Wohnhausbrand im St. Galler Linsebühl",
+      "summary": "Bei einem Brand in einem älteren Wohnhaus im St. Galler Linsebühlquartier sind am Dienstagmorgen neun Personen verletzt worden, sieben Bewohnende sowie eine Feuerwehrfrau und ein Feuerwehrmann; die meisten erlitten eine Rauchgasvergiftung. Der Alarm ging kurz vor 5.45 Uhr ein, das Feuer breitete sich rasch ins Treppenhaus aus, und die Feuerwehr musste zur Brandbekämpfung das Dach abtragen. Wegen der starken Rauchentwicklung riefen die Behörden über Alertswiss dazu auf, Fenster und Türen geschlossen zu halten. Der Sachschaden wird auf weit über 100'000 Franken geschätzt, die Brandursache ist noch unklar.",
+      "sources": [
+        {
+          "name": "SRF: Mehrere Verletzte bei Wohnungsbrand im Linsebühl",
+          "url": "https://www.srf.ch/news/schweiz/brand-in-st-gallen-mehrere-verletzte-bei-wohnungsbrand-im-linsebuehl",
+          "published_at": "2026-12-08T11:52:15+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-08-evening/regionen-st-gallen-brand-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: stilisiertes altes Stadthaus mit Rauch über dem Dach, davor ein generisches Feuerwehrauto mit Leiter und Einsatzkräfte von hinten.",
+        "caption": "Symbolbild zum Brand in St. Gallen",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wetter-schneewarnung",
+      "section": "Verkehr & Wetter",
+      "headline": "Bund warnt vor starkem Schneefall in den Alpen",
+      "summary": "Der Wetterdienst des Bundes hat für zahlreiche Regionen der Nordalpen, darunter Davos, Flims-Laax, Glarus, das Urner Oberland, Engelberg und Grindelwald, eine Schneewarnung der Stufe 3 (erhebliche Gefahr) ausgegeben. Sie gilt ab Mittwochmittag bis Samstag um Mitternacht oberhalb von 1400 Metern; in höheren Lagen werden 70 bis 100 Zentimeter Neuschnee erwartet, oberhalb von 1000 Metern 20 bis 50 Zentimeter. Im Flachland fällt am Mittwochmorgen zwar Schnee bis in tiefe Lagen, mit auffrischendem Wind und Temperaturen um 3 Grad geht er im Tagesverlauf aber in Regen über. Wer in die Berge reist, sollte die aktuellen Warnungen und Lawinenbulletins beachten.",
+      "sources": [
+        {
+          "name": "20 Minuten: Bund warnt vor Schnee und stürmischen Winden",
+          "url": "https://www.20min.ch/story/wetter-schweiz-schnee-hammer-in-den-alpen-bis-zu-80-zentimeter-neuschnee-103681213",
+          "published_at": "2026-12-08T08:31:46+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-08-evening/wetter-schneewarnung-1024-r01.jpg",
+        "alt": "KI-generiertes fotorealistisches Symbolbild: starker Schneefall in einem Alpental mit verschneiten Tannen und einem verschneiten Holzzaun.",
+        "caption": "Symbolbild zur Schneewarnung",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "gesellschaft-zurbuchen-raumfahrt",
+      "section": "Gesellschaft",
+      "headline": "Raumfahrt-Pionier Thomas Zurbuchen wechselt von der ETH zu Blue Origin",
+      "summary": "Der Berner Oberländer Astrophysiker Thomas Zurbuchen, der von 2016 bis 2022 die Wissenschaftsabteilung der Nasa leitete, verlässt die ETH Zürich nach drei Jahren. Er hat bereits beim Raumfahrtunternehmen Blue Origin angefangen und bleibt bis Ende Jahr parallel an der ETH. In Zürich baute er ETH Space auf, lancierte den Masterstudiengang Space Systems und brachte das Swiss GeoLab zur Früherkennung von Naturgefahren auf den Weg. In seine Nasa-Zeit fielen unter anderem das James-Webb-Teleskop, der Mars-Rover Perseverance und die Mondmission Artemis 1.",
+      "sources": [
+        {
+          "name": "SRF Wissen: Thomas Zurbuchen zieht weiter",
+          "url": "https://www.srf.ch/wissen/weltraum/kometenhafte-karriere-der-schweizer-raumfahrt-pionier-thomas-zurbuchen-zieht-weiter",
+          "published_at": "2026-12-08T12:37:44+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-08-evening/gesellschaft-zurbuchen-raumfahrt-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: generische weisse Rakete hebt von einer Startrampe in einen Sternenhimmel ab, daneben ein Satellit und ein Planet.",
+        "caption": "Symbolbild zur Raumfahrt",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-nhl-devils-schweizer",
+      "section": "Sport",
+      "headline": "NHL: Schweizer Trio mit 10 Punkten beim 9:2 der Devils gegen die Rangers",
+      "summary": "Die New Jersey Devils haben bei den New York Rangers 9:2 gewonnen und damit ihren achten Sieg in Folge gefeiert. Nico Hischier kam mit 2 Toren und 3 Assists erstmals in seiner NHL-Karriere auf 5 Punkte in einem Spiel, Jonas Siegenthaler traf zum ersten Mal seit 127 Partien und gab 2 Assists, Timo Meier steuerte ein Tor und eine Vorlage bei. Neun Tore hatten die Devils zuletzt vor über 26 Jahren erzielt. Janis Moser verlor mit Tampa Bay zuhause gegen Columbus 2:3 nach Penaltyschiessen.",
+      "sources": [
+        {
+          "name": "SRF Sport: «Swiss Devils» hamstern 10 Skorerpunkte",
+          "url": "https://www.srf.ch/sport/eishockey/nhl/9-2-sieg-ueber-new-york-rangers-swiss-devils-hamstern-bei-torfestival-10-skorerpunkte",
+          "published_at": "2026-12-08T08:06:24+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-08-evening/sport-nhl-devils-schweizer-1024-r01.jpg",
+        "alt": "KI-generiertes fotorealistisches Symbolbild: Eishockeystock und Puck auf zerkratztem Eis vor einem Tornetz im Arenalicht.",
+        "caption": "Symbolbild zum NHL-Spiel",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    }
+  ],
+  "handoff": {
+    "edition_id": "2026-12-08-evening",
+    "revision": 1,
+    "research_completed_at": "2026-12-08T17:56:55+01:00",
+    "ready_at": "2026-12-08T18:00:16+01:00",
+    "content_hash": "sha256:61ce26dbbde5eab2f3a68216945e1515074533550aefae86f8fbf2e2b49aec3b",
+    "image_rights": {
+      "politik-van-de-graaf-abwahl": {
+        "rights": "ai_generated_own"
+      },
+      "politik-budget-staenderat": {
+        "rights": "ai_generated_own"
+      },
+      "politik-bundesratswahl-mitte": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-trafigura-gewinn": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-uster-ruecktritt": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-poeschwies-urteil": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-greenpeace-migros-m": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-st-gallen-brand": {
+        "rights": "ai_generated_own"
+      },
+      "wetter-schneewarnung": {
+        "rights": "ai_generated_own"
+      },
+      "gesellschaft-zurbuchen-raumfahrt": {
+        "rights": "ai_generated_own"
+      },
+      "sport-nhl-devils-schweizer": {
+        "rights": "ai_generated_own"
+      }
+    },
+    "media": {
+      "politik-van-de-graaf-abwahl": {
+        "path": "media/politik-van-de-graaf-abwahl-1024-r01.jpg",
+        "sha256": "5ed585ffc2e5c59f121871c8d494463136846d1fe5dbe6d3d5f6fa95d35a5dd2",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-08T18:00:16+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-08T17:57:25+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/9aa71492c07a72f773c4551fcd148c07a8746d2ec4c5579eae385b2ca2d80dab.jpg",
+        "original_sha256": "9aa71492c07a72f773c4551fcd148c07a8746d2ec4c5579eae385b2ca2d80dab",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. An empty high-backed judge's chair behind a long wooden bench in a stately courtroom, a wooden gavel resting on the bench, a ballot box with paper slips beside it, muted blue, beige and dark red tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-budget-staenderat": {
+        "path": "media/politik-budget-staenderat-1024-r01.jpg",
+        "sha256": "f3d48eac5ae421968cfedb2a08184871e7f2fa5980098267211222540b986ff0",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-08T18:00:16+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-08T17:57:30+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/e5f6efa296ce0d3178831bb192c29454dec5f0bfe01fa2ba854411815e982364.jpg",
+        "original_sha256": "e5f6efa296ce0d3178831bb192c29454dec5f0bfe01fa2ba854411815e982364",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A large open ledger book with stacks of coins on a desk, small symbolic icons around it: a wheat sheaf, a cow, a military helmet and a small house, a calculator, muted green, beige and grey tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-bundesratswahl-mitte": {
+        "path": "media/politik-bundesratswahl-mitte-1024-r01.jpg",
+        "sha256": "1ac8278a9968a539ac5c3cc157e78eb7ca52aa8082d3242d279689c66b3c2bb6",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-08T18:00:16+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-08T17:57:39+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/0d81a92abec8d91ba79b2f99366f963c5f97c8c5be393b60444f3a448cee7a26.jpg",
+        "original_sha256": "0d81a92abec8d91ba79b2f99366f963c5f97c8c5be393b60444f3a448cee7a26",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A semicircular parliament chamber seen from above with rows of empty desks, in the foreground a wooden ballot box and blank voting slips, two empty chairs placed side by side, muted blue and warm wood tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-trafigura-gewinn": {
+        "path": "media/wirtschaft-trafigura-gewinn-1024-r01.jpg",
+        "sha256": "d632cfc383404de49f80f73bbd28e589aec49961bc0c60c664cd081c23cc9673",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-08T18:00:16+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-08T17:57:42+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/1578ab7bde7fe58648933f70542556cf925fc2a41cdc82544672545711935b3c.jpg",
+        "original_sha256": "1578ab7bde7fe58648933f70542556cf925fc2a41cdc82544672545711935b3c",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. An oil tanker ship on a calm sea at dusk, above it a rising bar chart made of stacked oil barrels, muted navy, orange and grey tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-uster-ruecktritt": {
+        "path": "media/regionen-uster-ruecktritt-1024-r01.jpg",
+        "sha256": "b394e01c5e975f4412d1ea5b119690e20d5539f769b865f5b5a7fe96d62f6728",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-08T18:00:16+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-08T17:57:55+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/408f5d2421987dbafb330ff18456d6a7d2f9b6dd65780e2f4a7785ca95d46997.jpg",
+        "original_sha256": "408f5d2421987dbafb330ff18456d6a7d2f9b6dd65780e2f4a7785ca95d46997",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. An empty office desk with a closed folder, a pair of reading glasses and a set of keys left on top, an empty office chair pushed back, a window with a small-town skyline, muted grey and teal tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-poeschwies-urteil": {
+        "path": "media/regionen-poeschwies-urteil-1024-r01.jpg",
+        "sha256": "705aaca2e445e04ce01974d57e6e1316f0a6f7826f69cb98e98baf44e433f6ce",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-08T18:00:16+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-08T17:57:58+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/e6e01274e21f5928844d5d56cf7a7f953fd3433127e8432815151a07ed3a228c.jpg",
+        "original_sha256": "e6e01274e21f5928844d5d56cf7a7f953fd3433127e8432815151a07ed3a228c",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A balanced scale of justice next to a stack of court files and a wooden gavel, in the background a stylized high wall with barbed wire, muted beige, grey and dark blue tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-greenpeace-migros-m": {
+        "path": "media/regionen-greenpeace-migros-m-1024-r01.jpg",
+        "sha256": "72a51827b5e5829b51dd086b686af6b1e5f275c4f34435c1fbb612ede94a0e71",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-08T18:00:16+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-08T17:58:12+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/bf8231ce6d855993c1371667c32f918156c08990b1fc540e6ea65d68cd4d1bed.jpg",
+        "original_sha256": "bf8231ce6d855993c1371667c32f918156c08990b1fc540e6ea65d68cd4d1bed",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. An orange cargo bicycle parked on a city street at night carrying a large blank orange geometric block, a building facade with an empty spot on the roofline where a sign is missing, muted orange and dark blue tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-st-gallen-brand": {
+        "path": "media/regionen-st-gallen-brand-1024-r01.jpg",
+        "sha256": "117cd57b204daaff341da52d46a07e7e75237a874b2f9de553512a5334758464",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-08T18:00:16+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-08T17:58:10+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/f906be33be102662fcaf05d6c987bf61aaeba711bbba0ae4bdb9ba0815ee069e.jpg",
+        "original_sha256": "f906be33be102662fcaf05d6c987bf61aaeba711bbba0ae4bdb9ba0815ee069e",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A stylized old multi-storey town house with smoke rising from the roof, a generic red fire engine with an extended ladder in front, firefighters shown only as small helmeted silhouettes from behind, muted red, grey and dusk blue tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wetter-schneewarnung": {
+        "path": "media/wetter-schneewarnung-1024-r01.jpg",
+        "sha256": "f2b67beb51325af11b5ae75e2cf5e8d0af39256ec24248e7a7bd30e8f62ccfa1",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-08T18:00:16+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-08T17:58:21+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/c298bcb3c4cafb23623d536c77bda286cf587854ec2a9b1aee3d7c65ed640b62.jpg",
+        "original_sha256": "c298bcb3c4cafb23623d536c77bda286cf587854ec2a9b1aee3d7c65ed640b62",
+        "reused": false,
+        "style": "photo-like illustration",
+        "prompt": "Realistic photo-like symbolic image, natural light, shallow depth of field. Heavy snowfall in a generic Alpine valley, snow-covered fir trees and a snowy mountain slope fading into low clouds, a snow-covered wooden fence in the foreground, cold blue-white tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags. No buildings, no vehicles.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "gesellschaft-zurbuchen-raumfahrt": {
+        "path": "media/gesellschaft-zurbuchen-raumfahrt-1024-r01.jpg",
+        "sha256": "49dd4cfe01a1d96d90de5222a69aa05a59ce58cae7c3043648e22fb1d8ce52d5",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-08T18:00:16+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-08T17:58:25+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/8c631a90a94891356a8c17f659ad6bf386eef6e008eb4eaacce5e70b3a10482e.jpg",
+        "original_sha256": "8c631a90a94891356a8c17f659ad6bf386eef6e008eb4eaacce5e70b3a10482e",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A generic white rocket lifting off from a launch pad into a deep blue sky with stars, a small satellite and a stylized planet in the background, muted navy, white and orange tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-nhl-devils-schweizer": {
+        "path": "media/sport-nhl-devils-schweizer-1024-r01.jpg",
+        "sha256": "df7f1236266498ea240d8e1015ef34ad81d75e571527ba09643b6f369202cc33",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-08T18:00:16+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-08T17:58:35+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/8bf03ad6673e51728ec6c086f02afa43dd1813b4f6960cf2ed2a1d42d329ae6b.jpg",
+        "original_sha256": "8bf03ad6673e51728ec6c086f02afa43dd1813b4f6960cf2ed2a1d42d329ae6b",
+        "reused": false,
+        "style": "photo-like illustration",
+        "prompt": "Realistic photo-like symbolic image, natural light, shallow depth of field. Close-up of an ice hockey stick and a black puck on scratched arena ice near a goal net, bright arena lights reflecting on the ice, cold blue and white tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags. No players, no jerseys.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      }
+    }
+  }
+}
