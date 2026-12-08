@@ -1,0 +1,565 @@
+{
+  "schema_version": "1.0",
+  "edition": "morning",
+  "published_at": "2026-12-08T06:54:09+01:00",
+  "language": "de-CH",
+  "publish": true,
+  "items": [
+    {
+      "id": "politik-staenderat-stromabkommen",
+      "section": "Politik",
+      "headline": "Ständerat lehnt das Stromabkommen mit der EU knapp ab",
+      "summary": "Der Ständerat hat am Montagabend nach rund sechsstündiger Debatte das Stromabkommen mit der EU in der Gesamtabstimmung mit 21 zu 19 Stimmen bei 5 Enthaltungen abgelehnt. Zuvor war er nur knapp, mit 23 zu 20 Stimmen, auf die Vorlage eingetreten. Befürworter wie FDP-Ständerat Thierry Burkart verweisen auf den Zugang zum EU-Strombinnenmarkt, mehr Netzstabilität und Versorgungssicherheit; Kritiker aus SVP, Mitte, FDP und teils von links sowie Vertreter der Bergkantone befürchten einen Verlust der Hoheit über Stromproduktion und Wasserkraft. Das Abkommen, das auch eine Liberalisierung des Strommarkts vorsieht, geht nun an den Nationalrat; lehnt dieser ebenfalls ab oder sagt der Ständerat ein zweites Mal Nein, ist es erledigt.",
+      "sources": [
+        {
+          "name": "SRF: Ständerat lehnt Stromabkommen mit EU ab",
+          "url": "https://www.srf.ch/news/schweiz/teil-des-pakets-schweiz-eu-nach-marathondiskussion-staenderat-lehnt-stromabkommen-mit-eu-ab",
+          "published_at": "2026-12-07T21:48:32+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "NZZ: Linke und Gebirgskantone machen Opposition (Abo kann nötig sein)",
+          "url": "https://www.nzz.ch/schweiz/die-bergkantone-bringen-den-stromdeal-mit-der-eu-ins-wanken-aber-nicht-zu-fall-ld.10085629",
+          "published_at": "2026-12-07T22:26:49+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-08-morning/politik-staenderat-stromabkommen-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: Hochspannungsmasten mit Leitungen vor einer Bergkulisse mit Stausee, darüber ein offenes Schaltpult mit einem roten und einem grünen Knopf.",
+        "caption": "Symbolbild zum Stromabkommen mit der EU",
+        "credit": "Front News",
+        "status": "ready"
+      },
+      "lead": true
+    },
+    {
+      "id": "politik-nationalrat-eintreten-eu",
+      "section": "Politik",
+      "headline": "EU-Verträge: Nationalrat tritt mit 120 zu 70 Stimmen ein",
+      "summary": "Der Nationalrat hat nach rund sechsstündiger Eintretensdebatte beschlossen, das neue Vertragspaket mit der EU («Bilaterale III») im Detail zu beraten; das Resultat lautete 120 zu 70 Stimmen bei fünf Enthaltungen. Die SVP-Fraktion beantragte Nichteintreten: Sprecherin Magdalena Martullo-Blocher sagte, die Schweiz binde sich einseitig an die EU und die Zuwanderung werde ausgeweitet. Die Befürworter, darunter Mitte, FDP, GLP, SP und Grüne, verwiesen auf die EU als wichtigste Wirtschaftspartnerin und die Sicherung des bilateralen Wegs. Für die Detailberatung sind in dieser und der nächsten Woche fünf weitere Sitzungstage reserviert; zu reden geben dürfte die Frage, ob bei einer Volksabstimmung auch das Ständemehr nötig ist.",
+      "sources": [
+        {
+          "name": "SRF: Nationalrat will EU-Vertragspaket im Detail beraten – die Stimmen",
+          "url": "https://www.srf.ch/news/schweiz/bilaterale-iii-nationalrat-will-eu-vertragspaket-im-detail-beraten-die-stimmen",
+          "published_at": "2026-12-08T04:36:57+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "NZZ: Der Nationalrat tritt auf die neuen EU-Verträge ein (Abo kann nötig sein)",
+          "url": "https://www.nzz.ch/schweiz/der-nationalrat-eroeffnet-den-showdown-ueber-die-neuen-eu-vertraege-ld.10085452",
+          "published_at": "2026-12-07T16:17:16+01:00",
+          "updated_at": "2026-12-07T22:05:00+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-08-morning/politik-nationalrat-eintreten-eu-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: eine Hand legt ein dickes Buch auf einen Tisch, daneben eine Waage und ein Füllfederhalter.",
+        "caption": "Symbolbild zur Detailberatung der EU-Verträge",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "politik-budget-2027-staenderat",
+      "section": "Politik",
+      "headline": "Bundesbudget 2027: Heute ist der Ständerat am Zug",
+      "summary": "Der Ständerat berät am Dienstag das Bundesbudget 2027 neu, nachdem der Nationalrat den Voranschlag vergangene Woche mit 113 zu 65 Stimmen bei sieben Enthaltungen abgelehnt hat. Den Ausschlag gaben SVP auf der einen sowie SP und Grüne auf der anderen Seite: Die SVP kritisierte Ausgaben im Ausland bei ungedeckter Finanzierung von Armee und AHV, SP und Grüne wollten Kürzungen etwa im Klimabereich rückgängig machen. FDP, Mitte und GLP stimmten zu und warfen den Polparteien fehlendes Verantwortungsbewusstsein vor. Mit dem Nein sind alle bisherigen Entscheide der grossen Kammer hinfällig; scheitert das Budget im Parlament endgültig, müsste die Schweiz das Jahr mit einem Notbudget beginnen.",
+      "sources": [
+        {
+          "name": "NZZ: Nach dem Absturz im Nationalrat muss der Ständerat das Budget 2027 retten (Abo kann nötig sein)",
+          "url": "https://www.nzz.ch/wirtschaft/nach-dem-absturz-im-nationalrat-muss-der-staenderat-das-budget-2027-retten-ld.10085274",
+          "published_at": "2026-12-08T05:30:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "SRF: Nationalrat kippt Bundesbudget 2027 – Ständerat am Zug",
+          "url": "https://www.srf.ch/news/schweiz/nein-zum-voranschlag-2027-nationalrat-kippt-bundesbudget-2027-staenderat-am-zug",
+          "published_at": "2026-12-03T18:54:09+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-08-morning/politik-budget-2027-staenderat-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: ein aufgeschlagenes Kassenbuch mit Taschenrechner und Münzstapeln, daneben eine Sanduhr.",
+        "caption": "Symbolbild zur Budgetberatung im Ständerat",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "politik-alois-huber-betreibungen",
+      "section": "Politik",
+      "headline": "Betreibungen: SVP Aargau drängt Nationalrat Alois Huber zum Rücktritt",
+      "summary": "Gegen den Aargauer SVP-Nationalrat Alois Huber sind in den vergangenen Jahren Forderungen von rund 1,4 Millionen Franken betrieben worden, vor allem wegen Steuerausständen, AHV-Beiträgen und Bussen, wie Recherchen von «Schweiz heute» zeigen. Huber räumt finanzielle Schwierigkeiten ein, führt sie unter anderem auf Trockenheitsfolgen für seinen Landwirtschaftsbetrieb zurück und sagt, bis auf gut 20'000 Franken seien die Schulden beglichen. Die Geschäftsleitung der SVP Aargau hat ihn aufgefordert, einen vorzeitigen Rücktritt zu prüfen; eine erste Frist liess er verstreichen. Huber tritt 2027 nicht mehr an, will sein Mandat aber bis zum Ende der Legislatur behalten; die Parteileitung will ihn noch diese Woche anhören.",
+      "sources": [
+        {
+          "name": "20 Minuten: SVP-Nationalrat Alois Huber wegen 1,4 Millionen unter Druck",
+          "url": "https://www.20min.ch/story/offene-betreibungen-svp-nationalrat-alois-huber-wegen-14-millionen-unter-druck-103681074",
+          "published_at": "2026-12-07T18:11:06+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Tages-Anzeiger: Aargauer SVP fordert Rücktritt von Alois Huber (Abo kann nötig sein)",
+          "url": "https://www.tagesanzeiger.ch/alois-huber-aargauer-svp-nationalrat-lehnt-ruecktritt-ab-534923149050",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-08-morning/politik-alois-huber-betreibungen-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: ein Stapel ungeöffneter Briefumschläge auf einem Küchentisch neben einem Bauernhof-Fenster mit Blick auf trockene Felder.",
+        "caption": "Symbolbild zu den Betreibungen gegen einen Nationalrat",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "politik-poggia-rente",
+      "section": "Politik",
+      "headline": "Genfer Gericht kürzt die Rente von Ständerat Mauro Poggia",
+      "summary": "Der Genfer MCG-Ständerat und frühere Staatsrat Mauro Poggia muss einen Teil seiner lebenslangen Staatsratsrente zurückzahlen. Ein Genfer Gericht gab der Pensionskasse recht: Nach kantonalem Recht dürfen Rente und weitere öffentliche Einkünfte zusammen 75 Prozent des früheren Staatsratslohns nicht übersteigen, und Poggia bezieht zusätzlich Entschädigungen als Ständerat und als Verwaltungsrat des Spitals Wallis. Laut RTS verlangt die Kasse für 2024 rund 11'000 Franken zurück. Poggia ficht den Entscheid an und hat das Bundesgericht angerufen.",
+      "sources": [
+        {
+          "name": "RTS: La justice rabote la rente à vie de Mauro Poggia",
+          "url": "https://www.rts.ch/info/regions/geneve/2026/article/geneve-la-justice-rabote-la-rente-a-vie-de-mauro-poggia-29440627.html",
+          "published_at": "2026-12-07T20:03:10+01:00",
+          "updated_at": "2026-12-07T20:42:07+01:00"
+        },
+        {
+          "name": "20 Minuten: Mauro Poggia muss einen Teil seiner Rente zurückzahlen",
+          "url": "https://www.20min.ch/story/genf-staenderat-mauro-poggia-muss-einen-teil-seiner-rente-zurueckzahlen-103681137",
+          "published_at": "2026-12-07T21:14:59+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-08-morning/politik-poggia-rente-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: ein Richterhammer neben einem Sparschwein und einem Stapel Bücher.",
+        "caption": "Symbolbild zum Gerichtsentscheid über eine Magistratsrente",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "politik-velodiebstahl-strafe",
+      "section": "Politik",
+      "headline": "Parlament will Entwendung teurer Velos härter bestrafen",
+      "summary": "Der Ständerat hat am Montag oppositionslos eine Motion von SVP-Nationalrat Lukas Reimann überwiesen, womit nun beide Räte zugestimmt haben. Heute gilt die «Entwendung zum Gebrauch» von Velos und E-Bikes bis 25 km/h nur als Übertretung, die meist mit einer Busse geahndet wird; bei hochwertigen Velos soll sie künftig als Vergehen gelten. Mildere Sanktionen sollen nur noch etwa bei Familienmitgliedern oder Bekannten möglich sein. Der Bundesrat war einverstanden und muss nun das Strassenverkehrsgesetz anpassen; laut Pro Velo Schweiz verschwinden jährlich rund 50'000 Velos.",
+      "sources": [
+        {
+          "name": "Parlament.ch (SDA): Parlament möchte Diebe von teuren Velos härter anfassen",
+          "url": "https://www.parlament.ch/de/services/news/Seiten/2026/20261207211850942194158159026_bsd168.aspx",
+          "published_at": null,
+          "updated_at": null
+        },
+        {
+          "name": "SRF: So verhindern Sie, dass Ihr Velo verschwindet",
+          "url": "https://www.srf.ch/news/schweiz/parlament-verschaerft-strafe-so-verhindern-sie-dass-ihr-velo-verschwindet",
+          "published_at": "2026-12-08T05:46:11+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-08-morning/politik-velodiebstahl-strafe-1024-r01.jpg",
+        "alt": "KI-generiertes, fotorealistisch wirkendes Symbolbild: ein mit einem Bügelschloss an einen Metallpfosten geschlossenes Velo auf nassem Pflaster; keine Aufnahme eines bestimmten Ortes.",
+        "caption": "Symbolbild zur Strafverschärfung bei Velodiebstahl",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wirtschaft-nestle-cyberangriff",
+      "section": "Wirtschaft",
+      "headline": "Nestlé untersucht möglichen Cyberangriff",
+      "summary": "Nestlé prüft einen möglichen Cybersicherheitsvorfall, nachdem eine Hackergruppe namens Emperador behauptet, rund 360'000 interne Dateien gestohlen zu haben. Die Gruppe fordert laut Berichten 80 Millionen US-Dollar Lösegeld und droht, die Daten sonst am 26. Dezember zu veröffentlichen; genannt werden Personalakten, Kundendaten und Informationen zum internen Zahlungssystem. Nestlé bestätigte den Angriff weder noch dementierte es ihn, zog externe Fachleute bei und stellte bisher keine Auswirkungen auf den Geschäftsbetrieb fest. Derselben Gruppe wird unter anderem ein Angriff auf Holcim Anfang November zugeschrieben.",
+      "sources": [
+        {
+          "name": "SRF: Nestlé untersucht möglichen Cyberangriff",
+          "url": "https://www.srf.ch/news/wirtschaft/mutmasslicher-datendiebstahl-nestle-untersucht-moeglichen-cyberangriff",
+          "published_at": "2026-12-07T21:10:21+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "20 Minuten: Cyberangriff auf Nestlé? Hacker fordern Millionen",
+          "url": "https://www.20min.ch/story/cyberangriff-360-000-dateien-von-nestle-geklaut-hacker-fordern-80-millionen-103681126",
+          "published_at": "2026-12-07T20:34:39+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-08-morning/wirtschaft-nestle-cyberangriff-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: ein Laptop mit einem offenen Vorhängeschloss-Symbol, aus dem Aktenordner herausfliegen.",
+        "caption": "Symbolbild zum mutmasslichen Datendiebstahl",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-glaubenberg-schlaegerei",
+      "section": "Zürich & Regionen",
+      "headline": "Grosseinsatz nach Schlägerei im Bundesasylzentrum Glaubenberg",
+      "summary": "Im Bundesasylzentrum Glaubenberg (OW) sind am späten Sonntagabend zwei Gruppen von Asylsuchenden gewaltsam aneinandergeraten, wie das Staatssekretariat für Migration mitteilte. Rund 30 Einsatzkräfte der Kantonspolizeien Obwalden und Nidwalden brachten die Lage zusammen mit dem Sicherheitsdienst bis in die frühen Morgenstunden unter Kontrolle. Zwei Personen wurden leicht verletzt, eine befindet sich in Polizeigewahrsam, und an den Gebäuden entstand teils beträchtlicher Sachschaden; der Bund erstattet Anzeige. Bei der Verlegung von Beteiligten in andere Zentren kam es am Montagnachmittag erneut zu Auseinandersetzungen; der Grund des Streits ist unklar.",
+      "sources": [
+        {
+          "name": "20 Minuten: 30 Polizisten rückten zu Schlägerei in Bundesasylzentrum aus",
+          "url": "https://www.20min.ch/story/kanton-obwalden-30-polizisten-rueckten-aus-massenschlaegerei-in-bundesasylzentrum-103681054",
+          "published_at": "2026-12-07T17:07:04+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Tages-Anzeiger: Grosseinsatz der Polizei im Bundesasylzentrum Glaubenberg (Abo kann nötig sein)",
+          "url": "https://www.tagesanzeiger.ch/glaubenberg-ow-schlaegerei-im-bundesasylzentrum-718641835053",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-08-morning/regionen-glaubenberg-schlaegerei-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: Blaulicht eines Polizeifahrzeugs in einer verschneiten Berglandschaft bei Nacht, ohne Personen.",
+        "caption": "Symbolbild zum Polizeieinsatz auf dem Glaubenberg",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-kreuzlingen-brand",
+      "section": "Zürich & Regionen",
+      "headline": "Kreuzlingen: Brand zerstört Restaurant am Seeufer",
+      "summary": "In Kreuzlingen ist in der Nacht auf Dienstag ein Gastronomiebetrieb an der Promenadenstrasse in Vollbrand geraten; laut Medienberichten handelt es sich um das Restaurant Fischerhaus am Bodenseeufer. Die Meldung ging kurz vor 0.30 Uhr ein, beim Eintreffen der Feuerwehr schlugen die Flammen bereits aus dem Dachstock. Rund 80 Einsatzkräfte der Feuerwehren Kreuzlingen sowie Oberland und See brachten den Brand unter Kontrolle; verletzt wurde niemand. Der Sachschaden beträgt laut Kantonspolizei Thurgau mehrere Millionen Franken, die Brandursache wird abgeklärt.",
+      "sources": [
+        {
+          "name": "Kantonspolizei Thurgau: Gastronomiebetrieb in Vollbrand",
+          "url": "https://kapo.tg.ch/news/news-detailseite.html/2149/news/81028",
+          "published_at": null,
+          "updated_at": null
+        },
+        {
+          "name": "20 Minuten: Brand in Restaurant in Kreuzlingen – Millionenschaden",
+          "url": "https://www.20min.ch/story/brand-feuer-in-restaurant-fischerhaus-kreuzlingen-thurgau-millionenschaden-103681204",
+          "published_at": "2026-12-08T04:56:17+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-08-morning/regionen-kreuzlingen-brand-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: ein Feuerwehrschlauch mit Wasserstrahl vor abstrakten orangen Flammen und Rauch in der Nacht.",
+        "caption": "Symbolbild zum Brand in Kreuzlingen",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "gesellschaft-schiefer-turm-st-moritz",
+      "section": "Gesellschaft",
+      "headline": "Schiefer als Pisa: Wie der Turm von St. Moritz stehen bleibt",
+      "summary": "Der 33 Meter hohe Schiefe Turm von St. Moritz, der Glockenturm der 1893 abgerissenen Kirche St. Mauritius, neigte sich zeitweise um bis zu 5,4 Grad und damit stärker als der heutige Turm von Pisa. Ursache ist der Rutschhang von Brattas, eine rund zehn Millionen Kubikmeter grosse Masse, die langsam talwärts gleitet. Bereits 1890 wurden die Glocken entfernt, um die Einsturzgefahr zu senken; ein Abriss wurde erwogen, wegen des guten Mauerwerks aber verworfen. Seither halten Ingenieure den Turm mit baulichen Eingriffen aufrecht, wie RSI und SRF berichten.",
+      "sources": [
+        {
+          "name": "SRF: Ingenieurskunst hält den Schiefen Turm von St. Moritz aufrecht",
+          "url": "https://www.srf.ch/news/dialog/tourismusattraktion-ingenieurskunst-haelt-den-schiefen-turm-von-st-moritz-aufrecht",
+          "published_at": "2026-12-07T20:31:51+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-08-morning/gesellschaft-schiefer-turm-st-moritz-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: ein schematischer, schräg stehender Steinturm mit Messlinien und einem Winkelmesser vor einer Berglandschaft.",
+        "caption": "Symbolbild zur Sicherung eines schiefen Turms",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-unihockey-wm-norwegen",
+      "section": "Sport",
+      "headline": "Unihockey-WM: Erster Schweizer Sieg, 9:3 gegen Norwegen",
+      "summary": "Die Schweizer Unihockey-Nationalmannschaft hat an der WM in Tampere im letzten Vorrundenspiel Norwegen 9:3 besiegt, nachdem sie wie schon gegen Lettland früh 0:2 zurückgelegen hatte. Niklas Graf und Jan Zaugg trafen je dreifach, fünf Tore fielen im Schlussdrittel. Die Schweiz liegt mit einem Torverhältnis von 15:14 auf Rang 3 ihrer Gruppe; nur die ersten zwei Teams erreichen direkt die Viertelfinals. Ob es reicht, entscheidet sich am Dienstagabend im Spiel Lettland gegen Finnland, sonst führt der Weg über die Achtelfinals.",
+      "sources": [
+        {
+          "name": "SRF: 9:3-Erfolg – Graf und Zaugg führen die Nati zum 1. Sieg",
+          "url": "https://www.srf.ch/sport/mehr-sport/unihockey/unihockey-wm-in-tampere-9-3-erfolg-niklas-graf-und-jan-zaugg-fuehren-die-nati-zum-1-sieg",
+          "published_at": "2026-12-07T18:19:36+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Swiss Unihockey: Schweiz erfüllt die Pflicht gegen Norwegen",
+          "url": "https://unihockey.ch/nationalteams/mnner-a/news/schweiz-erfllt-die-pflicht-gegen-norwegen-28775/",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-08-morning/sport-unihockey-wm-norwegen-1024-r01.jpg",
+        "alt": "KI-generiertes, fotorealistisch wirkendes Symbolbild: ein Unihockeystock mit weissem Lochball über einem blauen Hallenboden; keine Aufnahme des Spiels.",
+        "caption": "Symbolbild zur Unihockey-WM",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    }
+  ],
+  "handoff": {
+    "edition_id": "2026-12-08-morning",
+    "revision": 1,
+    "research_completed_at": "2026-12-08T06:52:30+01:00",
+    "ready_at": "2026-12-08T06:54:09+01:00",
+    "content_hash": "sha256:ea54f611c5673df17e9a1cae87423eed4a2d1dcd4d00c0f09be0dc6bce0f9400",
+    "image_rights": {
+      "politik-staenderat-stromabkommen": {
+        "rights": "ai_generated_own"
+      },
+      "politik-nationalrat-eintreten-eu": {
+        "rights": "ai_generated_own"
+      },
+      "politik-budget-2027-staenderat": {
+        "rights": "ai_generated_own"
+      },
+      "politik-alois-huber-betreibungen": {
+        "rights": "ai_generated_own"
+      },
+      "politik-poggia-rente": {
+        "rights": "ai_generated_own"
+      },
+      "politik-velodiebstahl-strafe": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-nestle-cyberangriff": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-glaubenberg-schlaegerei": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-kreuzlingen-brand": {
+        "rights": "ai_generated_own"
+      },
+      "gesellschaft-schiefer-turm-st-moritz": {
+        "rights": "ai_generated_own"
+      },
+      "sport-unihockey-wm-norwegen": {
+        "rights": "ai_generated_own"
+      }
+    },
+    "media": {
+      "politik-staenderat-stromabkommen": {
+        "path": "media/politik-staenderat-stromabkommen-1024-r01.jpg",
+        "sha256": "b5bf705ad2da8addd5a47c68d339e7180b9bcf2018e6a7770471aa9bc8320ec1",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-08T06:54:09+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-08T06:52:54+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/bf8fd139c3b14daf8e19de5405e558d43ce3ae8f7b184b4ce0ae5b3863dead28.jpg",
+        "original_sha256": "bf8fd139c3b14daf8e19de5405e558d43ce3ae8f7b184b4ce0ae5b3863dead28",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. Electricity pylons with power lines crossing a mountain valley with a hydro dam reservoir, in the foreground a simple control panel with one red and one green button, muted blue, green and grey tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-nationalrat-eintreten-eu": {
+        "path": "media/politik-nationalrat-eintreten-eu-1024-r01.jpg",
+        "sha256": "22ff7a93a1504f57cb22b842936a924391a621930891d9238d3b20e4ab75534d",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-08T06:54:09+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-08T06:52:55+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/793e02a2018762edc80a2b677f80a9e86787f6711f7dcca7e1e1f5cabcf6c0df.jpg",
+        "original_sha256": "793e02a2018762edc80a2b677f80a9e86787f6711f7dcca7e1e1f5cabcf6c0df",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A hand placing a thick blank binder of documents on a wooden desk, next to it a balanced brass scale, a fountain pen, soft warm desk lamp light, muted beige and blue tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-budget-2027-staenderat": {
+        "path": "media/politik-budget-2027-staenderat-1024-r01.jpg",
+        "sha256": "dd225a8810ccfe9bdf06028283c053ece225a5f455d8e9d25611aea7337edd2b",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-08T06:54:09+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-08T06:53:06+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/2c6e6a173369c1e4ff9b0d163ac3bcb931e3c42f38aab99aa390530c509d0ef5.jpg",
+        "original_sha256": "2c6e6a173369c1e4ff9b0d163ac3bcb931e3c42f38aab99aa390530c509d0ef5",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. An open blank ledger book with a calculator, a few stacks of plain coins without markings and an hourglass beside it, on a wooden table, muted green and beige tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-alois-huber-betreibungen": {
+        "path": "media/politik-alois-huber-betreibungen-1024-r01.jpg",
+        "sha256": "ac98819c2cd0a392c345c82c1c5b455bc86d26aa77f03fafd0af35b58560d8b9",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-08T06:54:09+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-08T06:53:05+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/b9ed64cddac6e3b47a75cefe9ebdef5a3f75ab00a0d6e2fb67400e715bbb2f62.jpg",
+        "original_sha256": "b9ed64cddac6e3b47a75cefe9ebdef5a3f75ab00a0d6e2fb67400e715bbb2f62",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A pile of unopened plain envelopes on a farmhouse kitchen table, a window behind showing dry yellow fields under a pale sky, muted ochre and brown tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-poggia-rente": {
+        "path": "media/politik-poggia-rente-1024-r01.jpg",
+        "sha256": "a2cd746ccf76dd6a2f5a3d597c734fdd04c942c59ddc76be179d0d7a9e88dd13",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-08T06:54:09+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-08T06:53:16+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/f407b51dec55083bbb3b46357aa1ac776f2bb9e348f34370b640b7b874e4cbcd.jpg",
+        "original_sha256": "f407b51dec55083bbb3b46357aa1ac776f2bb9e348f34370b640b7b874e4cbcd",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A wooden judge's gavel next to a plain piggy bank and a stack of blank file folders on a desk, muted burgundy and grey tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-velodiebstahl-strafe": {
+        "path": "media/politik-velodiebstahl-strafe-1024-r01.jpg",
+        "sha256": "3028760682ef1af8162df4ef464660e0946ec280f2e5b4f1ab2af65ed13a866e",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-08T06:54:09+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-08T06:53:19+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/a75bd27e77e69771c49366f26b9a7ef87ee837053c6f59a0f6e5841d6b0db229.jpg",
+        "original_sha256": "a75bd27e77e69771c49366f26b9a7ef87ee837053c6f59a0f6e5841d6b0db229",
+        "reused": false,
+        "style": "photo-style realistic",
+        "prompt": "Photorealistic, natural light, realistic photo-like symbolic image. Realistic photo-like close-up: a generic city bicycle locked with a sturdy U-lock to a metal post on wet cobblestones, soft overcast winter light, shallow depth of field, no recognisable buildings. No people, no text, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-nestle-cyberangriff": {
+        "path": "media/wirtschaft-nestle-cyberangriff-1024-r01.jpg",
+        "sha256": "a59d1833599e626701de852b8e86195272d6cbd473f93328d9fef16fef2ae68a",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-08T06:54:09+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-08T06:53:30+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/439db5f59d576ad5c924dcc94f1746106bced665e33d376af5615383779a868c.jpg",
+        "original_sha256": "439db5f59d576ad5c924dcc94f1746106bced665e33d376af5615383779a868c",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A laptop on a desk with a large open padlock symbol on its screen, abstract blank file folders floating out of the screen, dark blue and orange tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-glaubenberg-schlaegerei": {
+        "path": "media/regionen-glaubenberg-schlaegerei-1024-r01.jpg",
+        "sha256": "79880a89ae193145bf3f3e0cae34893e0a4dcc599ca00ab7612dc6bc80608518",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-08T06:54:09+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-08T06:53:31+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/e0996653f4a20152e26c5b27b072114a98695fa6555df14a0cc719d06001aa57.jpg",
+        "original_sha256": "e0996653f4a20152e26c5b27b072114a98695fa6555df14a0cc719d06001aa57",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A blue flashing emergency light on top of a generic vehicle roof seen close-up at night, snowy mountain forest silhouettes in the background, no people, deep blue and white tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-kreuzlingen-brand": {
+        "path": "media/regionen-kreuzlingen-brand-1024-r01.jpg",
+        "sha256": "2d3e7efb8a70a522b04df4053d832b02e97ee52b90eaee01c03674f34c69f6b4",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-08T06:54:09+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-08T06:53:39+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/1d20c129eee6d6997ec54b09b9154aa607ee82fb3db2018ccaa192e9e6923f3b.jpg",
+        "original_sha256": "1d20c129eee6d6997ec54b09b9154aa607ee82fb3db2018ccaa192e9e6923f3b",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A firefighting hose nozzle spraying a water jet toward abstract stylised orange flames and grey smoke against a night sky, no building details, no people, red, orange and navy tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "gesellschaft-schiefer-turm-st-moritz": {
+        "path": "media/gesellschaft-schiefer-turm-st-moritz-1024-r01.jpg",
+        "sha256": "c5392ff234ac916f4c0c497684a1aabc631c4e2c8afb0dd34a7f668b46defcf8",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-08T06:54:09+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-08T06:53:46+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/cee6943278a212de58cd063e1a4a7ce32cbef563b299ded70a0e9f7b18530c82.jpg",
+        "original_sha256": "cee6943278a212de58cd063e1a4a7ce32cbef563b299ded70a0e9f7b18530c82",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A schematic generic stone bell tower drawn leaning slightly, with technical measurement lines, an angle protractor graphic and small support braces at its base, stylised alpine hills behind, muted grey and sky-blue tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-unihockey-wm-norwegen": {
+        "path": "media/sport-unihockey-wm-norwegen-1024-r01.jpg",
+        "sha256": "d74c6de5c4b7edc65e818ba74a59caebcf6750b1d141ec3566bf10bbc2e6e3ee",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-08T06:54:09+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-08T06:53:49+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/9a98ef022365ff690bc99a0046a85531b6b355599769cb7b5ea1033f93fadbb1.jpg",
+        "original_sha256": "9a98ef022365ff690bc99a0046a85531b6b355599769cb7b5ea1033f93fadbb1",
+        "reused": false,
+        "style": "photo-style realistic",
+        "prompt": "Photorealistic, natural light, realistic photo-like symbolic image. Realistic photo-like close-up: a floorball stick with a plain blade and a white perforated floorball lying on a blue indoor sports floor, bright arena lights blurred in background, no people, no text, no logos. No people, no text, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      }
+    }
+  }
+}
