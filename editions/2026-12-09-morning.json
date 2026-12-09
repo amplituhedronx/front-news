@@ -1,0 +1,561 @@
+{
+  "schema_version": "1.0",
+  "edition": "morning",
+  "published_at": "2026-12-09T07:00:56+01:00",
+  "language": "de-CH",
+  "publish": true,
+  "items": [
+    {
+      "id": "politik-bundesratswahl-wahltag",
+      "section": "Politik",
+      "headline": "Bundesversammlung wählt heute Nachfolge von Guy Parmelin",
+      "summary": "Die Vereinigte Bundesversammlung wählt am Mittwochmorgen die Nachfolge von SVP-Bundesrat Guy Parmelin. Die SVP-Fraktion schlägt Nationalrat Thomas Aeschi (ZG) und Ständerat Marco Chiesa (TI) vor, die Grünen treten mit Nationalrätin Delphine Klopfenstein Broggini (GE) als Gegenkandidatin an. Nach den Hearings vom Dienstag wollen Mitte und FDP gemäss NZZ und SRF einen der beiden offiziellen SVP-Kandidaten wählen, während SP und GLP sich nicht öffentlich festlegten; die FDP bedauert, dass die Romandie künftig voraussichtlich nur noch mit einer Person im Bundesrat vertreten ist. SRF überträgt ab 7.30 Uhr live aus dem Bundeshaus.",
+      "sources": [
+        {
+          "name": "NZZ: SP und GLP lassen Optionen offen, Mitte und FDP wollen das Ticket wählen (Abo kann nötig sein)",
+          "url": "https://www.nzz.ch/schweiz/aeschi-oder-chiesa-am-tag-vor-der-bundesratswahl-lassen-sich-sp-und-glp-auch-andere-optionen-offen-mitte-und-fdp-wollen-das-ticket-waehlen-ld.10086282",
+          "published_at": "2026-12-08T19:30:51+01:00",
+          "updated_at": "2026-12-09T06:35:50+01:00"
+        },
+        {
+          "name": "SRF: Liveticker zur Bundesratsersatzwahl",
+          "url": "https://www.srf.ch/news/schweiz/bundesratsersatzwahl-politprominenz-im-bellevue-mitte-und-fdp-akzeptieren-ticket",
+          "published_at": "2026-12-09T06:06:17+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-09-morning/politik-bundesratswahl-wahltag-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: Parlamentssaal mit leeren Pulten, in der Mitte eine Urne, in die Hände Stimmzettel einwerfen.",
+        "caption": "Symbolbild zur Bundesratswahl",
+        "credit": "Front News",
+        "status": "ready"
+      },
+      "lead": true
+    },
+    {
+      "id": "politik-asylstrategie-sem",
+      "section": "Politik",
+      "headline": "SEM will chancenlose Asylsuchende vor dem Verfahren aussortieren",
+      "summary": "Der Direktor des Staatssekretariats für Migration, Vincenzo Mascioli, hat gegenüber SRF die geplante vorgelagerte Zuständigkeitsprüfung erläutert. In einem rund einstündigen Vorgespräch im Bundesasylzentrum sollen Personen ohne geltend gemachten Asylgrund, etwa EU-Bürger, Personen mit Schutzstatus in der EU oder Menschen aus Staaten mit sehr tiefer Schutzquote, gar nicht ins Asylverfahren aufgenommen werden. Die Schweizerische Flüchtlingshilfe kritisiert, der Zugang zum Asylverfahren sei ein Grundrecht; Mascioli sagt, die Massnahme sei juristisch geprüft und im Zweifel werde für das Verfahren entschieden. Laut Mascioli unterzeichnet die Schweiz zudem diese Woche ein Migrationsabkommen mit Marokko, das die Fristen für Identitätsabklärungen bei Rückführungen verkürzen soll.",
+      "sources": [
+        {
+          "name": "SRF: Asylchef setzt auf Abschreckung und rasche Rückführungen (Interview)",
+          "url": "https://www.srf.ch/news/schweiz/neue-asylstrategie-asylchef-setzt-auf-abschreckung-und-rasche-rueckfuehrungen",
+          "published_at": "2026-12-08T20:17:59+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-09-morning/politik-asylstrategie-sem-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: Empfangsschalter mit Aktenstapel, Stempel und Sanduhr, daneben ein kleiner Koffer.",
+        "caption": "Symbolbild zur Asylpolitik",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wirtschaft-syngenta-stellenabbau",
+      "section": "Wirtschaft",
+      "headline": "Syngenta baut weltweit rund 1000 Stellen ab, auch in Basel",
+      "summary": "Der Agrochemiekonzern Syngenta mit Hauptsitz in Basel will gemäss der Nachrichtenagentur Reuters weltweit rund 1000 Stellen streichen, etwa zwei Prozent der rund 50'000 Beschäftigten. In der Schweiz sind laut Tages-Anzeiger mindestens 80 Stellen betroffen, davon 55 in Basel. Le Temps berichtet, dass für das kommende Jahr ein weiteres Sparprogramm erwartet wird und der Konzern parallel einen möglichen Börsengang vorbereitet. Syngenta beschäftigt in der Schweiz über 2600 Personen, davon rund 900 im Werk Monthey VS.",
+      "sources": [
+        {
+          "name": "Le Temps: Syngenta accélère sa restructuration (Abo)",
+          "url": "https://www.letemps.ch/economie/suppressions-d-emplois-fermetures-d-usines-syngenta-accelere-sa-restructuration-avant-un-possible-retour-en-bourse",
+          "published_at": "2026-12-09T05:30:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-09-morning/wirtschaft-syngenta-stellenabbau-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: Feld mit jungen Nutzpflanzen, im Hintergrund ein Bürogebäude, im Vordergrund leere Bürostühle.",
+        "caption": "Symbolbild zum Stellenabbau in der Agrochemie",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wirtschaft-assura-postschalter",
+      "section": "Wirtschaft",
+      "headline": "Assura verlangt ab 2027 Gebühr für Prämienzahlung am Postschalter",
+      "summary": "Der Krankenversicherer Assura gibt ab 2027 die Gebühren der Post für Einzahlungen am Schalter an die Versicherten weiter, wie «24 heures» berichtet. Bei einer monatlichen Standardprämie entstehen so Mehrkosten von 28.20 Franken pro Jahr; betroffen sind rund 36'000 der etwa 720'000 Versicherten. Wer online, per Dauerauftrag oder Lastschrift zahlt, kann die Gebühr vermeiden. Andere Versicherer wie Helsana, CSS, Groupe Mutuel, Swica, Sanitas und Visana verrechnen solche Zuschläge bereits.",
+      "sources": [
+        {
+          "name": "20 Minuten: Wer seine Prämien am Postschalter begleicht, zahlt drauf",
+          "url": "https://www.20min.ch/story/assura-erhebt-neue-gebuehr-wer-seine-praemien-am-postschalter-begleicht-zahlt-drauf-103681677",
+          "published_at": "2026-12-08T20:41:59+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-09-morning/wirtschaft-assura-postschalter-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: Postschalter mit Papierrechnung und Münzen, daneben ein Smartphone mit Zahlungssymbol.",
+        "caption": "Symbolbild zur Prämienzahlung",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-spital-wetzikon",
+      "section": "Zürich & Regionen",
+      "headline": "Spital Wetzikon: Rettung hängt an den Grossgläubigern",
+      "summary": "Beim Spital Wetzikon hat zwar eine Mehrheit der Gläubiger dem Nachlassvertrag zugestimmt, das nötige Kapitalquorum von zwei Dritteln der Forderungen ist aber noch nicht erreicht. Insgesamt geht es um Schulden von über 200 Millionen Franken; der Vertrag sieht den Einstieg der Thurgauer Spitalgruppe Thurmed und eine Rückzahlungsquote von 45,7 Prozent vor. Grosse Gläubiger wie Postfinance, Helsana, Helvetia Baloise und Publica prüfen ein Angebot der Immobilienfirma Infracore, die das Spital nach einem Konkurs für 70 Millionen Franken kaufen und weiterbetreiben will, was die Spitalführung als Hochrisikostrategie bezeichnet. Der Entscheid dürfte in den nächsten Wochen fallen.",
+      "sources": [
+        {
+          "name": "NZZ: Beim Spital Wetzikon stehen die Zeichen auf Konkurs (Abo kann nötig sein)",
+          "url": "https://www.nzz.ch/zuerich/beim-spital-wetzikon-stehen-die-zeichen-auf-konkurs-nun-haengt-alles-von-ein-paar-gross-glaeubigern-ab-ld.10086234",
+          "published_at": "2026-12-08T19:15:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-09-morning/regionen-spital-wetzikon-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: generisches Spitalgebäude, davor eine Waage mit Akten und Münzen.",
+        "caption": "Symbolbild zur Zukunft des Spitals Wetzikon",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-stiftung-alterswohnungen",
+      "section": "Zürich & Regionen",
+      "headline": "Ungereimtheiten in der Bilanz der Zürcher Stiftung für Alterswohnungen",
+      "summary": "Die Stiftung für Alterswohnungen der Stadt Zürich (SAW) lässt ihre Rechnung durch das Prüfunternehmen Deloitte untersuchen, weil unklar ist, nach welchem Prinzip Rückstellungen und Abschreibungen auf ihren Liegenschaften gebildet wurden. Gemäss Tamedia-Berichten könnte die Stiftung, die rund 2100 Wohnungen besitzt, mehr Geld haben als ausgewiesen. Gesundheitsvorsteher Andreas Hauri wusste seit Juni davon und informierte im Oktober die zuständige Gemeinderatskommission vertraulich; Gemeinderäte von SVP und SP kritisieren, dass die Öffentlichkeit vor der Abstimmung Ende November über mehr Stiftungskapital nicht informiert wurde. Für die Mieterinnen und Mieter hat dies laut SAW voraussichtlich keine Folgen.",
+      "sources": [
+        {
+          "name": "NZZ: Falsche Zahlen in der Bilanz der Stiftung für Alterswohnungen (Abo kann nötig sein)",
+          "url": "https://www.nzz.ch/zuerich/falsche-zahlen-in-der-bilanz-ungereimtheiten-bei-der-stiftung-fuer-alterswohnungen-der-stadt-zuerich-ld.10085295",
+          "published_at": "2026-12-08T18:01:09+01:00",
+          "updated_at": "2026-12-08T19:06:32+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-09-morning/regionen-stiftung-alterswohnungen-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: generisches Wohnhaus, davor ein offenes Kassenbuch unter einer Lupe und ein Gehstock.",
+        "caption": "Symbolbild zur Prüfung der Stiftungsfinanzen",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-zoll-paketflut",
+      "section": "Zürich & Regionen",
+      "headline": "Zoll stellt bei Grosskontrolle in Zürich-Mülligen 916 Sendungen sicher",
+      "summary": "Das Bundesamt für Zoll und Grenzsicherheit hat bei einer Schwerpunktkontrolle im Briefzentrum Zürich-Mülligen 916 Sendungen sichergestellt, darunter Doping, Drogen, Waffen und vor allem mutmassliche Markenfälschungen. Fast die Hälfte der eingezogenen Pakete enthielt Fälschungen, die meisten aus China; im ganzen Land stammten im vergangenen Jahr 96 Prozent der gefälschten Kleinsendungen von dort. Die Zahl der Zollanmeldungen stieg von 23 Millionen im Jahr 2017 auf 61 Millionen im Jahr 2025. Der Bund plant eine Gesetzesänderung mit einer Aufsichtsabgabe von bis zu fünf Franken pro Auslandspaket; die Vernehmlassung endete im September.",
+      "sources": [
+        {
+          "name": "NZZ: Wie der Schweizer Zoll gegen die chinesische Paketflut ankämpft (Abo kann nötig sein)",
+          "url": "https://www.nzz.ch/zuerich/zoll-fuehrt-grosskontrolle-im-briefzentrum-zuerich-muelligen-durch-ld.10083170",
+          "published_at": "2026-12-09T05:00:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-09-morning/regionen-zoll-paketflut-1024-r01.jpg",
+        "alt": "KI-generiertes, fotorealistisch wirkendes Symbolbild (keine Aufnahme): Kleinpakete in grauer Plastikfolie auf einem Förderband in einer Sortierhalle, daneben ein Karton mit Turnschuhen.",
+        "caption": "Symbolbild zur Paketkontrolle",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-saentisbahn-stopp",
+      "section": "Zürich & Regionen",
+      "headline": "Neue Säntisbahn: Eröffnung wegen fehlendem Sicherheitsnachweis gestoppt",
+      "summary": "Die Vorbereitungen für die auf den 17. Dezember geplante Eröffnung der neuen Säntis-Schwebebahn sind bis auf Weiteres unterbrochen. Bei der Abnahme durch das Bundesamt für Verkehr sei ein baulicher Punkt aufgetaucht, für den ein vertiefter Sicherheitsnachweis verlangt werde, der derzeit nicht vorliege, teilte die Säntis-Schwebebahn AG mit. Auch die seit Wochen erlaubten Transportfahrten für Material und Fachpersonal wurden eingestellt. Die Bahn ist seit Mai ausser Betrieb, weitere Informationen will das Unternehmen zu gegebener Zeit geben.",
+      "sources": [
+        {
+          "name": "SRF: Säntisbahn steht wegen Sicherheitsabklärungen still",
+          "url": "https://www.srf.ch/news/schweiz/vorbereitungen-unterbrochen-saentisbahn-steht-wegen-sicherheitsabklaerungen-still",
+          "published_at": "2026-12-08T18:39:14+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-09-morning/regionen-saentisbahn-stopp-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: Seilbahnkabine zwischen verschneiten Berggipfeln, im Vordergrund ein Stoppschild und ein Klemmbrett mit Checkliste.",
+        "caption": "Symbolbild zum Seilbahnstopp",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "verkehr-gotthard-stau",
+      "section": "Verkehr & Wetter",
+      "headline": "Bis zu 18 Kilometer Stau vor dem Gotthard am Feiertag",
+      "summary": "Vor dem Gotthard-Nordportal stauten sich am Dienstag auf der A2 in Richtung Süden die Fahrzeuge zeitweise auf 18 Kilometern zwischen Altdorf und Göschenen. Der Zeitverlust betrug laut BRK News bis zu drei Stunden und 15 Minuten; erst gegen 22 Uhr entspannte sich die Lage. Als Ursache gilt der Feiertag Mariä Empfängnis, der in Italien und mehreren katholischen Kantonen begangen wird. Bereits am Samstag hatte sich der Verkehr in Richtung Norden vor dem Südportal auf 13 Kilometern gestaut.",
+      "sources": [
+        {
+          "name": "20 Minuten: 18 Kilometer Stau vor dem Gotthard im Dezember",
+          "url": "https://www.20min.ch/story/drei-stunden-wartezeit-wie-an-ostern-18-kilometer-stau-vor-dem-gotthard-im-dezember-103681870",
+          "published_at": "2026-12-09T00:35:54+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "SRF: Stau vor Gotthard-Nordportal",
+          "url": "https://www.srf.ch/news/schweiz/strassenverkehr-11-kilometer-stau-vor-gotthard-nordportal",
+          "published_at": "2026-12-08T18:17:08+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-09-morning/verkehr-gotthard-stau-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: lange Autokolonne auf einer Bergautobahn vor einem Tunnelportal in einem verschneiten Tal.",
+        "caption": "Symbolbild zum Reiseverkehr am Gotthard",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "gesellschaft-google-suchtrends",
+      "section": "Gesellschaft",
+      "headline": "Fussball-WM und Crans-Montana führen Schweizer Google-Suchtrends an",
+      "summary": "Google hat seine Auswertung der Suchanfragen 2026 in der Schweiz veröffentlicht. Bei den allgemeinen Suchbegriffen lagen die Fussball-WM, Crans-Montana und der KI-Assistent Claude vorne, gefolgt von Iran, Hantavirus und dem Internetphänomen «67». Bei den Schweizer Persönlichkeiten wurde am häufigsten nach Fifa-Präsident Gianni Infantino gesucht, vor Nationaltrainer Murat Yakin und Mittelfeldspieler Johan Manzambi. Erstmals veröffentlichte der Konzern auch länderspezifische Daten zur KI-Suche.",
+      "sources": [
+        {
+          "name": "SRF: «Fussball-WM» und «Crans-Montana»: Das bewegte die Schweiz 2026",
+          "url": "https://www.srf.ch/news/gesellschaft/google-suchanfragen-fussball-wm-und-crans-montana-das-bewegte-die-schweiz-2026",
+          "published_at": "2026-12-09T06:05:32+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-09-morning/gesellschaft-google-suchtrends-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: Lupe über einer leeren Suchleiste auf einem Laptop, umgeben von Symbolen wie Ball, Schneeflocke und Sprechblase.",
+        "caption": "Symbolbild zu den Suchtrends 2026",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-unihockey-viertelfinal",
+      "section": "Sport",
+      "headline": "Unihockey-WM: Schweiz dank Finnland direkt im Viertelfinal",
+      "summary": "Die Schweizer Unihockey-Nationalmannschaft steht an der WM in Tampere direkt im Viertelfinal. Möglich machte dies Finnland mit einem 7:2-Sieg gegen Lettland, wodurch die Schweiz dank besserem Torverhältnis auf Gruppenrang 2 vorrückte und die Playoffs umgeht. Im Viertelfinal trifft die Schweiz am Donnerstag um 15.30 Uhr auf die Slowakei oder Estland. Lettland spielt am Mittwoch in den Playoffs gegen Japan.",
+      "sources": [
+        {
+          "name": "SRF Sport: Finnische Schützenhilfe – Schweiz direkt im Viertelfinal",
+          "url": "https://www.srf.ch/sport/mehr-sport/unihockey/unihockey-wm-finnische-schuetzenhilfe-schweiz-direkt-im-viertelfinal",
+          "published_at": "2026-12-08T20:04:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-09-morning/sport-unihockey-viertelfinal-1024-r01.jpg",
+        "alt": "KI-generiertes, fotorealistisch wirkendes Symbolbild (keine Aufnahme): Unihockeystock und weisser Lochball auf blauem Hallenboden vor der Bande.",
+        "caption": "Symbolbild zur Unihockey-WM",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-handball-em-aus",
+      "section": "Sport",
+      "headline": "Handball-EM: Schweizerinnen nach 22:33 gegen Rumänien ausgeschieden",
+      "summary": "Die Schweizer Handballerinnen haben an der Europameisterschaft das dritte Vorrundenspiel gegen Co-Gastgeber Rumänien in Cluj-Napoca mit 22:33 verloren. Bereits zur Pause lag das Team von Trainer Knut Ove Joa mit 8:18 zurück. Als Gruppendritte verpassen die Schweizerinnen damit die Hauptrunde, die sie vor zwei Jahren noch erreicht hatten. Für die Frauen-Nati ist das Turnier nach der Vorrunde beendet.",
+      "sources": [
+        {
+          "name": "SRF Sport: Turnier für die Schweizerinnen vorbei",
+          "url": "https://www.srf.ch/sport/mehr-sport/handball/handball-em-der-frauen-niederlage-gegen-rumaenien-turnier-fuer-die-schweizerinnen-vorbei",
+          "published_at": "2026-12-08T19:06:23+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-09-morning/sport-handball-em-aus-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: Handball auf dem Boden einer leeren Sporthalle vor einem Tor mit Netz, daneben eine leere Spielerbank.",
+        "caption": "Symbolbild zur Handball-EM",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    }
+  ],
+  "handoff": {
+    "edition_id": "2026-12-09-morning",
+    "revision": 1,
+    "research_completed_at": "2026-12-09T06:57:56+01:00",
+    "ready_at": "2026-12-09T07:00:56+01:00",
+    "content_hash": "sha256:75a43d3443bba2d805bbb578e862b31c98a4ecd10bbf3a3c86ed1b92a1c26302",
+    "image_rights": {
+      "politik-bundesratswahl-wahltag": {
+        "rights": "ai_generated_own"
+      },
+      "politik-asylstrategie-sem": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-syngenta-stellenabbau": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-assura-postschalter": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-spital-wetzikon": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-stiftung-alterswohnungen": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-zoll-paketflut": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-saentisbahn-stopp": {
+        "rights": "ai_generated_own"
+      },
+      "verkehr-gotthard-stau": {
+        "rights": "ai_generated_own"
+      },
+      "gesellschaft-google-suchtrends": {
+        "rights": "ai_generated_own"
+      },
+      "sport-unihockey-viertelfinal": {
+        "rights": "ai_generated_own"
+      },
+      "sport-handball-em-aus": {
+        "rights": "ai_generated_own"
+      }
+    },
+    "media": {
+      "politik-bundesratswahl-wahltag": {
+        "path": "media/politik-bundesratswahl-wahltag-1024-r01.jpg",
+        "sha256": "809b83e314744156b4e5b5681ebb9460859bf0cade5f1f90de140428a167e40e",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-09T07:00:55+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-09T06:58:33+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/8ad56919cdd7bcb7a8f1a5207a81dfd516bf74767a7a7a6de652551d488fd6c2.jpg",
+        "original_sha256": "8ad56919cdd7bcb7a8f1a5207a81dfd516bf74767a7a7a6de652551d488fd6c2",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A stately parliament chamber in semicircle with empty wooden desks, a ballot box in the centre with paper ballots being dropped in by anonymous hands seen only from the wrist, muted blue, beige and dark red tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-asylstrategie-sem": {
+        "path": "media/politik-asylstrategie-sem-1024-r01.jpg",
+        "sha256": "ab5398138a2154fa20f29ebca5659dd1372440d077a1b3d5ed49a727a3eeed5f",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-09T07:00:55+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-09T06:58:29+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/6e70ff086a5b4af83c2ae009ccc32f8773cc3825ab8b17fef37dda4ce55b9de9.jpg",
+        "original_sha256": "6e70ff086a5b4af83c2ae009ccc32f8773cc3825ab8b17fef37dda4ce55b9de9",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. An administrative reception desk with a stack of folders and forms, a rubber stamp, a small suitcase standing beside the desk, an hourglass on the desk, muted grey, teal and sand tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-syngenta-stellenabbau": {
+        "path": "media/wirtschaft-syngenta-stellenabbau-1024-r01.jpg",
+        "sha256": "1c182863d891d2138d0d71e2347759b3152d3f262ebc81e7191b13243b6dfe97",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-09T07:00:55+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-09T06:58:45+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/9d3db8aba78474540b25360e7dfaf99ab2e801857c63f0f1addf3bc7f997031e.jpg",
+        "original_sha256": "9d3db8aba78474540b25360e7dfaf99ab2e801857c63f0f1addf3bc7f997031e",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. Rows of young green crop plants in a field with a stylised office building silhouette in the background and a few empty office chairs in the foreground, muted green, grey and beige tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-assura-postschalter": {
+        "path": "media/wirtschaft-assura-postschalter-1024-r01.jpg",
+        "sha256": "be4106b59217328abf28d7703835724f56fba69d3c4af8a5cae79f96831464db",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-09T07:00:55+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-09T06:58:49+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/e9599051ae0c60e2d6022fcd6db2830e2a6cfab59611e4966e81cbbce8ea20fb.jpg",
+        "original_sha256": "e9599051ae0c60e2d6022fcd6db2830e2a6cfab59611e4966e81cbbce8ea20fb",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A generic post office counter window with a paper invoice and a few coins lying on the counter, beside it a smartphone showing an abstract payment icon, muted yellow, grey and blue tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-spital-wetzikon": {
+        "path": "media/regionen-spital-wetzikon-1024-r01.jpg",
+        "sha256": "a459ff2d578d25430b06556f57796f1f3613fcdb2870825c6423207c5a8347f6",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-09T07:00:55+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-09T06:58:58+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/a722c1126a136f71adf6a655bcbb18b196fa4d99082ae3f044d557c99715a746.jpg",
+        "original_sha256": "a722c1126a136f71adf6a655bcbb18b196fa4d99082ae3f044d557c99715a746",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A generic modern hospital building with a red cross symbol, in front of it a large balance scale weighing a stack of documents against a pile of coins, muted blue, white and grey tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-stiftung-alterswohnungen": {
+        "path": "media/regionen-stiftung-alterswohnungen-1024-r01.jpg",
+        "sha256": "a1e24da14dd0add0ff9d42677a1215a0eb88c17f114adec55bf7d080c3654285",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-09T07:00:56+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-09T06:59:00+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/15ac841656bc3f107bc7eeaf82280bb6f6d36f5c1840d747c7b24d1c4850bab3.jpg",
+        "original_sha256": "15ac841656bc3f107bc7eeaf82280bb6f6d36f5c1840d747c7b24d1c4850bab3",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A generic residential block for senior citizens with balconies, a magnifying glass hovering over an open ledger book with columns of abstract bars in the foreground, a walking cane leaning against the book, muted beige, green and brown tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-zoll-paketflut": {
+        "path": "media/regionen-zoll-paketflut-1024-r01.jpg",
+        "sha256": "31a8f6138bbdf13dcead4b4332bd72a79b919c1412a11b60c0f4787a14630ca3",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-09T07:00:56+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-09T06:59:12+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/bb37cbf42da758df9c28855bfc3da6dcec7ea06dcbcc58ab766c96c81a9e0fe3.jpg",
+        "original_sha256": "bb37cbf42da758df9c28855bfc3da6dcec7ea06dcbcc58ab766c96c81a9e0fe3",
+        "reused": false,
+        "style": "photo-like illustration",
+        "prompt": "Realistic photo-like symbolic image, natural light, shallow depth of field. Many small parcels wrapped in thin grey plastic bags moving along an industrial conveyor belt in a large sorting hall, a pair of sneakers in an opened box on the side, cool industrial lighting. No real people, no faces, no text, no letters, no numbers, no labels, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-saentisbahn-stopp": {
+        "path": "media/regionen-saentisbahn-stopp-1024-r01.jpg",
+        "sha256": "42876b1894d492eac8ae2c5606650f5b6bf0427db82cc492f842508535195cd5",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-09T07:00:56+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-09T06:59:12+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/f920ec1af6b708bd6b32cf9c86f9db7d3fdeeb2ad47333db6b138e7f280c97c0.jpg",
+        "original_sha256": "f920ec1af6b708bd6b32cf9c86f9db7d3fdeeb2ad47333db6b138e7f280c97c0",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A generic aerial cable car cabin hanging motionless on steel cables between snowy mountain peaks, a small stop sign and a clipboard with a checklist in the foreground, muted blue, white and red tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "verkehr-gotthard-stau": {
+        "path": "media/verkehr-gotthard-stau-1024-r01.jpg",
+        "sha256": "015831307841c7dab90081b9640927c847962db56f5e6dabf1358a350afc3ce2",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-09T07:00:56+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-09T06:59:25+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/e67b27ccb665e63c1d17f1a9f6dbd1e9fb5fe6dc8c5d19b7ca96c1a331e4867a.jpg",
+        "original_sha256": "e67b27ccb665e63c1d17f1a9f6dbd1e9fb5fe6dc8c5d19b7ca96c1a331e4867a",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A long queue of simplified generic cars on a winding mountain motorway leading to a tunnel portal in a snowy alpine valley, dusk light, muted grey, orange and blue tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "gesellschaft-google-suchtrends": {
+        "path": "media/gesellschaft-google-suchtrends-1024-r01.jpg",
+        "sha256": "8ed4c734c627382afb2e40aadd073dc8df58c2cb75748a1fb9efc528a10ba973",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-09T07:00:56+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-09T06:59:22+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/6bda56ddbf15449a3088ecaf24e479cbc7fab029af33520e1da1877043c1bd98.jpg",
+        "original_sha256": "6bda56ddbf15449a3088ecaf24e479cbc7fab029af33520e1da1877043c1bd98",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A large magnifying glass over a stylised empty search bar on a laptop screen, surrounded by floating abstract icons: a football, a snowflake, a speech bubble and a mountain, muted purple, blue and white tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-unihockey-viertelfinal": {
+        "path": "media/sport-unihockey-viertelfinal-1024-r01.jpg",
+        "sha256": "ff5cc0e9ed1c8ca8ab0e946eedacb78f7a32fb26fc691e29ce89ea1e5bd65435",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-09T07:00:56+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-09T06:59:32+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/1c8c7260c9282e26ec1fae57889e45a6bec91883fc2a0fe94108981207a99b39.jpg",
+        "original_sha256": "1c8c7260c9282e26ec1fae57889e45a6bec91883fc2a0fe94108981207a99b39",
+        "reused": false,
+        "style": "photo-like illustration",
+        "prompt": "Realistic photo-like symbolic image, natural light, shallow depth of field. A floorball stick and a white perforated plastic floorball lying on the blue court floor of an indoor sports hall next to the white boundary boards, soft arena lighting, close-up. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-handball-em-aus": {
+        "path": "media/sport-handball-em-aus-1024-r01.jpg",
+        "sha256": "7701f60c377b02977cab198f790595014e964f9a7a84a52335824c68bb0a712b",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-09T07:00:56+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-09T06:59:36+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/541118dfa2f3a44046bd1f7b896106ca5b85a5ff8a2dce2cc6dec0fe4b8eea9e.jpg",
+        "original_sha256": "541118dfa2f3a44046bd1f7b896106ca5b85a5ff8a2dce2cc6dec0fe4b8eea9e",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A handball resting on the floor of an empty indoor sports hall in front of a handball goal with a net, an empty team bench on the side, muted orange, blue and grey tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      }
+    }
+  }
+}
