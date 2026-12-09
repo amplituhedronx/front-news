@@ -1,0 +1,609 @@
+{
+  "schema_version": "1.0",
+  "edition": "evening",
+  "published_at": "2026-12-09T18:01:00+01:00",
+  "language": "de-CH",
+  "publish": true,
+  "items": [
+    {
+      "id": "politik-chiesa-gewaehlt",
+      "section": "Politik",
+      "headline": "Marco Chiesa im dritten Wahlgang in den Bundesrat gewählt",
+      "summary": "Die Vereinigte Bundesversammlung hat am Mittwoch den Tessiner SVP-Ständerat Marco Chiesa zum Nachfolger von Bundesrat Guy Parmelin gewählt. Im dritten Wahlgang erhielt er 132 Stimmen bei einem absoluten Mehr von 123; SVP-Fraktionschef Thomas Aeschi, der zweite offizielle Kandidat der SVP, kam auf 78 Stimmen, die nicht nominierte Genfer Nationalrätin Céline Amaudruz auf 34. Chiesa war erst kurz vor der Wahl anstelle des zurückgetretenen Walliser Kandidaten Michael Graber auf das SVP-Ticket nachgerückt; die Grünen zogen ihre Kandidatin Delphine Klopfenstein Broggini im Verlauf der Wahl zurück. Chiesa nahm die Wahl an, kündigte an, das Kollegialitätsprinzip zu respektieren, und tritt sein Amt Anfang 2027 an.",
+      "sources": [
+        {
+          "name": "SRF: Drei Wahlgänge und drei Gefühlslagen – so lief die Bundesratswahl",
+          "url": "https://www.srf.ch/news/schweiz/bundesratswahl/marco-chiesa-ist-bundesrat-drei-wahlgaenge-und-drei-gefuehlslagen-das-war-die-bundesratswahl",
+          "published_at": "2026-12-09T10:40:49+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Parlamentsdienste/SDA: Marco Chiesa nimmt Wahl zum Bundesrat an",
+          "url": "https://www.parlament.ch/de/services/news/Seiten/2026/20261209100542280194158159026_bsd069.aspx",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-09-evening/politik-chiesa-gewaehlt-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: halbrunder Parlamentssaal mit leeren Pulten und einer Urne mit Stimmzetteln im Vordergrund.",
+        "caption": "Symbolbild zur Bundesratswahl",
+        "credit": "Front News",
+        "status": "ready"
+      },
+      "lead": true
+    },
+    {
+      "id": "politik-cassis-roesti-praesidium",
+      "section": "Politik",
+      "headline": "Ignazio Cassis wird 2027 Bundespräsident, Albert Rösti Vizepräsident",
+      "summary": "Die Bundesversammlung hat Aussenminister Ignazio Cassis (FDP, TI) mit 155 von 201 gültigen Stimmen zum Bundespräsidenten für 2027 gewählt; 28 Wahlzettel blieben leer, sieben waren ungültig. Für Cassis ist es nach 2022 das zweite Präsidialjahr, damals hatte er 156 Stimmen erhalten. Zum Vizepräsidenten des Bundesrats wählte das Parlament Umweltminister Albert Rösti (SVP, BE) mit 153 von 197 gültigen Stimmen; er dürfte 2028 das Präsidium übernehmen. In seiner Rede rief Cassis mit Blick auf das eidgenössische Wahljahr 2027 zu Kompromissen auf und hielt fest, dass mit Marco Chiesa erstmals seit 1848 zwei italienischsprachige Mitglieder dem Bundesrat angehören werden.",
+      "sources": [
+        {
+          "name": "Parlamentsdienste/SDA: Ignazio Cassis amtet zum zweiten Mal als Bundespräsident",
+          "url": "https://www.parlament.ch/de/services/news/Seiten/2026/20261209124752735194158159026_bsd134.aspx",
+          "published_at": null,
+          "updated_at": null
+        },
+        {
+          "name": "RTS: Ignazio Cassis élu président de la Confédération pour 2027 (französisch)",
+          "url": "https://www.rts.ch/info/suisse/2026/article/ignazio-cassis-elu-president-de-la-confederation-pour-2027-29442814.html",
+          "published_at": "2026-12-09T11:41:57+01:00",
+          "updated_at": "2026-12-09T12:50:23+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-09-evening/politik-cassis-roesti-praesidium-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: leeres Rednerpult mit Mikrofon in einem hellen Saal, daneben ein Tischchen mit Blumenstrauss.",
+        "caption": "Symbolbild zum Bundespräsidium 2027",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "politik-marokko-rueckfuehrung",
+      "section": "Politik",
+      "headline": "Schweiz und Marokko unterzeichnen Rückführungsabkommen",
+      "summary": "Die Schweiz und Marokko haben am Mittwoch in Rabat ein Abkommen über die Rückführung von Personen ohne Aufenthaltsrecht unterzeichnet, wie das Staatssekretariat für Migration (SEM) mitteilte. Es regelt vor allem die Identifizierung der betroffenen Personen und die Ausstellung von Reisedokumenten und formalisiert eine im Mai 2026 getroffene Vereinbarung. Laut SEM laufen die Verfahren seither deutlich effizienter, die Identifikation abgewiesener Asylsuchender soll statt durchschnittlich über fünf Monaten neu rund 30 Tage dauern. Unterzeichnet haben SEM-Direktor Vincenzo Mascioli und der marokkanische Migrationsdirektor Khalid Zerouali.",
+      "sources": [
+        {
+          "name": "Tages-Anzeiger: Schweiz unterzeichnet Rückführungsabkommen mit Marokko (Abo kann nötig sein)",
+          "url": "https://www.tagesanzeiger.ch/rueckfuehrung-schweiz-und-marokko-beschleunigen-verfahren-622199800370",
+          "published_at": "2026-12-09T16:36:35+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "swissinfo.ch/Keystone-SDA: Neues Abkommen soll Rückführungen nach Marokko erleichtern",
+          "url": "https://www.swissinfo.ch/ger/neues-abkommen-soll-r%c3%bcckf%c3%bchrungen-nach-marokko-erleichtern/92514812",
+          "published_at": "2026-12-09T16:24:30+01:00",
+          "updated_at": "2026-12-09T17:02:03+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-09-evening/politik-marokko-rueckfuehrung-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: Tisch mit Füllfedern, einem unterzeichneten Dokument ohne lesbare Schrift und zwei Mappen.",
+        "caption": "Symbolbild zur Migrationszusammenarbeit",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "politik-skyecc-bundesgericht",
+      "section": "Politik",
+      "headline": "Bundesgericht: Geknackte SkyECC-Chats sind in Strafverfahren verwertbar",
+      "summary": "Das Bundesgericht hat entschieden, dass von französischen Ermittlern beschaffte Chats des verschlüsselten Messengers SkyECC in Schweizer Strafverfahren grundsätzlich verwendet werden dürfen. Es hiess eine Beschwerde der Basler Staatsanwaltschaft gut und hob ein Urteil des Appellationsgerichts Basel-Stadt auf, das die Daten für unverwertbar erklärt hatte. Massgebend für die Rechtmässigkeit der Beweiserhebung sei primär das Recht des handelnden Staates; die Verwertung sei zulässig, solange weder fundamentale Verfahrensgarantien noch der schweizerische «ordre public» verletzt würden. Im zugrunde liegenden Fall war ein Drogenhändler erstinstanzlich zu 10 Jahren und 9 Monaten Freiheitsstrafe verurteilt worden; das Appellationsgericht muss nun neu entscheiden.",
+      "sources": [
+        {
+          "name": "SRF: Bundesgericht erklärt SkyECC-Daten in der Schweiz für verwertbar",
+          "url": "https://www.srf.ch/news/schweiz/bundesgerichtsurteil-drogenmafia-chats-skyecc-daten-in-der-schweiz-verwertbar",
+          "published_at": "2026-12-09T12:32:18+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Tages-Anzeiger: Basler Gericht muss Chats aus Frankreich im Drogenprozess neu prüfen (Abo kann nötig sein)",
+          "url": "https://www.tagesanzeiger.ch/bundesgericht-basel-muss-skyecc-chats-neu-pruefen-793697417229",
+          "published_at": "2026-12-09T12:00:11+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-09-evening/politik-skyecc-bundesgericht-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: Richterhammer neben einem Smartphone mit abstrakten Sprechblasen und einem Vorhängeschloss.",
+        "caption": "Symbolbild zum Bundesgerichtsurteil",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wirtschaft-axpo-jahresergebnis",
+      "section": "Wirtschaft",
+      "headline": "Axpo: Reingewinn sinkt wegen Hitzesommer um 42 Prozent",
+      "summary": "Der Energiekonzern Axpo hat im per Ende September abgeschlossenen Geschäftsjahr 2025/26 einen Reingewinn von 506 Millionen Franken erzielt, 42 Prozent weniger als im Vorjahr; der Betriebsgewinn (EBIT) halbierte sich auf 595 Millionen. Wegen der Trockenheit lag die Wasserkraftproduktion 16 Prozent unter dem Vorjahr, zudem musste das Kernkraftwerk Beznau wegen hoher Aaretemperaturen zeitweise gedrosselt werden; dies belastete das bereinigte Ergebnis laut Axpo um rund 230 Millionen Franken. Weitere Belastungen kamen von der verzögerten Wiederinbetriebnahme des Kernkraftwerks Gösgen (150 Millionen) und von Korrekturen in der europäischen Solarbranche (105 Millionen). Gemäss SRF stiegen die CO2-Emissionen des Konzerns um gut 30 Prozent, unter anderem weil Gaskraftwerke in Italien häufiger liefen; am Netto-Null-Ziel bis 2050 hält Axpo fest.",
+      "sources": [
+        {
+          "name": "swissinfo.ch/Keystone-SDA: Axpo verdient wegen Sonderfaktoren und Hitzesommer deutlich weniger",
+          "url": "https://www.swissinfo.ch/ger/axpo-verdient-wegen-sonderfaktoren-und-hitzesommer-deutlich-weniger/92510332",
+          "published_at": "2026-12-09T07:42:27+01:00",
+          "updated_at": "2026-12-09T07:45:36+01:00"
+        },
+        {
+          "name": "SRF: Axpo verdient weniger und stösst mehr CO2 aus",
+          "url": "https://www.srf.ch/news/wirtschaft/bilanz-des-energiekonzerns-axpo-verdient-weniger-und-stoesst-mehr-co2-aus",
+          "published_at": "2026-12-09T17:47:11+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-09-evening/wirtschaft-axpo-jahresergebnis-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: Staumauer mit niedrigem Wasserstand, Strommasten und eine sinkende Balkengrafik ohne Beschriftung.",
+        "caption": "Symbolbild zur Stromproduktion bei Trockenheit",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wirtschaft-sbb-cargo-rangierloks",
+      "section": "Wirtschaft",
+      "headline": "SBB Cargo bestellt bei Stadler bis zu 55 Hybrid-Rangierloks",
+      "summary": "SBB Cargo Schweiz kauft bei Stadler zunächst 35 hybride Rangierlokomotiven mit Stromabnehmer und Traktionsbatterie und hat Optionen für 20 weitere. Die Fahrzeuge sollen zwischen 2030 und 2032 ausgeliefert werden und schrittweise die Diesellokomotiven vom Typ Am 843 ersetzen. Dank der Batterie können auch Anschlussgleise ohne Fahrleitung elektrisch bedient werden; die SBB rechnet damit, die direkten Treibhausgasemissionen von SBB Cargo Schweiz so um mehr als 65 Prozent zu senken. Die Bestellung ist Teil der vollständigen Erneuerung des Rollmaterials von SBB Cargo bis 2050.",
+      "sources": [
+        {
+          "name": "SBB News: SBB Cargo Schweiz bestellt bei Stadler bis zu 55 klimafreundliche Rangierloks",
+          "url": "https://news.sbb.ch/de/01a20d05-662d-7ad2-b425-1fb42d1d6093/gueterverkehr-sbb-cargo-schweiz-bestellt-bei-stadler-bis-zu-55-klimafreundliche-rangierloks",
+          "published_at": null,
+          "updated_at": null
+        },
+        {
+          "name": "Tages-Anzeiger: SBB Cargo bestellt bis zu 55 Hybridloks bei Stadler Rail (Abo kann nötig sein)",
+          "url": "https://www.tagesanzeiger.ch/sbb-cargo-bestellt-bis-zu-55-hybridloks-bei-stadler-rail-867637852078",
+          "published_at": "2026-12-09T17:26:27+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-09-evening/wirtschaft-sbb-cargo-rangierloks-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: generische Rangierlok mit Stromabnehmer und Batteriesymbol auf einem Güterbahnhof mit Containerwagen.",
+        "caption": "Symbolbild zum Güterverkehr auf der Schiene",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-uster-untersuchungsberichte",
+      "section": "Zürich & Regionen",
+      "headline": "Polizeiaffäre Uster: Externe Berichte stellen Stadtrat schlechtes Zeugnis aus",
+      "summary": "Der Stadtrat von Uster hat am Mittwoch die Ergebnisse von drei externen Untersuchungen zur Affäre um die Stadtpolizei vorgestellt. Die Prüfgesellschaft BDO fand gemäss NZZ Beschaffungen von 1,75 Millionen Franken ohne nachweisbare Genehmigung, teils mit Hinweisen auf aufgeteilte Rechnungen; ein Bericht des früheren Zürcher Kantonspolizeikommandanten Bruno Keller beschreibt unter dem abgesetzten Kommandanten Andreas Baumgartner eine Kultur von Angst und Kontrolle. Ein Bericht der Kommunikationsagentur Farner hält fest, der Stadtrat habe die Brisanz unterschätzt und zu zögerlich informiert; Stadtpräsidentin Barbara Thalmann (SP) räumte Fehler ein. Sicherheitsvorsteherin Beatrice Caviezel (GLP), die ihren Rücktritt per Ende Januar 2027 bereits angekündigt hat, übernahm die politische Verantwortung; das Stadtparlament hatte sich zuvor für eine parlamentarische Untersuchungskommission ausgesprochen.",
+      "sources": [
+        {
+          "name": "NZZ: Wie Uster die Polizeiaffäre aufarbeiten will (Abo kann nötig sein)",
+          "url": "https://www.nzz.ch/zuerich/polizeiaffaere-uster-kultur-der-angst-bei-der-stadtpolizei-stadtpraesidentin-entschuldigt-sich-ld.10087230",
+          "published_at": "2026-12-09T10:05:32+01:00",
+          "updated_at": "2026-12-09T16:59:17+01:00"
+        },
+        {
+          "name": "SRF: Bericht zur Polizeiaffäre Uster – «Wir waren kommunikativ sehr schlecht unterwegs»",
+          "url": "https://www.srf.ch/news/schweiz/bericht-polizeiaffaere-uster-wir-waren-kommunikativ-sehr-schlecht-unterwegs",
+          "published_at": "2026-12-09T15:30:39+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-09-evening/regionen-uster-untersuchungsberichte-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: Stapel von Prüfberichten mit Lupe auf einem Sitzungstisch, daneben eine generische Polizeimütze.",
+        "caption": "Symbolbild zur Aufarbeitung der Polizeiaffäre",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-gassmann-schliesst",
+      "section": "Zürich & Regionen",
+      "headline": "Zürcher Modehaus Gassmann schliesst nach 144 Jahren",
+      "summary": "Das Modegeschäft Maison Gassmann beim Zürcher Paradeplatz schliesst Ende Februar 2027, wie das Unternehmen auf seiner Website mitteilte. Das Geschäft sei seit mehreren Jahren nicht mehr profitabel, nötige weitere Investitionen liessen sich nicht rechtfertigen, sagte Mitinhaber Michael Hahnloser gemäss NZZ; er führt das Familienunternehmen in fünfter Generation mit seiner Schwester Katja Hahnloser-Nageshwaran. Von der Schliessung sind 16 Angestellte betroffen. Gassmann war erst vor drei Jahren an einen neuen Standort an der Poststrasse gezogen.",
+      "sources": [
+        {
+          "name": "NZZ: Nach 144 Jahren ist Schluss – das Zürcher Modehaus Gassmann gibt auf (Abo kann nötig sein)",
+          "url": "https://www.nzz.ch/wirtschaft/nach-144-jahren-ist-schluss-das-zuercher-modehaus-gassmann-gibt-auf-ld.10086606",
+          "published_at": "2026-12-09T07:00:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "20 Minuten: Zürcher Traditionsboutique Gassmann gibt nach 144 Jahren auf",
+          "url": "https://www.20min.ch/story/gassmann-schliesst-zuercher-traditionsboutique-gibt-nach-144-jahren-auf-103682069",
+          "published_at": "2026-12-09T10:47:43+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-09-evening/regionen-gassmann-schliesst-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: elegantes Schaufenster mit leeren Kleiderstangen und einer Schaufensterpuppe ohne Gesicht.",
+        "caption": "Symbolbild zur Geschäftsschliessung",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-basel-solarpflicht",
+      "section": "Zürich & Regionen",
+      "headline": "Basler Grosser Rat beschliesst Solarpflicht auch für bestehende Dächer",
+      "summary": "Das Parlament des Kantons Basel-Stadt hat am Mittwoch die Revision des Energiegesetzes mit der sogenannten Solaroffensive mit 64 zu 35 Stimmen gutgeheissen. Neu müssen nicht nur Neubauten, sondern auch bestehende Gebäude ab 100 Quadratmetern nutzbarer Dachfläche Solaranlagen erhalten; es gilt eine Übergangsfrist von 15 Jahren, danach werden Ersatzabgaben fällig. Das links-grüne Lager, die GLP und eine Mehrheit von Mitte und EVP unterstützten die Vorlage mit Verweis auf das Klimaziel 2037, LDP, SVP und FDP lehnten sie wegen des Eingriffs ins Eigentum, der Kosten und des Fachkräftemangels ab. Die FDP kündigte an, dass Hauseigentümer- und Immobilienverbände ein Referendum prüfen.",
+      "sources": [
+        {
+          "name": "SRF: Basler Parlament sagt Ja zur «Solaroffensive» mit PV-Pflicht",
+          "url": "https://www.srf.ch/news/schweiz/klimawende-basler-parlament-sagt-ja-zur-solaroffensive-mit-pv-pflicht",
+          "published_at": "2026-12-09T17:25:18+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-09-evening/regionen-basel-solarpflicht-1024-r01.jpg",
+        "alt": "KI-generiertes, fotorealistisch wirkendes Symbolbild: Solarmodule auf einem generischen Ziegeldach in winterlichem Licht; keine Aufnahme eines realen Gebäudes.",
+        "caption": "Symbolbild zur Solarpflicht",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "gesellschaft-grippewelle",
+      "section": "Gesellschaft",
+      "headline": "BAG erklärt Grippewelle für begonnen, Coronafälle steigen weiter",
+      "summary": "Das Bundesamt für Gesundheit (BAG) hat die Grippewelle der Saison offiziell für begonnen erklärt. In der vergangenen Woche wurden 344 laborbestätigte Grippefälle gemeldet, rund 51 Prozent mehr als in der Vorwoche; vor allem zirkuliert der Subtyp A(H1N1)pdm09, alle drei nachgewiesenen Virusgruppen sind im aktuellen Impfstoff enthalten. Gleichzeitig stiegen die laborbestätigten Covid-19-Fälle von 691 auf 854, die wöchentliche Melderate liegt seit drei Wochen über dem Höchstwert der letzten Saison. Anzeichen für einen Höhepunkt der Coronawelle sieht das BAG laut SRF bisher nicht.",
+      "sources": [
+        {
+          "name": "SRF: Grippewelle hat die Schweiz erreicht, Coronafälle steigen weiter",
+          "url": "https://www.srf.ch/news/schweiz/anstieg-influenza-aktivitaet-grippewelle-hat-die-schweiz-erreicht-coronafaelle-steigen-weiter",
+          "published_at": "2026-12-09T17:25:56+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "RTS: La grippe s'installe en Suisse, hausse des cas de Covid-19 (französisch)",
+          "url": "https://www.rts.ch/info/sante/2026/article/grippe-et-covid-19-la-hausse-des-cas-s-accelere-en-suisse-29443000.html",
+          "published_at": "2026-12-09T16:09:02+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-09-evening/gesellschaft-grippewelle-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: Fieberthermometer, Taschentücher und eine Teetasse auf einem Nachttisch, im Hintergrund stilisierte Viruspartikel.",
+        "caption": "Symbolbild zur Grippesaison",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "gesellschaft-vogelgrippe-massnahmen",
+      "section": "Gesellschaft",
+      "headline": "Vogelgrippe: Bund verschärft Schutzmassnahmen an Bodensee, Zürichsee und Rhein",
+      "summary": "Ab Donnerstag gilt entlang des Bodensees, des Zürichsees und bestimmter Rheinabschnitte ein drei Kilometer breites Beobachtungsgebiet mit besonderen Hygienevorschriften. Geflügelhaltungen mit mindestens 50 Tieren müssen dort sicherstellen, dass ihre Tiere keinen Kontakt zu Wildvögeln haben. Auslöser sind laut dem Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV) zwei Vogelgrippefälle bei Wildvögeln nahe der Grenze, bei einem Kormoran in Bregenz und einer Graugans in Baden-Württemberg. Tote oder kranke Wildvögel sollen nicht berührt, sondern der Wildhut, der Polizei oder dem kantonalen Veterinärdienst gemeldet werden; Geflügelfleisch und Eier können laut BLV weiterhin bedenkenlos konsumiert werden.",
+      "sources": [
+        {
+          "name": "SRF: Bund verschärft Schutzmassnahmen gegen Vogelgrippe",
+          "url": "https://www.srf.ch/news/schweiz/vorschriften-bei-gefluegel-bund-verschaerft-schutzmassnahmen-gegen-vogelgrippe",
+          "published_at": "2026-12-09T12:58:21+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-09-evening/gesellschaft-vogelgrippe-massnahmen-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: Hühner in einem mit Netz geschützten Holzstall am Seeufer, draussen Enten und ein fliegender Wildvogel.",
+        "caption": "Symbolbild zum Schutz vor Vogelgrippe",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wetter-schnee-flachland",
+      "section": "Verkehr & Wetter",
+      "headline": "Schnee bis ins Flachland, in den Nordalpen bis zu einem Meter erwartet",
+      "summary": "Am Mittwoch hat es in Teilen der Schweiz bis in tiefe Lagen geschneit, unter anderem in Basel. Der Schwerpunkt der Niederschläge liegt in den nächsten Tagen am Alpennordhang: Vom Haslital über die Zentralschweiz bis nach Glarus und ins Prättigau erwartet SRF Meteo oberhalb von rund 1400 Metern bis Samstag 40 bis 80 Zentimeter Neuschnee, lokal durch Verwehungen auch mehr; gemäss 20 Minuten sind in Höhenlagen bis zu 100 Zentimeter möglich. Am intensivsten soll es zwischen Donnerstagabend und Freitagnachmittag schneien; MeteoSchweiz warnt vor erheblichen Schneefällen in mehreren Alpenkantonen sowie vor Strassenglätte (Stufe 2). Auf der Alpensüdseite fällt bei der Nordwestlage deutlich weniger Schnee.",
+      "sources": [
+        {
+          "name": "SRF Meteo: Schnee bis ins Flachland – darf man auf weisse Weihnachten hoffen?",
+          "url": "https://www.srf.ch/news/schweiz/schnee-bis-ins-flachland-darf-man-auf-weisse-weihnachten-hoffen",
+          "published_at": "2026-12-09T15:52:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "20 Minuten: Es schneit bis ins Flachland – in den Bergen bis zu einem Meter",
+          "url": "https://www.20min.ch/story/schweiz-schnee-in-basel-ein-wenig-winter-wonderland-es-ist-so-schoen-103682143",
+          "published_at": "2026-12-09T11:55:03+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-09-evening/wetter-schnee-flachland-1024-r01.jpg",
+        "alt": "KI-generiertes, fotorealistisch wirkendes Symbolbild: verschneite Wiese mit Zaun und Nadelbäumen bei leichtem Schneefall; keine Aufnahme eines realen Ortes.",
+        "caption": "Symbolbild zum Wintereinbruch",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    }
+  ],
+  "handoff": {
+    "edition_id": "2026-12-09-evening",
+    "revision": 1,
+    "research_completed_at": "2026-12-09T17:58:59+01:00",
+    "ready_at": "2026-12-09T18:01:00+01:00",
+    "content_hash": "sha256:3706d79f43cc8337ac4bc99b5aa0acb01bdc27513af23da0c66380fc8b4862ba",
+    "image_rights": {
+      "politik-chiesa-gewaehlt": {
+        "rights": "ai_generated_own"
+      },
+      "politik-cassis-roesti-praesidium": {
+        "rights": "ai_generated_own"
+      },
+      "politik-marokko-rueckfuehrung": {
+        "rights": "ai_generated_own"
+      },
+      "politik-skyecc-bundesgericht": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-axpo-jahresergebnis": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-sbb-cargo-rangierloks": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-uster-untersuchungsberichte": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-gassmann-schliesst": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-basel-solarpflicht": {
+        "rights": "ai_generated_own"
+      },
+      "gesellschaft-grippewelle": {
+        "rights": "ai_generated_own"
+      },
+      "gesellschaft-vogelgrippe-massnahmen": {
+        "rights": "ai_generated_own"
+      },
+      "wetter-schnee-flachland": {
+        "rights": "ai_generated_own"
+      }
+    },
+    "media": {
+      "politik-chiesa-gewaehlt": {
+        "path": "media/politik-chiesa-gewaehlt-1024-r01.jpg",
+        "sha256": "dc06a31ac86578487eff3afb6e71bbd34e3f078562cb6061b18896b9e64fcd9b",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-09T18:01:00+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-09T17:59:19+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/e62355f0552a1098a477447cd7eb7af25d496a055d0b43a1414e9044ddffa69a.jpg",
+        "original_sha256": "e62355f0552a1098a477447cd7eb7af25d496a055d0b43a1414e9044ddffa69a",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A semicircular parliament chamber seen from above with empty wooden desks, a ballot box with folded paper ballots in the foreground, a small vote counting tray, warm beige, deep red and navy tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-cassis-roesti-praesidium": {
+        "path": "media/politik-cassis-roesti-praesidium-1024-r01.jpg",
+        "sha256": "f124846c4566d24b55b0aee4abd8c1f2d199c8f0a6f65a0e986279c54dadc31b",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-09T18:01:00+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-09T17:59:19+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/0ffd71dcdc337a1d613804541d6c434baafce665006ca7c075ef5f9b26e4432c.jpg",
+        "original_sha256": "0ffd71dcdc337a1d613804541d6c434baafce665006ca7c075ef5f9b26e4432c",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. An empty wooden speaker's lectern with a slim microphone in a dignified hall, soft spotlight, a calendar page turning to a new year shown only as blank pages, a small bouquet of flowers on a side table, muted gold, cream and slate blue tones. No people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-marokko-rueckfuehrung": {
+        "path": "media/politik-marokko-rueckfuehrung-1024-r01.jpg",
+        "sha256": "50e48b9792fd5ebb4736fa8305f6f79892ba0a85e70904bea0a93dfae06083e5",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-09T18:01:00+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-09T17:59:32+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/f86f3103328d97190ed23b0520b738ba7dc3e78c7c71f236fccaa15eb4d45ec4.jpg",
+        "original_sha256": "f86f3103328d97190ed23b0520b738ba7dc3e78c7c71f236fccaa15eb4d45ec4",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A polished conference table with two fountain pens, a signed document with only abstract wavy lines instead of writing, a closed generic travel document booklet without any emblem, a folder with a paper clip, muted teal, sand and terracotta tones. No people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-skyecc-bundesgericht": {
+        "path": "media/politik-skyecc-bundesgericht-1024-r01.jpg",
+        "sha256": "d70bf4318705581620fe4c7e03ea8191717f74e358f99880432d8e957eb7d8c7",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-09T18:01:00+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-09T17:59:32+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/8cf5d4522d1cd9925c93260d538f35fde2334b82a44f3abbf4bb03db5dba7fb8.jpg",
+        "original_sha256": "8cf5d4522d1cd9925c93260d538f35fde2334b82a44f3abbf4bb03db5dba7fb8",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A wooden judge's gavel resting beside a smartphone whose screen shows only abstract empty chat bubbles, an open padlock icon floating above, stacked case files, muted burgundy, grey and ivory tones. No people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-axpo-jahresergebnis": {
+        "path": "media/wirtschaft-axpo-jahresergebnis-1024-r01.jpg",
+        "sha256": "bb3e0d9ed516c4924c7153254b3bfcae265e5f470fb2310aef664220fe049c92",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-09T18:01:00+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-09T17:59:50+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/4e93d3dd20e393f899da24f50dea6ca0684ba9e1b0851bd88c2a8c7912e564b2.jpg",
+        "original_sha256": "4e93d3dd20e393f899da24f50dea6ca0684ba9e1b0851bd88c2a8c7912e564b2",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A generic concrete dam with a visibly low reservoir water level and dry pale banks, electricity pylons with power lines, a hot sun, a simple descending bar graph shape without any labels, muted ochre, blue-grey and pale green tones. No people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-sbb-cargo-rangierloks": {
+        "path": "media/wirtschaft-sbb-cargo-rangierloks-1024-r01.jpg",
+        "sha256": "c3b4804238018af396faafbe4e5b4007e214d76793d4a6235ffa61c85374b8ad",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-09T18:01:00+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-09T17:59:50+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/f3f5559c7a92d64215c81b2d1618785d5d876c1b82057e5919cba759031e5a76.jpg",
+        "original_sha256": "f3f5559c7a92d64215c81b2d1618785d5d876c1b82057e5919cba759031e5a76",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A generic compact four-axle shunting locomotive with a pantograph and a small battery symbol shape on its side, in a freight yard with container wagons and several tracks, overhead wires partly ending, muted red, grey and soft green tones. No people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-uster-untersuchungsberichte": {
+        "path": "media/regionen-uster-untersuchungsberichte-1024-r01.jpg",
+        "sha256": "d121a0665c4e33fcde92e63e40907b0d6b58249a397da15dfa895a68d331d0da",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-09T18:01:00+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-09T18:00:04+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/52495bc13ce7cb2fecd41a96352fc222b97152c13db08b9686d6350a3a0e59bb.jpg",
+        "original_sha256": "52495bc13ce7cb2fecd41a96352fc222b97152c13db08b9686d6350a3a0e59bb",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. Three thick bound audit report folders on a meeting table, a magnifying glass over a page of abstract lines, a calculator and a generic plain police cap without any badge, muted navy, grey and mustard tones. No people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-gassmann-schliesst": {
+        "path": "media/regionen-gassmann-schliesst-1024-r01.jpg",
+        "sha256": "6ac4a9bfc261626447f43990660300ed20ca152678a6d1c966d6afa24f71d678",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-09T18:01:00+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-09T18:00:05+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/05965e168c2fb9a95cf4bdac292ec80de2dc1d328d65ad2d6dcbdd150b37c507.jpg",
+        "original_sha256": "05965e168c2fb9a95cf4bdac292ec80de2dc1d328d65ad2d6dcbdd150b37c507",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. An elegant generic boutique shop window at dusk with mostly empty clothing rails, a few hangers, one faceless dress mannequin, folded cardboard boxes on the floor, soft warm interior light, muted plum, cream and charcoal tones. No people, no faces, no text, no letters, no numbers, no logos, no signs.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-basel-solarpflicht": {
+        "path": "media/regionen-basel-solarpflicht-1024-r01.jpg",
+        "sha256": "c45dc44c1a23b280db17ee785ccccb17ce35e4850ab346b1793ae4aab313b62b",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-09T18:01:00+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-09T18:00:16+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/0b7e725ecc97e2ab1185e7b9249b69d8c4d8b97e8e884d9906eab955c36c4b8f.jpg",
+        "original_sha256": "0b7e725ecc97e2ab1185e7b9249b69d8c4d8b97e8e884d9906eab955c36c4b8f",
+        "reused": false,
+        "style": "photo-like illustration",
+        "prompt": "Photorealistic symbolic stock-style photo, natural light. Close-up of dark blue photovoltaic solar panels mounted on a generic red clay tile roof of an unspecified older city house, soft winter afternoon light, a few other generic rooftops blurred in the background, shallow depth of field. No people, no faces, no text, no letters, no numbers, no logos, no recognisable landmarks.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "gesellschaft-grippewelle": {
+        "path": "media/gesellschaft-grippewelle-1024-r01.jpg",
+        "sha256": "bf907c3d671dc51c6323097fa1a0497dad4aba11a8c68054fcf0c25bb082884e",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-09T18:01:00+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-09T18:00:20+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/8365d62a59bb481fd235a023336be6fe704632ed8e7f8b96b56a8829e9cb3db4.jpg",
+        "original_sha256": "8365d62a59bb481fd235a023336be6fe704632ed8e7f8b96b56a8829e9cb3db4",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A bedside table with a digital thermometer showing no digits, a box of tissues, a steaming cup of tea and a small pill blister, stylised round virus particles floating softly in the background, muted mint, coral and grey tones. No people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "gesellschaft-vogelgrippe-massnahmen": {
+        "path": "media/gesellschaft-vogelgrippe-massnahmen-1024-r01.jpg",
+        "sha256": "9aa4af6621fc8dde34bcdd0862512bb79d34ee0c13532c10f88a343a61145083",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-09T18:01:00+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-09T18:00:27+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/7e4428c2760ae501fbc0cfadac39d40b593a812f4d10ffd5d1c309e608905f15.jpg",
+        "original_sha256": "7e4428c2760ae501fbc0cfadac39d40b593a812f4d10ffd5d1c309e608905f15",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A few chickens inside a covered wooden coop protected by a fine net, outside the net wild ducks and a cormorant flying over a calm lake shore with reeds, muted green, brown and soft blue tones. No people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wetter-schnee-flachland": {
+        "path": "media/wetter-schnee-flachland-1024-r01.jpg",
+        "sha256": "db97db5da89cfd69e3694a5bef975a2a80108d7d01ddbe12a60fed9b3c14434b",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-09T18:01:00+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-09T18:00:32+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/2d57026412f3a1be19a7870ffa2484f31f9ffd6c07dc4cdfeabfb2a7b9c8dc5f.jpg",
+        "original_sha256": "2d57026412f3a1be19a7870ffa2484f31f9ffd6c07dc4cdfeabfb2a7b9c8dc5f",
+        "reused": false,
+        "style": "photo-like illustration",
+        "prompt": "Photorealistic symbolic stock-style photo, natural light. A generic snowy lowland meadow with a simple wooden fence, a few fir trees and bare deciduous trees, gentle snowfall, overcast grey sky, soft diffuse winter light, no buildings in focus. No people, no faces, no animals, no text, no letters, no numbers, no logos, no recognisable landmarks.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      }
+    }
+  }
+}
