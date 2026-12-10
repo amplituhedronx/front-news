@@ -1,0 +1,603 @@
+{
+  "schema_version": "1.0",
+  "edition": "evening",
+  "published_at": "2026-12-10T17:59:31+01:00",
+  "language": "de-CH",
+  "publish": true,
+  "items": [
+    {
+      "id": "politik-lohnschutz-nationalrat",
+      "section": "Politik",
+      "headline": "EU-Verträge: Nationalrat stimmt dem Lohnschutz-Kompromiss zu",
+      "summary": "Der Nationalrat hat bei der Beratung des Vertragspakets mit der EU (Bilaterale III) dem Lohnschutzpaket des Bundesrats zugestimmt, einschliesslich der umstrittenen «Massnahme 14». Diese sieht für Unternehmen mit mehr als 50 Angestellten einen besseren Kündigungsschutz für gewerkschaftlich engagierte Mitarbeitende vor; der Ständerat hatte das Paket bereits gutgeheissen. Die SVP wollte die Massnahme streichen und warnte vor mehr Bürokratie und Rechtsunsicherheit für KMU, während SP, Grüne, GLP, eine Mehrheit der Mitte und Teile der FDP sie als Teil des Kompromisses mit den Gewerkschaften verteidigten. Weil sich die Debatte unter anderem durch viele Anträge und Zwischenfragen der SVP verzögert, prüft das Ratsbüro Massnahmen zur Beschleunigung.",
+      "sources": [
+        {
+          "name": "SRF: EU-Verträge – Parlament einigt sich auf umstrittenen Lohnschutz",
+          "url": "https://www.srf.ch/news/wirtschaft/bilaterale-iii-eu-vertraege-parlament-einigt-sich-auf-umstrittenen-lohnschutz",
+          "published_at": "2026-12-10T13:08:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "NZZ (Paywall): Europadebatte im Nationalrat – SVP verzögert die Beratung",
+          "url": "https://www.nzz.ch/schweiz/europadebatte-im-nationalrat-die-svp-entdeckt-die-schweizer-version-des-filibusters-ld.10088752",
+          "published_at": "2026-12-10T17:19:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-10-evening/politik-lohnschutz-nationalrat-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: halbrunder Parlamentssaal mit leeren Pulten, davor eine Waage mit Münzen auf der einen und Helm und Aktenkoffer auf der anderen Seite sowie eine Sanduhr.",
+        "caption": "Symbolbild zur Lohnschutz-Debatte im Nationalrat",
+        "credit": "Front News",
+        "status": "ready"
+      },
+      "lead": true
+    },
+    {
+      "id": "politik-personalbudget-moratorium",
+      "section": "Politik",
+      "headline": "Ständerat will Personalausgaben des Bundes bis 2031 einfrieren",
+      "summary": "Der Ständerat hat einer Motion seiner Finanzkommission zugestimmt, nach der der Bundesrat für die Jahre 2028 bis 2031 grundsätzlich kein höheres Personalbudget beantragen darf als im jeweiligen Vorjahr. Zusätzliche Aufgaben müssten damit durch Einsparungen an anderer Stelle finanziert werden; das Auslagern von Arbeit an externe Berater zur Umgehung der Vorgabe soll ausdrücklich ausgeschlossen sein. Ausnahmen sind bei «ausserordentlichen, exogenen Gründen» wie einer veränderten Bedrohungslage vorgesehen und müssten begründet werden. Der Vorstoss ist eine Antwort auf SVP-Motionen, die eine feste Obergrenze für die Zahl der Vollzeitstellen verlangen; nun entscheidet der Nationalrat.",
+      "sources": [
+        {
+          "name": "NZZ (Paywall): Ständerat fordert Budget-Moratorium für Bundespersonal bis 2031",
+          "url": "https://www.nzz.ch/schweiz/der-staenderat-fordert-budget-moratorium-fuer-bundespersonal-bis-2031-kann-das-klappen-ld.10088801",
+          "published_at": "2026-12-10T14:30:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-10-evening/politik-personalbudget-moratorium-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: Reihe leerer Büropulte in einem Verwaltungsgebäude, im Vordergrund ein Vorhängeschloss auf einer Geldkassette und vier leere Kalenderblätter.",
+        "caption": "Symbolbild zum Personalbudget des Bundes",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "politik-dittli-strafuntersuchung",
+      "section": "Politik",
+      "headline": "Waadt: Staatsanwaltschaft will dritte Untersuchung gegen Valérie Dittli",
+      "summary": "Der Waadtländer Generalstaatsanwalt Eric Kaltenrieder hat beim Büro des Grossen Rates die Bewilligung für eine dritte Strafuntersuchung gegen Staatsrätin Valérie Dittli beantragt. Geprüft werden soll ein möglicher Verdacht auf Vorteilsannahme, Veruntreuung oder ungetreue Geschäftsbesorgung im Zusammenhang mit einem Unterkonto der Mitte Waadt, über das Dittli allein verfügen konnte. Im Fokus stehen Überweisungen von Firmen aus dem Umfeld des Weinbaus, der in ihre Zuständigkeit fällt, und deren zeitliche Nähe zu einem kantonalen Weinbauprogramm vom November 2025. Für Dittli gilt die Unschuldsvermutung; ob die Untersuchung eröffnet wird, entscheidet das Büro des Grossen Rates.",
+      "sources": [
+        {
+          "name": "20 Minuten: Dittli droht dritte Strafuntersuchung",
+          "url": "https://www.20min.ch/story/waadtlaender-staatsraetin-dittli-droht-dritte-strafuntersuchung-im-fokus-steht-ein-konto-103682962",
+          "published_at": "2026-12-10T15:49:24+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "NZZ (Paywall): Staatsanwaltschaft will wegen möglicher Bestechung ermitteln",
+          "url": "https://www.nzz.ch/schweiz/valerie-dittli-staatsanwaltschaft-will-wegen-moeglicher-bestechung-ermitteln-ld.10088872",
+          "published_at": "2026-12-10T16:53:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-10-evening/politik-dittli-strafuntersuchung-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: gebundener Aktenstapel mit Lupe auf einem Holztisch, daneben Trauben und ein Weinglas.",
+        "caption": "Symbolbild zur Strafuntersuchung im Kanton Waadt",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wirtschaft-snb-leitzins",
+      "section": "Wirtschaft",
+      "headline": "Nationalbank belässt den Leitzins bei null Prozent",
+      "summary": "Die Schweizerische Nationalbank (SNB) hält wie erwartet an ihrem Leitzins von 0 Prozent fest. Die Teuerung ist von 0,8 Prozent im August auf 1,4 Prozent im November gestiegen, was die SNB vor allem mit höheren Energiepreisen begründet; sie sieht aber auch «Anzeichen einer breiteren Inflationsdynamik». Da die Inflation unter 2 Prozent liegt, gilt die Preisstabilität laut SNB als gewährleistet; für 2027 erwartet sie zunächst einen Rückgang der Teuerung, verweist aber auf Unsicherheiten wie die Lage im Nahen Osten. Sollte die Inflation weiter steigen, will die SNB ihre Geldpolitik wenn nötig anpassen.",
+      "sources": [
+        {
+          "name": "SRF: Die SNB hält weiter am Nullzins fest",
+          "url": "https://www.srf.ch/news/wirtschaft/schweizer-geldpolitik-die-snb-haelt-weiter-am-nullzins-fest",
+          "published_at": "2026-12-10T09:33:00+01:00",
+          "updated_at": "2026-12-10T10:05:00+01:00"
+        },
+        {
+          "name": "NZZ (Paywall): Die SNB hält an den Nullzinsen fest",
+          "url": "https://www.nzz.ch/wirtschaft/die-snb-bleibt-sich-treu-und-haelt-unveraendert-an-den-nullzinsen-fest-ld.10082412",
+          "published_at": "2026-12-10T11:10:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-10-evening/wirtschaft-snb-leitzins-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: grosses Messinstrument mit Zeiger auf dem tiefsten Wert, daneben Münzstapel und eine leicht steigende Kurve.",
+        "caption": "Symbolbild zum Zinsentscheid der Nationalbank",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wirtschaft-cyberangriffe-rhb-laederach",
+      "section": "Wirtschaft",
+      "headline": "Cyberangriffe auf Rhätische Bahn und Läderach – Kundendaten betroffen",
+      "summary": "Unbefugte haben auf die von einem externen Partner betriebene Buchungsplattform der Rhätischen Bahn zugegriffen, über die auch Glacier- und Bernina-Express-Tickets verkauft werden. Laut RhB konnten Namen, Geburtsdaten, Kontaktangaben und Angaben zu gekauften Tickets eingesehen werden, nicht aber Kreditkartendaten oder Passwörter; die Plattform wurde vom Netz genommen und rund 22'000 Kundinnen und Kunden mit bevorstehender Reise informiert. Separat wurde bekannt, dass Hacker beim Glarner Chocolatier Läderach Daten von gut 36'000 Kundinnen und Kunden erbeutet haben, ebenfalls ohne Kreditkarteninformationen. Beide Unternehmen raten zur Vorsicht vor betrügerischen E-Mails.",
+      "sources": [
+        {
+          "name": "20 Minuten: Cyberangriff auf die RhB – Daten von Reisenden betroffen",
+          "url": "https://www.20min.ch/story/rhaetische-bahn-cyberangriff-auf-die-rhb-daten-von-reisenden-betroffen-103682980",
+          "published_at": "2026-12-10T16:20:01+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Südostschweiz: Hackerangriff auf Läderach – Daten von über 36'000 Kunden betroffen",
+          "url": "https://www.suedostschweiz.ch/glarus/laederach-ist-wieder-opfer-einer-cyberattacke-das-steckt-dahinter-2263336",
+          "published_at": "2026-12-10T05:00:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Blick: Hacker klauen Daten von 36'500 Läderach-Kunden",
+          "url": "https://www.blick.ch/schweiz/hackerangriff-auf-laederach-36500-kunden-betroffen/l51v9wk",
+          "published_at": "2026-12-10T09:13:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-10-evening/wirtschaft-cyberangriffe-rhb-laederach-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: Laptop mit abstrakter Buchungsoberfläche und gebrochenem Schloss-Symbol, daneben ein roter Spielzeugzug und eine offene Pralinenschachtel.",
+        "caption": "Symbolbild zu Cyberangriffen auf Schweizer Unternehmen",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-bad-zurzach-brand",
+      "section": "Zürich & Regionen",
+      "headline": "Zwei Tote bei Wohnungsbrand in Bad Zurzach",
+      "summary": "Bei einem Brand in einem Mehrfamilienhaus in Bad Zurzach AG sind in der Nacht auf Donnerstag zwei Männer im Alter von 31 und 41 Jahren ums Leben gekommen. Als die Feuerwehr gegen 1.15 Uhr eintraf, stand eine Wohnung im vierten Stock in Vollbrand; die beiden Männer starben trotz Reanimationsversuchen vor Ort. Rund 15 Bewohnerinnen und Bewohner wurden unverletzt evakuiert, das Feuer griff nicht auf weitere Wohnungen über. Die Kantonspolizei Aargau geht nach ersten Erkenntnissen von einer technischen Brandursache aus, die Ermittlungen laufen.",
+      "sources": [
+        {
+          "name": "SRF: Zwei Menschen sterben bei Wohnungsbrand in Bad Zurzach",
+          "url": "https://www.srf.ch/news/schweiz/brand-im-aargau-zwei-menschen-sterben-bei-wohnungsbrand-in-bad-zurzach",
+          "published_at": "2026-12-10T11:55:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Blick: Tödlicher Wohnungsbrand in Zurzach AG",
+          "url": "https://www.blick.ch/schweiz/mittelland/aargau/toedlicher-wohnungsbrand-in-zurzach-ag/c0dtl1y",
+          "published_at": "2026-12-10T11:36:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-10-evening/regionen-bad-zurzach-brand-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: generischer Wohnblock bei Nacht mit einem orange leuchtenden Fenster und Rauch, davor ein Feuerwehrfahrzeug.",
+        "caption": "Symbolbild zum Wohnungsbrand im Aargau",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-zh-solarpflicht",
+      "section": "Zürich & Regionen",
+      "headline": "Kanton Zürich: Kommission unterstützt Solarpflicht für grosse Dächer",
+      "summary": "Eine Mehrheit der zuständigen Kommission des Zürcher Kantonsrats unterstützt die Pläne des Regierungsrats für eine Solarpflicht: Bei Dachflächen ab 300 Quadratmetern soll eine Solaranlage bei Neubauten und Dachsanierungen vorgeschrieben werden, bei grossen Fassaden von Neubauten in Industrie- und Gewerbezonen ebenfalls. Zudem soll eine Förderabgabe auf Strom den Ausbau der saisonalen Speicherung von Solarstrom finanzieren. SP, Grüne und GLP befürworten die Vorlage, wobei die SP von einem Kompromiss spricht; FDP und SVP lehnen Pflicht und Abgabe ab und erwägen ein Referendum. Entschieden ist noch nichts: Zuerst muss der Kantonsrat abstimmen, allenfalls folgt eine Volksabstimmung.",
+      "sources": [
+        {
+          "name": "NZZ (Paywall): Der Kanton Zürich ist auf dem Weg zu einer umfassenden Solarpflicht",
+          "url": "https://www.nzz.ch/zuerich/zuerich-plant-solarpflicht-was-hauseigentuemer-jetzt-wissen-muessen-ld.10087675",
+          "published_at": "2026-12-10T16:13:16+01:00",
+          "updated_at": "2026-12-10T16:45:45+01:00"
+        },
+        {
+          "name": "Tages-Anzeiger (Paywall): Umweltkommission will Solarpflicht für grosse Dächer",
+          "url": "https://www.tagesanzeiger.ch/solarpflicht-zuerich-fdp-und-svp-drohen-mit-referendum-407090115597",
+          "published_at": "2026-12-10T15:40:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-10-evening/regionen-zh-solarpflicht-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: grosse Flachdächer generischer Gewerbebauten mit Solarpanels, daneben Speicherbehälter, darüber eine helle Sonne.",
+        "caption": "Symbolbild zur geplanten Zürcher Solarpflicht",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-obwalden-geburtenabteilung",
+      "section": "Zürich & Regionen",
+      "headline": "Zentralschweizer Spitäler teilen Angebote auf – Sarnen verliert Geburtenabteilung",
+      "summary": "Die fünf Spitäler in Luzern, Obwalden und Nidwalden planen ihre Versorgung künftig gemeinsam und legen fest, wo welche Eingriffe angeboten werden. Nidwalden gehört bereits zur Gruppe des Luzerner Kantonsspitals, Obwalden plant den Anschluss. Grösster Einschnitt ist die Schliessung der Geburtenabteilung am Kantonsspital Obwalden in Sarnen, laut Keystone-SDA ab 2029; Vor- und Nachkontrollen sowie Ultraschalluntersuchungen sollen dort weiterhin möglich sein. Ein früherer Anlauf zur Schliessung war 2021 nach grossem Widerstand aufgegeben worden; die Kantone begründen den Schritt mit Fachkräftemangel, Finanzdruck und höherer Qualität durch Bündelung.",
+      "sources": [
+        {
+          "name": "SRF: Kantonsspital Obwalden verliert seine Geburtenabteilung",
+          "url": "https://www.srf.ch/news/schweiz/fuenf-spitaeler-regeln-angebote-kantonsspital-obwalden-verliert-seine-geburtenabteilung",
+          "published_at": "2026-12-10T16:44:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-10-evening/regionen-obwalden-geburtenabteilung-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: leeres Spitalzimmer mit Babybettchen, Bett und Ultraschallgerät, durch das Fenster eine Strasse durch grüne Hügel zu einem entfernten Spital.",
+        "caption": "Symbolbild zur Spitalplanung in der Zentralschweiz",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "gesellschaft-crans-montana-feraud",
+      "section": "Gesellschaft",
+      "headline": "Crans-Montana: Gemeindepräsident Féraud äussert sich erstmals zu den Vorwürfen",
+      "summary": "Nicolas Féraud, Gemeindepräsident von Crans-Montana und einer der Beschuldigten im Strafverfahren zur Brandkatastrophe vom 1. Januar mit 41 Toten, hat in der RTS-Sendung «Temps Présent» erstmals öffentlich Stellung genommen. Den Verdacht der Vetternwirtschaft bezeichnete er als unbegründet und bestritt Verbindungen zu den Betreibern der Bar «Le Constellation»; er glaube nicht, seine Pflichten verletzt zu haben. Im Zentrum der Ermittlungen steht, dass die Bar seit 2019 nicht mehr kontrolliert worden war, obwohl jährliche Inspektionen vorgeschrieben sind; Gemeindemitarbeitende sagen aus, sie hätten auf Personalprobleme hingewiesen. Für Féraud gilt die Unschuldsvermutung, die Justiz klärt die Verantwortlichkeiten.",
+      "sources": [
+        {
+          "name": "SRF: Gemeindepräsident Féraud – Verdacht der Vetternwirtschaft «dumm»",
+          "url": "https://www.srf.ch/news/dialog/crans-montana-gemeindepraesident-feraud-verdacht-der-vetternwirtschaft-dumm",
+          "published_at": "2026-12-10T11:58:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "20 Minuten: Féraud äussert sich zu Vorwürfen",
+          "url": "https://www.20min.ch/story/crans-montana-tragoedie-fast-ein-jahr-spaeter-nicolas-feraud-aeussert-sich-zu-vorwuerfen-103682688",
+          "published_at": "2026-12-10T08:24:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-10-evening/gesellschaft-crans-montana-feraud-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: Mikrofon vor dunklem Hintergrund, daneben ein geschlossenes Dossier und eine erloschene Kerze, im Hintergrund verschneite Berge.",
+        "caption": "Symbolbild zur Aufarbeitung der Brandkatastrophe von Crans-Montana",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "gesellschaft-nasenspray-impfstoff",
+      "section": "Gesellschaft",
+      "headline": "Wissenschaft: Basler Forschende testen Covid-Impfstoff als Nasenspray",
+      "summary": "Am Departement Biomedizin der Universität Basel wird ein Covid-Impfstoff entwickelt, der in die Nase gesprüht wird und direkt in der Schleimhaut eine Immunantwort auslösen soll. Ziel ist, nicht nur schwere Verläufe zu verhindern, sondern auch Ansteckungen und die Weitergabe des Virus zu bremsen, was die bisherigen Impfstoffe kaum leisten. Im Tierversuch mit Hamstern steckte ein geimpftes, infiziertes Tier seine Artgenossen im Käfig nicht mehr an, weil es weniger Virus bildete. Ob der Impfstoff beim Menschen wirkt, ist offen: Als Nächstes wären Sicherheits- und danach Wirksamkeitsstudien nötig.",
+      "sources": [
+        {
+          "name": "SRF Wissen: Neuer Corona-Impfstoff aus Basel – als Nasenspray",
+          "url": "https://www.srf.ch/wissen/gesundheit/getestet-an-hamstern-neuer-corona-impfstoff-aus-basel-als-nasenspray",
+          "published_at": "2026-12-10T11:37:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-10-evening/gesellschaft-nasenspray-impfstoff-1024-r01.jpg",
+        "alt": "KI-generiertes symbolisches Bild im fotorealistischen Stil (keine Aufnahme des Ereignisses): weisse Nasenspray-Flasche auf einem Laborbanktisch, im Hintergrund unscharfe Glasfläschchen und eine Pipette.",
+        "caption": "Symbolbild zur Impfstoff-Forschung in Basel",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "verkehr-astra-festtage",
+      "section": "Verkehr & Wetter",
+      "headline": "Astra erwartet über die Festtage viel Stau auf den Ferienrouten",
+      "summary": "Das Bundesamt für Strassen (Astra) rechnet zwischen Weihnachten und Neujahr mit erhöhtem Stauaufkommen, vor allem auf den Routen in die Wintersportorte. Betroffen sind laut Prognose insbesondere die A1, A2, A3, A9 und A13, der Raum Gotthard, die San-Bernardino-Route zwischen Sargans und Rothenbrunnen sowie die Strecken ins Berner Oberland und ins Wallis. Ab Neujahr wird bis etwa am 3. Januar 2027 starker Rückreiseverkehr erwartet. Das Astra empfiehlt, auch bei Stau auf der Autobahn zu bleiben und nicht über Dörfer auszuweichen.",
+      "sources": [
+        {
+          "name": "Astra: Verkehrsprognose Weihnachtsferien 2026/27",
+          "url": "https://www.astra.admin.ch/de/newnsb/VlnpGtItgDya",
+          "published_at": null,
+          "updated_at": null
+        },
+        {
+          "name": "Tages-Anzeiger (Paywall): Wo über die Festtage auf den Strassen Geduld gefragt ist",
+          "url": "https://www.tagesanzeiger.ch/stau-ueber-die-festtage-astra-warnt-vor-gotthard-und-a13-586719167534",
+          "published_at": "2026-12-10T12:32:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-10-evening/verkehr-astra-festtage-1024-r01.jpg",
+        "alt": "KI-generiertes symbolisches Bild im fotorealistischen Stil (keine Aufnahme des Ereignisses): Kolonne generischer Autos mit Rücklichtern auf einer verschneiten Alpenautobahn in der Dämmerung, umgeben von Bergen und Tannen.",
+        "caption": "Symbolbild zum Reiseverkehr über die Festtage",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-unihockey-halbfinal",
+      "section": "Sport",
+      "headline": "Unihockey-WM: Schweiz nach Verlängerung im Halbfinal",
+      "summary": "Die Schweizer Unihockey-Nationalmannschaft hat an der WM im finnischen Tampere den Viertelfinal gegen die Slowakei mit 3:2 nach Verlängerung gewonnen. Matteo Steiner erzielte in der 8. Minute der Verlängerung den Siegtreffer, nachdem die Slowakei zweimal ausgeglichen hatte. Damit steht die Schweiz erstmals seit vier Jahren wieder in einem WM-Halbfinal. Dort trifft sie am Samstag auf Schweden oder Norwegen.",
+      "sources": [
+        {
+          "name": "SRF Sport: Steiner schiesst die Schweiz in den Halbfinal",
+          "url": "https://www.srf.ch/sport/mehr-sport/unihockey/unihockey-wm-in-tampere-steiner-schiesst-die-schweiz-in-den-halbfinal",
+          "published_at": "2026-12-10T17:43:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-10-evening/sport-unihockey-halbfinal-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: Unihockeystock und gelochter Ball vor einem kleinen Tor in einer Sporthalle.",
+        "caption": "Symbolbild zum WM-Viertelfinal im Unihockey",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    }
+  ],
+  "handoff": {
+    "edition_id": "2026-12-10-evening",
+    "revision": 1,
+    "research_completed_at": "2026-12-10T17:55:00+01:00",
+    "ready_at": "2026-12-10T17:59:31+01:00",
+    "content_hash": "sha256:2fe834439ff0afe477b9b322de6ffd4205274deb77758735d4086cd51fd62ad9",
+    "image_rights": {
+      "politik-lohnschutz-nationalrat": {
+        "rights": "ai_generated_own"
+      },
+      "politik-personalbudget-moratorium": {
+        "rights": "ai_generated_own"
+      },
+      "politik-dittli-strafuntersuchung": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-snb-leitzins": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-cyberangriffe-rhb-laederach": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-bad-zurzach-brand": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-zh-solarpflicht": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-obwalden-geburtenabteilung": {
+        "rights": "ai_generated_own"
+      },
+      "gesellschaft-crans-montana-feraud": {
+        "rights": "ai_generated_own"
+      },
+      "gesellschaft-nasenspray-impfstoff": {
+        "rights": "ai_generated_own"
+      },
+      "verkehr-astra-festtage": {
+        "rights": "ai_generated_own"
+      },
+      "sport-unihockey-halbfinal": {
+        "rights": "ai_generated_own"
+      }
+    },
+    "media": {
+      "politik-lohnschutz-nationalrat": {
+        "path": "media/politik-lohnschutz-nationalrat-1024-r01.jpg",
+        "sha256": "85d30b0d268a68d16436941a56ddfa9100ceb1687524e88068e65615c8296b95",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-10T17:59:31+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-10T17:56:51+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/e5b653cf502184e055c68adcd4eb5f5a6ff816e2cb99b752ffb633648a48804f.jpg",
+        "original_sha256": "e5b653cf502184e055c68adcd4eb5f5a6ff816e2cb99b752ffb633648a48804f",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A large semicircular parliament chamber seen from above with rows of empty desks, a balance scale in the foreground holding a small stack of coins on one side and a hard hat and a briefcase on the other, a long hourglass beside it, navy, deep red and sand tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-personalbudget-moratorium": {
+        "path": "media/politik-personalbudget-moratorium-1024-r01.jpg",
+        "sha256": "28ad92f9973ccbc15b90a8d584f215f6cae35a70dec54055bd42d09c929099f6",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-10T17:59:31+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-10T17:56:49+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/806d06bf7aa8a3a26d09832fef6157d23587075e081436943ea888bdeae53e5c.jpg",
+        "original_sha256": "806d06bf7aa8a3a26d09832fef6157d23587075e081436943ea888bdeae53e5c",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A row of identical office desks with empty chairs inside a government administration building, a large padlock resting on a closed money box in the foreground, a calendar with four blank pages fanned out, grey, teal and muted gold tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-dittli-strafuntersuchung": {
+        "path": "media/politik-dittli-strafuntersuchung-1024-r01.jpg",
+        "sha256": "364a0a73b2bce1f1b701556cbaa9a148ede4b05f0933a5a53d0d4b2255b58a56",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-10T17:59:31+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-10T17:57:00+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/b5cf567fcb9d5eaf6aa66533351aa6478e403ae1c201f1c4b36161c4f822a99b.jpg",
+        "original_sha256": "b5cf567fcb9d5eaf6aa66533351aa6478e403ae1c201f1c4b36161c4f822a99b",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A stack of closed legal file folders tied with ribbon on a wooden desk, next to it a bunch of grapes and a single wine glass, a magnifying glass lying on top of the folders, muted burgundy, beige and slate tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-snb-leitzins": {
+        "path": "media/wirtschaft-snb-leitzins-1024-r01.jpg",
+        "sha256": "89708a2eec16c3637e36d73b90cf0a7b054f7ee5addca4d2534e46e8a910a640",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-10T17:59:31+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-10T17:57:02+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/9b6ff3495b4e3c70011029bcfd0b9532bcf17685cd929cff0ea9076b00a9207f.jpg",
+        "original_sha256": "9b6ff3495b4e3c70011029bcfd0b9532bcf17685cd929cff0ea9076b00a9207f",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A large stylized dial gauge with its needle resting at the lowest position, coins stacked beside it, a wavy line chart rising softly in the background, a small lightning-shaped energy symbol, calm red, white and dark grey tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-cyberangriffe-rhb-laederach": {
+        "path": "media/wirtschaft-cyberangriffe-rhb-laederach-1024-r01.jpg",
+        "sha256": "b8374a3e7dfd3fbe0fc0a6de18d394053b865d1cd130ff73aea401f849741705",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-10T17:59:31+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-10T17:57:13+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/778076f0ea88df18a0a9d319aaf7a870f6d755b99113657b670e1be5d349b987.jpg",
+        "original_sha256": "778076f0ea88df18a0a9d319aaf7a870f6d755b99113657b670e1be5d349b987",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A laptop showing an abstract ticket booking interface with a cracked padlock icon, beside it a small red mountain train toy and an open gift box of chocolate pieces, abstract warning triangle shapes floating around, dark navy, red and brown tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-bad-zurzach-brand": {
+        "path": "media/regionen-bad-zurzach-brand-1024-r01.jpg",
+        "sha256": "543e657bd66b07a6db8c99fe6f889b29b7cd40b83e4764808203e9a49ab35ec1",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-10T17:59:31+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-10T17:57:09+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/660c9704d760f533aac5eb446c7d40b6b7b55b344eb62c882979c3c55b800f64.jpg",
+        "original_sha256": "660c9704d760f533aac5eb446c7d40b6b7b55b344eb62c882979c3c55b800f64",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A generic multi-storey apartment block silhouette at night with one window glowing orange and thin smoke rising, a fire engine shape with blue light parked in front, dark blue, orange and grey tones, calm and respectful mood. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-zh-solarpflicht": {
+        "path": "media/regionen-zh-solarpflicht-1024-r01.jpg",
+        "sha256": "002f7be516627439fa8cef972a27b53fa88e2cd0176378744632f299a6e54039",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-10T17:59:31+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-10T17:57:24+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/feb8a0499bec4e9d848dfc1128ef79ddf7ac2d22c8cb5be5fa9977ec272debb8.jpg",
+        "original_sha256": "feb8a0499bec4e9d848dfc1128ef79ddf7ac2d22c8cb5be5fa9977ec272debb8",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. Large flat rooftops of generic commercial buildings covered with rows of solar panels under a bright sky, a stylized storage tank and a battery-like cylinder next to them, sun rays, soft blue, green and yellow tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-obwalden-geburtenabteilung": {
+        "path": "media/regionen-obwalden-geburtenabteilung-1024-r01.jpg",
+        "sha256": "4d6d96df7278819bf389e3ddf30f921303046a75f5bc01a77a96afa4ba42eca5",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-10T17:59:31+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-10T17:57:29+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/a9dcdbc335050a6e79355423de95131f737025ace0b46121363642ba9399ca71.jpg",
+        "original_sha256": "a9dcdbc335050a6e79355423de95131f737025ace0b46121363642ba9399ca71",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. An empty hospital maternity room with a small baby crib and a neatly made bed, a stethoscope and an ultrasound device on a side table, a winding road leading to a distant hospital building through green hills, soft pastel blue and mint tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "gesellschaft-crans-montana-feraud": {
+        "path": "media/gesellschaft-crans-montana-feraud-1024-r01.jpg",
+        "sha256": "27098f783ec6eaeb5a124d781396aea385fc457b4b6d1b43a281fde518a2f725",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-10T17:59:31+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-10T17:57:35+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/cb8575a295566fe9bd22b4dde4c541462a51b10a5f4ce2663e605770b85e1483.jpg",
+        "original_sha256": "cb8575a295566fe9bd22b4dde4c541462a51b10a5f4ce2663e605770b85e1483",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A microphone on a stand in front of a dark studio background, beside it a closed dossier and an extinguished candle, snowy mountain silhouettes faintly in the background, subdued grey, blue and warm amber tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "gesellschaft-nasenspray-impfstoff": {
+        "path": "media/gesellschaft-nasenspray-impfstoff-1024-r01.jpg",
+        "sha256": "f90e696c722a1f68e8cf18e54d9b7b73cef6c4db29c3812bb9e5108a7b9b2305",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-10T17:59:31+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-10T17:57:41+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/1ea8033f8df353abd4f67914aa0f5f3272c4c90261a8a2d705fe217ee3662e7f.jpg",
+        "original_sha256": "1ea8033f8df353abd4f67914aa0f5f3272c4c90261a8a2d705fe217ee3662e7f",
+        "reused": false,
+        "style": "photo-like realistic",
+        "prompt": "Realistic photo-like symbolic image, natural light, high detail, shallow depth of field. A small white nasal spray bottle standing upright on a clean laboratory bench, blurred glass vials and a pipette in the background, cool blue and white tones, clinical and calm atmosphere. No people, no hands, no faces, no text, no labels, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "verkehr-astra-festtage": {
+        "path": "media/verkehr-astra-festtage-1024-r01.jpg",
+        "sha256": "70780bad747acee82e3a15ed80d6a2db7ec92bfea33bab999cc524d83dd4f711",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-10T17:59:31+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-10T17:57:49+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/4044b27ba522aaa560d63c3d6b0dba738e746ffa481e5e8ea082db15abfb26ae.jpg",
+        "original_sha256": "4044b27ba522aaa560d63c3d6b0dba738e746ffa481e5e8ea082db15abfb26ae",
+        "reused": false,
+        "style": "photo-like realistic",
+        "prompt": "Realistic photo-like symbolic image, natural light, high detail, shallow depth of field. A long queue of generic cars with red tail lights on a snowy alpine motorway at dusk, snow-covered mountains and fir trees on both sides, no tunnel portal, no road signs, unrecognisable vehicles, soft winter light. No people, no text, no letters, no numbers, no license plates, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-unihockey-halbfinal": {
+        "path": "media/sport-unihockey-halbfinal-1024-r01.jpg",
+        "sha256": "983a20c3cfebae1f710c8d15256dacd117f1be82ced6066afd06b010f9d85c4b",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-10T17:59:31+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-10T17:57:53+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/b62f41fe41eeb1911fcf34a0019eaca37280bebd82118cc6f5427e47c1cb6e5a.jpg",
+        "original_sha256": "b62f41fe41eeb1911fcf34a0019eaca37280bebd82118cc6f5427e47c1cb6e5a",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A floorball stick and a white perforated plastic ball lying in front of a small floorball goal with a net, on an indoor sports hall floor with bright arena lights, red and white tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      }
+    }
+  }
+}
