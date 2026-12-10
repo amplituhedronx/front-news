@@ -1,0 +1,621 @@
+{
+  "schema_version": "1.0",
+  "edition": "morning",
+  "published_at": "2026-12-10T06:52:10+01:00",
+  "language": "de-CH",
+  "publish": true,
+  "items": [
+    {
+      "id": "politik-departementsverteilung",
+      "section": "Politik",
+      "headline": "Bundesrat verteilt die Departemente neu – offene Frage um das Justizdepartement",
+      "summary": "Nach der Wahl von Marco Chiesa entscheidet der Bundesrat laut Blick voraussichtlich am Donnerstag oder spätestens am Freitag über die Verteilung der Departemente. Frei wird das Wirtschaftsdepartement des abtretenden Guy Parmelin; Justizminister Beat Jans (SP) wird ein Interesse an einem Wechsel dorthin nachgesagt, Verteidigungsminister Martin Pfister will sein Departement behalten. Die SVP hatte vor der Wahl angekündigt, Verantwortung im Justiz- und Polizeidepartement mit dem Asylbereich übernehmen zu wollen; gemäss Blick, der sich auf mehrere Quellen beruft, soll Chiesa selbst in den Hearings jedoch zurückhaltend gewesen sein. Chiesa sagte öffentlich, er übernehme jedes Departement und bringe seine Wünsche im Gremium ein, das gemeinsam entscheidet.",
+      "sources": [
+        {
+          "name": "SRF: Welches Departement bekommt Marco Chiesa? Eine Auslegeordnung",
+          "url": "https://www.srf.ch/news/schweiz/departementsverteilung-welches-departement-bekommt-marco-chiesa-eine-auslegeordnung",
+          "published_at": "2026-12-09T23:35:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Blick: Chiesa will von der Asylpolitik nichts wissen",
+          "url": "https://www.blick.ch/politik/bundesrat/chiesa-will-von-der-asylpolitik-nichts-wissen/trpys5p",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-10-morning/politik-departementsverteilung-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: ovaler Sitzungstisch mit sieben leeren Stühlen und sieben farbigen Mappen in der Mitte.",
+        "caption": "Symbolbild zur Departementsverteilung im Bundesrat",
+        "credit": "Front News",
+        "status": "ready"
+      },
+      "lead": true
+    },
+    {
+      "id": "wirtschaft-abacus-cyberangriff",
+      "section": "Wirtschaft",
+      "headline": "Softwarefirma Abacus meldet KI-gestützten Cyberangriff",
+      "summary": "Der Ostschweizer Softwarehersteller Abacus Research ist nach eigenen Angaben Ziel eines andauernden, KI-unterstützten Cyberangriffs. Das Unternehmen hat mehrere interne Server vom Netz getrennt und wehrt sich mit externen Spezialisten; das Bundesamt für Cybersicherheit und der Eidgenössische Datenschutzbeauftragte wurden informiert, eine Strafanzeige ist in Vorbereitung. Die ERP-Software selbst ist laut Abacus nicht betroffen, nicht verfügbar sind derzeit aber die E-Business- und EDI-Dienste für den elektronischen Dokumentenaustausch zwischen Geschäftspartnern. Ob Daten abgeflossen sind, ist offen; das Unternehmen hat für Donnerstag weitere Informationen angekündigt.",
+      "sources": [
+        {
+          "name": "20 Minuten: Server vom Netz – KI-Cyberattacke auf Schweizer Softwarefirma",
+          "url": "https://www.20min.ch/story/abacus-research-ag-server-vom-netz-ki-cyberattacke-auf-schweizer-softwarefirma-103682405",
+          "published_at": "2026-12-09T18:45:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Netzwoche: Abacus Research kämpft gegen KI-gestützten Cyberangriff",
+          "url": "https://www.netzwoche.ch/news/2026-12-09/abacus-research-kaempft-gegen-ki-gestuetzten-cyberangriff",
+          "published_at": "2026-12-09T17:51:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-10-morning/wirtschaft-abacus-cyberangriff-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: Serverschrank mit ausgesteckten Kabeln, Schutzschild- und Warnsymbolen.",
+        "caption": "Symbolbild zum Cyberangriff auf einen Softwareanbieter",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wirtschaft-jungfraubahn-schilthornbahn",
+      "section": "Wirtschaft",
+      "headline": "Jungfraubahn erhält über drei Viertel der Schilthornbahn-Aktien",
+      "summary": "Im öffentlichen Kaufangebot der Jungfraubahn Holding für die Schilthornbahn AG sind bis zum Fristende am Mittwochmittag über drei Viertel des Aktienkapitals angedient worden. Geboten werden 1800 Franken pro Namenaktie; nun läuft eine Nachfrist bis zum 18. Dezember, der Vollzug ist für den 22. Dezember geplant. Anschliessend soll eine Kapitalerhöhung die Liquidität der Schilthornbahn stärken, wobei die Jungfraubahn nicht ausgeübte Bezugsrechte übernimmt. Die Schilthornbahn soll als Tochtergesellschaft operativ eigenständig bleiben; ihr Verwaltungsrat hatte die Annahme des Angebots empfohlen.",
+      "sources": [
+        {
+          "name": "Jungfraubahn Holding: Ad-hoc-Mitteilung zum Kaufangebot für die Schilthornbahn",
+          "url": "https://www.jungfrau.ch/de-ch/unternehmen/news/der-jungfraubahn-holding-ag-wurden-ueber-drei-viertel-des-aktienkapitals-der-schilthornbahn-ag-angedient/",
+          "published_at": null,
+          "updated_at": null
+        },
+        {
+          "name": "cash/AWP: Jungfraubahn hält über 75 Prozent an Schilthornbahn",
+          "url": "https://www.cash.ch/news/jungfraubahn-halt-uber-75-prozent-an-schilthornbahn-991747",
+          "published_at": "2026-12-09T19:24:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-10-morning/wirtschaft-jungfraubahn-schilthornbahn-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: zwei rote Seilbahnkabinen an sich kreuzenden Seilen über verschneiten Berggipfeln.",
+        "caption": "Symbolbild zur Übernahme der Schilthornbahn",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wirtschaft-denner-fuehrung",
+      "section": "Wirtschaft",
+      "headline": "Michel Gruber wird definitiv Denner-Chef, Mario Irminger Präsident",
+      "summary": "Der Migros-Discounter Denner hat nach rund sieben Monaten wieder einen definitiven Chef: Interims-CEO Michel Gruber übernimmt die Führung dauerhaft. Gruber hatte die operative Leitung Ende April übernommen, nachdem Torsten Friedrich das Unternehmen nach gut einem Jahr verlassen hatte; zuvor war er Verwaltungsratspräsident. Neuer Präsident wird ab 1. Januar 2027 Migros-Chef Mario Irminger, der Denner von 2011 bis 2023 als CEO führte und sein Amt bei der Migros im Sommer 2027 abgibt. Im Verwaltungsrat tritt zudem Christian Biland Ende Jahr zurück, Migros-Finanzchefin Isabelle Zimmermann wird Vizepräsidentin.",
+      "sources": [
+        {
+          "name": "20 Minuten: Denner hat nach sieben Monaten wieder einen definitiven Chef",
+          "url": "https://www.20min.ch/story/michel-gruber-denner-hat-nach-sieben-monaten-wieder-einen-definitiven-chef-103682388",
+          "published_at": "2026-12-09T17:48:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Blick: Michel Gruber wird neuer CEO von Denner – Irminger VR-Präsident",
+          "url": "https://www.blick.ch/wirtschaft/michel-gruber-wird-neuer-ceo-von-denner-irminger-vr-praesident/tc1tqbv",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-10-morning/wirtschaft-denner-fuehrung-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: Regal mit neutralen Produkten, Einkaufskorb und ein leerer Bürostuhl an einem Schreibtisch.",
+        "caption": "Symbolbild zum Führungswechsel im Detailhandel",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-zh7-auktion",
+      "section": "Zürich & Regionen",
+      "headline": "Kanton Zürich versteigert erstmals das Kontrollschild «ZH 7»",
+      "summary": "Das Zürcher Strassenverkehrsamt versteigert seit Donnerstag, 7 Uhr, das Kontrollschild «ZH 7», die tiefste Nummer in der Zürcher Auktionsgeschichte. Die Online-Auktion dauert bis Mittwoch, 16. Dezember; der Startpreis liegt bei 10'000 Franken. Bisher war «ZH 11» die tiefste versteigerte Nummer, sie erzielte im Dezember 2025 262'000 Franken, den Rekord hält «ZH 24» mit 299'000 Franken. Die wöchentlichen Schilderauktionen bringen dem Kanton laut Sicherheitsdirektion jährlich rund 5 Millionen Franken ein.",
+      "sources": [
+        {
+          "name": "Kanton Zürich: «ZH 7» – erstmals wird ein einstelliges Kontrollschild versteigert",
+          "url": "https://www.zh.ch/de/news-uebersicht/medienmitteilungen/2026/12/zh-7-erstmals-wird-ein-einstelliges-zuercher-kontrollschild-versteigert.html",
+          "published_at": null,
+          "updated_at": null
+        },
+        {
+          "name": "swissinfo/Keystone-SDA: Kanton Zürich versteigert erstmals einstelliges Kontrollschild",
+          "url": "https://www.swissinfo.ch/ger/kanton-z%C3%BCrich-versteigert-erstmals-einstelliges-kontrollschild/92511234",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-10-morning/regionen-zh7-auktion-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: Auktionshammer neben einem leeren weissen Kontrollschild mit Geschenkschleife.",
+        "caption": "Symbolbild zur Kontrollschild-Auktion",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-dielsdorf-e-roller",
+      "section": "Zürich & Regionen",
+      "headline": "Dielsdorf: 14-Jähriger stürzt mit E-Roller und wird von Bus erfasst",
+      "summary": "In Dielsdorf ist am Mittwochnachmittag ein 14-Jähriger mit seinem E-Roller auf der Regensbergstrasse gestürzt und von einem entgegenkommenden Linienbus erfasst worden. Der Jugendliche erlitt laut Kantonspolizei Zürich schwere Beinverletzungen und wurde ins Spital gebracht, der 44-jährige Buschauffeur blieb unverletzt. Die Unfallursache ist unklar und wird von Kantonspolizei und Staatsanwaltschaft Winterthur/Unterland untersucht. Die Strasse war bis gegen 19 Uhr gesperrt; die Polizei sucht Zeugen.",
+      "sources": [
+        {
+          "name": "Kantonspolizei Zürich: E-Roller-Lenker gestürzt und von Linienbus erfasst",
+          "url": "https://www.zh.ch/de/news-uebersicht/medienmitteilungen/2026/12/261209x_dielsdorf_e_roller_bus.html",
+          "published_at": null,
+          "updated_at": null
+        },
+        {
+          "name": "swissinfo/Keystone-SDA: E-Roller-Fahrer bei Unfall mit Bus in Dielsdorf schwer verletzt",
+          "url": "https://www.swissinfo.ch/ger/e-roller-fahrer-bei-unfall-mit-bus-in-dielsdorf-schwer-verletzt/92516276",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-10-morning/regionen-dielsdorf-e-roller-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: kurvige Landstrasse zwischen Rebbergen, ein liegender E-Roller, ein Bus am Strassenrand und ein Warndreieck.",
+        "caption": "Symbolbild zum Verkehrsunfall mit einem E-Roller",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-quaggamuschel",
+      "section": "Zürich & Regionen",
+      "headline": "Quaggamuschel breitet sich in weiteren Freiburger Seen aus",
+      "summary": "Die invasive Quaggamuschel ist im Kanton Freiburg neu im unteren Teil des Greyerzersees sowie im Pérolles- und im Schiffenensee nachgewiesen worden. Bisher war sie im Kanton nur im Murten- und im Neuenburgersee bekannt. Die Muschel hat kaum Fressfeinde, bildet stellenweise dichte Teppiche und beeinträchtigt so Ökosysteme und Anlagen. Das kantonale Umweltamt ruft zur Prävention auf, da Larven ausserhalb des Wassers bis zu 48 Stunden überleben und über ungereinigte Boote und Ausrüstung verschleppt werden können.",
+      "sources": [
+        {
+          "name": "swissinfo/Keystone-SDA: Invasive Quaggamuschel breitet sich in Freiburger Seen aus",
+          "url": "https://www.swissinfo.ch/ger/invasive-quaggamuschel-breitet-sich-in-freiburger-seen-aus/92511868",
+          "published_at": "2026-12-09T11:05:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Staat Freiburg: La moule quagga désormais présente dans les lacs de la Gruyère, de Pérolles et Schiffenen (FR)",
+          "url": "https://www.fr.ch/dime/sen/actualites/la-moule-quagga-desormais-presente-dans-les-lacs-de-la-gruyere-de-perolles-et-schiffenen",
+          "published_at": "2026-12-09T10:01:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-10-morning/regionen-quaggamuschel-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: Seegrund mit einem dichten Teppich kleiner Muscheln, darüber ein Bootsrumpf.",
+        "caption": "Symbolbild zur Ausbreitung der Quaggamuschel",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "gesellschaft-usz-accela",
+      "section": "Gesellschaft",
+      "headline": "Universitätsspital Zürich bestrahlt weltweit ersten Patienten mit neuem System",
+      "summary": "Das Universitätsspital Zürich hat am Mittwoch zeitgleich mit dem Maastro-Zentrum in Maastricht weltweit erstmals einen Patienten mit dem neuen Bestrahlungssystem Accela von Siemens Healthineers behandelt. Laut USZ dauert die eigentliche Bestrahlung meist weniger als eine Minute; in einer internationalen Planungsstudie zu Lungenmetastasen sank die Bestrahlungszeit von durchschnittlich 164 auf 40 Sekunden. Weil sich der Tumor in der kurzen Zeit kaum bewegt, kann das Bestrahlungsfeld kleiner gehalten werden, was laut Spital die Belastung für umliegendes Gewebe um rund ein Drittel senkt. Rund die Hälfte aller Krebspatientinnen und -patienten wird im Verlauf der Erkrankung bestrahlt.",
+      "sources": [
+        {
+          "name": "USZ: Premiere – erster Patient weltweit mit dem Accela-Bestrahlungssystem behandelt",
+          "url": "https://www.usz.ch/premiere-usz-behandelt-ersten-patienten-weltweit-mit-dem-neuen-accela-bestrahlungssystem/",
+          "published_at": null,
+          "updated_at": null
+        },
+        {
+          "name": "Blick: Krebsbestrahlung in weniger als einer Minute am USZ",
+          "url": "https://www.blick.ch/schweiz/accela-am-usz-schnellere-strahlentherapie-bei-krebs/nlx5t7c",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-10-morning/gesellschaft-usz-accela-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: Linearbeschleuniger für die Strahlentherapie mit leerer Behandlungsliege und Stoppuhr-Symbol.",
+        "caption": "Symbolbild zur schnelleren Strahlentherapie",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "gesellschaft-christbaeume-hitze",
+      "section": "Gesellschaft",
+      "headline": "Hitzesommer setzt Schweizer Christbaumkulturen zu",
+      "summary": "Die Hitze und Trockenheit im Sommer haben in Schweizer Tannenkulturen deutliche Schäden hinterlassen, wie RTS und SRF berichten. Auf einem Hof im waadtländischen Thierrens sind laut dem Produzenten fast 98 Prozent der 2025 gepflanzten Jungtannen eingegangen; die Folgen würden sich erst in rund acht Jahren beim Verkauf zeigen. Die rund 500 Schweizer Produzenten decken knapp die Hälfte der Nachfrage, der Rest wird vor allem aus Norddeutschland und Dänemark importiert. Ein Branchenbericht der SDA von Anfang Dezember kam dagegen zum Schluss, dass die Trockenheit insgesamt keine längerfristigen Auswirkungen auf die Schweizer Christbaumbranche haben dürfte.",
+      "sources": [
+        {
+          "name": "SRF/RTS: Schweizer Tannenbäume haben unter der Sommerhitze gelitten",
+          "url": "https://www.srf.ch/news/dialog/mehr-importe-noetig-schweizer-tannenbaeume-haben-unter-der-sommerhitze-gelitten",
+          "published_at": "2026-12-09T23:50:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "plattformj/SDA: So sind die Schweizer Christbäume durch die Trockenperiode gekommen",
+          "url": "https://www.plattformj.ch/artikel/249094/",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-10-morning/gesellschaft-christbaeume-hitze-1024-r01.jpg",
+        "alt": "KI-generiertes, fotorealistisch wirkendes Symbolbild: Reihen junger Tannen auf einer Plantage, viele davon braun und vertrocknet; keine Aufnahme eines realen Ortes.",
+        "caption": "Symbolbild zu Hitzeschäden in Christbaumkulturen",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wetter-lawinengefahr",
+      "section": "Verkehr & Wetter",
+      "headline": "Grosse Lawinengefahr in Teilen der Zentralschweiz und des Berner Oberlands",
+      "summary": "Das WSL-Institut für Schnee- und Lawinenforschung SLF hat für mehrere Regionen vom Berner Oberland über die Zentralschweiz bis nach Glarus die Lawinengefahrenstufe 4 («gross») von 5 ausgerufen, gültig bis Donnerstag, 17 Uhr. Betroffen sind vor allem West- über Nord- bis Südosthänge oberhalb von 2200 Metern; Grund sind viel Neuschnee und vom Nordwestwind verfrachteter Triebschnee auf einer ungünstigen Altschneedecke. Erwartet werden zahlreiche spontane Lawinen, Wintersportlern wird empfohlen, auf geöffneten Pisten zu bleiben. Die Schneewarnung des Bundes der Stufe 3 oberhalb von 1400 Metern gilt bis in die Nacht auf Samstag.",
+      "sources": [
+        {
+          "name": "Naturgefahrenportal des Bundes: Aktuelle Warnungen (Lawinen, Schnee)",
+          "url": "https://www.naturgefahren.ch/",
+          "published_at": null,
+          "updated_at": "2026-12-10T06:05:00+01:00"
+        },
+        {
+          "name": "Blick: Neuschnee sorgt für grosse Lawinengefahr in Teilen der Alpen",
+          "url": "https://www.blick.ch/schweiz/meteo-schweiz-warnt-bis-zu-40-zentimeter-neuschnee-in-den-alpen/460mb0g",
+          "published_at": "2026-12-09T10:59:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-10-morning/wetter-lawinengefahr-1024-r01.jpg",
+        "alt": "KI-generiertes, fotorealistisch wirkendes Symbolbild: steile, tief verschneite Berghänge mit Wechten unter grauem Himmel; keine Aufnahme eines realen Ortes.",
+        "caption": "Symbolbild zur Lawinengefahr in den Alpen",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "verkehr-nightjet-amsterdam",
+      "section": "Verkehr & Wetter",
+      "headline": "Neuer Nightjet fährt jetzt auch zwischen Zürich und Amsterdam",
+      "summary": "SBB, ÖBB, DB und NS setzen seit dem 9. Dezember den Nachtzug Nightjet der neuen Generation auch auf der Linie Zürich–Basel–Amsterdam ein; die erste Fahrt in der Gegenrichtung startet am 10. Dezember. Nach Hamburg und Wien ist es die dritte Nachtzuglinie ab Zürich mit dem neuen Rollmaterial. Die Züge bieten unter anderem Mini-Kabinen für Alleinreisende, fest montierte Betten sowie Schlafwagenabteile mit eigenem WC und Dusche. Mitgeführte IC-Sitzwagen dienen zudem als späte beziehungsweise frühe Verbindung zwischen der Schweiz und Süd- sowie Westdeutschland.",
+      "sources": [
+        {
+          "name": "SBB News: Nightjet der neuen Generation zwischen Zürich und Amsterdam im Einsatz",
+          "url": "https://news.sbb.ch/de/01a23b99-97c9-76c2-9154-7f8f183d44c2/nightjet-der-neuen-generation-zwischen-zuerich-und-amsterdam-im-einsatz",
+          "published_at": null,
+          "updated_at": null
+        },
+        {
+          "name": "watson: Der neue Nightjet der SBB fährt nun auch nach Amsterdam",
+          "url": "https://www.watson.ch/schweiz/oev/532097103-der-neue-nightjet-der-sbb-faehrt-nun-auch-nach-amsterdam",
+          "published_at": "2026-12-09T14:47:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-10-morning/verkehr-nightjet-amsterdam-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: moderner Nachtzug mit beleuchteten Abteilfenstern unter Mondsichel und Sternen.",
+        "caption": "Symbolbild zum Nachtzug nach Amsterdam",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-unihockey-viertelfinal",
+      "section": "Sport",
+      "headline": "Unihockey-WM: Schweiz trifft im Viertelfinal auf die Slowakei",
+      "summary": "Die Schweizer Unihockey-Nationalmannschaft spielt an der WM im finnischen Tampere am Donnerstag um 15.30 Uhr im Viertelfinal gegen die Slowakei. Die Slowaken setzten sich in der Zwischenrunde mit 6:3 gegen Estland durch. Die Schweiz gilt als Favoritin; für die Slowakei war der Viertelfinal bei bisher elf WM-Teilnahmen jeweils Endstation. Das letzte WM-Duell vor zwei Jahren gewann die Schweiz im Spiel um Platz 5 mit 6:3.",
+      "sources": [
+        {
+          "name": "SRF Sport: Unihockey-Nati trifft auf die Slowakei",
+          "url": "https://www.srf.ch/sport/mehr-sport/weitere-sport-news-unihockey-nati-trifft-auf-die-slowakei",
+          "published_at": "2026-12-09T13:51:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "unihockey.ch: Sensationelle Slowenen – die Viertelfinal-Paarungen",
+          "url": "https://unihockey.ch/nationalteams/mnner-a/news/sensationelle-slowenen-28786/",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-10-morning/sport-unihockey-viertelfinal-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: Unihockeystock und Lochball vor einem kleinen Tor in einer Sporthalle.",
+        "caption": "Symbolbild zur Unihockey-WM",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    }
+  ],
+  "handoff": {
+    "edition_id": "2026-12-10-morning",
+    "revision": 1,
+    "research_completed_at": "2026-12-10T06:49:00+01:00",
+    "ready_at": "2026-12-10T06:52:10+01:00",
+    "content_hash": "sha256:6b3f17ff74591609f73620e44e62d7321265cd0e65f714b38f9d8492f03fa2b6",
+    "image_rights": {
+      "politik-departementsverteilung": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-abacus-cyberangriff": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-jungfraubahn-schilthornbahn": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-denner-fuehrung": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-zh7-auktion": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-dielsdorf-e-roller": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-quaggamuschel": {
+        "rights": "ai_generated_own"
+      },
+      "gesellschaft-usz-accela": {
+        "rights": "ai_generated_own"
+      },
+      "gesellschaft-christbaeume-hitze": {
+        "rights": "ai_generated_own"
+      },
+      "wetter-lawinengefahr": {
+        "rights": "ai_generated_own"
+      },
+      "verkehr-nightjet-amsterdam": {
+        "rights": "ai_generated_own"
+      },
+      "sport-unihockey-viertelfinal": {
+        "rights": "ai_generated_own"
+      }
+    },
+    "media": {
+      "politik-departementsverteilung": {
+        "path": "media/politik-departementsverteilung-1024-r01.jpg",
+        "sha256": "ab6aeba75e116cd4405a58d21f7f26d1fefb4018e0366d7b38eaa7578eb64f60",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-10T06:52:09+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-10T06:49:40+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/63857fb5289689fccc27476b8b449a3d1f0f9ceb455c0e8566d52421d65d20a1.jpg",
+        "original_sha256": "63857fb5289689fccc27476b8b449a3d1f0f9ceb455c0e8566d52421d65d20a1",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. Seven empty high-backed chairs around an oval wooden government meeting table, seen from above, with seven closed folders of different colors lying in the middle as if about to be distributed, warm beige, deep red and navy tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-abacus-cyberangriff": {
+        "path": "media/wirtschaft-abacus-cyberangriff-1024-r01.jpg",
+        "sha256": "d9d98fa93a5bb4b6b9d484770e1ebfc8fa2d67b3f8327dcff1bc1d30404b1a69",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-10T06:52:09+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-10T06:49:43+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/8d056478021f1d59235d46dc920fddb1c2bfc682f1aeb89ee566efc88061998c.jpg",
+        "original_sha256": "8d056478021f1d59235d46dc920fddb1c2bfc682f1aeb89ee566efc88061998c",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A server rack with several network cables unplugged and hanging loose, a shield symbol and abstract warning triangle shapes glowing around it, a few small document icons stuck between two computers, dark navy, teal and orange tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-jungfraubahn-schilthornbahn": {
+        "path": "media/wirtschaft-jungfraubahn-schilthornbahn-1024-r01.jpg",
+        "sha256": "a9e79808d154f6b25d4debd47928e9647a2e707ef256542df18ffa27ffda3836",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-10T06:52:09+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-10T06:49:51+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/ea15adb9142313548e7be50ae8eb220700df12cf438c59e3565550522667cc86.jpg",
+        "original_sha256": "ea15adb9142313548e7be50ae8eb220700df12cf438c59e3565550522667cc86",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. Two generic red aerial cable cars on separate cables approaching each other above stylized snowy alpine peaks, abstract handshake-like connection of the two cables, clear blue sky, white and red tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-denner-fuehrung": {
+        "path": "media/wirtschaft-denner-fuehrung-1024-r01.jpg",
+        "sha256": "dc70ea84d78b51313e2d4a2a796e9a28e039e4f74b9e44b3e1ae051ec5def8da",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-10T06:52:09+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-10T06:49:53+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/0cfca2069ca33a6d96202b9778e6f28f6d8e3dc30e243ad7513e8ca71d5a85dc.jpg",
+        "original_sha256": "0cfca2069ca33a6d96202b9778e6f28f6d8e3dc30e243ad7513e8ca71d5a85dc",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A generic discount supermarket shelf with simple unbranded products and a shopping basket in the foreground, an empty office chair and a nameplate-shaped blank card on a desk to the side, red, white and grey tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-zh7-auktion": {
+        "path": "media/regionen-zh7-auktion-1024-r01.jpg",
+        "sha256": "f05769bf89c7745ecaf4b06bd7a2efcd93cdb0b063d4542079a8a81a52f10973",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-10T06:52:09+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-10T06:50:00+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/ac98b8fcf99db7482d5b04dc798cfcfd45778a915a987f845f1dd4e238a30509.jpg",
+        "original_sha256": "ac98b8fcf99db7482d5b04dc798cfcfd45778a915a987f845f1dd4e238a30509",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. An auctioneer's wooden gavel lying next to a blank white rectangular car licence plate without any characters, a small gift ribbon around the plate, festive warm background with subtle snowflakes. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-dielsdorf-e-roller": {
+        "path": "media/regionen-dielsdorf-e-roller-1024-r01.jpg",
+        "sha256": "21ad9231fa25041671d08653dfa1de14d7dd418d958d21b32bd19d05bd017fff",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-10T06:52:10+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-10T06:50:04+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/b06626130e77677ab53beb95193f3b0c117d0b0c5adddc9fd2f6d1a10cc2fd4c.jpg",
+        "original_sha256": "b06626130e77677ab53beb95193f3b0c117d0b0c5adddc9fd2f6d1a10cc2fd4c",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A winding rural road curve on a hillside with vineyards, an electric kick scooter lying on the roadside and a generic public bus stopped at the edge, a yellow warning triangle on the asphalt, muted grey, green and amber tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-quaggamuschel": {
+        "path": "media/regionen-quaggamuschel-1024-r01.jpg",
+        "sha256": "b3516a51ecdfc848e587661f6664fbba2d187bbec9137e2abcb76db18e282297",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-10T06:52:10+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-10T06:50:16+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/b25f164e630cbe6e2c0267587d0f8b7b5490958780fffcda2a07bc1aeebd1928.jpg",
+        "original_sha256": "b25f164e630cbe6e2c0267587d0f8b7b5490958780fffcda2a07bc1aeebd1928",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. Underwater cross-section of a freshwater lake with a dense carpet of small striped mussels covering stones and a pipe on the lake bed, a small boat hull and a cleaning brush seen above the water surface, blue and sand tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "gesellschaft-usz-accela": {
+        "path": "media/gesellschaft-usz-accela-1024-r01.jpg",
+        "sha256": "927d65f1184661fe46fbec1c783a08039c84e897638c21c54c84d00d5afe77fc",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-10T06:52:10+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-10T06:50:17+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/de97f05e7d08c63cba52c22f097f34221d27dd619ffdddcb679c766592e9824c.jpg",
+        "original_sha256": "de97f05e7d08c63cba52c22f097f34221d27dd619ffdddcb679c766592e9824c",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A modern radiotherapy linear accelerator with a rotating gantry around an empty patient treatment couch in a bright clinical room, a stopwatch icon floating nearby, soft white, light blue and teal tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "gesellschaft-christbaeume-hitze": {
+        "path": "media/gesellschaft-christbaeume-hitze-1024-r01.jpg",
+        "sha256": "5e05aa3ac9184932a02f651338e5263b4f47315f5f98dc4589297f4667cae9c7",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-10T06:52:10+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-10T06:50:25+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/4d18bf2ef8979d3c287ba943c80f1c2d7fda4eabd79e791d23abe353e60802e0.jpg",
+        "original_sha256": "4d18bf2ef8979d3c287ba943c80f1c2d7fda4eabd79e791d23abe353e60802e0",
+        "reused": false,
+        "style": "photo-like illustration",
+        "prompt": "Photorealistic symbolic stock-style photo, natural light. Rows of young Nordmann fir saplings on a generic Christmas tree plantation, many of the small trees dried out and brownish next to a few green ones, dry grassy soil, overcast late-autumn light, shallow depth of field. No people, no faces, no animals, no text, no letters, no numbers, no logos, no recognisable landmarks.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wetter-lawinengefahr": {
+        "path": "media/wetter-lawinengefahr-1024-r01.jpg",
+        "sha256": "5ed7b75b5353a2edfb30c0fa7edde623c4903a2d28868b7b4f2b44735bdbefbe",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-10T06:52:10+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-10T06:50:29+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/ffc2368394320607c0a0cbd6be5a9e34285e207eab234c4c4650ec1681480fe8.jpg",
+        "original_sha256": "ffc2368394320607c0a0cbd6be5a9e34285e207eab234c4c4650ec1681480fe8",
+        "reused": false,
+        "style": "photo-like illustration",
+        "prompt": "Photorealistic symbolic stock-style photo, natural light. Generic steep high-alpine mountain slopes deeply covered in fresh snow with wind-blown cornices and snow drifts along a ridge, a small powder snow slide on a distant slope, grey overcast sky with light snowfall, no ski lifts, no buildings. No people, no faces, no animals, no text, no letters, no numbers, no logos, no recognisable landmarks.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "verkehr-nightjet-amsterdam": {
+        "path": "media/verkehr-nightjet-amsterdam-1024-r01.jpg",
+        "sha256": "9e2ea19154ca182269a074ade2faf9266cc842cc01bc5558e71f82fe2eeba478",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-10T06:52:10+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-10T06:50:36+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/dd696aec6dbe87ad8f8a3305160a3d42e4d0ed486c9e935a3cfc3f7e85e608eb.jpg",
+        "original_sha256": "dd696aec6dbe87ad8f8a3305160a3d42e4d0ed486c9e935a3cfc3f7e85e608eb",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A modern night train with sleeping cars travelling at night through a flat landscape, a crescent moon and stars above, small lit compartment windows showing a made-up bed in one cabin, deep blue and warm yellow tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-unihockey-viertelfinal": {
+        "path": "media/sport-unihockey-viertelfinal-1024-r01.jpg",
+        "sha256": "bce8dc9eaf3b979e41f38921c5f3ac42da78a4788c6e7acfe1d75d0c8c47c2cf",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-10T06:52:10+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-10T06:50:38+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/7fed0f107fc0a7eea5b32fe1267b792b45ee22c689fbf395bdbb3ee661e2b07d.jpg",
+        "original_sha256": "7fed0f107fc0a7eea5b32fe1267b792b45ee22c689fbf395bdbb3ee661e2b07d",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A floorball stick and a white perforated plastic ball on an indoor sports hall floor next to a small low floorball goal, arena lights in the background, red and white tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      }
+    }
+  }
+}
