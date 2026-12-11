@@ -1,0 +1,621 @@
+{
+  "schema_version": "1.0",
+  "edition": "morning",
+  "published_at": "2026-12-11T06:55:25+01:00",
+  "language": "de-CH",
+  "publish": true,
+  "items": [
+    {
+      "id": "politik-departementsverteilung",
+      "section": "Politik",
+      "headline": "Departementsverteilung: Chiesa übernimmt das Wirtschaftsdepartement, Jans bleibt Justizminister",
+      "summary": "Der Bundesrat hat am Donnerstagabend in seiner künftigen Zusammensetzung die Departemente verteilt: Der neu gewählte SVP-Bundesrat Marco Chiesa übernimmt ab Januar 2027 das Departement für Wirtschaft, Bildung und Forschung (WBF) von Guy Parmelin. Alle bisherigen Mitglieder behalten ihre Departemente, womit Beat Jans (SP) weiterhin für Justiz, Asyl und Migration zuständig ist. Der Bundesrat schrieb, er habe verschiedene Optionen vertieft geprüft und sich «für Stabilität entschieden»; ein Wechsel von Jans ins WBF war im Vorfeld diskutiert worden. Wirtschaftsverbände begrüssten, dass das WBF in bürgerlicher Hand bleibt, während Vertreterinnen und Vertreter der SP und des Mieterverbands den Entscheid kritisierten.",
+      "sources": [
+        {
+          "name": "NZZ (Paywall): Marco Chiesa wird neuer Wirtschaftsminister",
+          "url": "https://www.nzz.ch/schweiz/marco-chiesa-wird-wirtschaftsminister-ld.10088883",
+          "published_at": "2026-12-10T20:47:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "20 Minuten: Chiesa übernimmt das Wirtschaftsdepartement von Parmelin",
+          "url": "https://www.20min.ch/story/bundesrat-chiesa-uebernimmt-das-wirtschaftsdepartement-von-parmelin-103683066",
+          "published_at": "2026-12-10T19:47:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-11-morning/politik-departementsverteilung-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: ovaler Sitzungstisch mit sieben leeren Stühlen und sieben farbigen Mappen in einem Sitzungszimmer.",
+        "caption": "Symbolbild zur Verteilung der Departemente im Bundesrat",
+        "credit": "Front News",
+        "status": "ready"
+      },
+      "lead": true
+    },
+    {
+      "id": "politik-budget-2027",
+      "section": "Politik",
+      "headline": "Budget 2027: Nationalratskommission findet Kompromiss",
+      "summary": "Die Finanzkommission des Nationalrats beantragt mit 14 zu 7 Stimmen bei 4 Enthaltungen, den Voranschlag 2027 in der zweiten Lesung anzunehmen. Der Nationalrat hatte das Budget in der ersten Lesung mit den Stimmen von SVP, SP und Grünen abgelehnt, der Ständerat hatte ihm nach Anpassungen ohne Gegenstimme zugestimmt. Die Kommission folgt weitgehend dem Ständerat, etwa bei mehr Geld für Landwirtschaft, Rüstung und regionalen Personenverkehr, verlangt aber zusätzlich unter anderem 1 Million Franken für die Gleichstellung, 2 Millionen für das Programm Digisanté und 3 Millionen für den Weinbau. Gegen den Kompromiss liegen Minderheitsanträge vor; mit einer Einigung liesse sich ein Übergangsbudget vermeiden.",
+      "sources": [
+        {
+          "name": "Parlament.ch (SDA): Kompromiss-Antrag kann das Budget 2027 auf die Beine bringen",
+          "url": "https://www.parlament.ch/de/services/news/Seiten/2026/20261210194127489194158159026_bsd139.aspx",
+          "published_at": "2026-12-10T19:41:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Tages-Anzeiger (Paywall): Linke einigen sich mit Mitte und FDP auf Budget 2027",
+          "url": "https://www.tagesanzeiger.ch/budget-2027-finanzkommission-einigt-sich-mit-14-zu-7-889768518807",
+          "published_at": "2026-12-10T19:59:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-11-morning/politik-budget-2027-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: Waage mit Münzstapeln, umgeben von Symbolen für Landwirtschaft, Regionalzug, Weinbau und Verteidigung.",
+        "caption": "Symbolbild zum Bundesbudget 2027",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "politik-huber-ruecktritt",
+      "section": "Politik",
+      "headline": "SVP Aargau fordert Rücktritt von Nationalrat Alois Huber",
+      "summary": "Die SVP des Kantons Aargau hat ihrem Nationalrat Alois Huber das Vertrauen entzogen und ihn aufgefordert, per Ende der Wintersession 2026 zurückzutreten. Laut Mitteilung der Partei wurde Huber seit 2021 mehrfach betrieben, insgesamt um über 1,4 Millionen Franken, vor allem wegen Steuerschulden und AHV-Beiträgen; zudem habe er jahrelang keine Steuererklärung eingereicht. Einen Grossteil der Schulden hat er laut Partei inzwischen beglichen, weitere Steuerrechnungen seien aber offen. Die Partei hält fest, dass sie einen Rücktritt nicht erzwingen kann; der Entscheid liegt bei Huber.",
+      "sources": [
+        {
+          "name": "SRF: SVP Aargau fordert Nationalrat Alois Huber zum Rücktritt auf",
+          "url": "https://www.srf.ch/news/schweiz/steuerschulden-und-ahv-svp-aargau-fordert-nationalrat-alois-huber-zum-ruecktritt-auf",
+          "published_at": null,
+          "updated_at": null
+        },
+        {
+          "name": "Blick: SVP Aargau entzieht Nationalrat Alois Huber das Vertrauen",
+          "url": "https://www.blick.ch/schweiz/mittelland/aargau/svp-aargau-fordert-ruecktritt-von-nationalrat-alois-huber/fzzt6rb",
+          "published_at": "2026-12-10T22:28:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-11-morning/politik-huber-ruecktritt-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: leerer Parlamentssitz mit Mikrofon, daneben ein Stapel Briefe und Rechnungen sowie eine geschlossene Mappe.",
+        "caption": "Symbolbild zur Rücktrittsforderung der SVP Aargau",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wirtschaft-medikamentenpreise",
+      "section": "Wirtschaft",
+      "headline": "Medikamentenpreise: Bundesrat dürfte Bericht mit 60 Empfehlungen verabschieden",
+      "summary": "Der Bundesrat dürfte am Freitag einen Bericht einer Arbeitsgruppe unter Leitung des Berner Gesundheitsdirektors Pierre Alain Schnegg verabschieden, der 60 Empfehlungen zu den Medikamentenpreisen enthält. Hintergrund ist die Politik von US-Präsident Donald Trump, der die Preise neuer Medikamente in den USA an jene anderer wohlhabender Länder, darunter die Schweiz, koppeln will; die Pharmabranche fordert deshalb höhere Preise für innovative Medikamente in der Schweiz. Vorgeschlagen wird unter anderem ein degressives Preismodell mit höheren Anfangspreisen, die später ausgeglichen werden, sowie tiefere Preise für Medikamente mit abgelaufenem Patent. Gegen Letzteres wehrt sich der Generika-Verband; offen ist, wie stark sich Änderungen auf die Krankenkassenprämien auswirken würden.",
+      "sources": [
+        {
+          "name": "SRF: Höhere Medikamentenpreise – diese Massnahmen liegen auf dem Tisch",
+          "url": "https://www.srf.ch/news/schweiz/druck-aus-den-usa-hoehere-medikamentenpreise-diese-massnahmen-liegen-auf-dem-tisch",
+          "published_at": null,
+          "updated_at": null
+        },
+        {
+          "name": "NZZ (Paywall): Was setzt der Bundesrat Trumps Forderungen entgegen?",
+          "url": "https://www.nzz.ch/wirtschaft/was-setzt-der-bundesrat-trumps-forderungen-entgegen-um-den-pharmastandort-schweiz-zu-retten-ld.10088372",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-11-morning/wirtschaft-medikamentenpreise-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: Tablettenpackungen und Medikamentenfläschchen neben einer Wippe mit Münzen und einer Karte ohne Beschriftung.",
+        "caption": "Symbolbild zu den Medikamentenpreisen",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wirtschaft-air-mountain",
+      "section": "Wirtschaft",
+      "headline": "Walliser Airline Air Mountain ist definitiv konkurs",
+      "summary": "Die Fluggesellschaft Air Mountain mit Sitz am Flughafen Sitten ist definitiv konkurs, nachdem das Bundesgericht ihren Rekurs abgewiesen hat. Das Bezirksgericht Sitten hatte Ende Mai wegen Überschuldung den Konkurs eröffnet; die Schulden belaufen sich laut Berichten auf 1,6 Millionen Franken. Die 2020 gegründete Airline flog mit zwei achtplätzigen Propellerflugzeugen Ferienziele in Frankreich, auf Korsika und in Italien an; als Gründe für die Probleme werden fehlende Ersatzteile, hohe Wartungskosten und gestiegene Kerosinpreise genannt. Die Gesellschaft wird liquidiert, die Flugzeuge dürften vom Konkursamt verkauft werden.",
+      "sources": [
+        {
+          "name": "20 Minuten: Walliser Airline stellt Flugbetrieb endgültig ein",
+          "url": "https://www.20min.ch/story/air-mountain-schweizer-airline-stellt-flugbetrieb-endgueltig-ein-103683042",
+          "published_at": "2026-12-10T18:16:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Blick: Schweizer Mini-Airline bleibt für immer am Boden",
+          "url": "https://www.blick.ch/wirtschaft/schweizer-mini-airline-geht-wegen-16-mio-schulden-in-konkurs/qzhcc5d",
+          "published_at": "2026-12-10T17:07:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-11-morning/wirtschaft-air-mountain-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration: kleines zweimotoriges Propellerflugzeug auf einem leeren Flugfeld vor Bergen, daneben ein Zaun mit Vorhängeschloss.",
+        "caption": "Symbolbild zum Konkurs einer Regionalairline",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wirtschaft-zahnradbahn-automatisch",
+      "section": "Wirtschaft",
+      "headline": "Rheineck–Walzenhausen: Zahnradbahn soll ab 2028 ohne Lokführer fahren",
+      "summary": "Die Appenzeller Bahnen und Stadler haben den neuen Triebwagen für die knapp zwei Kilometer lange Zahnradbahn von Rheineck SG nach Walzenhausen AR vorgestellt. Ab 2028 soll das Fahrzeug vollautomatisch und ohne Lokführer verkehren; Radar und Kameras sollen Hindernisse erkennen, eine Betriebszentrale kann aus der Ferne eingreifen. Anders als bei führerlosen Metros verläuft die Strecke durch frei zugängliches, steiles Gelände und quert mehrere Strassen. Ab 2027 werden Gleise und Haltestellen erneuert, Testfahrten sind ab dem dritten Quartal geplant.",
+      "sources": [
+        {
+          "name": "Blick: Stadler Rail bringt erste Zahnradbahn ohne Lokführer",
+          "url": "https://www.blick.ch/wirtschaft/stadler-rail-bringt-erste-zahnradbahn-ohne-lokfuehrer/dqp2902",
+          "published_at": "2026-12-10T19:28:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Stadler: Präsentation Fahrzeug für vollautomatisierten Betrieb (Medienmitteilung)",
+          "url": "https://www.stadlerrail.com/de/medien/medienmitteilungen/praesentation-neues-fahrzeug-fuer-vollautomatisierten-betrieb",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-11-morning/wirtschaft-zahnradbahn-automatisch-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: kurzer moderner Triebwagen auf einer steilen Zahnradstrecke an einem grünen Hang, mit Radar- und Kamerasymbolen, darunter ein See.",
+        "caption": "Symbolbild zur automatisierten Zahnradbahn",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-a15-oberlandautobahn",
+      "section": "Zürich & Regionen",
+      "headline": "Oberlandautobahn: Astra verfolgt zwei Tunnelvarianten ohne Anschluss Wetzikon",
+      "summary": "Das Bundesamt für Strassen (Astra) will die rund zehn Kilometer lange Lücke der A15 zwischen Uster-Ost und dem Betzholzkreisel in Hinwil mit einem Tunnel schliessen. Von vier untersuchten Varianten bleiben «Tunnel tief» und «Tunnel tief lang» in der engeren Wahl; das bisherige Richtplanprojekt und ein Anschluss Wetzikon werden in Absprache mit Kanton und Gemeinden nicht weiterverfolgt. Laut Astra haben Sondierbohrungen gezeigt, dass eine direkte Linienführung mit den Anforderungen an Grundwasser- und Moorschutz vereinbar ist; bei der langen Variante würde die Strasse nahezu vollständig unterirdisch verlaufen. Der definitive Variantenentscheid soll nach einem vertieften Vergleich im Jahr 2027 fallen.",
+      "sources": [
+        {
+          "name": "Astra: A15 Lückenschliessung – zwei Tunnelvarianten ohne Anschluss Wetzikon (Medienmitteilung)",
+          "url": "https://www.astra.admin.ch/de/a15-lueckenschliessung-oberlandautobahn-astra-verfolgt-zwei-tunnelvarianten-ohne-anschluss-wetzikon-weiter-de",
+          "published_at": null,
+          "updated_at": null
+        },
+        {
+          "name": "Tages-Anzeiger (Paywall): Der Bund streicht den Anschluss Wetzikon",
+          "url": "https://www.tagesanzeiger.ch/oberland-autobahn-astra-prueft-zwei-tunnelvarianten-407899732786",
+          "published_at": "2026-12-10T19:13:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-11-morning/regionen-a15-oberlandautobahn-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: Querschnitt durch eine grüne Hügellandschaft mit Dörfern, darunter ein langer Strassentunnel durch Gesteins- und Grundwasserschichten.",
+        "caption": "Symbolbild zur Lückenschliessung der Oberlandautobahn",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-epi-urteil",
+      "section": "Zürich & Regionen",
+      "headline": "Verbrühter Heimbewohner: Zwei Betreuerinnen bedingt verurteilt",
+      "summary": "Das Bezirksgericht Zürich hat zwei Pflegerinnen wegen fahrlässiger schwerer Körperverletzung zu je neun Monaten Freiheitsstrafe bedingt bei zwei Jahren Probezeit verurteilt. Im August 2023 hatte ein schwer behinderter Bewohner des Wohnwerks der Epilepsie-Klinik Zürich in zu heissem Badewasser Verbrühungen zweiten Grades an 28 Prozent des Körpers erlitten und musste mehrmals operiert werden. Laut Anklage war die Wassertemperatur vor dem Bad nicht kontrolliert worden; die Verteidigung hatte Freisprüche verlangt. Das Gericht auferlegte den beiden Frauen auch die Verfahrenskosten.",
+      "sources": [
+        {
+          "name": "NZZ (Paywall): In einer Zürcher Klinik erleidet ein Behinderter schwerste Verbrennungen",
+          "url": "https://www.nzz.ch/zuerich/schwerste-verbrennungen-in-zuercher-klinik-prozess-gegen-pflegerinnen-ld.10087278",
+          "published_at": "2026-12-11T05:01:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Tages-Anzeiger (Paywall): Zwei Betreuerinnen erhalten neun Monate bedingt",
+          "url": "https://www.tagesanzeiger.ch/epi-wohnwerk-zuerich-9-monate-bedingt-fuer-betreuerinnen-429309879586",
+          "published_at": "2026-12-10T20:12:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-11-morning/regionen-epi-urteil-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: Richterhammer auf einem Pult neben einem Badethermometer und einem Temperaturregler, im Hintergrund eine Waage.",
+        "caption": "Symbolbild zum Urteil des Bezirksgerichts Zürich",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "gesellschaft-moretti-haftbefehl",
+      "section": "Gesellschaft",
+      "headline": "Crans-Montana: Haftbefehl gegen Barbetreiber für den Fall seiner Freilassung",
+      "summary": "Die Walliser Staatsanwaltschaft hat gegen Jacques Moretti, Betreiber der Bar «Le Constellation» in Crans-Montana, einen Haftbefehl für den Fall erlassen, dass er auf freien Fuss gesetzt wird. Generalstaatsanwältin Beatrice Pilloud bestätigte gegenüber Keystone-SDA, dass der Haftbefehl bereits vor einiger Zeit ausgestellt worden sei; laut der italienischen Agentur Ansa geht die Staatsanwaltschaft von gestiegener Fluchtgefahr aus. Moretti ist im Zusammenhang mit der Brandkatastrophe, bei der 41 Menschen starben und 115 verletzt wurden, unter anderem wegen fahrlässiger Tötung beschuldigt. Er sitzt seit August wegen eines anderen Vorwurfs in Haft; es gilt die Unschuldsvermutung.",
+      "sources": [
+        {
+          "name": "swissinfo.ch (Keystone-SDA): Haftbefehl gegen Jacques Moretti für den Fall seiner Freilassung",
+          "url": "https://www.swissinfo.ch/ger/haftbefehl-gegen-jacques-moretti-f%c3%bcr-den-fall-seiner-freilassung/92524234",
+          "published_at": "2026-12-10T22:15:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Tages-Anzeiger: Haftbefehl gegen Jacques Moretti",
+          "url": "https://www.tagesanzeiger.ch/jacques-moretti-haftbefehl-im-wallis-fuer-den-freilassungsfall-304445665774",
+          "published_at": "2026-12-10T22:48:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-11-morning/gesellschaft-moretti-haftbefehl-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: amtliches Dokument mit Wachssiegel und Füllfeder auf einem dunklen Pult, daneben alte Schlüssel, im Hintergrund ein vergittertes Fenster.",
+        "caption": "Symbolbild zum Haftbefehl der Walliser Staatsanwaltschaft",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wetter-neuschnee-alpennordhang",
+      "section": "Verkehr & Wetter",
+      "headline": "Nochmals Neuschnee am Alpennordhang, am Samstag sonniger",
+      "summary": "Laut MeteoSchweiz bringt eine kräftige Nordwestströmung am Freitag am Alpennordhang nochmals teils ergiebigen Niederschlag, die Schneefallgrenze sinkt bis am Abend von 1100 auf rund 600 Meter. Bis Samstagmorgen werden oberhalb von 1200 Metern am Alpennordhang und in Nordbünden 10 bis 30, gebietsweise bis 40 Zentimeter Neuschnee erwartet; in den Bergen weht starker bis stürmischer Nordwestwind. Am Samstag wird es von Westen her zunehmend sonnig. Am Sonntag folgt bereits der nächste Niederschlag mit einer Schneefallgrenze um 1100 bis 1500 Meter.",
+      "sources": [
+        {
+          "name": "MeteoSchweiz: Wetterprognose Deutschschweiz",
+          "url": "https://www.meteoschweiz.admin.ch/",
+          "published_at": null,
+          "updated_at": "2026-12-11T04:34:00+01:00"
+        },
+        {
+          "name": "MeteoSchweiz-Blog: Viel Neuschnee in den Bergen",
+          "url": "https://www.meteoschweiz.admin.ch/ueber-uns/meteoschweiz-blog/de/2026/12/viel-neuschnee-in-den-bergen.html",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-11-morning/wetter-neuschnee-alpennordhang-1024-r01.jpg",
+        "alt": "KI-generiertes, fotorealistisches Symbolbild: verschneiter Bergwald mit tief verschneiten Tannen bei leichtem Schneefall und tiefen Wolken.",
+        "caption": "Symbolbild zum Neuschnee in den Bergen",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-eishockey-schweden",
+      "section": "Sport",
+      "headline": "Eishockey: Schweiz schlägt Schweden zum Auftakt des Heimturniers 5:2",
+      "summary": "Die Schweizer Eishockey-Nationalmannschaft ist mit einem 5:2-Sieg gegen Schweden in das Turnier der Euro Hockey Tour in Zürich gestartet. Damien Riat und Verteidiger Michael Fora sorgten kurz vor Spielmitte innert zwei Minuten für eine 2:0-Führung. Es war der erste Schweizer Sieg gegen Schweden an der Euro Hockey Tour nach regulärer Spielzeit; zuvor hatte die Schweiz sechsmal in Folge gegen Schweden verloren. Am Samstag um 18 Uhr trifft das Team von Headcoach Jan Cadieux auf Finnland.",
+      "sources": [
+        {
+          "name": "SRF Sport: Nati belohnt sich für starken Auftritt mit Sieg gegen Schweden",
+          "url": "https://www.srf.ch/sport/eishockey/nationalmannschaft/euro-hockey-tour-in-zuerich-nati-belohnt-sich-fuer-starken-auftritt-mit-sieg-gegen-schweden",
+          "published_at": null,
+          "updated_at": null
+        },
+        {
+          "name": "Blick: Der Nati gelingt die Revanche gegen Schweden",
+          "url": "https://www.blick.ch/sport/eishockey/nati/die-schweiz-schlaegt-beim-turnierauftakt-schweden-mit-52/yll7352",
+          "published_at": "2026-12-10T22:22:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-11-morning/sport-eishockey-schweden-1024-r01.jpg",
+        "alt": "KI-generiertes, fotorealistisches Symbolbild: schwarzer Eishockey-Puck auf zerkratztem Eis neben der Schaufel eines Holzstocks, im Hintergrund verschwommene Hallenlichter.",
+        "caption": "Symbolbild zum Eishockey-Länderspiel",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-conference-league",
+      "section": "Sport",
+      "headline": "Conference League: Lugano holt Punkt in Kopenhagen, Thun vor dem Aus",
+      "summary": "Der FC Lugano hat am fünften Spieltag der Conference-League-Ligaphase beim FC Kopenhagen 1:1 gespielt und bleibt auf Kurs für einen Platz in den Top 8, die direkt für den Achtelfinal qualifiziert sind. Die Tessiner gingen früh in Führung, kassierten aber umgehend den Ausgleich. Der FC Thun verlor zu Hause gegen Gent trotz einer 2:0-Führung durch zwei Tore von Nils Reichmuth mit 2:3 und steht nach fünf Spielen bei drei Punkten. Der letzte Spieltag der Ligaphase findet am 17. Dezember statt.",
+      "sources": [
+        {
+          "name": "SRF Sport: Trotz Traumstart – Lugano lässt in Kopenhagen Punkte liegen",
+          "url": "https://www.srf.ch/sport/fussball/conference-league/conference-league-5-runde-trotz-traumstart-lugano-laesst-in-kopenhagen-punkte-liegen",
+          "published_at": null,
+          "updated_at": null
+        },
+        {
+          "name": "Blick: Thun verspielt 2:0-Führung und braucht jetzt ein Wunder",
+          "url": "https://www.blick.ch/sport/fussball/conference-league/thun-verspielt-20-fuehrung-gegen-gent-und-braucht-nun-ein-wunder/f6spbn2",
+          "published_at": "2026-12-10T23:00:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-11-morning/sport-conference-league-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: Fussball auf dem Rasen vor einem Tor unter Flutlicht, daneben eine leere Anzeigetafel und ein kleiner Pokal.",
+        "caption": "Symbolbild zur Conference League",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    }
+  ],
+  "handoff": {
+    "edition_id": "2026-12-11-morning",
+    "revision": 1,
+    "research_completed_at": "2026-12-11T06:53:00+01:00",
+    "ready_at": "2026-12-11T06:55:25+01:00",
+    "content_hash": "sha256:5a4e1b547015c77ae1cf3bb9781cc99b2b03ea9a77472463eaf5a3ee53221147",
+    "image_rights": {
+      "politik-departementsverteilung": {
+        "rights": "ai_generated_own"
+      },
+      "politik-budget-2027": {
+        "rights": "ai_generated_own"
+      },
+      "politik-huber-ruecktritt": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-medikamentenpreise": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-air-mountain": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-zahnradbahn-automatisch": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-a15-oberlandautobahn": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-epi-urteil": {
+        "rights": "ai_generated_own"
+      },
+      "gesellschaft-moretti-haftbefehl": {
+        "rights": "ai_generated_own"
+      },
+      "wetter-neuschnee-alpennordhang": {
+        "rights": "ai_generated_own"
+      },
+      "sport-eishockey-schweden": {
+        "rights": "ai_generated_own"
+      },
+      "sport-conference-league": {
+        "rights": "ai_generated_own"
+      }
+    },
+    "media": {
+      "politik-departementsverteilung": {
+        "path": "media/politik-departementsverteilung-1024-r01.jpg",
+        "sha256": "4dd1627602a235a06e7fcd18421cda0989b4c24dda2cbd968c1e63160b7db94d",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-11T06:55:24+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-11T06:52:56+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/ad1a2d53d9fab64b6bf3bc41a08b159f7007591e65f639312b800c57d3ae6511.jpg",
+        "original_sha256": "ad1a2d53d9fab64b6bf3bc41a08b159f7007591e65f639312b800c57d3ae6511",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. Seven empty office chairs arranged around a large oval wooden conference table in a government meeting room, seven closed folders in different colours lying on the table, one folder being slid toward an empty chair, warm navy, burgundy and sand tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-budget-2027": {
+        "path": "media/politik-budget-2027-1024-r01.jpg",
+        "sha256": "f3908533275e786737a25568c60a1bc61af39a6b0d6b1d04410e00aa0844d062",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-11T06:55:24+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-11T06:52:54+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/dee410b470e7f4deb780aa131737febe0e69387724d7b7e156935c1381dfd51f.jpg",
+        "original_sha256": "dee410b470e7f4deb780aa131737febe0e69387724d7b7e156935c1381dfd51f",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A large balance scale with stacks of coins on both sides, small symbolic icons around it: a wheat sheaf, a regional train, a grape vine and a shield, a document with a paper clip in the foreground, teal, ochre and grey tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-huber-ruecktritt": {
+        "path": "media/politik-huber-ruecktritt-1024-r01.jpg",
+        "sha256": "08fcfeb1039db8cc93a294def081667772b0e38c72a80cc2dbc9738ce6f892cf",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-11T06:55:24+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-11T06:53:04+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/7d8e329eaf167804fb43b3a0e1362feb4d21eb7403488c0cb5aae44fcfb8d938.jpg",
+        "original_sha256": "7d8e329eaf167804fb43b3a0e1362feb4d21eb7403488c0cb5aae44fcfb8d938",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. An empty parliament seat with a microphone on a wooden desk, beside it a tall pile of envelopes and paper bills held by a clip, and a closed tax form folder, muted green, grey and dark red tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-medikamentenpreise": {
+        "path": "media/wirtschaft-medikamentenpreise-1024-r01.jpg",
+        "sha256": "a2a16f19d8a3170b11c00ea56815498f07800462cc15a099b77b937d11221e90",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-11T06:55:25+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-11T06:53:06+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/5a9783ad002a550b78ec128126c2a251c167dcc76ba8fc9cd928cdd871205cd5.jpg",
+        "original_sha256": "5a9783ad002a550b78ec128126c2a251c167dcc76ba8fc9cd928cdd871205cd5",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. Pill blister packs and medicine bottles arranged on a table next to a seesaw balancing a small stack of coins against a health insurance card shape without any writing, soft blue, white and coral tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-air-mountain": {
+        "path": "media/wirtschaft-air-mountain-1024-r01.jpg",
+        "sha256": "9a4d9ea7fdd990d06e69cbebdf28a2e09bc3cd251e5cebccafec1a22616f9e09",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-11T06:55:25+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-11T06:53:18+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/fedd62f86be361a8ccffc672f3a08b9c678321b94b4b5b2f904ffeebaa838545.jpg",
+        "original_sha256": "fedd62f86be361a8ccffc672f3a08b9c678321b94b4b5b2f904ffeebaa838545",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A small twin-engine propeller aircraft parked on an empty regional airfield apron with chocks on its wheels, mountains in the background under a grey sky, a closed padlock symbol hanging from a fence, muted blue, slate and orange tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-zahnradbahn-automatisch": {
+        "path": "media/wirtschaft-zahnradbahn-automatisch-1024-r01.jpg",
+        "sha256": "e6601bb2a350c4326e7ea364bad8f28bcd4505a6fbd6a3a264c77b9aed415028",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-11T06:55:25+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-11T06:53:19+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/c8b2533f653576e422387f9491eff483b9f035d84c43382089188cab46f67b70.jpg",
+        "original_sha256": "c8b2533f653576e422387f9491eff483b9f035d84c43382089188cab46f67b70",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A short modern single-car rack railway vehicle climbing a steep green hillside track with a toothed rack rail, small radar wave symbols and camera icons around the front of the vehicle, a lake in the valley below, fresh green, white and red tones, the driver cab is empty. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-a15-oberlandautobahn": {
+        "path": "media/regionen-a15-oberlandautobahn-1024-r01.jpg",
+        "sha256": "745966382fd1fc76cae6657fc2469e0753ad64a06f59ca3bd53da0a86c197482",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-11T06:55:25+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-11T06:53:34+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/4e0a862312fd980b1e3f0d39d5773d8512c4e0c02e6d882f710acf956a5d3813.jpg",
+        "original_sha256": "4e0a862312fd980b1e3f0d39d5773d8512c4e0c02e6d882f710acf956a5d3813",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. Cross-section view of a rolling green landscape with small villages and a moor on the surface, while underneath a long road tunnel runs deep through layered rock and groundwater layers, two alternative dotted tunnel routes, earthy brown, green and blue tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-epi-urteil": {
+        "path": "media/regionen-epi-urteil-1024-r01.jpg",
+        "sha256": "9b7ecd7d4920279f0b7d782b3d98a5b2d161eae6a56b40e3255cf94334c2e5b7",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-11T06:55:25+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-11T06:53:31+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/d4a7df8dcd3b6049c8850dbbc637811d6ced4e4f6483ce30150a425ad84e19d4.jpg",
+        "original_sha256": "d4a7df8dcd3b6049c8850dbbc637811d6ced4e4f6483ce30150a425ad84e19d4",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A courtroom judge's gavel resting on a wooden desk beside a bathtub thermometer and a water temperature control knob, a soft balance of justice in the background, muted beige, blue and grey tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "gesellschaft-moretti-haftbefehl": {
+        "path": "media/gesellschaft-moretti-haftbefehl-1024-r01.jpg",
+        "sha256": "439e2fc9c3b6c5537fb0a0b2eaf09f37b7e9adb5edacbbcb0b9af419401e6ca2",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-11T06:55:25+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-11T06:53:43+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/05db29f67bd0ccb2ff2f908bf7e633e87cea812367661be81874f79aa97895f7.jpg",
+        "original_sha256": "05db29f67bd0ccb2ff2f908bf7e633e87cea812367661be81874f79aa97895f7",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. An official document with a large wax seal and a pen lying on a dark desk next to an old-fashioned set of keys and a closed barred window in the background, calm dark blue, grey and amber tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wetter-neuschnee-alpennordhang": {
+        "path": "media/wetter-neuschnee-alpennordhang-1024-r01.jpg",
+        "sha256": "93245e77982630b0c44bc37e26bb652a5fa52ddc370bd64cc6b9253211c64d3b",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-11T06:55:25+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-11T06:53:44+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/5566d5a5842b759994be185d71520883e004e748d6f12ad08fc39e700eae5012.jpg",
+        "original_sha256": "5566d5a5842b759994be185d71520883e004e748d6f12ad08fc39e700eae5012",
+        "reused": false,
+        "style": "photo-like",
+        "prompt": "Photorealistic symbolic stock-style photograph, natural light, shallow depth of field. Fresh deep snow covering a generic alpine forest slope with snow-laden fir trees, light snowfall in the air, low clouds hanging over anonymous mountain ridges, soft winter daylight, no buildings, no roads, no vehicles, no people, no text, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-eishockey-schweden": {
+        "path": "media/sport-eishockey-schweden-1024-r01.jpg",
+        "sha256": "fea8fec19936437851ef8fff36d0d235a402b1cc9f07e931c75769ae7bba31d9",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-11T06:55:25+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-11T06:53:55+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/a2eeca7dbe3c99fa04e10de8856ae3ef8810f346f9eca1a9d34a2c4784cc9171.jpg",
+        "original_sha256": "a2eeca7dbe3c99fa04e10de8856ae3ef8810f346f9eca1a9d34a2c4784cc9171",
+        "reused": false,
+        "style": "photo-like",
+        "prompt": "Photorealistic symbolic stock-style photograph, natural light, shallow depth of field. Close-up of a black ice hockey puck lying on freshly scratched white ice next to the blade of a wooden hockey stick, blurred empty arena lights in the background, no people, no players, no text, no logos, no numbers, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-conference-league": {
+        "path": "media/sport-conference-league-1024-r01.jpg",
+        "sha256": "c354d778e5d2052454219c4963b8f7faf5996dff2fbca31abfbe5a0f86c8a8b8",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-11T06:55:25+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-11T06:53:55+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/e154e9279f7b0ffcab501a612eda2cc4aa71533b6bfda2014468669f771d9c61.jpg",
+        "original_sha256": "e154e9279f7b0ffcab501a612eda2cc4aa71533b6bfda2014468669f771d9c61",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A football on a green pitch in front of a goal net at night under floodlights, a large blank scoreboard frame without any digits and a small tournament trophy silhouette in the corner, deep green, black and white tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      }
+    }
+  }
+}
