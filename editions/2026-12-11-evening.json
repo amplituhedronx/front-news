@@ -1,0 +1,627 @@
+{
+  "schema_version": "1.0",
+  "edition": "evening",
+  "published_at": "2026-12-11T17:53:08+01:00",
+  "language": "de-CH",
+  "publish": true,
+  "items": [
+    {
+      "id": "politik-lifesciences",
+      "section": "Politik",
+      "headline": "Medikamentenpreise und Pharmastandort: Bundesrat nimmt 60 Empfehlungen entgegen",
+      "summary": "Der Bundesrat hat am Freitag den Bericht der Arbeitsgruppe Lifesciences-Standort unter Leitung des Berner Gesundheitsdirektors Pierre Alain Schnegg zur Kenntnis genommen. Der über 80-seitige Bericht enthält 60 Empfehlungen in zehn Bereichen, darunter einfachere und digitalisierte Bewilligungen für klinische Studien, einheitliche Standards für Gesundheitsdaten und Massnahmen bei den Medikamentenpreisen; Hintergrund ist auch der Druck der USA, die sich bei Arzneimittelpreisen an Referenzländern wie der Schweiz orientieren wollen. Laut Arbeitsgruppe könnten Mehrkosten für patentgeschützte Medikamente kurz- und mittelfristig im dreistelligen Millionenbereich liegen, längerfristig bei mindestens einer Milliarde Franken. Die Departemente sollen bis Ende Juni 2027 Vorschläge vorlegen; das Innendepartement will Empfehlungen zu den Preisen bereits in laufende Verordnungsrevisionen einfliessen lassen.",
+      "sources": [
+        {
+          "name": "SRF: Bundesrat will Lifesciences-Standort Schweiz stärken",
+          "url": "https://www.srf.ch/news/schweiz/ausbildung-und-forschung-bundesrat-will-lifesciences-standort-schweiz-staerken",
+          "published_at": "2026-12-11T13:34:00+01:00",
+          "updated_at": "2026-12-11T16:35:00+01:00"
+        },
+        {
+          "name": "20 Minuten: Bundesrat will neue Regeln für Medikamentenpreise",
+          "url": "https://www.20min.ch/story/nach-druck-von-trump-baume-schneider-und-schnegg-wollen-regeln-fuer-medikamentenpreise-103683255",
+          "published_at": "2026-12-11T13:32:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "NZZ (Paywall): So will der Bundesrat den Pharmastandort Schweiz retten",
+          "url": "https://www.nzz.ch/wirtschaft/was-setzt-der-bundesrat-trumps-forderungen-entgegen-um-den-pharmastandort-schweiz-zu-retten-ld.10088372",
+          "published_at": "2026-12-11T13:30:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-11-evening/politik-lifesciences-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: Mikroskop, Laborgläser, DNA-Doppelhelix und Tabletten neben einer Waage mit Münzen.",
+        "caption": "Symbolbild zu Pharmastandort und Medikamentenpreisen",
+        "credit": "Front News",
+        "status": "ready"
+      },
+      "lead": true
+    },
+    {
+      "id": "politik-fruchtfolgeflaechen",
+      "section": "Politik",
+      "headline": "Bericht des Bundesrats: Zu wenig Ackerland für Krisenversorgung von neun Millionen Menschen",
+      "summary": "Der heute gesicherte Mindestumfang an sogenannten Fruchtfolgeflächen von 438'460 Hektaren reicht laut einem am Freitag verabschiedeten Bericht des Bundesrats nicht mehr aus, um die rund neun Millionen Einwohnerinnen und Einwohner in einer schweren Mangellage zu ernähren. Grundlage der Berechnung des Bundesamts für Raumentwicklung war eine Versorgung mit 2300 Kilokalorien pro Person und Tag, falls Importe von Nahrungs- und Futtermitteln ausfallen. Vor allem im Mittelland gehe weiterhin Kulturland verloren, Kompensationsflächen fehlten dort fast vollständig. Das Umweltdepartement soll nun ermitteln, wie viele weitere ackerbaulich nutzbare Flächen es gibt, um den entsprechenden Sachplan zu ergänzen; der Bericht geht auf ein Postulat von SVP-Nationalrat Martin Hübscher zurück.",
+      "sources": [
+        {
+          "name": "Nau.ch (Keystone-SDA): Verlust an Kulturland würde in Krisenlagen zu Problem",
+          "url": "https://www.nau.ch/politik/bundeshaus/verlust-an-kulturland-wurde-in-krisenlagen-zu-problem-67214512",
+          "published_at": "2026-12-11T14:26:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "NZZ (Paywall): Die Schweiz hat zu wenig Ackerland für 9 Millionen Menschen",
+          "url": "https://www.nzz.ch/schweiz/die-schweiz-hat-zu-wenig-ackerland-zur-ernaehrung-von-9-millionen-menschen-ld.10090019",
+          "published_at": "2026-12-11T15:35:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-11-evening/politik-fruchtfolgeflaechen-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: Ackerfelder von oben, an deren Rand graue Wohnblöcke vorrücken.",
+        "caption": "Symbolbild zu Fruchtfolgeflächen und Versorgungssicherheit",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "politik-zali",
+      "section": "Politik",
+      "headline": "Tessin: Staatsanwaltschaft will alle drei Verfahren gegen Ex-Staatsrat Claudio Zali einstellen",
+      "summary": "Die Tessiner Staatsanwaltschaft hat den Parteien am Freitag mitgeteilt, dass sie die drei Strafverfahren gegen den früheren Staatsrat Claudio Zali einstellen will. Die Untersuchungen betrafen den Vorwurf des Amtsmissbrauchs und der versuchten Nötigung, mutmassliche Sexualdelikte sowie eine mutmassliche Nötigung aus dem Jahr 2021; das mutmassliche Opfer der Sexualdelikte konstituierte sich laut Staatsanwaltschaft nicht als Privatklägerin. Zali war im Sommer nach Vorwürfen und einer publik gewordenen Tonaufnahme aus der Kantonsregierung zurückgetreten und hat alle Vorwürfe stets bestritten. Die Parteien haben nun zehn Tage Zeit für Beweisanträge.",
+      "sources": [
+        {
+          "name": "SRF: Wende im Fall Zali – Verfahren sollen eingestellt werden",
+          "url": "https://www.srf.ch/news/dialog/tessiner-politaffaere-wende-im-fall-zali-verfahren-sollen-eingestellt-werden",
+          "published_at": "2026-12-11T13:47:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "swissinfo.ch (Keystone-SDA): Tessiner Justiz will Verfahren gegen Claudio Zali einstellen",
+          "url": "https://www.swissinfo.ch/ger/tessiner-justiz-will-verfahren-gegen-claudio-zali-einstellen/92525652",
+          "published_at": "2026-12-11T09:48:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-11-evening/politik-zali-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: verschnürtes Aktenbündel, Richterhammer und Schreibtischlampe.",
+        "caption": "Symbolbild zur Einstellung von Strafverfahren",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "politik-visa-leck",
+      "section": "Politik",
+      "headline": "Sicherheitslücke in Einreisesystemen: Auch Visa-Daten von Bundesrat Cassis waren abrufbar",
+      "summary": "Wegen Schwachstellen in den Pass-, Visa- und Einwanderungssystemen von Nigeria, Äthiopien, Ghana, Sambia, Sri Lanka und Fidschi waren Daten von Millionen Reisenden zugänglich, wie der US-Sicherheitsforscher Eaton Zveare am Donnerstag publik machte. Betroffen sind laut den Berichten zahlreiche Staats- und Regierungsvertreter, darunter Aussenminister Ignazio Cassis, dessen Visa-Antrag für eine Nigeria-Reise im März 2026 einsehbar war. Gemäss Recherchen des Bayerischen Rundfunks enthielten Anträge unter anderem Passnummern, Reisedaten, Telefonnummern und Wohnadressen. Eine Stellungnahme des EDA stand zunächst aus; der Nachrichtendienst des Bundes äussert sich nicht zu Einzelfällen.",
+      "sources": [
+        {
+          "name": "20 Minuten: Sensible Daten von Bundesrat Cassis landen im Netz",
+          "url": "https://www.20min.ch/story/weltweites-datenleck-visa-leck-sensible-daten-von-bundesrat-cassis-landen-im-netz-103683362",
+          "published_at": "2026-12-11T16:11:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Tages-Anzeiger (Paywall): Passdaten von Staatschefs waren offen zugänglich – auch Cassis betroffen",
+          "url": "https://www.tagesanzeiger.ch/ignazio-cassis-passdaten-durch-sicherheitsluecke-einsehbar-547392274216",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-11-evening/politik-visa-leck-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: geöffneter Reisepass, offenes Vorhängeschloss und Datenströme aus einem Laptop.",
+        "caption": "Symbolbild zum Datenleck bei Visa-Anträgen",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wirtschaft-swiss-piloten",
+      "section": "Wirtschaft",
+      "headline": "Swiss und Piloten ohne Einigung: Ab Januar gilt ein vertragsloser Zustand",
+      "summary": "Die Verhandlungen über einen neuen Gesamtarbeitsvertrag zwischen der Swiss und ihrem Cockpitpersonal sind vorerst gescheitert, der bisherige Vertrag läuft Ende Dezember aus. Ab 1. Januar 2027 gilt damit ein vertragsloser Zustand, womit rechtlich auch die Friedenspflicht entfällt; Lohn, Einsatzregeln und Ferien gelten laut der Pilotengewerkschaft Aeropers vorerst weiter. Die Piloten fordern unter anderem mehr Lohn und eine bessere Planbarkeit der Freizeit. Swiss-Chef Jens Fehlinger sagte im SRF-Tagesgespräch, er rechne nicht mit Streiks zu Jahresbeginn, während Aeropers Kampfmassnahmen laut aeroTELEGRAPH nicht ausschliesst.",
+      "sources": [
+        {
+          "name": "SRF: Swiss und Piloten starten vertragslos ins neue Jahr",
+          "url": "https://www.srf.ch/news/wirtschaft/keine-einigung-bei-gav-swiss-und-piloten-starten-vertragslos-ins-neue-jahr",
+          "published_at": "2026-12-11T14:07:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "aeroTELEGRAPH: Swiss steht ab Januar ohne Pilotentarifvertrag da",
+          "url": "https://www.aerotelegraph.com/airlines/swiss-steht-ab-januar-ohne-pilotentarifvertrag-da-streikgefahr-steigt/wtd0qzj",
+          "published_at": "2026-12-11T14:12:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-11-evening/wirtschaft-swiss-piloten-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: leeres Flugzeugcockpit mit zwei Pilotenmützen auf den Sitzen und einem leeren Vertrag auf einem Klemmbrett.",
+        "caption": "Symbolbild zum Arbeitskonflikt im Cockpit",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-zkb-urteil",
+      "section": "Zürich & Regionen",
+      "headline": "ZKB-Erpressungsfall: Bezirksgericht Uster verurteilt Ex-Angestellten zu 30 Monaten",
+      "summary": "Das Bezirksgericht Uster hat am Freitag den 24-jährigen Hauptbeschuldigten im Fall der versuchten Erpressung der Zürcher Kantonalbank zu einer teilbedingten Freiheitsstrafe von 30 Monaten verurteilt, davon sechs Monate unbedingt. Der ehemalige ZKB-Angestellte hatte gestanden, im September 2024 mit der Veröffentlichung von Kundendaten gedroht und 61 Bitcoin, damals rund drei Millionen Franken, gefordert zu haben; die Bank ging nicht darauf ein. Ein Mitbeschuldigter wurde wegen Verletzung des Berufsgeheimnisses zu einer Geldstrafe verurteilt, vom Erpressungsvorwurf aber freigesprochen, ein dritter Mann vollumfänglich. Die Urteile gegen die beiden Mitbeschuldigten sind noch nicht rechtskräftig.",
+      "sources": [
+        {
+          "name": "swissinfo.ch (Keystone-SDA): Bezirksgericht Uster verurteilt zwei Männer im ZKB-Erpressungsfall",
+          "url": "https://www.swissinfo.ch/ger/bezirksgericht-uster-verurteilt-zwei-m%C3%A4nner-im-zkb-erpressungsfall/92529178",
+          "published_at": "2026-12-11T17:39:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "NZZ (Paywall): Ex-Lehrling erpresst Zürcher Kantonalbank mit Kundendaten",
+          "url": "https://www.nzz.ch/zuerich/ex-lehrling-erpresst-zuercher-kantonalbank-mit-kundendaten-3-millionen-gefordert-ld.10089730",
+          "published_at": "2026-12-11T16:58:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-11-evening/regionen-zkb-urteil-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: Richterhammer, Smartphone und Goldmünze vor einer Tresortür.",
+        "caption": "Symbolbild zum Urteil im Erpressungsfall",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-stadtparlament-polizei",
+      "section": "Zürich & Regionen",
+      "headline": "Budget der Stadt Zürich: Stadtpolizei erhält 9 statt 17 neue Stellen und keine Taser",
+      "summary": "Das Zürcher Stadtparlament hat in der Budgetdebatte vom Donnerstag der Stadtpolizei erneut nur 9 der vom Stadtrat beantragten 17 zusätzlichen Stellen bewilligt. SP und GLP setzten diesen seit Jahren üblichen Kompromiss durch; SVP, Mitte und FDP forderten mit Verweis auf Ausschreitungen der letzten Monate alle 17 Stellen, Grüne und AL wollten keine zusätzlichen. Die 34 beantragten Taser lehnte die linke Ratsmehrheit ab, ebenso einen Ausbau der Drohnenflotte; Gummischrot und Tränengas wurden bewilligt. Für Liegenschaftskäufe erhält der Stadtrat 2027 wie beantragt 150 Millionen Franken.",
+      "sources": [
+        {
+          "name": "swissinfo.ch (Keystone-SDA): Zürcher Stadtparlament bewilligt Gummischrot und Tränengas",
+          "url": "https://www.swissinfo.ch/ger/z%c3%bcrcher-stadtpolizei-erh%c3%a4lt-nur-9-statt-17-neue-stellen/92522412",
+          "published_at": "2026-12-10T23:47:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "NZZ (Paywall): Zürcher Stadtparlament genehmigt nur neun Polizeistellen",
+          "url": "https://www.nzz.ch/zuerich/zuerichs-stadtparlament-genehmigt-nur-9-neue-polizeistellen-trotz-krawallen-ld.10089170",
+          "published_at": "2026-12-11T11:11:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-11-evening/regionen-stadtparlament-polizei-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: leerer halbrunder Ratssaal, davor eine Polizeimütze und Budgetordner.",
+        "caption": "Symbolbild zur Budgetdebatte im Zürcher Stadtparlament",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-vd7-auktion",
+      "section": "Zürich & Regionen",
+      "headline": "Auktion im Kanton Waadt: Kontrollschild «VD 7» bei über 460'000 Franken",
+      "summary": "Bei der Versteigerung besonderer Autonummern durch das Waadtländer Strassenverkehrsamt stand das Kontrollschild «VD 7» am Freitagmittag bei rund 463'000 Franken. Damit ist der bisherige Waadtländer Rekord von 122'500 Franken für «VD 1» aus dem Jahr 2009 bereits deutlich übertroffen; auch der Schweizer Rekord von 390'000 Franken für «SO 1» vom vergangenen März liegt darunter. Die Auktion läuft bis Sonntag, 13. Dezember, 22 Uhr, der Erlös fliesst in die Kantonskasse. Im Kanton Zürich wird derzeit «ZH 7» versteigert.",
+      "sources": [
+        {
+          "name": "20 Minuten: Fast halbe Million Franken – «VD 7» überflügelt sogar «SO 1»",
+          "url": "https://www.20min.ch/story/autonummer-auktion-fast-eine-halbe-million-fuer-vd-7-und-der-preis-steigt-weiter-103683452",
+          "published_at": "2026-12-11T16:07:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "24 heures (Paywall, franz.): VD 7 – la plaque frôle un demi-million de francs",
+          "url": "https://www.24heures.ch/vd-7-la-plaque-dimmatriculation-atteint-463800-francs-996262768478",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-11-evening/regionen-vd7-auktion-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: leeres weisses Autokennzeichen auf einem Podest mit Auktionshammer und steigendem Pfeil.",
+        "caption": "Symbolbild zur Versteigerung von Kontrollschildern",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "gesellschaft-gotteron-ultras",
+      "section": "Gesellschaft",
+      "headline": "Nach Angriff auf Lausanne-Fans: Polizei nimmt 14 Gottéron-Ultras fest",
+      "summary": "Polizeikräfte haben am Mittwoch und Donnerstag in den Kantonen Freiburg, Bern und Wallis unter Leitung der Waadtländer Behörden 14 Personen aus der Ultra-Szene von Fribourg-Gottéron festgenommen. Sie werden verdächtigt, nach dem Spiel vom 24. Oktober in Lausanne am Bahnhof Prilly-Malley drei Lausanner Fans angegriffen und schwer verletzt zu haben. Die Verdächtigen sind 19 bis 37 Jahre alt; bei Hausdurchsuchungen wurden laut Kanton Waadt unter anderem Softair- und Jagdwaffen, Schlagringe und Pyrotechnik beschlagnahmt. Für sechs Personen wurde Untersuchungshaft beantragt, die übrigen kamen frei.",
+      "sources": [
+        {
+          "name": "SRF: Polizei nimmt über ein Dutzend Gottéron-Ultras fest",
+          "url": "https://www.srf.ch/news/dialog/nach-krawall-spiel-polizei-nimmt-ueber-ein-dutzend-gotteron-ultras-fest",
+          "published_at": "2026-12-11T13:00:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Blick: Polizei nimmt nach Angriff auf Lausanne-Fans 14 Gottéron-Ultras fest",
+          "url": "https://www.blick.ch/schweiz/westschweiz/waadt/14-gotteron-fans-nach-angriff-auf-lausanne-fans-festgenommen/3687h32",
+          "published_at": "2026-12-11T09:38:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-11-evening/gesellschaft-gotteron-ultras-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration: leerer Bahnhofperron bei Nacht mit einem liegenden Fanschal und blauem Lichtschein.",
+        "caption": "Symbolbild zu den Festnahmen nach Fan-Gewalt",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "gesellschaft-alpenmeer-reptilien",
+      "section": "Gesellschaft",
+      "headline": "Wissenschaft: Fossilien aus Graubünden zeigen räuberische Meeresreptilien im Urzeit-Alpenmeer",
+      "summary": "Eine Studie der Universität Zürich hat Knochen, Zähne und Schädelfragmente von 25 Meeresreptilien aus der Region Ducan zwischen Davos und Bergün untersucht. Vor rund 240 Millionen Jahren lag dort in der mittleren Trias eine flache Lagune am Rand des Tethys-Ozeans, in der vor allem Nothosaurier lebten. Die Funde deuten laut Erstautor Jonathan Pople darauf hin, dass einige dieser frühen Meeresreptilien im Alpenraum weiter verbreitet waren als bisher angenommen; ähnliche Arten sind vom Monte San Giorgio im Tessin bekannt. Die Arbeit erschien im «Swiss Journal of Palaeontology».",
+      "sources": [
+        {
+          "name": "SRF/RSI: Vor den Dinosauriern – Räuber im Alpenmeer",
+          "url": "https://www.srf.ch/news/dialog/meerestiere-der-urzeit-vor-den-dinosauriern-raeuber-im-alpenmeer",
+          "published_at": "2026-12-11T08:13:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Swiss Journal of Palaeontology (engl.): Nothosaur-dominated marine reptile assemblage from the Ducan area",
+          "url": "https://sjp.pensoft.net/article/201271/",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-11-evening/gesellschaft-alpenmeer-reptilien-1024-r01.jpg",
+        "alt": "KI-generierte Symbol-Illustration im flachen Stil: urzeitliche Lagune mit langhalsigen Meeresreptilien und Fischen, Berge im Hintergrund.",
+        "caption": "Symbolbild zu Meeresreptilien der Trias",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wetter-lawinengefahr",
+      "section": "Verkehr & Wetter",
+      "headline": "Grosse Lawinengefahr am Alpennordhang von Montana bis Liechtenstein",
+      "summary": "Nach anhaltenden Schneefällen gilt am Alpennordhang von Montana bis Liechtenstein die zweithöchste Lawinengefahrenstufe 4, wie das WSL-Institut für Schnee- und Lawinenforschung SLF mitteilt. Starker, in Kamm- und Gipfellagen stürmischer Nordwestwind verfrachtet Neuschnee auf eine ungünstige Altschneedecke, weshalb viele spontane, auch grosse Lawinen erwartet werden. Hochgelegene Verkehrswege könnten vereinzelt gefährdet sein, für Touren seien die Verhältnisse sehr kritisch. Im übrigen Alpengebiet ausser dem Tessin gilt Stufe 3.",
+      "sources": [
+        {
+          "name": "SRF: Grosse Lawinengefahr am Alpennordhang",
+          "url": "https://www.srf.ch/news/schweiz/gefahrenstufe-4-grosse-lawinengefahr-am-alpennordhang",
+          "published_at": "2026-12-11T15:22:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Blick: Hier warnt der Bund vor Schnee und Lawinengefahr",
+          "url": "https://www.blick.ch/schweiz/wetter-hier-warnt-der-bund-vor-schnee-und-lawinengefahr/e62vekr",
+          "published_at": "2026-12-11T08:45:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-11-evening/wetter-lawinengefahr-1024-r01.jpg",
+        "alt": "KI-generiertes, fotorealistisches Symbolbild: steile, tief verschneite Berghänge unter grauem Himmel, Wind weht Schnee vom Grat.",
+        "caption": "Symbolbild zur Lawinengefahr in den Alpen",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-derron-weltmeisterin",
+      "section": "Sport",
+      "headline": "Triathlon: Julie Derron gewinnt in Katar und wird erstmals Weltmeisterin",
+      "summary": "Die Zürcher Triathletin Julie Derron hat das Finalrennen der T100-World-Tour in Lusail (Katar) gewonnen und sich damit den Gesamtsieg der Serie und ihren ersten Weltmeistertitel gesichert. Über 2 Kilometer Schwimmen, 80 Kilometer Radfahren und 18 Kilometer Laufen setzte sich die Olympia-Zweite von Paris vor der Deutschen Caroline Pohle durch. Im Gesamtklassement überholte sie die Britin Georgia Taylor-Brown, die vor dem Rennen knapp vorne gelegen hatte. Mit Imogen Simmonds wurde eine weitere Schweizerin Dritte im Rennen und im Gesamtklassement.",
+      "sources": [
+        {
+          "name": "SRF: Triathletin Derron ist erstmals Weltmeisterin",
+          "url": "https://www.srf.ch/sport/mehr-sport/triathlon/dank-sieg-in-katar-triathletin-derron-ist-erstmals-weltmeisterin",
+          "published_at": "2026-12-11T14:17:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Blick: Julie Derron krönt sich in Katar erstmals zur Triathlon-Weltmeisterin",
+          "url": "https://www.blick.ch/sport/leichtathletik/julie-derron-kroent-sich-in-katar-erstmals-zur-triathlon-weltmeisterin/9wsl8wz",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-11-evening/sport-derron-weltmeisterin-1024-r01.jpg",
+        "alt": "KI-generiertes, fotorealistisches Symbolbild: Triathlon-Rennvelo an einer Mauer auf leerer Küstenstrasse, daneben Laufschuhe und Badekappe.",
+        "caption": "Symbolbild zum Triathlon-Weltmeistertitel",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    }
+  ],
+  "handoff": {
+    "edition_id": "2026-12-11-evening",
+    "revision": 1,
+    "research_completed_at": "2026-12-11T17:50:00+01:00",
+    "ready_at": "2026-12-11T17:53:08+01:00",
+    "content_hash": "sha256:6d205b86fe49c9f47b0126658d50f568de5f7c8f1c34962b1d8323805170a3de",
+    "image_rights": {
+      "politik-lifesciences": {
+        "rights": "ai_generated_own"
+      },
+      "politik-fruchtfolgeflaechen": {
+        "rights": "ai_generated_own"
+      },
+      "politik-zali": {
+        "rights": "ai_generated_own"
+      },
+      "politik-visa-leck": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-swiss-piloten": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-zkb-urteil": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-stadtparlament-polizei": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-vd7-auktion": {
+        "rights": "ai_generated_own"
+      },
+      "gesellschaft-gotteron-ultras": {
+        "rights": "ai_generated_own"
+      },
+      "gesellschaft-alpenmeer-reptilien": {
+        "rights": "ai_generated_own"
+      },
+      "wetter-lawinengefahr": {
+        "rights": "ai_generated_own"
+      },
+      "sport-derron-weltmeisterin": {
+        "rights": "ai_generated_own"
+      }
+    },
+    "media": {
+      "politik-lifesciences": {
+        "path": "media/politik-lifesciences-1024-r01.jpg",
+        "sha256": "ad2b084c47f41e16beb97a8b4aba28eaf468d19bca08f1401ce858e5a715e397",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-11T17:53:08+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-11T17:50:47+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/e260df87001ce1f4ae1dafe6d35ef64653422531b5961dab6cb2774a3e6f13a9.jpg",
+        "original_sha256": "e260df87001ce1f4ae1dafe6d35ef64653422531b5961dab6cb2774a3e6f13a9",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. Laboratory glassware, a microscope, a DNA double helix and a few pill capsules arranged on a bench next to a balance scale with coins, soft teal, white and coral tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-fruchtfolgeflaechen": {
+        "path": "media/politik-fruchtfolgeflaechen-1024-r01.jpg",
+        "sha256": "34b8b171a0009323ee56d5f4c8e15e2ffc95c07329f39966c26f0d6ed743a834",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-11T17:53:08+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-11T17:50:50+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/09f1a8aaad6e7e16510577a8905c688cf46d3823dd7fd42a5833cce39719ba3a.jpg",
+        "original_sha256": "09f1a8aaad6e7e16510577a8905c688cf46d3823dd7fd42a5833cce39719ba3a",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. Patchwork of agricultural fields with wheat, potatoes, rapeseed and sugar beets seen from above, with spreading grey housing blocks encroaching from one edge, green, yellow and grey tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-zali": {
+        "path": "media/politik-zali-1024-r01.jpg",
+        "sha256": "1fbd39bf8ed6d713e1bee87009c592782aaf78761a5852ce353c714e55b2a560",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-11T17:53:08+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-11T17:50:58+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/0fee7456b41eb19fb8ddfc1bad58c368733a5a04634025c452b12305d99cee92.jpg",
+        "original_sha256": "0fee7456b41eb19fb8ddfc1bad58c368733a5a04634025c452b12305d99cee92",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A closed legal case file tied with a ribbon lying on a desk next to a judge's gavel and a desk lamp, warm brown and slate blue tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-visa-leck": {
+        "path": "media/politik-visa-leck-1024-r01.jpg",
+        "sha256": "ce47c231dce28592e71493f27ae7bda5d6af02f586c5484fdc1e002d51dc4d4a",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-11T17:53:08+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-11T17:51:01+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/799bcd9a3753461c7484fe97d308be4513734a3edd2f9ca39a77e869959060fe.jpg",
+        "original_sha256": "799bcd9a3753461c7484fe97d308be4513734a3edd2f9ca39a77e869959060fe",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A generic passport booklet partly open with an unlocked padlock and abstract data streams flowing out of a laptop screen, dark blue and orange tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-swiss-piloten": {
+        "path": "media/wirtschaft-swiss-piloten-1024-r01.jpg",
+        "sha256": "162ca1279387123257298bf7b2712b1444922a190d1062ccaaf81a2692b52baa",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-11T17:53:08+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-11T17:51:09+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/7afcfefa0a8bf14fa7a9aa282339f7e8362d47cd703f3352a8ce2abf9ff41ec9.jpg",
+        "original_sha256": "7afcfefa0a8bf14fa7a9aa282339f7e8362d47cd703f3352a8ce2abf9ff41ec9",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. An empty airliner cockpit seen from behind with two empty pilot seats and two pilot caps resting on them, a blank unsigned contract document on a clipboard, sky blue and grey tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-zkb-urteil": {
+        "path": "media/regionen-zkb-urteil-1024-r01.jpg",
+        "sha256": "2b3d02729f6a38f3572206b6fc61d2f75411bc8023bbbfb749c1ca740b74e21e",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-11T17:53:08+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-11T17:51:11+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/2ff9655ed8a4f7033d4549dabe7d21f102efdd7b6a4e93d5d93c2a69c5722593.jpg",
+        "original_sha256": "2ff9655ed8a4f7033d4549dabe7d21f102efdd7b6a4e93d5d93c2a69c5722593",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A courtroom bench with a gavel, beside it a smartphone and a stylised bitcoin-like gold coin without symbols, and a bank vault door in the background, navy and gold tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-stadtparlament-polizei": {
+        "path": "media/regionen-stadtparlament-polizei-1024-r01.jpg",
+        "sha256": "e119333fcbb4372f6aa03a79b91176fe990f92c9d5be27b291bd3e82a0884a09",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-11T17:53:08+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-11T17:51:20+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/d2103b7be0dc254f87178b2d643468e3d17816ca3539c11efd32d2017b6a0510.jpg",
+        "original_sha256": "d2103b7be0dc254f87178b2d643468e3d17816ca3539c11efd32d2017b6a0510",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A semicircular city council chamber with empty seats and voting buttons, in front a generic police cap and a stack of budget folders, blue and beige tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-vd7-auktion": {
+        "path": "media/regionen-vd7-auktion-1024-r01.jpg",
+        "sha256": "99fef3edd9e880aebe73bd631d42f936424a311d6a897a8ae6616fe1a04f4770",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-11T17:53:08+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-11T17:51:21+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/1e84b0086516ffebcfbd2c65c337641cad554b4731ce3e724199193fb6136768.jpg",
+        "original_sha256": "1e84b0086516ffebcfbd2c65c337641cad554b4731ce3e724199193fb6136768",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A blank white car licence plate without any characters displayed on a pedestal under a spotlight, with an auction hammer and rising arrow shapes, green and white tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "gesellschaft-gotteron-ultras": {
+        "path": "media/gesellschaft-gotteron-ultras-1024-r01.jpg",
+        "sha256": "22285e1cb366e5333c7eb96e3054a49cdbcc57b0de4f7fc4800aa25d95d45def",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-11T17:53:08+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-11T17:51:30+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/5c80f095d69aa163c1cc28900146d4055f68d37683a9d9f57616709813aa6f51.jpg",
+        "original_sha256": "5c80f095d69aa163c1cc28900146d4055f68d37683a9d9f57616709813aa6f51",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. An empty railway station platform at night with a dropped generic fan scarf without writing, a police cordon tape without text and blue light glow, dark blue and black tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "gesellschaft-alpenmeer-reptilien": {
+        "path": "media/gesellschaft-alpenmeer-reptilien-1024-r01.jpg",
+        "sha256": "a3f756c0cab09b301b330e82933e12003e43484502ab69c6e117b795e6642d3d",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-11T17:53:08+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-11T17:51:33+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/970f3179e9c6f140d6f9a3386f209453fd2426793d2eadef591c869efcd3de66.jpg",
+        "original_sha256": "970f3179e9c6f140d6f9a3386f209453fd2426793d2eadef591c869efcd3de66",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. Prehistoric shallow lagoon scene with long-necked nothosaur marine reptiles and small pachypleurosaurs swimming among fish, distant mountains rising behind, turquoise and sand tones, scientific reconstruction style. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wetter-lawinengefahr": {
+        "path": "media/wetter-lawinengefahr-1024-r01.jpg",
+        "sha256": "28e8c3a8fd1da991c4817b1e6436f23984ecd6d6b135f8e89e44f912126f883e",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-11T17:53:08+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-11T17:51:41+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/66da995b57508cc9ff512b6def0c6ae242d916716a7ee4aed96f32b5b6cb56e5.jpg",
+        "original_sha256": "66da995b57508cc9ff512b6def0c6ae242d916716a7ee4aed96f32b5b6cb56e5",
+        "reused": false,
+        "style": "photo-realistic",
+        "prompt": "Photorealistic, natural light, realistic photograph style, symbolic stock-like image. Steep snow-covered alpine mountain slopes under a grey sky with wind blowing snow off the ridge, deep fresh snow cornices and a small natural snow slide in the distance, no buildings, no people, no ski lifts. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-derron-weltmeisterin": {
+        "path": "media/sport-derron-weltmeisterin-1024-r01.jpg",
+        "sha256": "746d771a1e7f0e91cf060a4630791609d21ea1929c7953ffbd833bdb2e6c3934",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-11T17:53:08+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-11T17:51:43+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/81b1bd2e676aa5e62a9da71017fe5a6f3b78e397728c875e14b05aa8c15f78ff.jpg",
+        "original_sha256": "81b1bd2e676aa5e62a9da71017fe5a6f3b78e397728c875e14b05aa8c15f78ff",
+        "reused": false,
+        "style": "photo-realistic",
+        "prompt": "Photorealistic, natural light, realistic photograph style, symbolic stock-like image. A modern carbon road racing triathlon bicycle leaning against a low wall on an empty desert coastal road at golden hour, a swim cap and running shoes beside it, no people. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      }
+    }
+  }
+}
