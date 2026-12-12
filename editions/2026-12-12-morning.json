@@ -1,0 +1,639 @@
+{
+  "schema_version": "1.0",
+  "edition": "morning",
+  "published_at": "2026-12-12T07:01:23+01:00",
+  "language": "de-CH",
+  "publish": true,
+  "items": [
+    {
+      "id": "politik-nr-programm",
+      "section": "Politik",
+      "headline": "Nationalrat verschiebt «Lex UBS» auf März und plant zwei Nachtsitzungen",
+      "summary": "Weil die Debatten zum Bundesbudget 2027 und zum EU-Vertragspaket länger dauern als geplant, hat der Nationalrat sein Programm für die letzte Woche der Wintersession umgestellt. Am Montag- und am Mittwochabend sind Open-end-Sitzungen angesetzt, damit Budget und EU-Paket bis dahin fertig beraten werden können. Die Vorlage zu strengeren Eigenmittelregeln für ausländische Beteiligungen systemrelevanter Banken, die sogenannte «Lex UBS», wird dafür auf die Frühjahrssession im März 2027 verschoben; der Bundesrat wollte die neuen Kapitalregeln ab 2028 schrittweise in Kraft setzen. Laut einer SRF-Auswertung wurden in der EU-Debatte bisher 262 Zwischenfragen gestellt, 245 davon von der SVP; andere Fraktionen werfen ihr Verzögerung vor, die SVP verlangt eine vertiefte Beratung der Verträge.",
+      "sources": [
+        {
+          "name": "Parlamentsdienste/SDA: Strittige Eigenmittelregeln für UBS erst im Frühling im Nationalrat",
+          "url": "https://www.parlament.ch/de/services/news/Seiten/2026/20261211150659176194158159026_bsd123.aspx",
+          "published_at": "2026-12-11T15:06:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "SRF: Zwischenfragen lähmen EU-Debatte, nun gibt es zwei Nachtschichten",
+          "url": "https://www.srf.ch/news/schweiz/eu-debatte-zwischenfragen-laehmen-eu-debatte-nun-gibt-es-zwei-nachtschichten",
+          "published_at": "2026-12-11T21:01:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "NZZ (Paywall): Debatte zur «Lex UBS» verschoben",
+          "url": "https://www.nzz.ch/schweiz/debatte-zur-lex-ubs-verschoben-der-nationalrat-plant-um-und-fokussiert-sich-bis-ende-session-auf-die-eu-vertraege-das-budget-und-die-armee-ld.10090074",
+          "published_at": "2026-12-12T05:30:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-12-morning/politik-nr-programm-1024-r01.jpg",
+        "alt": "Illustration: Uhr über leeren Ratspulten mit Aktenstapeln, ein Kalenderblatt wird in Richtung Frühling verschoben",
+        "caption": "Symbolbild zur Sessionsplanung im Nationalrat",
+        "credit": "Front News",
+        "status": "ready"
+      },
+      "lead": true
+    },
+    {
+      "id": "politik-ticketsystem",
+      "section": "Politik",
+      "headline": "Nach der Bundesratswahl: Jositsch will Ticketsystem gesetzlich verbieten",
+      "summary": "Der parteilose Zürcher Ständerat Daniel Jositsch will kommende Woche eine parlamentarische Initiative einreichen, die das Ticketsystem bei Bundesratswahlen verbietet, wie er der «Schweiz am Wochenende» sagte. Der faktische Zwang, nur offizielle Kandidierende zu wählen, widerspreche der Verfassung und erhöhe den Druck auf inoffizielle Kandidierende. In der SRF-«Arena» vom Freitag zeigten sich die Parteispitzen uneins: Die Mitte und die GLP plädierten für Reformen oder grössere Tickets, die FDP hält eine Vorauswahl durch die Parteien für nötig, und die SP sieht in Tickets einen Schutz für Minderheiten. Einig waren sich die Gäste, dass die Departementsverteilung Sache des Bundesrats ist.",
+      "sources": [
+        {
+          "name": "swissinfo/Keystone-SDA: Jositsch will Ticketsystem bei Bundesratswahlen verbieten",
+          "url": "https://www.swissinfo.ch/ger/jositsch-will-ticketsystem-bei-bundesratswahlen-verbieten/92530831",
+          "published_at": "2026-12-12T04:59:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "SRF: «Präsidenten-Arena» – Parteispitzen streiten über Ticketsystem",
+          "url": "https://www.srf.ch/news/schweiz/bundesratswahl/praesidenten-arena-parteispitzen-streiten-ueber-ticketsystem-fuer-bundesrat",
+          "published_at": "2026-12-11T23:25:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-12-morning/politik-ticketsystem-1024-r01.jpg",
+        "alt": "Illustration: Wahlurne mit leeren Stimmzetteln, ein zerrissenes Ticket und sieben leere Stühle im Halbkreis",
+        "caption": "Symbolbild zur Debatte über das Ticketsystem",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "politik-energie-cyber",
+      "section": "Politik",
+      "headline": "Energiebranche gründet gemeinsames Zentrum gegen Cyberangriffe",
+      "summary": "Rund 30 Energieunternehmen haben in Aarau das «Energy Cyber Security Center» gegründet, wie das Bundesamt für Cybersicherheit (Bacs) mitteilte. Der Verein ist als öffentlich-private Partnerschaft mit dem Bund aufgebaut und soll den vertraulichen Austausch über Bedrohungen, die Früherkennung und die Zusammenarbeit bei Vorfällen ermöglichen. Profitieren sollen vor allem kleine und mittlere Versorger, die eigene Abwehrkapazitäten kaum allein aufbauen können; im Vorstand sind unter anderem die St. Galler Stadtwerke, AEW, Eniwa, EWL und Swissgrid vertreten. Das Zentrum setzt eine Massnahme der Nationalen Cyberstrategie um und steht allen Energieversorgern in der Schweiz und Liechtenstein offen.",
+      "sources": [
+        {
+          "name": "SRF: Schweizer Energiebranche gründet Cybersicherheitszentrum",
+          "url": "https://www.srf.ch/news/schweiz/gegen-cyberangriffe-schweizer-energiebranche-gruendet-cybersicherheitszentrum",
+          "published_at": "2026-12-11T21:36:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Bacs: Energieunternehmen gründen ein Energy Cyber Security Center",
+          "url": "https://www.bacs.admin.ch/de/26-e-csc-de",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-12-morning/politik-energie-cyber-1024-r01.jpg",
+        "alt": "Illustration: Strommasten verbunden mit einem leuchtenden Schild mit Vorhängeschloss",
+        "caption": "Symbolbild zum Schutz der Energieversorgung",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-cyberangriffe",
+      "section": "Zürich & Regionen",
+      "headline": "Cyberangriffe auf Berner Kantons-IT Bedag und Primarschule Wilen TG",
+      "summary": "Das kantonseigene Berner Informatikunternehmen Bedag hat einen Cyberangriff auf Systeme der Kantonsverwaltung gemeldet. Vorsorglich wurden einzelne Fachanwendungen vom Netz genommen, darunter Systeme der Fischerei- und Jagdverwaltung, der Hydrometrie und das Justizvollzugsprogramm GINA; eine Lösegeldforderung ging laut Bedag nicht ein, die meisten Dienstleistungen für die Bevölkerung liefen weiter. Ebenfalls bestätigt hat die Primarschule Wilen im Thurgau einen Hackerangriff, hinter dem eine relativ neue Ransomware-Gruppe stecken soll; die Schule hat Anzeige bei der Kantonspolizei erstattet. Die Fälle reihen sich in eine Serie von Angriffen auf Schweizer Firmen und Institutionen in den vergangenen Tagen ein.",
+      "sources": [
+        {
+          "name": "swissinfo/Keystone-SDA: Berner Bedag Informatik Opfer eines Cyberangriffs",
+          "url": "https://www.swissinfo.ch/ger/berner-bedag-informatik-opfer-eines-cyberangriffs/92527789",
+          "published_at": "2026-12-11T17:02:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "watson: IT-Firma des Kantons Bern gehackt – das wissen wir über die Folgen",
+          "url": "https://www.watson.ch/schweiz/digital/870934986-bedag-it-firma-des-kantons-bern-wird-opfer-eines-cyberangriffs",
+          "published_at": "2026-12-11T14:26:00+01:00",
+          "updated_at": "2026-12-11T20:02:00+01:00"
+        },
+        {
+          "name": "swissinfo/Keystone-SDA: Cyberkriminelle greifen Ostschweizer Primarschule an",
+          "url": "https://www.swissinfo.ch/ger/cyberkriminelle-greifen-ostschweizer-primarschule-an/92529237",
+          "published_at": "2026-12-11T16:56:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-12-morning/regionen-cyberangriffe-1024-r01.jpg",
+        "alt": "Illustration: Serverschrank mit ausgesteckten Kabeln, Warndreieck und Laptop mit gebrochenem Schloss-Symbol",
+        "caption": "Symbolbild zu Cyberangriffen auf Verwaltung und Schule",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wirtschaft-snb-bankrat",
+      "section": "Wirtschaft",
+      "headline": "Economiesuisse-Präsident Wildhaber soll in den SNB-Bankrat",
+      "summary": "Der Bankrat der Schweizerischen Nationalbank schlägt der Generalversammlung vom 30. April 2027 Silvan Wildhaber zur Wahl in den Bankrat vor. Wildhaber ist CEO der Filtex AG und seit März 2026 Präsident des Wirtschaftsdachverbands Economiesuisse. Er soll für den Rest der Amtsperiode 2024–2028 Christoph Mäder ersetzen, der wegen des Endes seiner Funktion bei Economiesuisse Ende April 2027 aus dem Gremium ausscheidet. Mäder sass seit 2020 im Bankrat und leitete dessen Prüfungsausschuss.",
+      "sources": [
+        {
+          "name": "SNB: Nominierung von Silvan Wildhaber zur Wahl in den Bankrat",
+          "url": "https://www.snb.ch/de/publications/communication/press-releases-restricted/pre_20261211_2",
+          "published_at": null,
+          "updated_at": null
+        },
+        {
+          "name": "swissinfo/Keystone-SDA: Nationalbank nominiert Wildhaber für Bankrat",
+          "url": "https://www.swissinfo.ch/ger/schweizerische-nationalbank-nominiert-wildhaber-f%c3%bcr-bankrat/92529622",
+          "published_at": "2026-12-11T17:56:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-12-morning/wirtschaft-snb-bankrat-1024-r01.jpg",
+        "alt": "Illustration: Sitzungstisch mit leerem Namensschild, Notenstapel und Säulenfassade einer Bank",
+        "caption": "Symbolbild zur Ersatzwahl im SNB-Bankrat",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-demo-wohnungsnot",
+      "section": "Zürich & Regionen",
+      "headline": "Zürich: Unbewilligte Demonstration gegen Wohnungsnot, Polizei setzt Tränengas ein",
+      "summary": "Am Freitagabend sind in Zürich laut Keystone-SDA rund 300 Personen an einer unbewilligten Demonstration gegen Wohnungsnot vom Idaplatz durch die Kreise 3 und 4 gezogen. Entlang der Route kam es zu Sprayereien und Sachbeschädigungen; am Stauffacher setzte die Polizei Tränengas und einen Wasserwerfer ein. Der öffentliche Verkehr war zeitweise stark behindert. Im Internet war zuvor mit Parolen gegen eine «kapitalistische Profitlogik» zur Teilnahme aufgerufen worden; Angaben zu Festnahmen oder Verletzten lagen bis am Morgen nicht vor.",
+      "sources": [
+        {
+          "name": "swissinfo/Keystone-SDA: Hunderte an unbewilligter Demonstration gegen Wohnungsnot in Zürich",
+          "url": "https://www.swissinfo.ch/ger/hunderte-an-unbewilligter-demonstration-gegen-wohnungsnot-in-z%C3%BCrich/92530374",
+          "published_at": "2026-12-11T22:29:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Tagblatt der Stadt Zürich: Hunderte an unbewilligter Demonstration",
+          "url": "https://tagblattzuerich.ch/news/schweiz/hunderte-an-unbewilligter-demonstration-gegen-wohnungsnot-in-zurich-67214605",
+          "published_at": "2026-12-12T02:04:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-12-morning/regionen-demo-wohnungsnot-1024-r01.jpg",
+        "alt": "Illustration: Wohnblöcke bei Nacht mit wenigen erleuchteten Fenstern, ein Hausschlüssel und Dunst auf der Strasse",
+        "caption": "Symbolbild zum Thema Wohnungsnot",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-umfahrung-klus",
+      "section": "Zürich & Regionen",
+      "headline": "Solothurn: Neuer Anlauf für 100-Millionen-Umfahrung der Klus",
+      "summary": "Der Kanton Solothurn hat ein neues Projekt für die Umfahrung des Nadelöhrs Klus zwischen Oensingen und Balsthal vorgestellt, das täglich rund 20'000 Fahrzeuge passieren. Die 1,45 Kilometer lange Strasse soll weiter vom historischen Städtchen wegrücken, entlang der Dünnern verlaufen und durch einen auf rund 350 Meter verlängerten Tunnel führen; zudem ist eine durchgehende Veloverbindung geplant. Das Projekt entstand gemeinsam mit Bundesamt für Kultur sowie Denkmalpflege- und Heimatschutzkommissionen, nachdem das 2021 vom Volk angenommene 74-Millionen-Projekt vor Gericht gescheitert war. Die Kosten werden auf rund 100 Millionen Franken geschätzt; bis zur Eröffnung dürfte es laut Kanton etwa 13 Jahre dauern.",
+      "sources": [
+        {
+          "name": "SRF: 100-Millionen-Strasse – ein neuer Kurs durchs Nadelöhr",
+          "url": "https://www.srf.ch/news/schweiz/neue-plaene-fuer-umfahrung-klus-100-millionen-strasse-ein-neuer-kurs-durchs-nadeloehr",
+          "published_at": "2026-12-11T17:30:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Berner Zeitung (Paywall): Neuer Anlauf in Balsthal für 100-Millionen-Umfahrung",
+          "url": "https://www.bernerzeitung.ch/umfahrung-thal-neues-projekt-kostet-rund-100-millionen-194068224876",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-12-morning/regionen-umfahrung-klus-1024-r01.jpg",
+        "alt": "Illustration: Strasse führt entlang eines Flusses in ein Tunnelportal, im Hintergrund ein kleines Städtchen",
+        "caption": "Symbolbild zur geplanten Umfahrung Klus",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "gesellschaft-hassler",
+      "section": "Gesellschaft",
+      "headline": "Akkordeonist Hans Hassler von der «Stubete Gäng» mit 81 Jahren gestorben",
+      "summary": "Der Bündner Musiker Hans Hassler ist am Dienstag im Alter von 81 Jahren in Hagendorn ZG gestorben, wie am Freitag bekannt wurde. Der gebürtige Churer galt als Pionier der Neuen Volksmusik und erhielt 2018 den Innerschweizer Kulturpreis für sein Schaffen über Musiksparten hinweg. Einem breiten Publikum wurde er mit der Familienband «Stubete Gäng» bekannt, die er mit seinen Söhnen Aurel und Moritz gründete und die 2024 und 2025 einen Swiss Music Award gewann. Die Band widmete ihr Konzert vom Freitagabend in Chur seinem musikalischen Vermächtnis.",
+      "sources": [
+        {
+          "name": "SRF: «Stubete Gäng»-Mitglied Hans Hassler mit 81 gestorben",
+          "url": "https://www.srf.ch/news/schweiz/pionier-der-schweizer-musik-stubete-gaeng-mitglied-hans-hassler-im-alter-von-81-gestorben",
+          "published_at": "2026-12-11T20:22:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "swissinfo/Keystone-SDA: Stubete-Gäng-Akkordeonist Hans Hassler gestorben",
+          "url": "https://www.swissinfo.ch/ger/stubete-g%c3%a4ng-akkordeonist-hans-hassler-81-j%c3%a4hrig-gestorben/92530181",
+          "published_at": "2026-12-11T20:26:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-12-morning/gesellschaft-hassler-1024-r01.jpg",
+        "alt": "Illustration: Akkordeon auf einem Holzstuhl neben einem Kontrabass in einer Stube",
+        "caption": "Symbolbild zum Tod von Hans Hassler",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "verkehr-fahrplanwechsel",
+      "section": "Verkehr & Wetter",
+      "headline": "Fahrplanwechsel am Sonntag: neue Bahnverbindungen und Tramhaltestelle Bahnhofquai wieder offen",
+      "summary": "Am Sonntag, 13. Dezember, tritt der Fahrplan 2027 in Kraft. Die SBB bauen unter anderem die Direktverbindungen von Zürich nach Italien aus, etwa täglich nach La Spezia, ergänzen das Nachtangebot zwischen Chur und Zürich und setzen auf dem RE48 Zürich–Schaffhausen modernere Züge ein; zahlreiche Baustellen führen aber zu Einschränkungen. In Zürich geht nach einjähriger Sanierung für 28,56 Millionen Franken die Tramhaltestelle Bahnhofquai/HB wieder in Betrieb, die täglich rund 44'000 Fahrgäste nutzen. Damit enden die Bau-Linien 50 und 51, die Linien 4, 11, 13, 14 und 17 fahren wieder über den Bahnhofquai, und die Linie 5 wird zu Stosszeiten bis Rehalp verlängert.",
+      "sources": [
+        {
+          "name": "SBB News: Fahrplanwechsel 2027 – die wichtigsten Änderungen",
+          "url": "https://news.sbb.ch/de/01a18d12-662c-7ede-9038-01740abe96d4/sbb-fahrplan-2027-die-wichtigsten-aenderungen",
+          "published_at": null,
+          "updated_at": null
+        },
+        {
+          "name": "Stadt Zürich: Tramhaltestelle Bahnhofquai ab 13. Dezember wieder in Betrieb",
+          "url": "https://www.stadt-zuerich.ch/de/aktuell/medienmitteilungen/2026/12/tramhaltestelle-bahnhofquai-ab-13-dezember-2026-wieder-in-betrieb.html",
+          "published_at": null,
+          "updated_at": null
+        },
+        {
+          "name": "VBZ: Angebotsänderungen zum Fahrplanwechsel",
+          "url": "https://www.stadt-zuerich.ch/vbz/de/die-vbz/medien/medienmitteilungen/2026/oktober/fahrplanwechsel-26.html",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-12-morning/verkehr-fahrplanwechsel-1024-r01.jpg",
+        "alt": "Illustration: Tram und Intercity-Zug nebeneinander vor einer Fahrplantafel mit abstrakten Balken",
+        "caption": "Symbolbild zum Fahrplanwechsel",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wetter-lawinen",
+      "section": "Verkehr & Wetter",
+      "headline": "Hohe Lawinengefahr übers Wochenende von Graubünden bis Grindelwald",
+      "summary": "Nach den Schneefällen der vergangenen Tage gilt für Samstag in Teilen der Schweiz, Österreichs und Bayerns die zweithöchste Lawinengefahrenstufe 4. In der Schweiz reicht die Zone mit hoher Gefahr von Graubünden bis Grindelwald; die Verhältnisse abseits der Pisten werden als «sehr kritisch» beschrieben. In vielen weiteren Gebieten gilt Stufe 3 («erheblich»), bei der sich laut Fachleuten die meisten Lawinenunfälle ereignen. Warnzeichen wie «Wumm»-Geräusche und Risse in der Schneedecke sollen ernst genommen werden; empfohlen wird, auf gesicherten Pisten zu bleiben.",
+      "sources": [
+        {
+          "name": "swissinfo/Keystone-SDA: Hohe Lawinengefahr in der Schweiz, Österreich und Bayern",
+          "url": "https://www.swissinfo.ch/ger/hohe-lawinengefahr-in-der-schweiz%2c-%c3%96sterreich-und-bayern/92530845",
+          "published_at": "2026-12-12T05:00:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "20 Minuten: Hohe Lawinengefahr in der gesamten Alpenregion",
+          "url": "https://www.20min.ch/story/winter-wetter-schneefall-hohe-lawinengefahr-schweiz-oesterreich-bayern-103683689",
+          "published_at": "2026-12-12T02:05:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "SLF: Lawinenbulletin",
+          "url": "https://www.slf.ch/de/lawinenbulletin/",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-12-morning/wetter-lawinen-1024-r01.jpg",
+        "alt": "KI-generiertes symbolisches Bild im Fotostil: tief verschneiter Alpenhang mit Wechten unter grauem Himmel",
+        "caption": "Symbolbild zur Lawinengefahr in den Alpen",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-langlauf-davos",
+      "section": "Sport",
+      "headline": "Langlauf-Weltcup Davos: Riebli und Grond im Teamsprint auf Rang 3",
+      "summary": "Zum Auftakt des Heim-Weltcups in Davos haben Janik Riebli und Valerio Grond im Skating-Teamsprint den dritten Platz erreicht, hinter Norwegen und Italien. Grond verpasste im Schlussspurt Rang 2 um 13 Hundertstelsekunden; für das Duo ist es der vierte gemeinsame Weltcup-Podestplatz. Roman Alder und Noe Näff wurden Siebte, bei den Frauen liefen Anja Weber und Alina Meier auf den fünften Rang. Am Samstag stehen in Davos die Einzelsprints auf dem Programm.",
+      "sources": [
+        {
+          "name": "SRF Sport: Grond/Riebli jubeln als 3. – auch Weber/Meier überzeugen",
+          "url": "https://www.srf.ch/sport/mehr-sport/langlauf/langlauf-teamsprints-in-davos-grond-riebli-jubeln-als-3-auch-weber-meier-ueberzeugen",
+          "published_at": null,
+          "updated_at": null
+        },
+        {
+          "name": "Blick: Schweizer Langlauf-Duo sprintet in Davos aufs Podest",
+          "url": "https://www.blick.ch/sport/wintersport/langlauf/schweizer-langlauf-duo-sprintet-in-davos-aufs-podest/krtt4kr",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-12-morning/sport-langlauf-davos-1024-r01.jpg",
+        "alt": "Illustration: Langlaufski und Stöcke im Schnee neben einer Loipe und einem kleinen Podest",
+        "caption": "Symbolbild zum Langlauf-Weltcup in Davos",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wissen-sonnenuntergang",
+      "section": "Gesellschaft",
+      "headline": "Wissen: Warum die Abende schon vor der Wintersonnenwende länger hell bleiben",
+      "summary": "Seit Freitag geht die Sonne in der ganzen Schweiz abends wieder etwas später unter, obwohl der kürzeste Tag erst am 21. Dezember ist. Grund ist, dass der astronomische Mittag, also der Höchststand der Sonne, sich im Dezember täglich leicht nach hinten verschiebt; in St. Gallen etwa erreicht die Sonne ihn erst gegen 12.15 Uhr. Dadurch wandert das Tageslicht Richtung Abend, während es morgens bis zur Sonnenwende noch länger dunkel bleibt. Bis zum 21. Dezember steht die Sonne abends laut SRF rund zwei Minuten länger am Himmel.",
+      "sources": [
+        {
+          "name": "SRF Wissen: Warum es ab heute abends länger hell bleibt",
+          "url": "https://www.srf.ch/wissen/natur-tiere/geschenk-des-himmels-warum-es-ab-heute-abends-laenger-hell-bleibt",
+          "published_at": "2026-12-11T17:33:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-12-morning/wissen-sonnenuntergang-1024-r01.jpg",
+        "alt": "KI-generiertes symbolisches Bild im Fotostil: Wintersonnenuntergang über verschneiten Feldern",
+        "caption": "Symbolbild zum späteren Sonnenuntergang im Dezember",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    }
+  ],
+  "handoff": {
+    "edition_id": "2026-12-12-morning",
+    "revision": 1,
+    "research_completed_at": "2026-12-12T06:58:43+01:00",
+    "ready_at": "2026-12-12T07:01:23+01:00",
+    "content_hash": "sha256:24ff2781216b3566014e5347222035ba060250ca471a1b0608ec8c0cacab889a",
+    "image_rights": {
+      "politik-nr-programm": {
+        "rights": "ai_generated_own"
+      },
+      "politik-ticketsystem": {
+        "rights": "ai_generated_own"
+      },
+      "politik-energie-cyber": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-cyberangriffe": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-snb-bankrat": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-demo-wohnungsnot": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-umfahrung-klus": {
+        "rights": "ai_generated_own"
+      },
+      "gesellschaft-hassler": {
+        "rights": "ai_generated_own"
+      },
+      "verkehr-fahrplanwechsel": {
+        "rights": "ai_generated_own"
+      },
+      "wetter-lawinen": {
+        "rights": "ai_generated_own"
+      },
+      "sport-langlauf-davos": {
+        "rights": "ai_generated_own"
+      },
+      "wissen-sonnenuntergang": {
+        "rights": "ai_generated_own"
+      }
+    },
+    "media": {
+      "politik-nr-programm": {
+        "path": "media/politik-nr-programm-1024-r01.jpg",
+        "sha256": "31519d1e2770ba715605d032c9684669f1d53cfba3414ff12204b610e15ba076",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-12T07:01:23+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-12T06:58:43+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/6e24049e86fbdce315760d6cb50d9c7de867a2867eca717f6c7af293d0dede9c.jpg",
+        "original_sha256": "6e24049e86fbdce315760d6cb50d9c7de867a2867eca717f6c7af293d0dede9c",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A large wall clock showing late night above rows of empty parliament desks with stacked paper files, a calendar page being moved forward to spring with a small bank vault icon, navy, beige and warm grey tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-ticketsystem": {
+        "path": "media/politik-ticketsystem-1024-r01.jpg",
+        "sha256": "88c9fcc7d1ee4228e63a4c081c3976b1df2083eb1b5e261f1c72810f9f8632fd",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-12T07:01:23+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-12T06:58:44+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/09b23bd6db6b82f393b2b4d8042227a45cc4bcd566d18549624a6fdef12d4942.jpg",
+        "original_sha256": "09b23bd6db6b82f393b2b4d8042227a45cc4bcd566d18549624a6fdef12d4942",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A ballot box with several blank paper ballots of different colours, beside it a torn paper ticket shape and a set of seven empty chairs in a semicircle, burgundy, cream and slate tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-energie-cyber": {
+        "path": "media/politik-energie-cyber-1024-r01.jpg",
+        "sha256": "828f3035450288066e8a2d91ca3e05ee2edadcb665534428c9e55e4fe1cba947",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-12T07:01:23+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-12T06:58:57+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/a5b8e981651935a3eb140b672863f391701ba79a7a476de13fded88aac1020bf.jpg",
+        "original_sha256": "a5b8e981651935a3eb140b672863f391701ba79a7a476de13fded88aac1020bf",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. Electricity pylons and a power line connected to a glowing shield with a padlock, small network nodes linked together around it, deep blue, teal and amber tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-cyberangriffe": {
+        "path": "media/regionen-cyberangriffe-1024-r01.jpg",
+        "sha256": "8a7366c554edd040d0f2db4f1e48a77b521c0fdbe58098d4dc4c5f93410963eb",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-12T07:01:23+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-12T06:58:58+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/51a4c2d9226461e284eaf31565a1f8e59089f6ab82ca73f5260f84e599f92137.jpg",
+        "original_sha256": "51a4c2d9226461e284eaf31565a1f8e59089f6ab82ca73f5260f84e599f92137",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A server rack with some cables unplugged, a warning triangle without text, a school desk with a laptop showing an abstract broken lock symbol, dark green, grey and orange tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-snb-bankrat": {
+        "path": "media/wirtschaft-snb-bankrat-1024-r01.jpg",
+        "sha256": "6c881ad94565d281a26902109ac555629a68b3699a632e49fb237a3a6c99373d",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-12T07:01:23+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-12T06:59:08+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/36effbcdaa184fa7dae991a6bb0c20de62724e7d2a197e82643ac2b0a048fd0b.jpg",
+        "original_sha256": "36effbcdaa184fa7dae991a6bb0c20de62724e7d2a197e82643ac2b0a048fd0b",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. An empty boardroom table with a single new name card holder (blank) and a stack of banknotes shapes without numbers next to a classic columned bank facade silhouette, gold, navy and ivory tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-demo-wohnungsnot": {
+        "path": "media/regionen-demo-wohnungsnot-1024-r01.jpg",
+        "sha256": "ab4211e9a5e502dd276dd178c55bdf1c891c0f317be6e96295c1adf3f7b8f5f0",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-12T07:01:23+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-12T06:59:08+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/e790731a9d92bbe361cf69226cb5c441f4a249259d5c920d75b98239dcff3974.jpg",
+        "original_sha256": "e790731a9d92bbe361cf69226cb5c441f4a249259d5c920d75b98239dcff3974",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. Abstract city apartment blocks at night with a few lit windows, a house key and a small 'for rent' sign shape without text, soft wisps of grey haze at street level, muted purple, grey and warm yellow tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-umfahrung-klus": {
+        "path": "media/regionen-umfahrung-klus-1024-r01.jpg",
+        "sha256": "9831ac2fb191fe1dcca8f22b4476faa3bf9bea2db4dd47b71a5c0dd0f986c13c",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-12T07:01:23+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-12T06:59:23+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/50e8f31971783d7971d7f78aef375d9fad6add04278151f15eaaaa66bb4d985e.jpg",
+        "original_sha256": "50e8f31971783d7971d7f78aef375d9fad6add04278151f15eaaaa66bb4d985e",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A winding road entering a tunnel portal in a forested limestone hillside, next to a small river and a bicycle path, a tiny historic town silhouette in the background, green, ochre and stone grey tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "gesellschaft-hassler": {
+        "path": "media/gesellschaft-hassler-1024-r01.jpg",
+        "sha256": "5b9cee3268a9f60722e07cc7d79352f5725d35293e2574e44fb5fa9fad56af7e",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-12T07:01:23+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-12T06:59:23+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/78ecce2ee963d89bc028379691c7ea28149d0a119a33399c136a8ca538d1e919.jpg",
+        "original_sha256": "78ecce2ee963d89bc028379691c7ea28149d0a119a33399c136a8ca538d1e919",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. An accordion resting on a wooden chair next to a double bass in a cosy living room with a lit candle, gentle warm tones, deep red, brown and cream. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "verkehr-fahrplanwechsel": {
+        "path": "media/verkehr-fahrplanwechsel-1024-r01.jpg",
+        "sha256": "45d490160d28e62df3be661f5c272a199bfa4ae4e127c06ad48aa18a0f8aacf1",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-12T07:01:23+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-12T06:59:39+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/85df68b0196b53dea5dd7dabd268f3364d3d03db17830674357eb7287305736b.jpg",
+        "original_sha256": "85df68b0196b53dea5dd7dabd268f3364d3d03db17830674357eb7287305736b",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A modern blue tram and a red intercity train side by side on parallel tracks, a large timetable board with abstract coloured bars instead of text, a small calendar sheet, blue, red and white tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wetter-lawinen": {
+        "path": "media/wetter-lawinen-1024-r01.jpg",
+        "sha256": "fd618b070838f4652ed64fcf34fc214699faf24052b327983013334828a3c17b",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-12T07:01:23+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-12T06:59:34+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/45e2d588a4c955ae939b4ed96cfd1eae0b1520ac949df4938068e042cdf4befe.jpg",
+        "original_sha256": "45e2d588a4c955ae939b4ed96cfd1eae0b1520ac949df4938068e042cdf4befe",
+        "reused": false,
+        "style": "photo-like",
+        "prompt": "Realistic photo-like symbolic image, natural light, documentary-neutral composition. Steep snow-covered alpine slope under a grey sky after heavy snowfall, deep fresh powder, cornices on a ridge, a few snow-laden fir trees at the bottom, no tracks, generic mountain landscape. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-langlauf-davos": {
+        "path": "media/sport-langlauf-davos-1024-r01.jpg",
+        "sha256": "7644a2a0fb52fdf908243bcb1299f5f4ddf4319b25c00801392bb96841e48fe6",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-12T07:01:23+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-12T06:59:46+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/a05c18557dc8967356ca1a1b9a5bbee51aee72f5a7e8508693f564c70eac8a25.jpg",
+        "original_sha256": "a05c18557dc8967356ca1a1b9a5bbee51aee72f5a7e8508693f564c70eac8a25",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. Cross-country skis and poles leaning against a snowbank next to a groomed ski track in falling snow, a small podium shape with three steps, white, light blue and red tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wissen-sonnenuntergang": {
+        "path": "media/wissen-sonnenuntergang-1024-r01.jpg",
+        "sha256": "d5adbe252eef112ab0ed4d84f8323e7e7fbee81ce86859c03819f71d64dbd530",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-12T07:01:23+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-12T06:59:51+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/8f740228d0f836926dc7c1fda749a041eab42c15bfc5c7ac955b421e1b2b79f6.jpg",
+        "original_sha256": "8f740228d0f836926dc7c1fda749a041eab42c15bfc5c7ac955b421e1b2b79f6",
+        "reused": false,
+        "style": "photo-like",
+        "prompt": "Realistic photo-like symbolic image, natural light, documentary-neutral composition. Winter sunset over a generic Swiss Plateau landscape with snow-dusted fields and distant hills, low orange sun near the horizon, long blue shadows, calm clear sky. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      }
+    }
+  }
+}
