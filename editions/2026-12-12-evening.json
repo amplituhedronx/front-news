@@ -1,0 +1,615 @@
+{
+  "schema_version": "1.0",
+  "edition": "evening",
+  "published_at": "2026-12-12T17:58:30+01:00",
+  "language": "de-CH",
+  "publish": true,
+  "items": [
+    {
+      "id": "politik-jans-wbf",
+      "section": "Politik",
+      "headline": "Departementsverteilung: Jans wollte offenbar ins Wirtschaftsdepartement",
+      "summary": "Laut einem Bericht des «Tages-Anzeigers» hat Bundesrat Beat Jans (SP) bei der Departementsverteilung vom Donnerstag einen Wechsel ins Wirtschaftsdepartement zur Diskussion gestellt; das Asyldossier hätte demnach der neu gewählte Marco Chiesa (SVP) übernommen. Nach über dreistündiger Sitzung entschied die bürgerliche Mehrheit, dass Jans im Justiz- und Polizeidepartement bleibt und Chiesa das Wirtschaftsdepartement übernimmt; der Bundesrat selbst teilte nur mit, er habe verschiedene Optionen geprüft und sich «für Stabilität entschieden». Wirtschaftsverbände hatten sich laut dem Bericht gegen einen SP-Wirtschaftsminister gewehrt und auf die Verhandlungen zu den Bilateralen III verwiesen. SP-Vizepräsidentin Jacqueline Badran kritisierte den Entscheid als Machtdemonstration der bürgerlichen Mehrheit, Vertreter der Wirtschaft begrüssten die Kontinuität im Departement.",
+      "sources": [
+        {
+          "name": "20 Minuten: Darum bleibt Jans Asylminister",
+          "url": "https://www.20min.ch/story/departementsverteilung-ueber-3-stunden-diskutiert-darum-bleibt-jans-asylminister-103683699",
+          "published_at": "2026-12-12T07:28:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Tages-Anzeiger (Paywall): So wehrten Bürgerliche den Departementswechsel von Beat Jans ab",
+          "url": "https://www.tagesanzeiger.ch/beat-jans-buergerliche-verhindern-wechsel-ins-wbf-803897347311",
+          "published_at": null,
+          "updated_at": null
+        },
+        {
+          "name": "SRF-Analyse: Warum durfte Beat Jans nicht ins Wirtschaftsdepartement wechseln?",
+          "url": "https://www.srf.ch/news/schweiz/bundesratswahl/departementsverteilung-warum-durfte-beat-jans-nicht-ins-wirtschaftsdepartement-wechseln",
+          "published_at": "2026-12-10T23:53:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-12-evening/politik-jans-wbf-1024-r01.jpg",
+        "alt": "Illustration: sieben leere Stühle um einen ovalen Tisch, darauf zwei Aktenmappen, die ausgetauscht werden könnten",
+        "caption": "Symbolbild zur Departementsverteilung im Bundesrat",
+        "credit": "Front News",
+        "status": "ready"
+      },
+      "lead": true
+    },
+    {
+      "id": "politik-parmelin-serbien",
+      "section": "Politik",
+      "headline": "Explosionen bei Belgrad: Parmelin bietet Serbien Hilfe an",
+      "summary": "Nach den Explosionen in einer Sprengstoff- und Munitionsfabrik im Dorf Baric rund 25 Kilometer südwestlich von Belgrad hat Bundespräsident Guy Parmelin Serbien die Unterstützung der Schweiz angeboten. Auf der Plattform X sprach er den Familien der Opfer sein Beileid aus; die Schweiz stehe bereit zu helfen, falls Serbien darum ersuche. Laut serbischen Behörden und Medien kamen mindestens elf Menschen ums Leben, über 1600 wurden verletzt, rund 340 Menschen verloren ihr Zuhause. Die Kettenreaktion soll in einer Anlage zum Trocknen von Sprengstoff begonnen haben, die genaue Ursache ist noch unklar.",
+      "sources": [
+        {
+          "name": "Keystone-SDA/swissinfo: Parmelin bietet Serbien Unterstützung an",
+          "url": "https://www.swissinfo.ch/ger/parmelin-bietet-serbien-unterst%C3%BCtzung-an/92532085",
+          "published_at": "2026-12-12T14:06:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "SRF: Explosion in Sprengstofffabrik bei Belgrad – über 1600 Verletzte",
+          "url": "https://www.srf.ch/news/international/serbien-explosion-in-sprengstofffabrik-bei-belgrad-ueber-1600-verletzte",
+          "published_at": "2026-12-12T01:55:00+01:00",
+          "updated_at": "2026-12-12T10:01:00+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-12-evening/politik-parmelin-serbien-1024-r01.jpg",
+        "alt": "Illustration: zwei stilisierte offene Hände halten ein Paket mit Hilfsgütern vor einer abstrakten Karte",
+        "caption": "Symbolbild zum Hilfsangebot der Schweiz an Serbien",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "politik-ki-gipfel",
+      "section": "Politik",
+      "headline": "KI-Gipfel in Genf: Gianotti nennt sechs Schwerpunkte",
+      "summary": "Für den Weltgipfel zur künstlichen Intelligenz, den die Schweiz am 21. und 22. Juni 2027 im Genfer Palexpo ausrichtet, stehen sechs Themenbereiche fest. Das sagte Gipfel-Verantwortliche und Ex-CERN-Generaldirektorin Fabiola Gianotti in einem Interview mit «Le Temps»: Sicherheit von KI, Wissenschaft, Infrastruktur, Produktivität und menschliche Fähigkeiten, Gouvernanz sowie internationaler Frieden und Sicherheit. Ziel sei kein umfassendes Abkommen, sondern ein gemeinsamer Mindestnenner und konkrete Bereiche, in denen Fortschritte möglich sind. Dafür läuft im In- und Ausland eine Konsultation, unter anderem mit Wissenschaft, Behörden sowie amerikanischen und chinesischen Tech-Konzernen.",
+      "sources": [
+        {
+          "name": "Le Temps (Paywall): Fabiola Gianotti, Verantwortliche für den KI-Gipfel in Genf",
+          "url": "https://www.letemps.ch/de/cyber/kuenstliche-intelligenz/fabiola-gianotti-verantwortliche-fur-den-ki-gipfel-in-genf-die-schweiz-hat-eine-historische-chance-die-sie-nicht-verpassen-darf",
+          "published_at": "2026-12-11T20:34:00+01:00",
+          "updated_at": "2026-12-12T11:55:00+01:00"
+        },
+        {
+          "name": "Keystone-ATS/bluewin: L'actualité du samedi 12 décembre (französisch)",
+          "url": "https://www.bluewin.ch/fr/infos/suisse/keystone-ats-l-actualit-du-samedi-12-d-cembre-2026-li.3708556",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-12-evening/politik-ki-gipfel-1024-r01.jpg",
+        "alt": "Illustration: sechs verbundene Kreise mit abstrakten Symbolen um einen stilisierten Chip vor einem Seeufer",
+        "caption": "Symbolbild zum KI-Gipfel in Genf",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wirtschaft-sbb-cargo",
+      "section": "Wirtschaft",
+      "headline": "SBB Cargo bedient ab Sonntag rund ein Fünftel weniger Güterpunkte",
+      "summary": "Mit dem Fahrplanwechsel vom 13. Dezember führt SBB Cargo im Einzelwagenladungsverkehr ein neues Produktionsmodell ein, das die Auslastung erhöhen und die Kosten senken soll. Rund 50 Bedienpunkte mit geringer Nachfrage, etwa ein Fünftel des Netzes, werden nicht mehr angefahren; der Bund hatte der SBB den Auftrag erteilt, das defizitäre Angebot wirtschaftlich tragfähig auszurichten. Laut BAV ging der Einzelwagenladungsverkehr im ersten Halbjahr 2026 um acht Prozent zurück. Betroffene Firmen wie ein Stahlbauunternehmen in Münchenbuchsee berichten gegenüber SRF von deutlich höheren Transportkosten, Wirtschaftsverbände hatten im Herbst Forderungen an die Verkehrskommission des Nationalrats gestellt.",
+      "sources": [
+        {
+          "name": "SRF: Ein Fünftel weniger – SBB Cargo reduziert das Güternetz",
+          "url": "https://www.srf.ch/news/schweiz/abbau-im-gueterverkehr-ein-fuenftel-weniger-sbb-cargo-reduziert-das-gueternetz",
+          "published_at": "2026-12-12T09:34:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "SBB News: Einzelwagenladungsverkehr – Umsetzung in Gang",
+          "url": "https://news.sbb.ch/de/019e01a9-8775-77de-aeb7-cd21a7498aed/einzelwagenladungsverkehr-umsetzung-in-gang",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-12-evening/wirtschaft-sbb-cargo-1024-r01.jpg",
+        "alt": "Illustration: einzelne Güterwagen auf einem Abstellgleis, ein Weichensignal zeigt auf Halt",
+        "caption": "Symbolbild zum Umbau des Einzelwagenladungsverkehrs",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-sursee-brand",
+      "section": "Zürich & Regionen",
+      "headline": "Grossbrand zerstört Schreinerei in Sursee",
+      "summary": "Ein Feuer hat am frühen Samstagmorgen eine Schreinerei im Gewerbegebiet an der Rigistrasse in Sursee LU vollständig zerstört. Die ersten Notrufe gingen kurz nach 5.30 Uhr ein, die Flammen beschädigten auch zwei angrenzende Liegenschaften. Rund 15 Personen aus umliegenden Wohnungen wurden vorsorglich in ein Schulhaus gebracht und konnten im Lauf des Morgens zurückkehren; verletzt wurde laut Luzerner Polizei niemand. Rund 150 Einsatzkräfte standen im Einsatz, die Brandursache wird abgeklärt.",
+      "sources": [
+        {
+          "name": "Keystone-SDA/swissinfo: Schreinerei in Sursee LU brennt komplett nieder",
+          "url": "https://www.swissinfo.ch/ger/schreinerei-in-sursee-lu-brennt-komplett-nieder/92530920",
+          "published_at": "2026-12-12T16:23:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Blick: Kommandant der Feuerwehr Sursee über den Brand",
+          "url": "https://www.blick.ch/schweiz/zentralschweiz/luzern/kommandant-der-feuerwehr-sursee-ueber-den-brand/c8r2s53",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-12-evening/regionen-sursee-brand-1024-r01.jpg",
+        "alt": "Illustration: stilisiertes Feuerwehrfahrzeug mit Leiter vor einer abstrakten Gewerbehalle in der Morgendämmerung",
+        "caption": "Symbolbild zum Brand in Sursee",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-zh-gemeinderat",
+      "section": "Zürich & Regionen",
+      "headline": "Zürcher Gemeinderat: Klimaanlagen für Schulen, keine zusätzlichen Velo-Stellen",
+      "summary": "In der Budgetdebatte hat das Stadtzürcher Parlament am Samstag einstimmig beschlossen, Schulanlagen und Pavillons bereits bis zum nächsten Sommer mit Klimaanlagen nachzurüsten, und dafür 4,1 Millionen Franken zusätzlich ins Budget gestellt. Einzig der Stadtrat war dagegen; Stadtrat Tobias Langenegger (SP) gab zu bedenken, dass für eine so rasche Umsetzung das Personal fehle. Abgelehnt wurde hingegen ein Antrag der Grünen für zehn befristete Stellen zur schnelleren Umsetzung der Velovorzugsrouten: GLP, Mitte und SVP hielten sie für unnötig, die SP enthielt sich. Weiterverfolgt wird die Planung eines erhöhten «Velobalkons» in der Langstrassenunterführung.",
+      "sources": [
+        {
+          "name": "Keystone-SDA/swissinfo: Zürcher Parlament möchte ab nächstem Sommer Klimaanlagen in Schulen",
+          "url": "https://www.swissinfo.ch/ger/z%C3%BCrcher-parlament-m%C3%B6chte-ab-n%C3%A4chstem-sommer-klimaanlagen-in-schulen/92532191",
+          "published_at": "2026-12-12T14:36:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Keystone-SDA/swissinfo: Stadtzürcher Parlament verzichtet auf mehr Stellen für Velorouten",
+          "url": "https://www.swissinfo.ch/ger/stadtz%c3%bcrcher-parlament-verzichtet-auf-mehr-stellen-f%c3%bcr-velorouten/92532020",
+          "published_at": "2026-12-12T13:18:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-12-evening/regionen-zh-gemeinderat-1024-r01.jpg",
+        "alt": "Illustration: Schulzimmer mit leeren Pulten und einem Klimagerät an der Wand, daneben ein Velo-Piktogramm auf einer Strasse",
+        "caption": "Symbolbild zur Budgetdebatte im Zürcher Gemeinderat",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-wildtierbruecke-a9",
+      "section": "Zürich & Regionen",
+      "headline": "Neue Wildtierbrücke über die A9 zwischen Villeneuve und Aigle fertig",
+      "summary": "Nach zwei Jahren Bauzeit ist die Wildtierbrücke über die Autobahn A9 bei Roche VD fertiggestellt. Der 45 Meter breite und 10 Meter hohe Bogen überspannt eine Strecke mit täglich rund 60'000 Fahrzeugen und verbindet zwei bewaldete Korridore zwischen den Voralpen und der Rhoneebene, damit Wildschweine, Hirsche und Rehe die Autobahn gefahrlos queren können. Laut Astra war der Bau im geschützten Moorgebiet Grands Marais besonders anspruchsvoll, unter anderem mussten Pfähle bis 30 Meter tief gesetzt werden. Die Kosten betragen rund 15 Millionen Franken.",
+      "sources": [
+        {
+          "name": "SRF/RTS: Wildtierbrücke über der Autobahn A9 ist fertiggestellt",
+          "url": "https://www.srf.ch/news/dialog/nach-zwei-jahren-bauzeit-wildtierbruecke-ueber-der-autobahn-a9-ist-fertiggestellt",
+          "published_at": "2026-12-12T08:25:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-12-evening/regionen-wildtierbruecke-a9-1024-r01.jpg",
+        "alt": "Illustration: begrünte Brücke über eine Autobahn, auf der ein Reh und ein Hirsch die Fahrbahn queren",
+        "caption": "Symbolbild zur Wildtierbrücke über die A9",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "gesellschaft-drohmails-moscheen",
+      "section": "Gesellschaft",
+      "headline": "Drohmails an Moscheen und muslimische Organisationen",
+      "summary": "Mehrere muslimische Organisationen und Moscheen in der Schweiz haben am Freitag gleichlautende Droh-E-Mails erhalten, in denen mit Selbstmordanschlägen gedroht wird. Die Föderation Islamischer Dachorganisationen Schweiz (FIDS) zählte nach eigenen Angaben innert 15 Minuten elf solche Nachrichten; die Absender beziehen sich auf Gewalttaten in den USA, wo ähnliche Mails verschickt worden waren. Die FIDS zeigt sich besorgt und steht nach eigenen Angaben mit dem Bundesamt für Polizei in Kontakt. Fedpol äusserte sich nicht zum konkreten Fall und verwies darauf, dass der Schutz religiöser Einrichtungen in der Zuständigkeit der Kantone liegt.",
+      "sources": [
+        {
+          "name": "20 Minuten: Moscheen in der Schweiz erhalten Droh-Mails",
+          "url": "https://www.20min.ch/story/schweiz-anschlagsdrohungen-gegen-moscheen-muslimischer-verband-besorgt-103683994",
+          "published_at": "2026-12-12T16:45:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Tages-Anzeiger: Drohmails an Moscheen – Absender drohen mit Selbstmordanschlag",
+          "url": "https://www.tagesanzeiger.ch/drohmails-an-moscheen-absender-drohen-mit-selbstmordanschlag-632194740805",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-12-evening/gesellschaft-drohmails-moscheen-1024-r01.jpg",
+        "alt": "Illustration: Briefumschlag mit Warnsymbol auf einem Bildschirm, im Hintergrund eine stilisierte Kuppel",
+        "caption": "Symbolbild zu Drohmails gegen religiöse Einrichtungen",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "gesellschaft-simplon",
+      "section": "Gesellschaft",
+      "headline": "Uno zeichnet Simplon als «Best Tourism Village 2026» aus",
+      "summary": "Die Welttourismusorganisation UN Tourism hat die Walliser Gemeinde Simplon als «Best Tourism Village 2026» ausgezeichnet; auch das Waadtländer Dorf Romainmôtier wurde geehrt. Für die sechste Ausgabe prüfte die Uno-Organisation laut Gemeinde mehr als 260 Bewerbungen aus 65 Staaten. Begründet wird die Auszeichnung mit der nachhaltigen Ausrichtung, dem Schutz des Kulturerbes wie der historischen «ViaStockalper» und der Einbindung der Bevölkerung. Die Schweiz zählt damit zwölf ausgezeichnete Orte, 2025 war Valendas GR geehrt worden.",
+      "sources": [
+        {
+          "name": "Keystone-SDA/swissinfo: Uno-Tourismusorganisation zeichnet Walliser Bergdorf Simplon aus",
+          "url": "https://www.swissinfo.ch/ger/uno-tourismusorganisation-zeichnet-walliser-bergdorf-simplon-aus/92531378",
+          "published_at": "2026-12-12T09:30:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "RTS: Romainmôtier et Simplon récompensés par ONU Tourisme (französisch)",
+          "url": "https://www.rts.ch/info/regions/2026/article/romainmotier-vd-et-simplon-vs-recompenses-par-onu-tourisme-29446059.html",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-12-evening/gesellschaft-simplon-1024-r01.jpg",
+        "alt": "Illustration: kleines Bergdorf mit Steinhäusern und Kirchturm vor verschneiten Gipfeln, ein Saumpfad führt vorbei",
+        "caption": "Symbolbild zur Auszeichnung für Simplon",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "verkehr-a1-oftringen",
+      "section": "Verkehr & Wetter",
+      "headline": "Auto stürzt bei Oftringen auf die A1 – drei Verletzte",
+      "summary": "Bei der Autobahneinfahrt Oftringen AG ist am Samstagvormittag ein Personenwagen auf die A1 gestürzt. Laut Kantonspolizei Aargau verpasste der Lenker kurz nach 10.30 Uhr die Auffahrt, prallte gegen einen Elektrokasten, durchbrach einen Zaun und fiel auf die darunterliegende Fahrbahn, wo er mit zwei Lieferwagen in Richtung Zürich kollidierte. Der Autofahrer wurde mittelschwer bis schwer verletzt, zwei weitere Personen kamen ebenfalls ins Spital. Auf der A1 bildete sich ein langer Stau, der Unfallhergang wird untersucht.",
+      "sources": [
+        {
+          "name": "Blick: Schwerer Unfall auf A1 bei Oftringen – mehrere Verletzte",
+          "url": "https://www.blick.ch/schweiz/mittelland/aargau/verkehrsunfall-auf-a1-bei-oftringen-mehrere-verletzte/85b5lyd",
+          "published_at": "2026-12-12T11:53:00+01:00",
+          "updated_at": "2026-12-12T15:07:00+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-12-evening/verkehr-a1-oftringen-1024-r01.jpg",
+        "alt": "Illustration: Autobahn mit Warnblinklichtern und Pannendreieck, im Hintergrund eine Autobahnbrücke",
+        "caption": "Symbolbild zum Unfall auf der A1",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wetter-sonntag",
+      "section": "Verkehr & Wetter",
+      "headline": "Sonntag mit Regen, Wind und Neuschnee in den Bergen",
+      "summary": "Nach einem sonnigen Samstag mit Nebel im Flachland zieht am Sonntag von Nordwesten Regen auf, wie aus der Prognose von MeteoSchweiz hervorgeht. Am Alpennordhang regnet und schneit es teils kräftig, die Schneefallgrenze steigt rasch auf rund 1500 Meter und sinkt am Abend auf etwa 1200 Meter. Im Flachland werden bis 7 Grad erwartet, der Wind aus Südwest bis West wird in den Bergen stark. Abseits gesicherter Pisten bleiben die Verhältnisse laut Lawinenbulletin in Teilen der Alpen sehr kritisch.",
+      "sources": [
+        {
+          "name": "20 Minuten: Lawinengefahr in den Alpen – Sonne am Samstag, Neuschnee am Sonntag",
+          "url": "https://www.20min.ch/story/bund-warnt-vor-lawinen-traumwetter-doch-in-den-bergen-lauert-die-weisse-gefahr-103683742",
+          "published_at": "2026-12-12T10:28:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Keystone-SDA/swissinfo: Hohe Lawinengefahr in der Schweiz, Österreich und Bayern",
+          "url": "https://www.swissinfo.ch/ger/hohe-lawinengefahr-in-der-schweiz%2c-%c3%96sterreich-und-bayern/92530845",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-12-evening/wetter-sonntag-1024-r01.jpg",
+        "alt": "KI-generiertes Symbolbild im Fotostil: tief verschneiter Berghang unter dunklen Wolken, Schneeschauer ziehen auf",
+        "caption": "Symbolbild zum Wetterumschwung am Sonntag",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-ski-meillard-smith",
+      "section": "Sport",
+      "headline": "Meillard Zweiter in Val d'Isère, Fanny Smith Zweite im Skicross",
+      "summary": "Loïc Meillard ist im Riesenslalom von Val d'Isère hinter dem Brasilianer Lucas Pinheiro Braathen auf Rang 2 gefahren, Marco Odermatt wurde Sechster. Für Meillard war es der 20. Podestplatz in einem Weltcup-Riesenslalom, womit er in dieser Disziplin hinter Odermatt und Michael von Grünigen die Schweizer Nummer 3 ist. Im Skicross in Val Thorens wurde Fanny Smith Zweite und holte ihren 92. Einzel-Podestplatz im Weltcup. Alex Fiva stürzte im Halbfinal schwer und wird in der Schweiz am Knie untersucht.",
+      "sources": [
+        {
+          "name": "SRF Sport: Meillard muss nur Pinheiro Braathen den Vortritt lassen",
+          "url": "https://www.srf.ch/sport/ski-alpin/weltcup-maenner/riesenslalom-in-val-d-isere-meillard-muss-nur-pinheiro-braathen-den-vortritt-lassen",
+          "published_at": "2026-12-12T08:37:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "SRF Sport: Skicross in Val Thorens – Smith doppelt nach, Fiva stürzt heftig",
+          "url": "https://www.srf.ch/sport/mehr-sport/ski-freestyle/skicross-zum-2-in-val-thorens-smith-doppelt-nach-fiva-stuerzt-heftig",
+          "published_at": "2026-12-12T08:53:00+01:00",
+          "updated_at": "2026-12-12T10:22:00+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-12-evening/sport-ski-meillard-smith-1024-r01.jpg",
+        "alt": "KI-generiertes Symbolbild im Fotostil: Rennski und Torstangen im Schnee einer präparierten Piste",
+        "caption": "Symbolbild zum Ski-Weltcup-Wochenende",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    }
+  ],
+  "handoff": {
+    "edition_id": "2026-12-12-evening",
+    "revision": 1,
+    "research_completed_at": "2026-12-12T17:56:00+01:00",
+    "ready_at": "2026-12-12T17:58:30+01:00",
+    "content_hash": "sha256:27a580d0ebbc4512f72a03d86bd20a0052ddd0e1cda61c0a7d02beb092f37bf6",
+    "image_rights": {
+      "politik-jans-wbf": {
+        "rights": "ai_generated_own"
+      },
+      "politik-parmelin-serbien": {
+        "rights": "ai_generated_own"
+      },
+      "politik-ki-gipfel": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-sbb-cargo": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-sursee-brand": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-zh-gemeinderat": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-wildtierbruecke-a9": {
+        "rights": "ai_generated_own"
+      },
+      "gesellschaft-drohmails-moscheen": {
+        "rights": "ai_generated_own"
+      },
+      "gesellschaft-simplon": {
+        "rights": "ai_generated_own"
+      },
+      "verkehr-a1-oftringen": {
+        "rights": "ai_generated_own"
+      },
+      "wetter-sonntag": {
+        "rights": "ai_generated_own"
+      },
+      "sport-ski-meillard-smith": {
+        "rights": "ai_generated_own"
+      }
+    },
+    "media": {
+      "politik-jans-wbf": {
+        "path": "media/politik-jans-wbf-1024-r01.jpg",
+        "sha256": "5b0a05f58198d9e97ddc8863e20fdb6cf8695cbe6fad8ed4ea963b1fce904f7c",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-12T17:58:30+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-12T17:57:01+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/1b2f8c8948bf766bbe69aadff8dd24c8699c5a0b8c08d22abf8a2882828c0d11.jpg",
+        "original_sha256": "1b2f8c8948bf766bbe69aadff8dd24c8699c5a0b8c08d22abf8a2882828c0d11",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. Seven empty chairs around an oval wooden table seen from above, two closed folders on the table with curved arrows between them suggesting a possible swap, a wall clock showing evening, navy, sand and muted red tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-parmelin-serbien": {
+        "path": "media/politik-parmelin-serbien-1024-r01.jpg",
+        "sha256": "a286056950f06f614b47288a47deb88a0a4c24bae735697f721d723403448937",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-12T17:58:30+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-12T17:56:58+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/fc03cb1b2fd1c99e5695f7aba3931c550868e2825208d273fb5e28d8c6cd90dc.jpg",
+        "original_sha256": "fc03cb1b2fd1c99e5695f7aba3931c550868e2825208d273fb5e28d8c6cd90dc",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. Two stylised open hands holding a plain cardboard aid package with a simple medical cross shape, in front of an abstract map with soft contour lines, calm grey blue and warm ochre tones. No fire, no smoke, no real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-ki-gipfel": {
+        "path": "media/politik-ki-gipfel-1024-r01.jpg",
+        "sha256": "92ab497ba2001f3a94188d269703f1855461e468b715b38b1839370f108593bb",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-12T17:58:30+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-12T17:57:14+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/f51f987e4adbfed7143860976d501f13ef366dc3e8fb832ca694f1ef5456e997.jpg",
+        "original_sha256": "f51f987e4adbfed7143860976d501f13ef366dc3e8fb832ca694f1ef5456e997",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A stylised microchip in the centre connected by thin lines to six circles containing simple abstract icons (shield, atom, gear, lightbulb, balance scale, dove), with a calm lake and distant mountains in the background, teal, white and soft violet tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-sbb-cargo": {
+        "path": "media/wirtschaft-sbb-cargo-1024-r01.jpg",
+        "sha256": "43fb29275af7e95cdd4ab1784f951e7cfdb6e6cce8b3f2e9fde8c16bc1251837",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-12T17:58:30+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-12T17:57:19+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/d045df180a4882484c2f1b059ff2262dfadf931a7c99f42fa4beafc2309a3707.jpg",
+        "original_sha256": "d045df180a4882484c2f1b059ff2262dfadf931a7c99f42fa4beafc2309a3707",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A few separate freight wagons standing on a quiet siding next to a small rural loading platform, a switch signal and a buffer stop, winter afternoon light, rust red, grey and pale blue tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-sursee-brand": {
+        "path": "media/regionen-sursee-brand-1024-r01.jpg",
+        "sha256": "d22510c8244a32e1ec0a15030dc209200f5083caba87395fda12bf39b34b6e0b",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-12T17:58:30+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-12T17:57:26+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/6ae8b9f3c61d7d19ca4e5d0ce7420d3ab3b4bbe20efb557034be6c941f82a046.jpg",
+        "original_sha256": "6ae8b9f3c61d7d19ca4e5d0ce7420d3ab3b4bbe20efb557034be6c941f82a046",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A generic fire engine with an extended ladder and a hose in front of an abstract plain industrial hall at dawn, light grey smoke shapes, a few stylised stacked wooden boards nearby, deep blue, red and charcoal tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-zh-gemeinderat": {
+        "path": "media/regionen-zh-gemeinderat-1024-r01.jpg",
+        "sha256": "00a818e5c52fc934a721312575de8b5b69794a39e2b4f1fb98ae702c453be428",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-12T17:58:30+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-12T17:57:31+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/57717b2ba7d895daa67f3043ba7599d86b3a70ac91317710adad9133cb203e42.jpg",
+        "original_sha256": "57717b2ba7d895daa67f3043ba7599d86b3a70ac91317710adad9133cb203e42",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A bright empty classroom with small desks and a wall-mounted air conditioning unit blowing soft cool lines, through the window a street with a painted bicycle lane, light blue, mint and warm wood tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-wildtierbruecke-a9": {
+        "path": "media/regionen-wildtierbruecke-a9-1024-r01.jpg",
+        "sha256": "f3933481628625a6cf3dc450c263ef5657c8ffb7d166321230817aa9167c2083",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-12T17:58:30+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-12T17:57:45+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/bbaf75123014ecc5656a5e75e8ace9d0a3bcbc96f6c3ca429b6b7c1d09f5dc2e.jpg",
+        "original_sha256": "bbaf75123014ecc5656a5e75e8ace9d0a3bcbc96f6c3ca429b6b7c1d09f5dc2e",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A wide green overpass covered with grass and young trees arching over a multi-lane motorway, a deer and a wild boar silhouette crossing on top, generic hills in the background, forest green, olive and asphalt grey tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "gesellschaft-drohmails-moscheen": {
+        "path": "media/gesellschaft-drohmails-moscheen-1024-r01.jpg",
+        "sha256": "146f5d54fc4f0ca18225b75ba79e5e4949577eec080d30d915648b87c0538970",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-12T17:58:30+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-12T17:57:43+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/a708e398e74c79267457be4cbcdec0a74b669d7073dcdaf2c99574c42768cda3.jpg",
+        "original_sha256": "a708e398e74c79267457be4cbcdec0a74b669d7073dcdaf2c99574c42768cda3",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A computer screen showing a stylised envelope icon with a red warning triangle, beside it a small padlock and shield, in the soft background a simple generic dome silhouette, dusk purple, grey and amber tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "gesellschaft-simplon": {
+        "path": "media/gesellschaft-simplon-1024-r01.jpg",
+        "sha256": "18fa3e47df24633bc1a83da8f63f54938fc9b95f33c63a08040cc6542b381e78",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-12T17:58:30+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-12T17:57:56+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/b257534d8f3743e7370ea8e4a641b6ac2056301fa4f2ec376e4bcd6e482ce860.jpg",
+        "original_sha256": "b257534d8f3743e7370ea8e4a641b6ac2056301fa4f2ec376e4bcd6e482ce860",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A small generic alpine village with stone houses, wooden barns and a simple chapel tower in front of snowy peaks, an old mule track winding past, a small award ribbon shape in the sky, slate, snow white and pine green tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "verkehr-a1-oftringen": {
+        "path": "media/verkehr-a1-oftringen-1024-r01.jpg",
+        "sha256": "3a33bf04e0ffa7862f28357a3cc816e053d221098ca6e476306000daa547b01c",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-12T17:58:30+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-12T17:57:58+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/29bc6745bb4450bdac56ff808b9751e8ae38fafc7e79b55b0e4be4c4c7c1a4f9.jpg",
+        "original_sha256": "29bc6745bb4450bdac56ff808b9751e8ae38fafc7e79b55b0e4be4c4c7c1a4f9",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A generic motorway with a warning triangle on the road, flashing amber lights and a line of queued cars, a concrete overpass bridge in the background, no damaged vehicles shown, grey, amber and dark blue tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wetter-sonntag": {
+        "path": "media/wetter-sonntag-1024-r01.jpg",
+        "sha256": "e6be8139c797910fb8c6dd80a9efa95132ab6c841c622365a54024111864857b",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-12T17:58:30+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-12T17:58:07+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/99dabc5915d4f0e5d806629a97ddad9cafa23cb1d2c9947917ea65ffc25b2e48.jpg",
+        "original_sha256": "99dabc5915d4f0e5d806629a97ddad9cafa23cb1d2c9947917ea65ffc25b2e48",
+        "reused": false,
+        "style": "photo-like realistic",
+        "prompt": "Photorealistic landscape photograph style, a generic deep snow-covered alpine slope with fir trees under heavy dark grey clouds, wind blowing snow off a ridge, light snowfall starting, cold blue winter light, natural colours, wide angle. No people, no buildings, no ski lifts, no text, no letters, no numbers, no logos, no signs.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-ski-meillard-smith": {
+        "path": "media/sport-ski-meillard-smith-1024-r01.jpg",
+        "sha256": "2d0450a1124e1fdef7785c3d866c6982b8c1b98d6dbe938976be918c54fcd733",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-12T17:58:30+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-12T17:58:07+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/7035de4820eed1047934054e43e9f894e705394a48d803b01b2c1a3a74aeac48.jpg",
+        "original_sha256": "7035de4820eed1047934054e43e9f894e705394a48d803b01b2c1a3a74aeac48",
+        "reused": false,
+        "style": "photo-like realistic",
+        "prompt": "Photorealistic close-up photograph style, a pair of generic racing skis and poles lying in fresh snow next to red and blue giant slalom gate poles on a groomed race slope, bright sunny winter day, shallow depth of field, natural colours. No people, no text, no letters, no numbers, no logos, no brand marks, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      }
+    }
+  }
+}
