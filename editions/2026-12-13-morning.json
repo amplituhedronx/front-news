@@ -1,0 +1,609 @@
+{
+  "schema_version": "1.0",
+  "edition": "morning",
+  "published_at": "2026-12-13T06:52:06+01:00",
+  "language": "de-CH",
+  "publish": true,
+  "items": [
+    {
+      "id": "politik-gazprom-baar",
+      "section": "Politik",
+      "headline": "Gazprom kontrolliert Pipeline in Serbien über Firma in Baar",
+      "summary": "Der russische Staatskonzern Gazprom hält laut Recherchen der «NZZ am Sonntag» 51 Prozent der South Stream Serbia AG mit Sitz in Baar ZG; die übrigen 49 Prozent gehören dem serbischen Staatsunternehmen Srbijagas. Die Baarer Gesellschaft ist alleinige Eigentümerin der Firma Gastrans, die eine gut 400 Kilometer lange Gasleitung durch Serbien betreibt – einen Abschnitt der letzten verbliebenen Exportroute für russisches Pipelinegas in die EU. Gastrans erzielte im vergangenen Jahr laut dem Bericht einen Reingewinn von 43 Millionen Franken; ob Gewinne nach Moskau fliessen, ist unklar. Gemäss dem Staatssekretariat für Wirtschaft unterliegt der Gazprom-Mutterkonzern in der Schweiz weder einer Vermögenssperre noch einem Bereitstellungsverbot.",
+      "sources": [
+        {
+          "name": "NZZ (Paywall): Russische Gasgeschäfte laufen über die Schweiz",
+          "url": "https://www.nzz.ch/schweiz/totgesagte-leben-laenger-russische-gasgeschaefte-ueber-die-schweiz-enthuellt-ld.10088524",
+          "published_at": "2026-12-12T21:45:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "watson/SDA: Gazprom kontrolliert Gaspipeline über Schweizer Firma – die Sonntagsnews",
+          "url": "https://www.watson.ch/international/news/882030537-gazprom-kontrolliert-gaspipeline-ueber-schweizer-firma-die-sonntagsnews",
+          "published_at": "2026-12-13T05:16:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-13-morning/politik-gazprom-baar-1024-r01.jpg",
+        "alt": "Illustration: eine graue Gasleitung führt durch eine stilisierte Hügellandschaft zu einem kleinen Bürogebäude mit Briefkasten",
+        "caption": "Symbolbild zu Gazproms Pipeline-Beteiligung über Baar",
+        "credit": "Front News",
+        "status": "ready"
+      },
+      "lead": true
+    },
+    {
+      "id": "politik-chiesa-stiftung",
+      "section": "Politik",
+      "headline": "Neuer Bundesrat Chiesa: Fragen zu Krippen-Stiftung und Treuhandfirma",
+      "summary": "Die «SonntagsZeitung» berichtet über die frühere Tätigkeit des neu gewählten Bundesrats Marco Chiesa (SVP): Die von ihm mitgegründete Stiftung Pro Infantia, die sechs Kinderkrippen im Tessin betreibt und Subventionen erhielt, geriet ab 2023 in finanzielle Schwierigkeiten, Löhne wurden teils verspätet ausbezahlt. Buchhaltungsarbeiten für die Stiftung erledigte die Treuhandfirma Ticiconsult, die Chiesa mitgegründet hatte und bei der laut Bericht über ein Jahr kein anerkannter Treuhänder eingetragen war; die Aufsicht verzichtete auf Sanktionen. Chiesa sagt, die Probleme seien umgehend gelöst worden, die Vergütungen entsprächen jenen anderer Kunden, und alle Krippen seien in Betrieb. Thematisiert wird zudem eine Spende von 106'500 Franken einer Stiftung an seinen Ständeratswahlkampf 2023, deren ursprüngliche Geldgeber unbekannt sind; Chiesa erklärt, er habe seine Offenlegungspflichten erfüllt.",
+      "sources": [
+        {
+          "name": "watson: Chiesas Stiftung vergab Aufträge an seine eigene Firma",
+          "url": "https://www.watson.ch/schweiz/bundesrat/226378988-chiesas-stiftung-vergab-auftraege-an-seine-eigene-firma",
+          "published_at": "2026-12-13T04:17:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Tages-Anzeiger (Paywall): Kita in Finanznöten und eine intransparente Stiftung",
+          "url": "https://www.tagesanzeiger.ch/marco-chiesa-kita-stiftung-pro-infantia-mit-geldproblemen-934438454881",
+          "published_at": "2026-12-12T19:01:49+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-13-morning/politik-chiesa-stiftung-1024-r01.jpg",
+        "alt": "Illustration: Aktenordner, eine Lupe über einem Kassenbuch und Spielzeugbauklötze auf einem Schreibtisch",
+        "caption": "Symbolbild zu den Recherchen über Marco Chiesas Stiftung",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "politik-graber-recherchen",
+      "section": "Politik",
+      "headline": "Rückzug von Michael Graber: Kein Strafverfahren, Video zeigt keine Schläge",
+      "summary": "Nach dem Rückzug der Bundesratskandidatur von SVP-Nationalrat Michael Graber hat die «SonntagsZeitung» die Vorwürfe gegen ihn nachrecherchiert. Laut Unterlagen von Polizei und Staatsanwaltschaft, die Graber selbst eingeholt hatte, gab es weder einen Polizeieinsatz noch ein Strafverfahren gegen ihn. Das vom «SonntagsBlick» veröffentlichte Video eines rund zehn Jahre zurückliegenden Familienstreits zeigt eine heftige Auseinandersetzung, aber keine Schläge; die Beteiligten schildern den Vorfall unterschiedlich. Aus SVP und FDP kommt Kritik am Vorgehen der Medien, Ringier verweist auf Quellenschutz; Rechtsprofessoren halten die Veröffentlichung dagegen für vertretbar.",
+      "sources": [
+        {
+          "name": "watson: Der tiefe Fall von Michael Graber – neue Recherchen",
+          "url": "https://www.watson.ch/schweiz/bundesrat/252473959-der-tiefe-fall-von-michael-graber-neue-recherchen-werfen-fragen-auf",
+          "published_at": "2026-12-13T04:41:00+01:00",
+          "updated_at": "2026-12-13T05:32:00+01:00"
+        },
+        {
+          "name": "Tages-Anzeiger (Paywall): Michael Graber – Protokoll einer Demontage",
+          "url": "https://www.tagesanzeiger.ch/michael-graber-video-belegt-keine-pruegelei-347798940387",
+          "published_at": "2026-12-12T22:00:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "20 Minuten: Prügelte sich hier wirklich ein Bundesratskandidat?",
+          "url": "https://www.20min.ch/story/michael-graber-pruegelte-sich-hier-wirklich-ein-bundesratskandidat-103684320",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-13-morning/politik-graber-recherchen-1024-r01.jpg",
+        "alt": "Illustration: ein leeres Rednerpult vor einem dunklen Vorhang, davor verstreute Zeitungen und Mikrofone",
+        "caption": "Symbolbild zur Debatte um die Kandidatur von Michael Graber",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "politik-weidel-trychler",
+      "section": "Politik",
+      "headline": "AfD-Chefin Alice Weidel spricht bei Freiheitstrychlern in Unteriberg",
+      "summary": "Die AfD-Co-Vorsitzende Alice Weidel, die als Privatperson in der Schweiz lebt, hat am 6. Dezember an der Weihnachtsfeier der Freiheitstrychler in Unteriberg SZ gesprochen, wie die «NZZ am Sonntag» gestützt auf ein Youtube-Video berichtet. Sie dankte den Trychlern für ihren «Mut» während der Corona-Zeit, als die Gruppe Proteste gegen die Massnahmen begleitet hatte. Eingeladen hatte sie laut dem Bericht der in der Schweiz lebende deutsche Immunologe und Massnahmenkritiker Stefan Hockertz. Die Freiheitstrychler haben inzwischen Ableger in Österreich und Deutschland.",
+      "sources": [
+        {
+          "name": "20 Minuten: Alice Weidel am Samichlaustag bei den Freiheitstrychlern",
+          "url": "https://www.20min.ch/story/unteriberg-sz-freiheitstrychler-samichlaus-afd-chefin-alice-weidel-gast-103684316",
+          "published_at": "2026-12-13T03:30:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "NZZ (Paywall): Alice Weidel besucht die Schweizer Freiheitstrychler",
+          "url": "https://www.nzz.ch/schweiz/ich-wollte-euch-danke-sagen-fuer-euren-mut-die-afd-chefin-alice-weidel-besucht-die-schweizer-freiheitstrychler-ld.10087335",
+          "published_at": "2026-12-12T21:50:24+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-13-morning/politik-weidel-trychler-1024-r01.jpg",
+        "alt": "Illustration: grosse Treicheln an Holzjochen vor einer verschneiten Dorfsilhouette bei Nacht",
+        "caption": "Symbolbild zum Auftritt bei den Freiheitstrychlern",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wirtschaft-blv-kinderwerbung",
+      "section": "Wirtschaft",
+      "headline": "Kinderwerbung: Branche kritisiert Firmenliste des Bundes",
+      "summary": "Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV) hat sich mit Teilen der Lebensmittelbranche darauf geeinigt, ab 2027 an Kinder gerichtete Werbung für ungesunde Produkte stark einzuschränken. Gleichzeitig veröffentlichte das Amt eine Liste, die neben teilnehmenden Firmen auch Unternehmen nennt, die nicht unterzeichnet haben, darunter Camille Bloch, Kambly und Hero, berichtet die «NZZ am Sonntag». Die Verbände Chocosuisse und Biscosuisse sowie die Nahrungsmittel-Föderation verlangen in einem Brief die Entfernung der Liste und sprechen von Willkür. Das BLV verweist auf das öffentliche Interesse und hat den Verbänden noch vor den Festtagen ein Gespräch angeboten.",
+      "sources": [
+        {
+          "name": "NZZ (Paywall): Der Bund stellt Schoggi-Firmen an den Pranger",
+          "url": "https://www.nzz.ch/schweiz/bund-stellt-schoggi-firmen-an-den-pranger-ld.10088505",
+          "published_at": "2026-12-13T05:30:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-13-morning/wirtschaft-blv-kinderwerbung-1024-r01.jpg",
+        "alt": "Illustration: eine Tafel Schokolade, eine Schale Chips und ein Klemmbrett mit Häkchen und Kreuzen",
+        "caption": "Symbolbild zur Selbstregulierung bei Kinderwerbung",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wirtschaft-nestle-cyber",
+      "section": "Wirtschaft",
+      "headline": "Cyberangriff auf Nestlé: Drei Erpressergruppen melden sich",
+      "summary": "Nach dem von Nestlé am 10. Dezember bestätigten unbefugten Zugriff auf Daten von Mitarbeitenden, Konsumenten und Geschäftspartnern haben laut watson-Recherchen drei Ransomware-Gruppen den Konzern im Darknet als Opfer aufgeführt. Eine Gruppe fordert demnach 80 Millionen Dollar und setzte eine Frist bis 26. Dezember, eine andere veröffentlichte bereits ein Datenpaket. Nestlé äussert sich nicht zu den Drohungen und verweist auf seine Mitteilung: Der Betrieb laufe ohne Beeinträchtigung, Behörden und Betroffene seien informiert. Das Unternehmen rät potenziell Betroffenen zu Vorsicht bei unerwarteten Mails, SMS und Anrufen.",
+      "sources": [
+        {
+          "name": "watson: Cyberangriff auf Nestlé – 3 Erpresserbanden drohten",
+          "url": "https://www.watson.ch/wirtschaft/schweiz/517482702-cyberangriff-auf-nestle-3-erpresserbanden-drohten-dann-eskalierte-es",
+          "published_at": "2026-12-12T18:24:00+01:00",
+          "updated_at": "2026-12-12T19:21:00+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-13-morning/wirtschaft-nestle-cyber-1024-r01.jpg",
+        "alt": "Illustration: ein Bildschirm mit aufgebrochenem digitalem Schloss, aus dem Dateisymbole in ein dunkles Netzwerk strömen",
+        "caption": "Symbolbild zum Datenabfluss bei Nestlé",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wirtschaft-spital-wetzikon",
+      "section": "Wirtschaft",
+      "headline": "Spital Wetzikon: Sanierung droht am Gläubigerquorum zu scheitern",
+      "summary": "Mehr als 300 der 646 Gläubiger des Spitals Wetzikon ZH (GZO) haben dem Nachlassvertrag laut «SonntagsBlick» bisher nicht zugestimmt; auf sie entfallen rund 200 der insgesamt rund 230 Millionen Franken Forderungen. Die Mehrheit nach Köpfen ist damit knapp erreicht, das Forderungsquorum von zwei Dritteln aber deutlich verfehlt. Das Bezirksgericht Hinwil verhandelt am Mittwoch über die Bestätigung des Nachlassvertrags; am Spital hängen rund 900 Stellen. Für den Konkursfall liegt ein Kaufangebot von 70 Millionen Franken vor, an dem die Immobilienfirma Infracore und die Gruppe Swiss Medical Network beteiligt sind.",
+      "sources": [
+        {
+          "name": "watson/SDA: Sonntagsnews – Sanierung des Spitals Wetzikon droht zu scheitern",
+          "url": "https://www.watson.ch/international/news/882030537-gazprom-kontrolliert-gaspipeline-ueber-schweizer-firma-die-sonntagsnews",
+          "published_at": "2026-12-13T05:16:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "watson: Dem GZO Spital Wetzikon droht baldiger Konkurs",
+          "url": "https://www.watson.ch/wirtschaft/schweiz/745738937-dem-gzo-spital-wetzikon-droht-baldiger-konkurs-900-jobs-auf-dem-spiel",
+          "published_at": "2026-12-12T15:49:00+01:00",
+          "updated_at": "2026-12-12T19:12:00+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-13-morning/wirtschaft-spital-wetzikon-1024-r01.jpg",
+        "alt": "Illustration: eine Waage mit einem stilisierten Spitalgebäude auf der einen und Münzen und Papieren auf der anderen Seite",
+        "caption": "Symbolbild zur Finanzlage des Spitals Wetzikon",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wirtschaft-zurich-quanten",
+      "section": "Wirtschaft",
+      "headline": "Zurich-Versicherung rüstet Verschlüsselung gegen Quantencomputer auf",
+      "summary": "Der Versicherungskonzern Zurich hat eine Taskforce eingesetzt, um seine Verschlüsselung auf sogenannte Post-Quanten-Kryptografie umzustellen, sagte Konzernchef Mario Greco der «NZZ am Sonntag». Solche Verfahren sollen auch Angriffen mit künftigen Quantencomputern standhalten; Zurich arbeite dabei unter anderem mit den KI-Firmen Anthropic und OpenAI zusammen. Auch Geschäftspartner müssten die Technologie einführen, da Angreifer sonst über Zulieferer eindringen könnten. Gegen den Konzern würden täglich Tausende Cyberangriffe gestartet, so Greco.",
+      "sources": [
+        {
+          "name": "watson/SDA: Sonntagsnews – Zurich rüstet sich gegen Cyberangriffe mit Quantencomputern",
+          "url": "https://www.watson.ch/international/news/882030537-gazprom-kontrolliert-gaspipeline-ueber-schweizer-firma-die-sonntagsnews",
+          "published_at": "2026-12-13T05:16:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-13-morning/wirtschaft-zurich-quanten-1024-r01.jpg",
+        "alt": "KI-generiertes Symbolbild im Fotostil: Serverschränke mit blauen Lämpchen, im Vordergrund ein Vorhängeschloss",
+        "caption": "Symbolbild zur Post-Quanten-Verschlüsselung",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-demos-basel-bellinzona",
+      "section": "Zürich & Regionen",
+      "headline": "Kundgebungen in Basel und Bellinzona",
+      "summary": "In Basel beteiligten sich am Samstagnachmittag rund 100 Personen an einer unbewilligten Demonstration aus dem Umfeld der Jugendstreik-Bewegung gegen Klimakrise und Ausbeutung; die Polizei riegelte die Innenstadt mit dem Weihnachtsmarkt ab und stellte keine Sachbeschädigungen fest. In Bellinzona demonstrierten rund 350 Personen gegen Sparmassnahmen des Kantons Tessin. Das Budget 2027 sieht Spar- und Korrekturmassnahmen von knapp 50 Millionen Franken vor, die bürgerliche Kommissionsmehrheit verlangt weitere 50 Millionen, unter anderem bei Asyl und Bildung. Der Tessiner Grosse Rat berät das Budget ab Montag.",
+      "sources": [
+        {
+          "name": "watson/SDA: Unbewilligte Demo der Jugendstreik-Bewegung in Basel",
+          "url": "https://www.watson.ch/schweiz/blaulicht/662960677-unbewilligte-demonstration-der-jugendstreik-bewegung-in-basel",
+          "published_at": "2026-12-12T17:46:00+01:00",
+          "updated_at": "2026-12-12T19:11:00+01:00"
+        },
+        {
+          "name": "watson/SDA: Demonstration in Bellinzona gegen kantonales Sparpaket",
+          "url": "https://www.watson.ch/wirtschaft/schweiz/223016000-demonstration-in-bellinzona-gegen-grosses-kantonales-sparpaket",
+          "published_at": "2026-12-12T17:29:00+01:00",
+          "updated_at": "2026-12-12T19:12:00+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-13-morning/regionen-demos-basel-bellinzona-1024-r01.jpg",
+        "alt": "Illustration: leere Protestschilder an einer Strassenlaterne auf verschneitem Kopfsteinpflaster vor einer Altstadtsilhouette",
+        "caption": "Symbolbild zu den Kundgebungen vom Samstag",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "gesellschaft-crans-montana-gedenken",
+      "section": "Gesellschaft",
+      "headline": "Crans-Montana: Familien wollen Gedenkfeier fernbleiben",
+      "summary": "Mehrere Opferfamilien wollen laut «SonntagsBlick» nicht an der offiziellen Gedenkfeier zum ersten Jahrestag der Brandkatastrophe teilnehmen, die auf Wunsch von Angehörigen am 1. Januar 2027 in Grône VS statt in Crans-Montana stattfindet; ein Angehöriger nannte eine grosse Feier unpassend. Staatsratspräsident Christophe Darbellay sagt, viele Familien hätten sich angemeldet. Der Opferanwalt Sébastien Fanti, der 24 Betroffene vertritt, erwartet gegenüber der «Sunday Times» eine Haftung der Gemeinde von rund 300 Millionen Franken und erhält wegen seiner Mandate Drohungen. Die Gemeinde weist den Vorwurf systematischer Fahrlässigkeit zurück; gegen Gemeindevertreter wird ermittelt.",
+      "sources": [
+        {
+          "name": "watson/SDA: Sonntagsnews – Opferfamilien wollen Gedenkfeier fernbleiben",
+          "url": "https://www.watson.ch/international/news/882030537-gazprom-kontrolliert-gaspipeline-ueber-schweizer-firma-die-sonntagsnews",
+          "published_at": "2026-12-13T05:16:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Blick: Anwalt von Crans-Montana-Opfern erhält Morddrohungen",
+          "url": "https://www.blick.ch/schweiz/westschweiz/wallis/crans-montana-anwalt-erwartet-300-millionen-franken-haftung/ydg0kn6",
+          "published_at": "2026-12-13T01:50:21+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-13-morning/gesellschaft-crans-montana-gedenken-1024-r01.jpg",
+        "alt": "Illustration: eine Reihe brennender weisser Kerzen auf einer Holzbank vor verschneiten Bergen in der Dämmerung",
+        "caption": "Symbolbild zum Gedenken an die Opfer von Crans-Montana",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "gesellschaft-lehrlinge-lesen",
+      "section": "Gesellschaft",
+      "headline": "Studie: Ein Viertel der Lernenden liest am Lehrende schlechter",
+      "summary": "Eine Untersuchung von Claudio Caduff, emeritierter Professor der Pädagogischen Hochschule Zürich, bei rund 240 Lernenden am Berufsbildungszentrum Bau und Gewerbe in Luzern zeigt: Ein Viertel schnitt im Lesetest am Ende der Lehre schlechter ab als zu Beginn, ein weiteres Siebtel stagnierte, der Durchschnitt verbesserte sich leicht. Mehr als ein Fünftel der Lehrabgänger verfehlte die Mindestanforderungen, wie die «NZZ am Sonntag» berichtet. Caduff kritisiert die Reform des allgemeinbildenden Unterrichts, der Arbeitgeberverband sieht ebenfalls Handlungsbedarf, verweist aber auf die Volksschule. Kritiker merken an, dass die Studie nur einen Standort und eine begrenzte Auswahl Berufe umfasst.",
+      "sources": [
+        {
+          "name": "NZZ (Paywall): Jugendliche werden während der Lehre schlechter im Lesen",
+          "url": "https://www.nzz.ch/schweiz/buecher-nein-danke-jugendliche-werden-waehrend-der-lehre-schlechter-im-lesen-ld.10089742",
+          "published_at": "2026-12-12T21:45:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-13-morning/gesellschaft-lehrlinge-lesen-1024-r01.jpg",
+        "alt": "KI-generiertes Symbolbild im Fotostil: ein geschlossenes Buch neben einem Smartphone, Schutzbrille und Messband auf einer Werkbank",
+        "caption": "Symbolbild zur Lesekompetenz in der Berufslehre",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-super-league",
+      "section": "Sport",
+      "headline": "Super League: YB übernimmt die Spitze, Derby endet 2:2",
+      "summary": "Die Young Boys haben Lausanne in der 17. Runde 5:1 geschlagen; Samuel Essende traf dreimal und steht bei über 20 Saisontoren, Alvyn Sanches lieferte vier Vorlagen. YB überholte damit Lugano und führt die Tabelle zumindest bis Sonntag an. Das Zürcher Derby zwischen dem FCZ und GC endete 2:2, Umeh Emmanuel glich in der 83. Minute aus; der FCZ ist seit elf Ligaspielen ungeschlagen. Vaduz gewann in St. Gallen 2:1, Dalipi erzielte beide Tore.",
+      "sources": [
+        {
+          "name": "SRF: Dreierpack – Essende schiesst YB an die Tabellenspitze",
+          "url": "https://www.srf.ch/sport/fussball/super-league/5-1-heimsieg-gegen-lausanne-dreierpack-essende-schiesst-yb-an-die-tabellenspitze",
+          "published_at": null,
+          "updated_at": null
+        },
+        {
+          "name": "SRF: Erneut 2:2 im Zürcher Derby",
+          "url": "https://www.srf.ch/sport/fussball/super-league/erneut-2-2-im-zuercher-derby-emmanuel-trifft-spaet-zum-ausgleich-fcz-serie-haelt-an",
+          "published_at": null,
+          "updated_at": null
+        },
+        {
+          "name": "Tages-Anzeiger: Dalipi führt Vaduz zum 2:1-Sieg in St. Gallen",
+          "url": "https://www.tagesanzeiger.ch/super-league-vaduz-siegt-2-1-in-st-gallen-221146657074",
+          "published_at": "2026-12-12T22:26:49+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-13-morning/sport-super-league-1024-r01.jpg",
+        "alt": "Illustration: ein Fussball auf dem Anstosspunkt eines beleuchteten Rasens bei Nacht mit Schneeflocken",
+        "caption": "Symbolbild zur 17. Runde der Super League",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    }
+  ],
+  "handoff": {
+    "edition_id": "2026-12-13-morning",
+    "revision": 1,
+    "research_completed_at": "2026-12-13T06:48:56+01:00",
+    "ready_at": "2026-12-13T06:52:06+01:00",
+    "content_hash": "sha256:4ca57027ff47a3b524e41fef3c5be241267ca2320fb9792230c18441afd45f2c",
+    "image_rights": {
+      "politik-gazprom-baar": {
+        "rights": "ai_generated_own"
+      },
+      "politik-chiesa-stiftung": {
+        "rights": "ai_generated_own"
+      },
+      "politik-graber-recherchen": {
+        "rights": "ai_generated_own"
+      },
+      "politik-weidel-trychler": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-blv-kinderwerbung": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-nestle-cyber": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-spital-wetzikon": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-zurich-quanten": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-demos-basel-bellinzona": {
+        "rights": "ai_generated_own"
+      },
+      "gesellschaft-crans-montana-gedenken": {
+        "rights": "ai_generated_own"
+      },
+      "gesellschaft-lehrlinge-lesen": {
+        "rights": "ai_generated_own"
+      },
+      "sport-super-league": {
+        "rights": "ai_generated_own"
+      }
+    },
+    "media": {
+      "politik-gazprom-baar": {
+        "path": "media/politik-gazprom-baar-1024-r01.jpg",
+        "sha256": "6ee2a4b15f5363074e9edb13007daf4a0abd3e6702a6c21938ee8175712d646f",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-13T06:52:05+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-13T06:49:29+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/6b771d7972d7a11455044e2870c6b479405c4c6a566ec0a7cea43e9cef3ff7b7.jpg",
+        "original_sha256": "6b771d7972d7a11455044e2870c6b479405c4c6a566ec0a7cea43e9cef3ff7b7",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A long grey gas pipeline crossing an abstract landscape of soft hills, ending at a small plain office building with a single letterbox, dotted lines connecting to distant abstract map shapes, steel blue, slate and amber tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-chiesa-stiftung": {
+        "path": "media/politik-chiesa-stiftung-1024-r01.jpg",
+        "sha256": "0521ce2f998ca7c9cdbd05020c400a5274a846ff90c76051427c904a07ce098a",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-13T06:52:05+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-13T06:49:32+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/8e7cd7ff0179bd4bdea221860131be07aa0a0d7e11086c87a1e11e14fdd595ac.jpg",
+        "original_sha256": "8e7cd7ff0179bd4bdea221860131be07aa0a0d7e11086c87a1e11e14fdd595ac",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A stack of closed ring binders and a desk lamp beside a small toy building block house and a simple child's drawing pinned on a board, a magnifying glass hovering over a ledger, muted teal, sand and terracotta tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-graber-recherchen": {
+        "path": "media/politik-graber-recherchen-1024-r01.jpg",
+        "sha256": "f0194ba1bdbfcd5954ee6883af3656d8b1c9fe9e6789c2e63bfd9b9d61de8b2f",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-13T06:52:05+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-13T06:49:42+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/9a2d82a3820428ce588d158411acefbd290bab9c6d2e9b24c29a619fea45efc0.jpg",
+        "original_sha256": "9a2d82a3820428ce588d158411acefbd290bab9c6d2e9b24c29a619fea45efc0",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. An empty wooden lectern in front of a dark curtain, a few scattered blank newspapers and microphones lying on the floor, soft spotlight from above, navy, grey and muted gold tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-weidel-trychler": {
+        "path": "media/politik-weidel-trychler-1024-r01.jpg",
+        "sha256": "a835129a1d3f818ce14fc50b68f77ba0d67d0dd559a3d40e50f9020c747b5971",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-13T06:52:05+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-13T06:49:44+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/7227687e8736ec3c7cf137010e3d6edc61a2e7189bde154ee96362665b004c44.jpg",
+        "original_sha256": "7227687e8736ec3c7cf137010e3d6edc61a2e7189bde154ee96362665b004c44",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. Several large traditional Swiss cow bells hanging from wooden yokes against a snowy winter night village silhouette with warm windows, deep blue, white and copper tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-blv-kinderwerbung": {
+        "path": "media/wirtschaft-blv-kinderwerbung-1024-r01.jpg",
+        "sha256": "c9cbb5162b11161a36203449105fef4a01b49c9fbce1751c053d68c6e5765b26",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-13T06:52:05+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-13T06:49:57+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/1981dfe06b2e0aef02a9f0c967361abcd7cb498ca90adf16e3706b753b10fb12.jpg",
+        "original_sha256": "1981dfe06b2e0aef02a9f0c967361abcd7cb498ca90adf16e3706b753b10fb12",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A plain chocolate bar without wrapper print and a bowl of crisps next to a blank clipboard checklist with tick marks and crosses, small toy blocks in the background, warm brown, cream and muted green tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-nestle-cyber": {
+        "path": "media/wirtschaft-nestle-cyber-1024-r01.jpg",
+        "sha256": "58da62ca99ee2c4f0936adadc0f9830ebd99208c7b8783e4974eb817bbd580df",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-13T06:52:05+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-13T06:50:01+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/615d53a5bb7193b2e21029d7fe6fc4797962c304108b54d91b0267545edceb03.jpg",
+        "original_sha256": "615d53a5bb7193b2e21029d7fe6fc4797962c304108b54d91b0267545edceb03",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. An abstract computer screen with a broken digital padlock, streams of small file icons flowing out into a dark network of nodes, three shadowy abstract shapes at the edges, dark blue, cyan and red accent tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-spital-wetzikon": {
+        "path": "media/wirtschaft-spital-wetzikon-1024-r01.jpg",
+        "sha256": "0757dba8c50cfe76de48131bef5b6d98b29ef3d9f4bd4d1f5bc2733ab85bcb46",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-13T06:52:05+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-13T06:50:06+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/b50f56d549973ec25de0c27b6b615322463261c8c0e0ecfa2994b10548b5ce09.jpg",
+        "original_sha256": "b50f56d549973ec25de0c27b6b615322463261c8c0e0ecfa2994b10548b5ce09",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A generic modern hospital building silhouette with a simple cross shape on a balance scale opposed by a stack of coins and papers, overcast sky, soft blue, white and grey tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-zurich-quanten": {
+        "path": "media/wirtschaft-zurich-quanten-1024-r01.jpg",
+        "sha256": "e99cf1ec0ae569835e5d60c1fd8a94a68d7757971b310907dbe397f750ba5ac5",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-13T06:52:05+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-13T06:50:14+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/037b65d2d6787605c3fa33a62a75c964b524569ec922bfdde8cb073506f3d883.jpg",
+        "original_sha256": "037b65d2d6787605c3fa33a62a75c964b524569ec922bfdde8cb073506f3d883",
+        "reused": false,
+        "style": "photo-like",
+        "prompt": "Photorealistic editorial stock-style photograph, natural light, shallow depth of field. Close-up of rows of server racks in a dim data centre with blue indicator lights, a heavy metal padlock resting on a cable tray in the foreground, cool blue tones, generic setting, symbolic image. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-demos-basel-bellinzona": {
+        "path": "media/regionen-demos-basel-bellinzona-1024-r01.jpg",
+        "sha256": "55c92237a9029049f712272dc48a52bb4cbf893c1fc2b4f61aa793e07bd22c5d",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-13T06:52:05+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-13T06:50:27+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/f27ca4f944f6c8e6cbb46bef40e7b568095e7449f4961657629636701c65f6a5.jpg",
+        "original_sha256": "f27ca4f944f6c8e6cbb46bef40e7b568095e7449f4961657629636701c65f6a5",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. Blank protest placards without any writing leaning against a city street lamp, footprints in light snow on cobblestones, a distant generic old-town skyline at dusk, purple, orange and grey tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "gesellschaft-crans-montana-gedenken": {
+        "path": "media/gesellschaft-crans-montana-gedenken-1024-r01.jpg",
+        "sha256": "56c3ea498e2c1eebdd6b5932dcc873a38d7aa4f8e0c2b83ea8e36960107bfb2a",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-13T06:52:06+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-13T06:50:29+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/ac80e02657bed55ae23adc2da4f18ed990caa0672f5c9a5ae1c67c4f2a95e35a.jpg",
+        "original_sha256": "ac80e02657bed55ae23adc2da4f18ed990caa0672f5c9a5ae1c67c4f2a95e35a",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A row of lit white candles on a simple wooden bench in front of snowy mountain silhouettes at twilight, calm and respectful mood, deep blue, white and warm candle-light tones. No fire damage, no buildings. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "gesellschaft-lehrlinge-lesen": {
+        "path": "media/gesellschaft-lehrlinge-lesen-1024-r01.jpg",
+        "sha256": "b134ddc9fad340d738b7fbe9abf47be1d8928332a2016d5131ed1a1c9694602e",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-13T06:52:06+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-13T06:50:40+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/83e2f04aeb3854c06245fbe0bec59e12addfa18e55844d3e2cc8bc65b2f27807.jpg",
+        "original_sha256": "83e2f04aeb3854c06245fbe0bec59e12addfa18e55844d3e2cc8bc65b2f27807",
+        "reused": false,
+        "style": "photo-like",
+        "prompt": "Photorealistic editorial stock-style photograph, natural light, shallow depth of field. A closed paperback book lying untouched on a wooden workshop bench next to a smartphone face down, safety goggles and a tape measure, warm workshop light, generic setting, symbolic image. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-super-league": {
+        "path": "media/sport-super-league-1024-r01.jpg",
+        "sha256": "640cbc2b45fe153c3fe618aa503accff0268898f968abe7860592a78cde728d1",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-13T06:52:06+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-13T06:50:40+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/fb71a2b437cdb55fd22f414b87d4e335b23f71e78e72887bd9a05bd968732167.jpg",
+        "original_sha256": "fb71a2b437cdb55fd22f414b87d4e335b23f71e78e72887bd9a05bd968732167",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A football resting on the centre spot of a floodlit grass pitch at night, empty goal in the background, light snowflakes in the air, green, white and night-blue tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      }
+    }
+  }
+}
