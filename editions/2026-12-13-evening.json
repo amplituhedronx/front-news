@@ -1,0 +1,515 @@
+{
+  "schema_version": "1.0",
+  "edition": "evening",
+  "published_at": "2026-12-13T18:18:04+01:00",
+  "language": "de-CH",
+  "publish": true,
+  "items": [
+    {
+      "id": "politik-peru-adoptionen",
+      "section": "Politik",
+      "headline": "Schweizer Botschaft in Lima riet bei Adoptionen zu «Spezialhonoraren»",
+      "summary": "Zwischen 1974 und 2000 wurden laut offizieller Einbürgerungsstatistik mindestens 326 Kinder aus Peru zur Adoption in die Schweiz gebracht. Dokumente aus dem Bundesarchiv, die swissinfo.ch ausgewertet hat, zeigen, dass die Schweizer Botschaft in Lima adoptionswillige Paare beriet und in einem Merkblatt von 1983 empfahl, «sog. Spezialhonorare» für Beamte einzurechnen – Schmiergelder solle man in US-Dollar mitnehmen. Bereits 1982 hatte eine peruanische Zeitung über Kinderhändlerringe und korrupte Richter berichtet; der Artikel lag in den Botschaftsakten. Die Recherche reiht sich in die laufende Aufarbeitung irregulärer Auslandadoptionen in der Schweiz ein.",
+      "sources": [
+        {
+          "name": "swissinfo.ch: Auslandadoptionen aus Peru – Tipps für «Spezialhonorare» aus der Schweizer Botschaft",
+          "url": "https://www.swissinfo.ch/ger/schweizer-diplomatie/auslandadoptionen-aus-peru-tipps-f%c3%bcr-spezialhonorare-aus-der-schweizer-botschaft/92469538",
+          "published_at": "2026-12-13T07:00:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "swissinfo.ch (Englisch): Swiss embassy in Peru advised couples to pay a ‘little extra’",
+          "url": "https://www.swissinfo.ch/eng/swiss-diplomacy/swiss-embassy-in-peru-advised-couples-to-pay-a-little-extra-for-child-adoptions/92518284",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-13-evening/politik-peru-adoptionen-1024-r01.jpg",
+        "alt": "Illustration: offene Archivschachtel mit vergilbten Akten und kleinen Babyschuhen vor einer stilisierten Andenlandschaft",
+        "caption": "Symbolbild zur Aufarbeitung von Adoptionen aus Peru",
+        "credit": "Front News",
+        "status": "ready"
+      },
+      "lead": true
+    },
+    {
+      "id": "politik-fussfessel",
+      "section": "Politik",
+      "headline": "Nach Fall Buffat: Nina Fehr Düsel will Fussfessel-Regeln verschärfen",
+      "summary": "SVP-Nationalrätin Nina Fehr Düsel (ZH) will die Regeln für elektronische Fussfesseln wieder enger fassen. Seit einem Bundesgerichtsurteil von 2024 sind Fussfesseln auch bei teilbedingten Strafen von zwei bis drei Jahren möglich, sofern der unbedingte Teil höchstens zwölf Monate beträgt; früher galt dies nur für Freiheitsstrafen von 20 Tagen bis 12 Monaten. Anlass ist der Fall des Waadtländer Nationalrats Michaël Buffat, der wegen häuslicher Gewalt zu drei Jahren, davon sechs Monate unbedingt, verurteilt wurde; das Urteil ist nicht rechtskräftig, Buffat hält an seinem Mandat fest. Fehr Düsel kündigte gegenüber Nau.ch einen Vorstoss in der Rechtskommission an.",
+      "sources": [
+        {
+          "name": "Nau.ch: SVP-Nationalrätin fordert schärferes Gesetz für Fussfesseln",
+          "url": "https://www.nau.ch/news/schweiz/svp-nationalratin-fordert-scharferes-gesetz-fur-fussfesseln-67211454",
+          "published_at": "2026-12-13T14:01:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Année politique Suisse: Pa. Iv. 24.430 zur elektronischen Überwachung",
+          "url": "https://www.anneepolitique.swiss/prozesse/69007-elektronische-uberwachung-bei-teilbedingten-strafen-die-gesamtdauer-der-strafe-ist-massgeblich-pa-iv-24-430",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-13-evening/politik-fussfessel-1024-r01.jpg",
+        "alt": "Illustration: elektronische Fussfessel auf einem Pult vor leeren Parlamentssitzen",
+        "caption": "Symbolbild zur Debatte über elektronische Fussfesseln",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wirtschaft-us-konzerne-steuern",
+      "section": "Wirtschaft",
+      "headline": "Acht US-Konzerne zahlen rund 15 Prozent der Schweizer Gewinnsteuern",
+      "summary": "Laut einer Auswertung von RTS zahlten acht US-Konzerne 2025 in der Schweiz knapp sechs Milliarden Dollar Steuern, rund 15 Prozent aller hierzulande erhobenen Gewinnsteuern. RTS hatte die Geschäftsberichte von rund fünfzig Unternehmen untersucht; allein der Pharmakonzern MSD mit Sitz in Luzern zahlte demnach 2,1 Milliarden Dollar. Möglich wurde die Auswertung durch neue US-Rechnungslegungsregeln, wonach börsenkotierte Konzerne Länder mit mehr als fünf Prozent ihrer Steuerleistung offenlegen müssen. Fachleute verweisen einerseits auf die Abhängigkeit des Fiskus von wenigen Firmen, andererseits auf den jahrzehntelangen Steuerwettbewerb, mit dem die Schweiz diese Konzerne angezogen hatte.",
+      "sources": [
+        {
+          "name": "SRF/RTS: So viele Milliarden Steuern zahlen US-Konzerne in der Schweiz",
+          "url": "https://www.srf.ch/news/dialog/neue-daten-so-viele-milliarden-steuern-zahlen-us-konzerne-in-der-schweiz",
+          "published_at": "2026-12-13T04:11:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "RTS: Multinationales américaines – 15% des impôts versés en Suisse",
+          "url": "https://www.rts.ch/info/economie/2026/article/multinationales-americaines-15-des-impots-verses-en-suisse-29440457.html",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-13-evening/wirtschaft-us-konzerne-steuern-1024-r01.jpg",
+        "alt": "Illustration: stilisierte Bürotürme, Münzstapel und ein leeres Dokument, verbunden durch einen gepunkteten Pfeil",
+        "caption": "Symbolbild zu den Steuerzahlungen von US-Konzernen",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-regensdorf-festzelt",
+      "section": "Zürich & Regionen",
+      "headline": "Regensdorf: Lenker ohne Ausweis rast in Festzelt an Weihnachtsfeier",
+      "summary": "In Regensdorf ZH hat ein 48-jähriger Autofahrer in der Nacht auf Samstag kurz vor 1 Uhr mit massiv überhöhter Geschwindigkeit die Kontrolle über sein über 500 PS starkes Auto verloren, wie die Kantonspolizei Zürich am Sonntag mitteilte. Das Fahrzeug prallte gegen einen Zaun und einen Lieferwagen, verfehlte knapp eine Personengruppe, durchquerte ein Festzelt und riss das Rolltor eines Geschäftsgebäudes heraus, in dem eine Weihnachtsfeier stattfand. Ein Mann wurde mittelschwer, ein weiterer leicht verletzt. Der Lenker fuhr trotz Führerausweisentzug, wurde verhaftet und muss sich unter anderem wegen eines Raserdelikts vor der Staatsanwaltschaft Limmattal/Albis verantworten.",
+      "sources": [
+        {
+          "name": "Nau.ch/Kapo ZH: Raser kracht in Festzelt – zwei Personen verletzt",
+          "url": "https://www.nau.ch/ort/regensdorf/regensdorf-zh-raser-kracht-in-festzelt-zwei-personen-verletzt-67214921",
+          "published_at": "2026-12-13T17:35:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-13-evening/regionen-regensdorf-festzelt-1024-r01.jpg",
+        "alt": "Illustration: teilweise eingestürztes Festzelt mit Lichterketten und verbogenes Rolltor bei Nacht",
+        "caption": "Symbolbild zum Raserunfall in Regensdorf",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-derby-polizei",
+      "section": "Zürich & Regionen",
+      "headline": "Zürcher Derby: Wasserwerfer, 77 Wegweisungen und zwei Verhaftungen",
+      "summary": "Rund um das Fussballderby FCZ–GC vom Samstag kam es zu einem grösseren Polizeieinsatz, wie die Stadtpolizei Zürich am Sonntag mitteilte. Eine teils vermummte Gruppe GC-Fans, die zuvor bereits am Bahnhof Dietikon in Auseinandersetzungen verwickelt war, zündete am Bahnhof Hardbrücke Knallpetarden und wurde kontrolliert; gegen 77 Personen wurde eine Wegweisung ausgesprochen. Während des Spiels wurden zwei mutmassliche Petardenwerfer verhaftet; als GC-Fans die Einsatzkräfte dabei mit Knallkörpern und Fackeln bewarfen, setzte die Polizei Wasserwerfer und Reizstoff ein. Die Fanmärsche der übrigen Anhänger verliefen laut Polizei weitgehend ohne Probleme.",
+      "sources": [
+        {
+          "name": "Stadt Zürich: Polizeieinsatz während Derby FCZ-GC",
+          "url": "https://www.stadt-zuerich.ch/de/aktuell/medienmitteilungen/2026/12/polizeieinsatz-waehrend-derby-fcz-gc.html",
+          "published_at": null,
+          "updated_at": null
+        },
+        {
+          "name": "20 Minuten: Zürcher Derby – zwei Verhaftungen und 77 Wegweisungen",
+          "url": "https://www.20min.ch/story/gcz-fcz-zuercher-derby-zwei-verhaftungen-und-77-wegweisungen-103684449",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-13-evening/regionen-derby-polizei-1024-r01.jpg",
+        "alt": "Illustration: Silhouette eines Wasserwerfers vor Stadionflutlicht und rotem Fackelrauch",
+        "caption": "Symbolbild zum Polizeieinsatz am Zürcher Derby",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-tram-unfall",
+      "section": "Zürich & Regionen",
+      "headline": "Zürich: 92-Jährige stirbt nach Kollision mit Tram",
+      "summary": "Eine 92-jährige Fussgängerin ist nach einem Zusammenstoss mit einem Tram im Zürcher Kreis 5 gestorben, wie die Stadtpolizei Zürich am Sonntag mitteilte. Der Unfall hatte sich am Samstagmorgen bei der Haltestelle Quellenstrasse ereignet; die Frau war in kritischem Zustand ins Spital gebracht worden und erlag dort am selben Abend ihren Verletzungen. Gemäss Medienberichten hatte der Trampilot noch eine Notbremsung eingeleitet. Die Stadtpolizei klärt den genauen Unfallhergang ab.",
+      "sources": [
+        {
+          "name": "Stadt Zürich: Fussgängerin nach Verkehrsunfall im Spital gestorben",
+          "url": "https://www.stadt-zuerich.ch/de/aktuell/medienmitteilungen/2026/12/fussgaengerin-nach-verkehrsunfall-im-spital-gestorben.html",
+          "published_at": null,
+          "updated_at": null
+        },
+        {
+          "name": "swissinfo.ch/Keystone-SDA: 92-Jährige nach Unfall mit Tram in Zürich verstorben",
+          "url": "https://www.swissinfo.ch/ger/92-j%C3%A4hrige-nach-unfall-mit-tram-in-z%C3%BCrich-verstorben/92533734",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-13-evening/regionen-tram-unfall-1024-r01.jpg",
+        "alt": "Illustration: ruhige Tramhaltestelle in der Winterdämmerung mit einer brennenden Kerze am Randstein",
+        "caption": "Symbolbild zum Tramunfall in Zürich",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wetter-samnaun-lawine",
+      "section": "Verkehr & Wetter",
+      "headline": "Samnaun: Lawine auf offener Piste fordert ein Todesopfer",
+      "summary": "Im Skigebiet Samnaun/Ischgl hat am Samstag eine Lawine auf der markierten und geöffneten Piste 64 zwei Schneesportler verschüttet. Ein 28-jähriger Deutscher kam ums Leben, der zweite Mann wurde von einem Lawinenhund gefunden und mittelschwer verletzt nach Feldkirch (A) geflogen. Laut Kantonspolizei Graubünden haben zwei Snowboarder ausserhalb der Piste die Lawine ausgelöst; sie blieben rund fünf Minuten vor Ort und entfernten sich dann. Die Polizei sucht die beiden – einer trug auffällige orange Hosen – sowie weitere Zeugen.",
+      "sources": [
+        {
+          "name": "Kantonspolizei Graubünden: Samnaun – Neue Erkenntnisse, Zeugenaufruf",
+          "url": "https://www.gr.ch/DE/institutionen/verwaltung/djsg/kapo/aktuelles/medien/2026/Seiten/202612134.aspx",
+          "published_at": null,
+          "updated_at": null
+        },
+        {
+          "name": "20 Minuten: Snowboarder lösten tödliche Lawine in Samnaun aus",
+          "url": "https://www.20min.ch/story/samnaun-gr-auffaellig-orange-hosen-snowboarder-loesten-toedliche-lawine-aus-103684664",
+          "published_at": "2026-12-13T17:00:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-13-evening/wetter-samnaun-lawine-1024-r01.jpg",
+        "alt": "Illustration: verschneiter Hang mit Lawinenkegel über einer Skipiste mit orangen Markierungsstangen",
+        "caption": "Symbolbild zum Lawinenunglück in Samnaun",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "verkehr-bernina-kollision",
+      "section": "Verkehr & Wetter",
+      "headline": "Berninapass: Sechs Verletzte bei Frontalkollision",
+      "summary": "Auf der Berninastrasse bei Poschiavo GR sind am Samstagnachmittag bei einer Frontalkollision sechs Personen leicht bis schwer verletzt worden. Gemäss Kantonspolizei Graubünden geriet eine 39-jährige Automobilistin, die hinter einem Car Richtung La Rösa fuhr, in einer Rechtskurve auf die Gegenfahrbahn und prallte frontal in das Auto eines 53-Jährigen; zudem kollidierte ihr Wagen mit dem Heck des Cars. Im Einsatz standen unter anderem drei Rega-Helikopter. Die Strasse war rund eine Stunde gesperrt, danach wurde der Verkehr während drei Stunden wechselseitig geführt.",
+      "sources": [
+        {
+          "name": "Kantonspolizei Graubünden: Poschiavo – Frontalkollision zweier Autos",
+          "url": "https://www.gr.ch/DE/institutionen/verwaltung/djsg/kapo/aktuelles/medien/2026/Seiten/202612133.aspx",
+          "published_at": null,
+          "updated_at": null
+        },
+        {
+          "name": "swissinfo.ch/Keystone-SDA: Sechs Verletzte bei Frontalkollision in Poschiavo GR",
+          "url": "https://www.swissinfo.ch/ger/sechs-verletzte-bei-frontalkollision-in-poschiavo-gr/92534664",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-13-evening/verkehr-bernina-kollision-1024-r01.jpg",
+        "alt": "Illustration: kurvige verschneite Passstrasse mit Warndreieck und Rettungshelikopter",
+        "caption": "Symbolbild zum Unfall am Berninapass",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "gesellschaft-geminiden",
+      "section": "Gesellschaft",
+      "headline": "Geminiden: Beste Sternschnuppen-Chance in der Nacht auf Montag",
+      "summary": "Der Meteorstrom der Geminiden erreicht am Montag, 14. Dezember, sein Maximum – in Mitteleuropa allerdings am Nachmittag bei Tageslicht. Die besten Beobachtungschancen bietet laut Fachleuten die Nacht auf Montag ab etwa 21 Uhr, mit bis zu 80 sichtbaren Sternschnuppen pro Stunde gegen 2 Uhr früh; eine zweite Gelegenheit folgt in der Nacht auf Dienstag. Die Sicht dürfte auf der Alpensüdseite am besten sein. MeteoSchweiz erwartet auf der Alpennordseite in der Nacht nachlassende Niederschläge, ab Dienstag meist sonniges und in der Höhe aussergewöhnlich mildes Wetter, im Mittelland teils Nebel.",
+      "sources": [
+        {
+          "name": "20 Minuten: Wann und wo du die Geminiden in der Schweiz am besten siehst",
+          "url": "https://www.20min.ch/story/geminiden-sternschnuppen-schweiz-wann-beobachten-wetter-uhrzeit-103682104",
+          "published_at": "2026-12-13T13:26:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "MeteoSchweiz: Wetterprognose",
+          "url": "https://www.meteoschweiz.admin.ch/",
+          "published_at": null,
+          "updated_at": "2026-12-13T16:24:00+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-13-evening/gesellschaft-geminiden-1024-r01.jpg",
+        "alt": "KI-generiertes Symbolbild im Fotostil: Sternenhimmel mit Meteorspuren über einer dunklen Bergsilhouette",
+        "caption": "Symbolbild zum Meteorstrom der Geminiden",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-wintersport-ski",
+      "section": "Sport",
+      "headline": "Meillard scheidet in Führung aus, Baserga im Biathlon auf dem Podest",
+      "summary": "Loïc Meillard ist im Slalom von Val d'Isère als Halbzeitführender kurz vor dem Ziel gestürzt; auch Tanguy Nef schied im zweiten Lauf aus, bester Schweizer wurde Daniel Yule als 13. Es siegte Lucas Pinheiro Braathen (BRA) vor den Franzosen Antoine Azzolin und Victor Muffat-Jeandet; Braathen baute damit seinen Vorsprung im Gesamtweltcup auf Marco Odermatt auf 168 Punkte aus. Im Biathlon-Weltcup in Le Grand-Bornand lief Amy Baserga im Massenstart mit nur einem Fehlschuss auf Rang 3, ihr zweiter Einzel-Podestplatz. Es gewann die Französin Lou Jeanmonnot vor Maren Kirkeeide (NOR).",
+      "sources": [
+        {
+          "name": "watson/SDA: Meillard und Nef scheiden im Slalom von Val d'Isère aus",
+          "url": "https://www.watson.ch/sport/wintersport/649253481-meillard-und-nef-scheiden-im-slalom-von-val-d-isere-aus-braathen-siegt",
+          "published_at": "2026-12-13T09:00:00+01:00",
+          "updated_at": "2026-12-13T14:40:00+01:00"
+        },
+        {
+          "name": "SRF Sport: Baserga brilliert als Dritte in Le Grand-Bornand",
+          "url": "https://www.srf.ch/sport/mehr-sport/biathlon/biathlon-weltcup-in-savoyen-2-karriere-podestplatz-baserga-brilliert-als-dritte",
+          "published_at": "2026-12-13T07:13:00+01:00",
+          "updated_at": "2026-12-13T09:32:00+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-13-evening/sport-wintersport-ski-1024-r01.jpg",
+        "alt": "KI-generiertes Symbolbild im Fotostil: Slalomstangen auf einer Rennpiste und ein Paar Rennski im Schnee",
+        "caption": "Symbolbild zum Wintersport-Sonntag",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    }
+  ],
+  "handoff": {
+    "edition_id": "2026-12-13-evening",
+    "revision": 1,
+    "research_completed_at": "2026-12-13T18:18:02+01:00",
+    "ready_at": "2026-12-13T18:18:04+01:00",
+    "content_hash": "sha256:d827822ff6290cf189d4504f444d0c90e41f0361cb12c6e630ee607f0fed3a3f",
+    "image_rights": {
+      "politik-peru-adoptionen": {
+        "rights": "ai_generated_own"
+      },
+      "politik-fussfessel": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-us-konzerne-steuern": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-regensdorf-festzelt": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-derby-polizei": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-tram-unfall": {
+        "rights": "ai_generated_own"
+      },
+      "wetter-samnaun-lawine": {
+        "rights": "ai_generated_own"
+      },
+      "verkehr-bernina-kollision": {
+        "rights": "ai_generated_own"
+      },
+      "gesellschaft-geminiden": {
+        "rights": "ai_generated_own"
+      },
+      "sport-wintersport-ski": {
+        "rights": "ai_generated_own"
+      }
+    },
+    "media": {
+      "politik-peru-adoptionen": {
+        "path": "media/politik-peru-adoptionen-1024-r01.jpg",
+        "sha256": "d1ce514c253878e0b4a055c6227fd4667635298a0208bc4d0e7b47f2ae60111c",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-13T18:18:03+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-13T17:54:57+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/43cfd1ca6cc51b45e95850f34a44ec7a9bccd921ca0f23f0a5fe8fb572e2e8a0.jpg",
+        "original_sha256": "43cfd1ca6cc51b45e95850f34a44ec7a9bccd921ca0f23f0a5fe8fb572e2e8a0",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. An open grey archive box with old yellowed folders and rubber stamps, a pair of tiny knitted baby shoes resting beside it, a faint silhouette of high Andes mountains in the background, sepia, terracotta and dusty blue tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-fussfessel": {
+        "path": "media/politik-fussfessel-1024-r01.jpg",
+        "sha256": "d60593f8a3a251b44fecf478d83e36cf28bca0ef4bd285afb640dcec7efdf427",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-13T18:18:03+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-13T17:54:59+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/63316651950c653d5306f40f8773781a80f2925df1f8a1cfa6c24493d87d0a42.jpg",
+        "original_sha256": "63316651950c653d5306f40f8773781a80f2925df1f8a1cfa6c24493d87d0a42",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A simple black electronic ankle monitor device lying on a wooden desk, behind it rows of empty curved parliament chairs in soft perspective, slate blue, burgundy and warm grey tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-us-konzerne-steuern": {
+        "path": "media/wirtschaft-us-konzerne-steuern-1024-r01.jpg",
+        "sha256": "8270590f19311c6f7e2643cf9517ce805d8edebe473c58b5c4683421834e3c2c",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-13T18:18:03+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-13T17:55:11+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/7c502d9852816e4ad8ad633ec1bda090825c043e01d969cf4c5be77121e05f55.jpg",
+        "original_sha256": "7c502d9852816e4ad8ad633ec1bda090825c043e01d969cf4c5be77121e05f55",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. Abstract glass corporate office towers on one side and neat stacks of coins and a blank document with a pen on the other, connected by a curved arrow made of dots, navy, teal and gold tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-regensdorf-festzelt": {
+        "path": "media/regionen-regensdorf-festzelt-1024-r01.jpg",
+        "sha256": "11930baff9c031f58e0637d28de52357df2e9dc33f425cf24bc9228dd8ac6247",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-13T18:18:03+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-13T17:55:13+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/578f587af6a8c3bc47c22ad3fcc10230bbc2161bf5cf073ac530428e514510e3.jpg",
+        "original_sha256": "578f587af6a8c3bc47c22ad3fcc10230bbc2161bf5cf073ac530428e514510e3",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A white party tent with string lights at night, partly collapsed on one side, a bent metal roller shutter of a plain commercial building, tyre marks on the asphalt, blue police light glow in the distance, dark blue and amber tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-derby-polizei": {
+        "path": "media/regionen-derby-polizei-1024-r01.jpg",
+        "sha256": "9d339e7f386891ace5591a15cc8a651a189c9e85f6797aff544ab510eccfd16d",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-13T18:18:04+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-13T17:55:23+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/7398fbcef574ca9b22941f11de38fa0fbc19219d5c0b3d7b0b27ab6a2e211391.jpg",
+        "original_sha256": "7398fbcef574ca9b22941f11de38fa0fbc19219d5c0b3d7b0b27ab6a2e211391",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A generic police water cannon truck silhouette spraying a water arc in front of bright stadium floodlights, drifting red flare smoke in the air, night scene, deep blue, white and red tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-tram-unfall": {
+        "path": "media/regionen-tram-unfall-1024-r01.jpg",
+        "sha256": "da271c461e183321574d36fd26295a1387dd0ee9904d7daf931b953a10aba1d6",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-13T18:18:04+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-13T17:55:26+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/c11c57b5e4863dd39c47fcb428dfacf39bce1e5b90ea3221a66da9587e4009f3.jpg",
+        "original_sha256": "c11c57b5e4863dd39c47fcb428dfacf39bce1e5b90ea3221a66da9587e4009f3",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A quiet city tram stop at winter dusk with a generic modern blue and white tram and wet reflective street, a single lit candle on the curb, calm and respectful mood, muted blue and grey tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wetter-samnaun-lawine": {
+        "path": "media/wetter-samnaun-lawine-1024-r01.jpg",
+        "sha256": "ab3ee7326e66ae69ff16893793c8871c5d179aa7de6e36d0255e80c9a92d9fc1",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-13T18:18:04+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-13T17:55:37+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/0865a79701c10b2ee9ba4367940bc42472f8e2caa88688c69e9fd7263be3b358.jpg",
+        "original_sha256": "0865a79701c10b2ee9ba4367940bc42472f8e2caa88688c69e9fd7263be3b358",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A steep snowy mountain slope with an avalanche runout of broken snow blocks crossing a groomed ski piste lined with orange piste marker poles, a rescue helicopter small in the sky, white, icy blue and orange tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "verkehr-bernina-kollision": {
+        "path": "media/verkehr-bernina-kollision-1024-r01.jpg",
+        "sha256": "7f00b848bd58f0eeb00ce57a52e78c83c363b833e139e34e2239c77825819a07",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-13T18:18:04+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-13T17:55:41+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/22fd8ed2e090826699126ee8dc4f6ee362f3727c6f4c0c461e59adc0fdff3c34.jpg",
+        "original_sha256": "22fd8ed2e090826699126ee8dc4f6ee362f3727c6f4c0c461e59adc0fdff3c34",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A winding alpine pass road with snow banks and conifers, a red warning triangle on the road and blue flashing light glow around the curve, a small rescue helicopter overhead, white, slate and red tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "gesellschaft-geminiden": {
+        "path": "media/gesellschaft-geminiden-1024-r01.jpg",
+        "sha256": "f6b7577af9870c78d9c659a3dce666c13ae1befeacd10b2829c258d50faf5163",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-13T18:18:04+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-13T17:55:47+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/4688fe94ae8f8f6a72b30841b849793e43447337c902f50447203560b18b6c29.jpg",
+        "original_sha256": "4688fe94ae8f8f6a72b30841b849793e43447337c902f50447203560b18b6c29",
+        "reused": false,
+        "style": "photo-like",
+        "prompt": "Photorealistic, natural-looking generic symbolic photograph style, no identifiable location. Long-exposure night sky full of stars with several bright meteor streaks of a meteor shower, above a dark generic snowy mountain ridge silhouette and a few fir trees, deep blue night, subtle green airglow. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-wintersport-ski": {
+        "path": "media/sport-wintersport-ski-1024-r01.jpg",
+        "sha256": "83054e8f2f7ea599ca000525e6ec8111f6e5225e7708cbcc61b79ab6a339d1d9",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-13T18:18:04+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-13T17:55:51+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/43d7c089c2e0aca58a388092013ea2ca4d6da11dfe7d88e342bc20b5366b1129.jpg",
+        "original_sha256": "43d7c089c2e0aca58a388092013ea2ca4d6da11dfe7d88e342bc20b5366b1129",
+        "reused": false,
+        "style": "photo-like",
+        "prompt": "Photorealistic, natural-looking generic symbolic photograph style, no identifiable location. Close-up of red and blue slalom gate poles on an icy groomed race slope in flat winter light, a pair of racing skis and poles lying in the snow in the foreground, light snowfall, shallow depth of field. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      }
+    }
+  }
+}
