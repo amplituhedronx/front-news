@@ -1,0 +1,633 @@
+{
+  "schema_version": "1.0",
+  "edition": "evening",
+  "published_at": "2026-12-14T17:55:05+01:00",
+  "language": "de-CH",
+  "publish": true,
+  "items": [
+    {
+      "id": "politik-bundesbudget-2027",
+      "section": "Politik",
+      "headline": "Nationalrat sagt im zweiten Anlauf Ja zum Bundesbudget 2027",
+      "summary": "Der Nationalrat hat das Bundesbudget 2027 am Montag doch noch gutgeheissen, nachdem er es zuvor abgelehnt hatte. Ein von SP, FDP, Mitte und GLP getragener Kompromiss setzte sich durch; SVP und Grüne stimmten dagegen, die SVP verlangte stärkere Kürzungen, Grüne und SP kritisierten zu wenig Mittel etwa für Klimaschutz und Wohnungsbau. Vorgesehen sind unter anderem rund 110 Millionen Franken mehr für die Landwirtschaft, rund 101 Millionen zusätzlich für Rüstungsgüter und Kürzungen im Asylbereich. Ein Übergangsbudget ist damit abgewendet; anschliessend setzte der Nationalrat die Debatte über das EU-Vertragspaket mit dem Kredit von 192,6 Millionen Franken für Erasmus plus fort.",
+      "sources": [
+        {
+          "name": "Parlamentsdienste/SDA: Nationalrat heisst Bundesbudget im zweiten Anlauf gut",
+          "url": "https://www.parlament.ch/de/services/news/Seiten/2026/20261214164508564194158159026_bsd129.aspx",
+          "published_at": "2026-12-14T16:45:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "NZZ: Budget 2027 – Nationalrat stimmt Kompromiss zu (Paywall möglich)",
+          "url": "https://www.nzz.ch/wirtschaft/kompromiss-beim-umstrittenen-budget-2027-der-nationalrat-legt-seinen-anfaenglichen-widerstand-ab-ld.10091879",
+          "published_at": null,
+          "updated_at": null
+        },
+        {
+          "name": "Parlamentsdienste/SDA: Nationalrat berät über Schweizer Beitrag an Erasmus plus",
+          "url": "https://www.parlament.ch/de/services/news/Seiten/2026/20261214163418953194158159026_bsd125.aspx",
+          "published_at": "2026-12-14T16:34:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-14-evening/politik-bundesbudget-2027-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: offenes Kassenbuch mit Waage, auf deren Schalen ein Weizenbündel und ein Schild liegen",
+        "caption": "Symbolbild zum Bundesbudget 2027",
+        "credit": "Front News",
+        "status": "ready"
+      },
+      "lead": true
+    },
+    {
+      "id": "politik-pflege-arbeitszeit",
+      "section": "Politik",
+      "headline": "Ständerat will Höchstarbeitszeit in der Pflege auf 45 Stunden senken",
+      "summary": "Der Ständerat hat das neue Bundesgesetz über die Arbeitsbedingungen in der Pflege mit 38 zu 0 Stimmen bei 3 Enthaltungen gutgeheissen. Mit 35 zu 9 Stimmen folgte er dem Bundesrat und will die wöchentliche Höchstarbeitszeit von heute 50 auf 45 Stunden senken; der Nationalrat hatte im April an 50 Stunden festgehalten. Einig sind sich beide Kammern bei einer Normalarbeitszeit von höchstens 42 Stunden pro Woche. Das Gesetz ist die zweite Etappe zur Umsetzung der 2021 angenommenen Pflegeinitiative und geht wegen der Differenzen zurück an den Nationalrat.",
+      "sources": [
+        {
+          "name": "Parlamentsdienste/SDA: Ständerat genehmigt neues Gesetz über Arbeitsbedingungen in Pflege",
+          "url": "https://www.parlament.ch/de/services/news/Seiten/2026/20261214162730519194158159026_bsd122.aspx",
+          "published_at": "2026-12-14T16:27:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Nau.ch/SDA: Ständerat für wöchentliche Höchstarbeitszeit von 45 Stunden",
+          "url": "https://www.nau.ch/politik/bundeshaus/standerat-fur-wochentliche-hochstarbeitszeit-von-45-stunden-67215245",
+          "published_at": "2026-12-14T15:14:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-14-evening/politik-pflege-arbeitszeit-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: leerer Spitalkorridor mit Pflegestation, Wanduhr und Stethoskop",
+        "caption": "Symbolbild zu den Arbeitsbedingungen in der Pflege",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "politik-freiburg-staatsratswahl",
+      "section": "Politik",
+      "headline": "SVP ficht Freiburger Regierungswahl an und verlangt Neuauszählung",
+      "summary": "Die SVP Freiburg hat beim Kantonsgericht Beschwerde gegen das Ergebnis des zweiten Wahlgangs der Staatsratswahl vom 29. November eingereicht und verlangt eine Neuauszählung aller Stimmen. Ihr bisheriger Staatsrat Philippe Demierre hatte die Wiederwahl um 247 Stimmen gegenüber Sylvie Bonvin-Sansonnens (Grüne) verpasst. Die neu gewählte Regierung hat die Direktionen am Montag unter Vorbehalt der Beschwerde verteilt. Weil der Rekurs aufschiebende Wirkung hat, könnte sich der Amtsantritt am 1. Januar verzögern, falls das Gericht nicht bis Donnerstag entscheidet; dann bliebe die bisherige Regierung vorerst im Amt.",
+      "sources": [
+        {
+          "name": "SRF: Hängepartie in Freiburg – SVP ficht Ergebnis der Regierungswahl an",
+          "url": "https://www.srf.ch/news/schweiz/wahlen-kanton-freiburg-haengepartie-in-freiburg-svp-ficht-ergebnis-der-regierungswahl-an",
+          "published_at": null,
+          "updated_at": null
+        },
+        {
+          "name": "Staat Freiburg: Konstituierung des Staatsrats für die Legislaturperiode 2027–2031",
+          "url": "https://www.fr.ch/de/sr/news/konstituierung-des-staatsrats-fuer-die-legislaturperiode-2027-2031",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-14-evening/politik-freiburg-staatsratswahl-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: durchsichtige Wahlurne mit Stimmzetteln, Lupe und Richterhammer",
+        "caption": "Symbolbild zur Beschwerde gegen die Freiburger Staatsratswahl",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wirtschaft-akira-hacker",
+      "section": "Wirtschaft",
+      "headline": "Internationaler Schlag gegen Hackergruppe Akira mit Schweizer Beteiligung",
+      "summary": "Bei einer am 9. Dezember gestarteten Aktion haben Bundesanwaltschaft und Fedpol gemeinsam mit Behörden aus rund zehn weiteren Staaten sowie Europol und Eurojust einen Teil der Infrastruktur der Ransomware-Gruppe Akira zerschlagen. In Rumänien wurde auf Grundlage eines Schweizer Haftbefehls ein ukrainischer Staatsangehöriger festgenommen, der die Server der Gruppe betrieben haben soll; die Schweiz ersucht um seine Auslieferung. Über 300 Server und Domainnamen sowie Bargeld und Kryptowährungen wurden beschlagnahmt oder gestört. Zwischen Mai 2023 und Oktober 2026 wurden in der Schweiz mehr als 200 Unternehmen Opfer der Gruppe; es gilt die Unschuldsvermutung.",
+      "sources": [
+        {
+          "name": "SWI swissinfo.ch/Keystone-SDA: Internationaler Schlag gegen Akira-Hacker mit Schweizer Hilfe",
+          "url": "https://www.swissinfo.ch/ger/internationaler-schlag-gegen-akira-hacker-mit-schweizer-hilfe/92539400",
+          "published_at": "2026-12-14T14:33:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Fedpol: Schweiz beteiligt sich massgeblich an internationaler Operation gegen «AKIRA»",
+          "url": "https://www.fedpol.admin.ch/de/newnsb/vnIhx6VzSTtZ",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-14-evening/wirtschaft-akira-hacker-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: Serverschränke, deren Kabel von einer grossen Schere durchtrennt werden",
+        "caption": "Symbolbild zur Aktion gegen die Hackergruppe Akira",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wirtschaft-swica-cyberangriff",
+      "section": "Wirtschaft",
+      "headline": "Krankenversicherer Swica meldet Cyberangriff über externen Dienstleister",
+      "summary": "Der Winterthurer Kranken- und Unfallversicherer Swica ist von einem Cyberangriff betroffen. Die Angreifer verschafften sich über eine Sicherheitslücke bei einem externen Dienstleister Zugang zu nicht sensiblen Angaben über Mitarbeitende und zu einer kleinen Zahl interner Dokumente. Daten von Versicherten und die Kernsysteme seien nicht betroffen, die Lücken inzwischen geschlossen, teilte Swica mit; die Untersuchung läuft. Der Vorfall folgt auf weitere Angriffe in der Branche, etwa einen Datenabfluss bei Helsana und den Angriff auf den Pensionskassen-Dienstleister PK Softech.",
+      "sources": [
+        {
+          "name": "SWI swissinfo.ch/Keystone-SDA: Krankenversicherer Swica von Cyberangriff betroffen",
+          "url": "https://www.swissinfo.ch/ger/krankenversicherer-swica-von-cyberangriff-betroffen/92540134",
+          "published_at": "2026-12-14T16:14:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Inside IT: Swica meldet Cybervorfall",
+          "url": "https://www.inside-it.ch/swica-meldet-cybervorfall-20261214",
+          "published_at": "2026-12-14T15:57:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-14-evening/wirtschaft-swica-cyberangriff-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: Schutzschild vor Aktenordnern und Laptop mit Warnsymbol, daneben ein gebrochenes Kettenglied",
+        "caption": "Symbolbild zum Cyberangriff auf einen Krankenversicherer",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wirtschaft-gav-zustellung",
+      "section": "Wirtschaft",
+      "headline": "Erster allgemeinverbindlicher GAV für die Zustellbranche ab 2027",
+      "summary": "Der Bundesrat hat den Gesamtarbeitsvertrag für die Zustellung von Briefen, Paketen, Zeitungen und Essen für allgemeinverbindlich erklärt. Ab 1. Januar 2027 gilt er für rund 30'000 Beschäftigte in über 300 Betrieben, auch für Kuriere von Lieferdiensten, sofern sie als Angestellte gelten. Vorgesehen sind Mindestlöhne im Schnitt 7 bis 10 Prozent über den Vorgaben des Postgesetzes, Schichten von mindestens zwei Stunden, systematische Zeiterfassung und Spesenregeln. Eine gemeinsame Kontrollstelle von Gewerkschaften und Arbeitgebern soll die Betriebe unangemeldet prüfen.",
+      "sources": [
+        {
+          "name": "SRF: GAV bewilligt – höhere Mindestlöhne, mehr Kontrollen ab 2027",
+          "url": "https://www.srf.ch/news/schweiz/lieferdienste-gav-bewilligt-hoehere-mindestloehne-mehr-kontrollen-ab-2027",
+          "published_at": null,
+          "updated_at": null
+        },
+        {
+          "name": "Finanz und Wirtschaft/AWP: Höhere Mindestlöhne in der Zustellbranche ab Januar 2027",
+          "url": "https://www.fuw.ch/boerse/newsticker/202612141271/hoehere-mindestloehne-in-der-zustellbranche-ab-januar-2027",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-14-evening/wirtschaft-gav-zustellung-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: Lastenvelo mit Lieferbox, Paketstapel und ein Vertrag mit Füllfeder",
+        "caption": "Symbolbild zum GAV in der Zustellbranche",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wirtschaft-implenia-kartellbusse",
+      "section": "Wirtschaft",
+      "headline": "Bundesgericht bestätigt Kartellbussen gegen Implenia im Engadin",
+      "summary": "Der Baukonzern Implenia ist vor Bundesgericht mit Beschwerden gegen Sanktionen der Wettbewerbskommission gescheitert. Die Weko hatte 2017 wegen unzulässiger Absprachen bei zwei Bauprojekten in Scuol Bussen von insgesamt knapp 150'000 Franken verhängt. Implenia verlangte einen vollständigen Erlass als Selbstanzeigerin, doch laut Gericht hatte das Unternehmen den Engadiner Hochbau in seinen ersten Selbstanzeigen ausgeklammert und erst 2015 konkrete Angaben geliefert. Die von den Vorinstanzen gewährte Reduktion von 30 Prozent bleibt bestehen.",
+      "sources": [
+        {
+          "name": "Nau.ch/Keystone-SDA: Bundesgericht bestätigt Sanktionen gegen Bauunternehmen Implenia",
+          "url": "https://www.nau.ch/news/schweiz/bundesgericht-bestatigt-sanktionen-gegen-bauunternehmen-implenia-67215188",
+          "published_at": "2026-12-14T12:45:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Baublatt: Bundesgericht bestätigt Sanktionen gegen Bauunternehmen Implenia",
+          "url": "https://www.baublatt.ch/baubranche/bundesgericht-bestaetigt-sanktionen-gegen-bauunternehmen-implenia-40024",
+          "published_at": "2026-12-14T12:02:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-14-evening/wirtschaft-implenia-kartellbusse-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: Baukran und Rohbau vor verschneiten Bergen, davor ein Richterhammer auf Bauplänen",
+        "caption": "Symbolbild zum Kartellurteil gegen ein Bauunternehmen",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-zuerich-kantonsbudget",
+      "section": "Zürich & Regionen",
+      "headline": "Zürcher Kantonsrat verabschiedet Budget 2027 mit Plus von 346 Millionen",
+      "summary": "Der Zürcher Kantonsrat hat das Budget 2027 nach drei Debattentagen mit 114 zu 57 Stimmen genehmigt. Es weist einen Überschuss von 346 Millionen Franken aus; das Parlament kürzte 116,5 Millionen, allerdings grösstenteils pauschal und damit vor allem auf dem Papier. Die bürgerliche Mehrheit setzte sich mit ihren Sparanträgen durch. SP und Grüne lehnten das Budget ab und kritisierten die Kürzungen als «Rasenmäher»-Prinzip.",
+      "sources": [
+        {
+          "name": "SWI swissinfo.ch/Keystone-SDA: Zürcher Kantonsrat genehmigt «Rasenmäher-Budget»",
+          "url": "https://www.swissinfo.ch/ger/z%c3%bcrcher-kantonsrat-genehmigt-%22rasenm%c3%a4her-budget%22/92536857",
+          "published_at": null,
+          "updated_at": null
+        },
+        {
+          "name": "Tsri: Budget 2027 Kanton Zürich – Kantonsrat spart vor allem auf dem Papier",
+          "url": "https://tsri.ch/a/kantonsrat-zuerich-budget-2027-sparen",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-14-evening/regionen-zuerich-kantonsbudget-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: Rasenmäher fährt über eine Reihe Münzen auf einer Wiese, daneben Taschenrechner",
+        "caption": "Symbolbild zum Zürcher Kantonsbudget",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-sugus-haeuser",
+      "section": "Zürich & Regionen",
+      "headline": "Sugus-Häuser: Mietgericht muss Kündigungen inhaltlich prüfen",
+      "summary": "Das Zürcher Obergericht hat einen Entscheid des Mietgerichts aufgehoben, das im Januar wegen formaler Mängel nicht auf die Klage der Vermieterin der Sugus-Häuser eingetreten war. Laut Obergericht führt die fehlende Bezifferung des Streitwerts bei einer solchen Feststellungsklage nicht zwingend zum Nichteintreten. Das Mietgericht muss nun entscheiden, ob die Kündigungen von 105 Mietparteien rechtmässig sind; die Schlichtungsbehörde hatte sie als missbräuchlich eingestuft. Das Urteil vom 4. Dezember kann ans Bundesgericht weitergezogen werden.",
+      "sources": [
+        {
+          "name": "SWI swissinfo.ch/Keystone-SDA: Zürcher Mietgericht muss Kündigung der Sugus-Häuser prüfen",
+          "url": "https://www.swissinfo.ch/ger/z%c3%bcrcher-mietgericht-muss-k%c3%bcndigung-der-sugus-h%c3%a4user-pr%c3%bcfen/92536686",
+          "published_at": "2026-12-14T09:17:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Tages-Anzeiger: Mietgericht muss nun doch über Kündigungen in den Sugus-Häusern urteilen (Paywall möglich)",
+          "url": "https://www.tagesanzeiger.ch/sugus-haeuser-zuerich-obergericht-hebt-mietgericht-entscheid-auf-934007515108",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-14-evening/regionen-sugus-haeuser-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: drei bunte Wohnblöcke in Pastellfarben, davor ein Briefumschlag und ein Richterhammer",
+        "caption": "Symbolbild zum Rechtsstreit um die Sugus-Häuser",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-bern-botschaft-einsatz",
+      "section": "Zürich & Regionen",
+      "headline": "Verdächtiger Gegenstand löst Polizeieinsatz bei US-Botschaft in Bern aus",
+      "summary": "Bei einer Personenkontrolle vor der US-Botschaft an der Berner Sulgeneckstrasse hat der Botschaftsschutz der Kantonspolizei am Montag kurz nach 8.40 Uhr einen verdächtigen Gegenstand festgestellt. Der Mann wurde angehalten und für Abklärungen auf eine Wache gebracht. Die Polizei sperrte das Gebiet ab, evakuierte eine benachbarte Berufsschule und liess den Gegenstand von Spezialisten untersuchen; laut Medienberichten war er nicht gefährlich. Gegen Mittag wurden die Sperren aufgehoben, die Ermittlungen dauern an.",
+      "sources": [
+        {
+          "name": "SWI swissinfo.ch/Keystone-SDA: Polizeieinsatz wegen verdächtigem Gegenstand bei US-Botschaft Bern",
+          "url": "https://www.swissinfo.ch/ger/polizeieinsatz-wegen-verd%c3%a4chtigem-gegenstand-bei-us-botschaft-bern/92537773",
+          "published_at": null,
+          "updated_at": null
+        },
+        {
+          "name": "Polizeiticker (nach Kapo BE): Verdächtiger Gegenstand bei US-Botschaft gefunden",
+          "url": "https://polizeiticker.ch/artikel/bern-verdaechtiger-gegenstand-bei-us-botschaft-gefunden-297827",
+          "published_at": "2026-12-14T16:11:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "ajour: «Gegenstand war nicht gefährlich» – Grosseinsatz in Bern",
+          "url": "https://ajour.ch/de/story/712392/gegenstand-war-nicht-gef%C3%A4hrlich-grosseinsatz-in-bern-n%C3%A4he-der-usbotschaft-",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-14-evening/regionen-bern-botschaft-einsatz-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: abgesperrte Stadtstrasse mit Absperrband, Leitkegeln und Blaulicht",
+        "caption": "Symbolbild zum Polizeieinsatz in Bern",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "gesellschaft-skigebiete-pistenkilometer",
+      "section": "Gesellschaft",
+      "headline": "Analyse: Grosse Skigebiete geben deutlich mehr Pistenkilometer an als gemessen",
+      "summary": "Eine Auswertung von RTS vergleicht die Angaben von vier grossen Schweizer Skigebieten mit GPS-Messungen des Experten Christoph Schrahe und Daten der Plattform OpenSkiStats. Demnach liegen die beworbenen Pistenlängen bis zu 80 Prozent über den Messwerten: 4 Vallées wirbt mit 410 Kilometern, Schrahe mass 228. Bei Crans-Montana beträgt die Differenz 73, bei Les Portes du Soleil 45 und bei Grimentz/Zinal 37 Prozent. Verbindliche Vorgaben gibt es nicht; Seilbahnen Schweiz empfiehlt seit 2013, die effektive Länge entlang der Pistenmitte zu messen.",
+      "sources": [
+        {
+          "name": "SRF/RTS: Schweizer Skigebiete übertreiben bei Pistenkilometern",
+          "url": "https://www.srf.ch/news/dialog/fragwuerdige-messungen-schweizer-skigebiete-uebertreiben-bei-pistenkilometern",
+          "published_at": "2026-12-14T09:32:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "RTS: Pistes de ski – des écarts allant jusqu'à 80% selon les mesures",
+          "url": "https://www.rts.ch/info/suisse/2026/article/pistes-de-ski-des-ecarts-allant-jusqu-a-80-selon-les-mesures-29440365.html",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-14-evening/gesellschaft-skigebiete-pistenkilometer-1024-r01.jpg",
+        "alt": "KI-generiertes symbolisches Bild im Fotostil: frisch präparierte leere Skipiste mit einem Messrad am Pistenrand, keine reale Aufnahme",
+        "caption": "Symbolbild zur Messung von Pistenlängen",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wetter-mildes-hochdruck",
+      "section": "Verkehr & Wetter",
+      "headline": "Hoch bringt Sonne und aussergewöhnlich milde Bergluft",
+      "summary": "Ab Dienstag bestimmt laut MeteoSchweiz ein kräftiges Hoch aus Westen das Wetter, das bis Mittwoch wetterbestimmend bleibt. Abseits der Nebelfelder im Mittelland wird es meist sonnig, im Flachland werden am Nachmittag rund 8 Grad erwartet. Auf 2000 Metern steigen die Temperaturen auf rund 7 Grad, was für Mitte Dezember aussergewöhnlich mild ist; am Mittwoch hält sich im Mittelland teils zäher Nebel bis etwa 700 Meter. Nach den Neuschneefällen der letzten Tage mahnt der Bund abseits gesicherter Pisten wegen Lawinengefahr zur Vorsicht.",
+      "sources": [
+        {
+          "name": "20 Minuten: Bis 12 Grad – Spanien-Luft schiebt den Winter weg",
+          "url": "https://www.20min.ch/story/mildes-wetter-bis-12-grad-spanien-luft-schiebt-den-winter-weg-103685144",
+          "published_at": "2026-12-14T10:27:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "MeteoSchweiz: Allgemeine Lage",
+          "url": "https://www.meteoschweiz.admin.ch/service-und-publikationen/applikationen/allgemeine-lage.html",
+          "published_at": null,
+          "updated_at": "2026-12-14T16:19:00+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-14-evening/wetter-mildes-hochdruck-1024-r01.jpg",
+        "alt": "KI-generiertes symbolisches Bild im Fotostil: verschneite Berggipfel in der Sonne über einem Nebelmeer, keine reale Aufnahme",
+        "caption": "Symbolbild zum milden Hochdruckwetter",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    }
+  ],
+  "handoff": {
+    "edition_id": "2026-12-14-evening",
+    "revision": 1,
+    "research_completed_at": "2026-12-14T17:52:03+01:00",
+    "ready_at": "2026-12-14T17:55:05+01:00",
+    "content_hash": "sha256:ec70da65f9f3ce5d18f7dbf0cd558275bc83f1f13e96d8a9d40625f85c166426",
+    "image_rights": {
+      "politik-bundesbudget-2027": {
+        "rights": "ai_generated_own"
+      },
+      "politik-pflege-arbeitszeit": {
+        "rights": "ai_generated_own"
+      },
+      "politik-freiburg-staatsratswahl": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-akira-hacker": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-swica-cyberangriff": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-gav-zustellung": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-implenia-kartellbusse": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-zuerich-kantonsbudget": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-sugus-haeuser": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-bern-botschaft-einsatz": {
+        "rights": "ai_generated_own"
+      },
+      "gesellschaft-skigebiete-pistenkilometer": {
+        "rights": "ai_generated_own"
+      },
+      "wetter-mildes-hochdruck": {
+        "rights": "ai_generated_own"
+      }
+    },
+    "media": {
+      "politik-bundesbudget-2027": {
+        "path": "media/politik-bundesbudget-2027-1024-r01.jpg",
+        "sha256": "f28735c9fde7a4d6ca4c8317699d247d8c7a07fa12279400fefefc3264014cc0",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-14T17:55:04+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-14T17:52:19+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/645e980cc4b3ba6f6d3e64d730741612b7d9f449ecc1a0b198bb396a860d92b1.jpg",
+        "original_sha256": "645e980cc4b3ba6f6d3e64d730741612b7d9f449ecc1a0b198bb396a860d92b1",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A large open ledger book with a balanced brass scale on top, small icons of a wheat sheaf, a train and a shield on the pans, warm desk lamp light, deep blue, burgundy and amber tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-pflege-arbeitszeit": {
+        "path": "media/politik-pflege-arbeitszeit-1024-r01.jpg",
+        "sha256": "8d77ff5e4a6b61bdc606e1db97238bba3c2490f3a89bd6169ee6dd47882e4308",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-14T17:55:04+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-14T17:52:17+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/62145170b03a049366b5672c11cfa7f9a4c64ef7e903c8e247cbd20313675c0f.jpg",
+        "original_sha256": "62145170b03a049366b5672c11cfa7f9a4c64ef7e903c8e247cbd20313675c0f",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A hospital corridor at dusk with an empty nurse station, a wall clock, a stethoscope and a clipboard on the counter, calm teal, white and soft coral tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-freiburg-staatsratswahl": {
+        "path": "media/politik-freiburg-staatsratswahl-1024-r01.jpg",
+        "sha256": "fbff56f76e8f864e588a62646526f3b706a326b2202d5964525fdd372f5190d9",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-14T17:55:04+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-14T17:52:26+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/7d8cc08cd3e37a879fdb8027063e6e2d03d93da1d9d5c89ab1839c3c292560df.jpg",
+        "original_sha256": "7d8cc08cd3e37a879fdb8027063e6e2d03d93da1d9d5c89ab1839c3c292560df",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A transparent ballot box overflowing with blank folded ballots next to a magnifying glass and a judge's gavel on a wooden table, muted green, cream and navy tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-akira-hacker": {
+        "path": "media/wirtschaft-akira-hacker-1024-r01.jpg",
+        "sha256": "3253c87ac04d127071af8b11ee3148a7b6265d041a2070b187a75e600d9841fc",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-14T17:55:04+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-14T17:52:34+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/e52387875659c11c87f9a6ed944fb057e6c2f29edcf5e9c0f6b1e7a79e3ef7f4.jpg",
+        "original_sha256": "e52387875659c11c87f9a6ed944fb057e6c2f29edcf5e9c0f6b1e7a79e3ef7f4",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. Rows of server racks with several cables being cut by large symbolic scissors, a broken padlock icon floating above, dark navy background with cyan and orange highlights. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-swica-cyberangriff": {
+        "path": "media/wirtschaft-swica-cyberangriff-1024-r01.jpg",
+        "sha256": "5a349c875ba21b8fe8a69f3f23179a1e0c4f7f7edd4e9e2d419ab3d5df03cd91",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-14T17:55:04+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-14T17:52:42+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/625e6b2b6d2579b5c251772d1c3d6297521f9533d031021ba7f5b4bc906fb6e4.jpg",
+        "original_sha256": "625e6b2b6d2579b5c251772d1c3d6297521f9533d031021ba7f5b4bc906fb6e4",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A shield in front of a stack of plain folders and a laptop with a small warning triangle icon, a cracked chain link to the side, muted blue, grey and red accent tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-gav-zustellung": {
+        "path": "media/wirtschaft-gav-zustellung-1024-r01.jpg",
+        "sha256": "dad28fb654129ca4a72fa34e11c5a0496d80e05f647e66a96b77d8f6697cb4e9",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-14T17:55:04+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-14T17:52:49+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/37049f08843d1cc99f85e0977ea4289b68d74d22809801d25390e946f3d02555.jpg",
+        "original_sha256": "37049f08843d1cc99f85e0977ea4289b68d74d22809801d25390e946f3d02555",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. Delivery scene: a cargo bicycle with an insulated food box, a stack of parcels and a letter bag on a city street, a contract document with a pen in the foreground, warm yellow, teal and grey tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-implenia-kartellbusse": {
+        "path": "media/wirtschaft-implenia-kartellbusse-1024-r01.jpg",
+        "sha256": "77744c3571959e5702d11d44eddbb454d44338ac292bc6e58ddaf36abc600564",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-14T17:55:04+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-14T17:53:03+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/8a5686fbe4cefa9a73efca5e9479ab730baab7732355bf99dfaaa142b55e5098.jpg",
+        "original_sha256": "8a5686fbe4cefa9a73efca5e9479ab730baab7732355bf99dfaaa142b55e5098",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A construction crane and half-built mountain village house under snowy alpine peaks, a large judge's gavel resting on blueprint rolls in the foreground, slate blue, ochre and white tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-zuerich-kantonsbudget": {
+        "path": "media/regionen-zuerich-kantonsbudget-1024-r01.jpg",
+        "sha256": "5759de471b4e36427f6412f7f251b7165ead935bb913cf5691f741559f07a44e",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-14T17:55:05+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-14T17:53:02+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/8f9132d37cdf1961b6be3d42203dc140287cbdba9f28adf6cbb8c4f2dfa45d45.jpg",
+        "original_sha256": "8f9132d37cdf1961b6be3d42203dc140287cbdba9f28adf6cbb8c4f2dfa45d45",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A push lawn mower trimming a neat row of stacked coins on a green lawn, a calculator and papers beside it, soft green, gold and grey tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-sugus-haeuser": {
+        "path": "media/regionen-sugus-haeuser-1024-r01.jpg",
+        "sha256": "6cfe3dd9a8d7e6ef431dd027ecbc36fea6ac421fd400a6c3052e4281cdaa2077",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-14T17:55:05+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-14T17:53:15+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/ddbdbb451e47903e9fb0d92793b4d0786ce69c04b1af13491c96622234e706c6.jpg",
+        "original_sha256": "ddbdbb451e47903e9fb0d92793b4d0786ce69c04b1af13491c96622234e706c6",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. Three generic colourful modern apartment blocks with pastel facade panels, a large envelope and a judge's gavel in the foreground, pastel pink, mint and lemon tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-bern-botschaft-einsatz": {
+        "path": "media/regionen-bern-botschaft-einsatz-1024-r01.jpg",
+        "sha256": "b6035499ee94f34012db2aceab5481d304b886a7c30ac8de9c9219738534e9cd",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-14T17:55:05+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-14T17:53:16+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/13666b5b428833974b39355e741d7a75a3c8cbf136598b73d6449cec4a51cb96.jpg",
+        "original_sha256": "13666b5b428833974b39355e741d7a75a3c8cbf136598b73d6449cec4a51cb96",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A cordoned-off generic city street with red and white barrier tape, traffic cones and a police-style blue light on a pole, empty pavement, muted grey, blue and red tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "gesellschaft-skigebiete-pistenkilometer": {
+        "path": "media/gesellschaft-skigebiete-pistenkilometer-1024-r01.jpg",
+        "sha256": "f918ed39f9318b1ea284b4ae9a2a2722359262c9d389592eff3759c36a9fa473",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-14T17:55:05+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-14T17:53:27+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/37816ce559c75c115b3e2169a7bc1a367e6b44cb66e505d2fff0701d33e11f71.jpg",
+        "original_sha256": "37816ce559c75c115b3e2169a7bc1a367e6b44cb66e505d2fff0701d33e11f71",
+        "reused": false,
+        "style": "photo-like realistic",
+        "prompt": "Photorealistic generic symbolic photograph style, natural light, high detail. A freshly groomed empty ski slope winding down a snowy mountainside under blue sky, a yellow surveyor's measuring wheel standing in the snow at the edge of the piste in the foreground, generic alpine scenery, no recognisable place. No real people, no faces, no text, no letters, no numbers, no logos, no flags. No people.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wetter-mildes-hochdruck": {
+        "path": "media/wetter-mildes-hochdruck-1024-r01.jpg",
+        "sha256": "5ebab9fbfe1c0d323a08a07296a3f2491a2d9d113340808c8e96bdd477813674",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-14T17:55:05+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-14T17:53:29+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/260c8b0b16eaff3b7647945206a25c8c56caa6557609325dad3752273f8bfeb5.jpg",
+        "original_sha256": "260c8b0b16eaff3b7647945206a25c8c56caa6557609325dad3752273f8bfeb5",
+        "reused": false,
+        "style": "photo-like realistic",
+        "prompt": "Photorealistic generic symbolic photograph style, natural light, high detail. A sunny alpine landscape in December seen from above a sea of fog: snowy peaks in bright sunshine, a thick white fog layer covering the valley below, patches of grass on a south-facing slope, generic scenery, no recognisable place. No real people, no faces, no text, no letters, no numbers, no logos, no flags. No people.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      }
+    }
+  }
+}
