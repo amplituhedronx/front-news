@@ -1,0 +1,573 @@
+{
+  "schema_version": "1.0",
+  "edition": "morning",
+  "published_at": "2026-12-14T07:01:21+01:00",
+  "language": "de-CH",
+  "publish": true,
+  "items": [
+    {
+      "id": "politik-parlament-wintersession",
+      "section": "Politik",
+      "headline": "Nationalrat setzt Budget- und EU-Debatte fort, Ständerat berät Pflege und Kernkraft",
+      "summary": "Am Montag beginnt die dritte und letzte Woche der Wintersession. Der Nationalrat befasst sich ab 14.30 Uhr in einer Sitzung ohne festes Ende zuerst mit den Differenzen beim Voranschlag 2027 und setzt danach die Beratung des Vertragspakets mit der EU (Bilaterale III) fort, die wegen zahlreicher Zwischenfragen in Verzug geraten ist. Der Ständerat behandelt das Bundesgesetz über die Arbeitsbedingungen in der Pflege, die Finanzierung von Reservekraftwerken und eine Kommissionsmotion, die den Langzeitbetrieb der bestehenden Kernkraftwerke ermöglichen soll. Zudem stehen in der kleinen Kammer Vorstösse einer ausserordentlichen Session zum Klimaschutz auf dem Programm.",
+      "sources": [
+        {
+          "name": "Sessionsprogramm 14. Dezember 2026 (schwur.ch, nach Programm von National- und Ständerat)",
+          "url": "https://schwur.ch/parlament/sessionen/2026-iv/2026-12-14",
+          "published_at": null,
+          "updated_at": null
+        },
+        {
+          "name": "SRF: Zwischenfragen lähmen EU-Debatte, nun gibt es zwei Nachtschichten",
+          "url": "https://www.srf.ch/news/schweiz/eu-debatte-zwischenfragen-laehmen-eu-debatte-nun-gibt-es-zwei-nachtschichten",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-14-morning/politik-parlament-wintersession-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: leerer Parlamentssaal bei Nacht mit Wanduhr und Aktenstapeln",
+        "caption": "Symbolbild zur letzten Woche der Wintersession",
+        "credit": "Front News",
+        "status": "ready"
+      },
+      "lead": true
+    },
+    {
+      "id": "politik-agrarpolitik-2030",
+      "section": "Politik",
+      "headline": "Agrarpolitik 2030+ stösst in der Vernehmlassung auf breite Kritik",
+      "summary": "Mit der Agrarpolitik 2030+ will der Bundesrat die Ernährungssicherheit ins Zentrum stellen; für 2030 bis 2033 sind insgesamt 13,8 Milliarden Franken vorgesehen, 123 Millionen weniger als in der laufenden Periode. In der am Dienstag abgeschlossenen Vernehmlassung kritisierten Economiesuisse und der Detailhandel zu viel staatliche Steuerung, unter anderem weil auch der Lebensmittelbranche agrarpolitische Ziele gesetzt werden sollen. Die Landwirtschaftskammer des Bauernverbands trägt die Grundzüge mit, lehnt aber die geplanten Einsparungen von rund 350 Millionen Franken bei den Direktzahlungen ab, Umweltverbände verlangen mehr Ressourcenschutz. Das Dossier liegt neu beim Wirtschaftsdepartement unter Marco Chiesa; laut NZZ droht der Vorlage ein Referendum.",
+      "sources": [
+        {
+          "name": "NZZ (Paywall): Der Agrarpolitik 2030+ droht das Referendum",
+          "url": "https://www.nzz.ch/schweiz/der-agrarpolitik-2030-droht-das-referendum-ld.10088858",
+          "published_at": "2026-12-14T05:30:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-14-morning/politik-agrarpolitik-2030-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: Ackerland mit kleinem Traktor und einer Waage mit Weizen und Münzen",
+        "caption": "Symbolbild zur Reform der Agrarpolitik",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "politik-rega-kaegiswil",
+      "section": "Politik",
+      "headline": "Widerstand gegen neuen Rega-Hauptsitz in Kägiswil",
+      "summary": "Die Rega soll ab 2030 ihren Hauptsitz samt zivilem Heliport auf dem ehemaligen Militärflugplatz Kägiswil in Sarnen OW betreiben, weil sie den Standort am Flughafen Zürich verlassen muss; das Projekt kostet rund 100 Millionen Franken. Die Bundesräte Albert Rösti und Martin Pfister haben entschieden, dass die Flugplatzgenossenschaft Obwalden kein neues Baurecht erhält und den Platz bis Ende März 2027 räumen muss. Gegen das Bauprojekt sind laut NZZ rund 120 Einsprachen von Anwohnern und Umweltverbänden eingegangen, zudem sind Beschwerden der Genossenschaft beim Bundesverwaltungsgericht hängig. Kritiker wie der Präsident des Aero-Clubs bemängeln, der Bund greife in laufende Verfahren ein und lasse sich von einer Kanzlei vertreten, die auch für die Rega tätig ist.",
+      "sources": [
+        {
+          "name": "NZZ (Paywall): Zwei Bundesräte boxen Rega-Hauptsitz durch",
+          "url": "https://www.nzz.ch/schweiz/zwei-bundesraete-boxen-rega-hauptsitz-durch-doch-es-formiert-sich-breiter-widerstand-ld.10067385",
+          "published_at": "2026-12-14T05:30:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-14-morning/politik-rega-kaegiswil-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: kleiner Flugplatz im Alpental mit Rettungshelikopter, Kleinflugzeug und Schranke",
+        "caption": "Symbolbild zum Streit um den Flugplatz Kägiswil",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "politik-graber-video",
+      "section": "Politik",
+      "headline": "Ex-Schwager sagt, er habe das Graber-Video weitergegeben",
+      "summary": "Der frühere Schwager von SVP-Nationalrat Michael Graber hat gegenüber «20 Minuten» erklärt, er habe der Zeitung «Sonntagsblick» jenes rund zehn Jahre alte Video zugestellt, das einen heftigen Streit zwischen ihm und Graber zeigt. Er sei von einem Journalisten kontaktiert worden; als Motiv nannte er, er habe Grabers Wahl in den Bundesrat verhindern wollen. Graber hatte seine Kandidatur nach der Veröffentlichung drei Tage vor der Wahl zurückgezogen, gewählt wurde Marco Chiesa. Graber beantwortete eine Anfrage nicht, Ringier verweist auf Quellenschutz und Redaktionsgeheimnis.",
+      "sources": [
+        {
+          "name": "20 Minuten: Grabers Ex-Schwager hat Video verschickt",
+          "url": "https://www.20min.ch/story/chiesas-bundesratswahl-grabers-ex-schwager-hat-video-verschickt-wollte-ihn-verhindern-103684659",
+          "published_at": "2026-12-14T04:49:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-14-morning/politik-graber-video-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: Smartphone mit Abspielsymbol und Briefumschlag vor einer Kuppel",
+        "caption": "Symbolbild zur Herkunft des Videos vor der Bundesratswahl",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "politik-bern-drohnenschutz",
+      "section": "Politik",
+      "headline": "Kanton Bern prüft Tiefgaragen als Schutz bei Drohnenangriffen",
+      "summary": "Der Kanton Bern hat als erster Kanton in einem Pilotprojekt in Thun untersucht, wo Menschen bei einem plötzlichen Angriff mit Drohnen oder Raketen kurzfristig Schutz finden könnten. Hintergrund ist, dass das Schutzraumsystem auf den Wohnort ausgerichtet ist, viele Menschen sich tagsüber aber als Pendler in den Städten aufhalten. Laut dem Projekt gibt es grundsätzlich genügend Schutzplätze, etwa in Tiefgaragen, im Ernstfall sei aber die kurze Vorwarnzeit entscheidend. Sicherheitsdirektor Philippe Müller verweist auf Erfahrungen aus der Ukraine, wo Schutz dort nötig sei, wo sich die Menschen gerade aufhielten.",
+      "sources": [
+        {
+          "name": "NZZ (Paywall): Tiefgarage statt Bunker – wie der Kanton Bern Pendler vor Drohnen schützen will",
+          "url": "https://www.nzz.ch/schweiz/tiefgarage-statt-bunker-wie-der-kanton-bern-pendler-vor-drohnen-schuetzen-will-ld.10089775",
+          "published_at": "2026-12-14T05:30:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-14-morning/politik-bern-drohnenschutz-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: Querschnitt einer Tiefgarage unter einer Stadtstrasse, darüber kleine Drohnen-Silhouetten",
+        "caption": "Symbolbild zu alternativen Schutzräumen",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "politik-wc-papier-eu",
+      "section": "Politik",
+      "headline": "Bedrucktes WC-Papier mit EU-Vertragstexten im Bundeshaus",
+      "summary": "In mehreren Toiletten des Bundeshauses hing am Donnerstag kurzzeitig WC-Papier, das mit Texten der neuen Verträge zwischen der Schweiz und der EU bedruckt war. Die Parlamentsdienste entfernten die Rollen rasch und äussern sich nicht zu weiteren Schritten. Recherchen von «20 Minuten» deuten auf die Junge SVP hin, deren Präsident Nils Fiechter keinen Kommentar abgab. Befürworter der Verträge, darunter FDP-Nationalrat Simon Michel und SP-Nationalrat Fabian Molina, kritisierten die Aktion.",
+      "sources": [
+        {
+          "name": "20 Minuten: Klopapier mit EU-Verträgen im Bundeshaus entdeckt",
+          "url": "https://www.20min.ch/story/debatten-marathon-wc-lektuere-klopapier-mit-eu-vertraegen-im-bundeshaus-entdeckt-103684463",
+          "published_at": "2026-12-13T18:48:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-14-morning/politik-wc-papier-eu-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: WC-Papierrolle mit abstrakten grauen Linien in einem gekachelten Raum",
+        "caption": "Symbolbild zur Aktion im Bundeshaus",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wirtschaft-helsana-arztkosten",
+      "section": "Wirtschaft",
+      "headline": "Helsana: Kosten in Arztpraxen über acht Prozent gestiegen",
+      "summary": "Die Krankenkasse Helsana verzeichnet 2026 bisher einen Kostenanstieg von über acht Prozent bei ambulanten Leistungen in Arztpraxen, wie Helsana-Chef Roman Sonderegger in «Schweiz heute» sagte. Der Anfang Jahr eingeführte Arzttarif Tardoc hätte kostenneutral sein sollen, wobei ein Plus von höchstens vier Prozent zulässig ist. Die Vergütungen in der Kinder- und Jugendmedizin stiegen laut Helsana um rund 16 Prozent, bei Spezialisten wie Radiologen sanken sie dagegen nur um sechs statt der angestrebten 20 Prozent, was Sonderegger vor allem mit einer Mengenausweitung erklärt. Da der Tarif jährlich angepasst werden kann, hält er dessen Einführung dennoch nicht für einen Fehler.",
+      "sources": [
+        {
+          "name": "swissinfo.ch (Keystone-SDA): Helsana meldet über acht Prozent höhere Arztkosten",
+          "url": "https://www.swissinfo.ch/ger/helsana-meldet-%C3%BCber-acht-prozent-h%C3%B6here-arztkosten/92535993",
+          "published_at": "2026-12-14T05:33:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-14-morning/wirtschaft-helsana-arztkosten-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: Stethoskop neben einem Stapel Rechnungen und einem steigenden Pfeil",
+        "caption": "Symbolbild zu steigenden Gesundheitskosten",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-theoriepruefung-betrug",
+      "section": "Zürich & Regionen",
+      "headline": "Bezirksgericht Zürich verurteilt Helfer bei manipulierten Theorieprüfungen",
+      "summary": "Das Bezirksgericht Zürich hat zwei Männer verurteilt, die Fahrschülern bei der Theorieprüfung per verstecktem Ohrhörer die Antworten eingeflüstert haben sollen; laut Anklage in mindestens 80 Fällen in elf Kantonen und gegen 500 bis 5000 Franken pro Prüfung. Aufgeflogen war das Vorgehen 2023, als ein verdeckter Fahnder der Kantonspolizei Zürich als Kunde auftrat. Ein geständiger 37-Jähriger erhielt im abgekürzten Verfahren eine bedingte Freiheitsstrafe von 18 Monaten, ein 63-Jähriger eine bedingte Strafe von 20 Monaten; beide müssen je 20 000 Franken abliefern. Dass der Ältere der Drahtzieher war, sah das Gericht nicht als erwiesen an.",
+      "sources": [
+        {
+          "name": "NZZ (Paywall): Für 5000 Franken durch die Theorieprüfung – zwei Männer verurteilt",
+          "url": "https://www.nzz.ch/zuerich/manipulation-bei-theoriepruefungen-zwei-maenner-vor-zuercher-gericht-verurteilt-ld.10087685",
+          "published_at": "2026-12-14T05:07:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-14-morning/regionen-theoriepruefung-betrug-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: Prüfungspult mit Bildschirm, verstecktem Ohrhörer und Verkehrskegel",
+        "caption": "Symbolbild zum Betrug bei Theorieprüfungen",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-steinach-trauer",
+      "section": "Zürich & Regionen",
+      "headline": "Steinach SG: Mutter und Tochter tot aufgefunden",
+      "summary": "Auf einem Feld in Steinach SG hat eine Polizeipatrouille in der Nacht auf Samstag eine 48-jährige Frau und ihre 11-jährige Tochter tot aufgefunden, wie die Kantonspolizei St. Gallen am Sonntagabend mitteilte. Der Ehemann aus dem Kanton Thurgau hatte die beiden am Freitagabend als vermisst gemeldet. Die Ermittler gehen davon aus, dass die Mutter zuerst ihr Kind und dann sich selbst getötet hat; die genauen Umstände klärt die Staatsanwaltschaft St. Gallen ab. Menschen in einer Krise finden rund um die Uhr Hilfe bei der Dargebotenen Hand unter der Nummer 143.",
+      "sources": [
+        {
+          "name": "Kantonspolizei St. Gallen: Steinach – Zwei Tote bei Gewalttat",
+          "url": "https://www.sg.ch/news/sgch_kantonspolizei/2026/12/steinach--zwei-tote-bei-gewalttat.html",
+          "published_at": "2026-12-13T18:28:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Blick: Mutter und Tochter tot auf Feld aufgefunden",
+          "url": "https://www.blick.ch/schweiz/ostschweiz/st-gallen/mutter-48-und-tochter-11-tot-auf-feld-aufgefunden/0l0n6n6",
+          "published_at": "2026-12-13T18:41:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-14-morning/regionen-steinach-trauer-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: winterliches Feld in der Dämmerung mit kahlem Baum und brennender Laterne",
+        "caption": "Symbolbild zum Todesfall in Steinach",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "gesellschaft-adelboden-prozess",
+      "section": "Gesellschaft",
+      "headline": "Tödlicher Polizeieinsatz in Adelboden: Prozess gegen fünf Polizisten beginnt",
+      "summary": "Ab Montag müssen sich fünf Polizisten vor dem Regionalgericht Oberland verantworten, das im Amthaus Bern tagt. Im Mai 2020 hatte die Sondereinheit Enzian in Adelboden einen 44-jährigen Mann mit Autismus erschossen, der sich in einer psychischen Ausnahmesituation befand und eine Waffe auf die Polizisten gerichtet haben soll. Die Staatsanwaltschaft hatte das Verfahren 2021 eingestellt, auf Beschwerde der Familie ordnete das Obergericht 2022 die Wiederaufnahme an; die Vorwürfe lauten je nach Beschuldigtem auf vorsätzliche oder fahrlässige Tötung sowie Amtsmissbrauch. Die Verhandlung dauert bis am 21. Dezember, das Urteil zur Schuldfrage ist für den 19. Januar 2027 angekündigt.",
+      "sources": [
+        {
+          "name": "SRF: Tödliche Schüsse in Adelboden – fünf Polizisten vor Gericht",
+          "url": "https://www.srf.ch/news/schweiz/polizeieinsatz-in-adelboden-be-toedliche-schuesse-in-adelboden-fuenf-polizisten-vor-gericht",
+          "published_at": "2026-12-14T05:50:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Regionalgericht Oberland: Informationen zum Strafverfahren «Adelboden» (PDF)",
+          "url": "https://www.zsg.justice.be.ch/content/dam/zsg_justice/dokumente/de/verhandlungsplaene/straf/Informationen-Strafverfahren-Adelboden-rg-ol-straf.pdf",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-14-morning/gesellschaft-adelboden-prozess-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: leerer Gerichtssaal mit Richterpult, Hammer und Bergsilhouetten vor dem Fenster",
+        "caption": "Symbolbild zum Prozess um den Einsatz in Adelboden",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "gesellschaft-christbaum-trockenheit",
+      "section": "Gesellschaft",
+      "headline": "Hitzesommer lässt Tausende junge Christbäume vertrocknen",
+      "summary": "In der Nordwestschweiz sind nach dem heissen und trockenen Sommer Tausende Jungtannen auf Christbaumplantagen abgestorben. Ein Produzent in Münchenstein BL schätzt den Ausfall bei verkaufsreifen Bäumen auf 50 Prozent und bei Jungpflanzen auf 90 Prozent, andere Betriebe sprechen von Verlusten von über tausend Bäumen trotz wochenlangem Wässern. Laut der IG Suisse Christbaum sind die Region Basel und der Jura wegen flacher Böden mit geringer Wasserspeicherung besonders betroffen. Weil Christbäume mehrere Jahre wachsen, dürften sich die Ausfälle erst in künftigen Saisons voll bemerkbar machen.",
+      "sources": [
+        {
+          "name": "SRF: Trockenheit trifft Christbaum-Nachwuchs hart",
+          "url": "https://www.srf.ch/news/schweiz/folgen-des-hitzesommers-trockenheit-trifft-christbaum-nachwuchs-hart",
+          "published_at": "2026-12-14T05:57:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-14-morning/gesellschaft-christbaum-trockenheit-1024-r01.jpg",
+        "alt": "KI-generiertes fotorealistisches Symbolbild: Christbaumplantage im Winter mit grünen und vertrockneten braunen Jungtannen",
+        "caption": "Symbolbild zu vertrockneten Christbaumkulturen",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-ski-fussball",
+      "section": "Sport",
+      "headline": "Grob mit bestem Weltcup-Resultat, Lugano wieder Leader",
+      "summary": "Im ersten Super-G der Saison in Beaver Creek siegte die Italienerin Sofia Goggia vor Marta Bassino und Ariane Rädler; Corinne Suter wurde Sechste, Stefanie Grob fuhr als Achte zu ihrem besten Weltcup-Ergebnis. In der Super League übernahm Lugano mit einem 2:1-Heimsieg gegen Thun die Tabellenspitze wieder von YB. Sion schlug Basel nach einer turbulenten Schlussphase 3:2, Luzern gewann gegen Servette 4:2.",
+      "sources": [
+        {
+          "name": "SRF Sport: Doppelsieg für Italien – Grob rast zu bestem Weltcup-Ergebnis",
+          "url": "https://www.srf.ch/sport/ski-alpin/weltcup-frauen/super-g-in-beaver-creek-doppelsieg-fuer-italien-grob-rast-zu-bestem-weltcup-ergebnis",
+          "published_at": null,
+          "updated_at": "2026-12-13T23:11:00+01:00"
+        },
+        {
+          "name": "SRF Sport: Nach Patzer von Thuns Goalie – Lugano zurück auf dem Leaderthron",
+          "url": "https://www.srf.ch/sport/fussball/super-league/17-runde-in-der-super-league-nach-patzer-von-thuns-goalie-lugano-zurueck-auf-dem-leaderthron",
+          "published_at": null,
+          "updated_at": "2026-12-13T19:34:00+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-14-morning/sport-ski-fussball-1024-r01.jpg",
+        "alt": "KI-generiertes fotorealistisches Symbolbild: Rennski und Stöcke im Schnee neben einem Torflaggen-Tuch und einem Fussball",
+        "caption": "Symbolbild zum Sport-Sonntag",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    }
+  ],
+  "handoff": {
+    "edition_id": "2026-12-14-morning",
+    "revision": 1,
+    "research_completed_at": "2026-12-14T06:57:47+01:00",
+    "ready_at": "2026-12-14T07:01:21+01:00",
+    "content_hash": "sha256:a3b66f3ef2609d67054a44218d1c942f9b45b34b716273a0690ea9ac978e6b3b",
+    "image_rights": {
+      "politik-parlament-wintersession": {
+        "rights": "ai_generated_own"
+      },
+      "politik-agrarpolitik-2030": {
+        "rights": "ai_generated_own"
+      },
+      "politik-rega-kaegiswil": {
+        "rights": "ai_generated_own"
+      },
+      "politik-graber-video": {
+        "rights": "ai_generated_own"
+      },
+      "politik-bern-drohnenschutz": {
+        "rights": "ai_generated_own"
+      },
+      "politik-wc-papier-eu": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-helsana-arztkosten": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-theoriepruefung-betrug": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-steinach-trauer": {
+        "rights": "ai_generated_own"
+      },
+      "gesellschaft-adelboden-prozess": {
+        "rights": "ai_generated_own"
+      },
+      "gesellschaft-christbaum-trockenheit": {
+        "rights": "ai_generated_own"
+      },
+      "sport-ski-fussball": {
+        "rights": "ai_generated_own"
+      }
+    },
+    "media": {
+      "politik-parlament-wintersession": {
+        "path": "media/politik-parlament-wintersession-1024-r01.jpg",
+        "sha256": "0e7c8e67560cb1d68aa8fd6583ab600840418cf2c1b8af0a2350bc8e8fe71980",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-14T07:01:21+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-14T06:58:21+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/3d429ce16a63d5e5e2b3564aeb7bdb54287700d408cef2e84e43ec14180cc989.jpg",
+        "original_sha256": "3d429ce16a63d5e5e2b3564aeb7bdb54287700d408cef2e84e43ec14180cc989",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. An empty semicircular parliament chamber at night with warm desk lamps glowing, a large wall clock, stacks of documents and a coffee cup on a desk, deep blue, burgundy and warm amber tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-agrarpolitik-2030": {
+        "path": "media/politik-agrarpolitik-2030-1024-r01.jpg",
+        "sha256": "033f8d0e4bf480af7f250dcc083b7027450791124e638df4064e0f25df331c6a",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-14T07:01:21+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-14T06:58:17+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/1aa5803b4a451970993d3febb8a565101663eef4053e3af5e505588b6fa6b7ed.jpg",
+        "original_sha256": "1aa5803b4a451970993d3febb8a565101663eef4053e3af5e505588b6fa6b7ed",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A green Swiss-style farm field with a small red tractor, a balance scale weighing a bundle of wheat against a stack of plain coins, rolling hills, muted green, ochre and slate tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-rega-kaegiswil": {
+        "path": "media/politik-rega-kaegiswil-1024-r01.jpg",
+        "sha256": "2fddb7919e7503342eeb5b97cb3f0f3365c3edb0f5198f3b5566aecc24c51af7",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-14T07:01:21+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-14T06:58:34+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/8fb2d9e29fdac292474cc919e1f432a55ca8632e41ad5d614170502ed5026a80.jpg",
+        "original_sha256": "8fb2d9e29fdac292474cc919e1f432a55ca8632e41ad5d614170502ed5026a80",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A small rural airfield runway in an alpine valley with a parked generic red-and-white rescue helicopter silhouette and a small single-engine propeller plane, a barrier gate across the runway, soft green and grey tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-graber-video": {
+        "path": "media/politik-graber-video-1024-r01.jpg",
+        "sha256": "a27920ee5896a3e73b9b8b2c2b3ec35e5b10c0101a31c0e71c98db2d6fecaaed",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-14T07:01:21+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-14T06:58:25+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/93534bea0af33580e9b71f4ede3983c3b8f6b0c91737573d755747e718e96a00.jpg",
+        "original_sha256": "93534bea0af33580e9b71f4ede3983c3b8f6b0c91737573d755747e718e96a00",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A smartphone lying on a table showing a blank play-button icon, a sealed envelope next to it, a faint silhouette of a parliament dome in the background, muted grey, teal and terracotta tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-bern-drohnenschutz": {
+        "path": "media/politik-bern-drohnenschutz-1024-r01.jpg",
+        "sha256": "0bf47d2fe6ed480ffaf5069bb1a0639891b5610362803302baf8ac90a1e48b22",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-14T07:01:21+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-14T06:58:35+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/cd21e06d9e0c01e190adb3778dae80da3f65f110ad1c8d14d8dd3475bdd111f0.jpg",
+        "original_sha256": "cd21e06d9e0c01e190adb3778dae80da3f65f110ad1c8d14d8dd3475bdd111f0",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. Cross-section of a generic multi-storey underground parking garage beneath a city street, small stylised figures as simple shapes walking down the ramp, tiny abstract drone silhouettes in a pale sky above, muted concrete grey, blue and orange tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-wc-papier-eu": {
+        "path": "media/politik-wc-papier-eu-1024-r01.jpg",
+        "sha256": "b63a64c881b6161c7e4edc0e057e7a861536b857a35a1f4e39028ca720e048c1",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-14T07:01:21+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-14T06:59:30+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/24db107c1f2a5348320756f37fc96944f3fe38f0bde43306c44b8949629b7a41.jpg",
+        "original_sha256": "24db107c1f2a5348320756f37fc96944f3fe38f0bde43306c44b8949629b7a41",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A toilet paper roll on a wall holder in a tiled restroom, the paper covered in abstract grey wavy lines suggesting printed text without any readable letters, a small circle of stars-free blue pattern, muted blue, white and grey tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-helsana-arztkosten": {
+        "path": "media/wirtschaft-helsana-arztkosten-1024-r01.jpg",
+        "sha256": "bfc83400bc17ecd4b1af62c2b6887f4f156d07cdad6168f377ed04624f26ea6b",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-14T07:01:21+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-14T06:58:50+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/55b9d619f862f160331de583258c593c349801a8e7f2b20e7e41e1bb4f3ef361.jpg",
+        "original_sha256": "55b9d619f862f160331de583258c593c349801a8e7f2b20e7e41e1bb4f3ef361",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A stethoscope lying beside a rising stack of paper invoices and an upward arrow drawn as a simple shape, doctor's office desk, muted mint green, white and coral tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-theoriepruefung-betrug": {
+        "path": "media/regionen-theoriepruefung-betrug-1024-r01.jpg",
+        "sha256": "5dc020ebd43b7c57b33ac45d1cefea8342890b74ce3e6af0fc64f41c8c13755c",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-14T07:01:21+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-14T06:59:02+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/14a144f3c69523f59d126ed41559eb869ea6b91deb57780b03be237458b7b8b2.jpg",
+        "original_sha256": "14a144f3c69523f59d126ed41559eb869ea6b91deb57780b03be237458b7b8b2",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A computer exam desk with a blank monitor, a tiny wireless earpiece and a smartphone hidden under the desk, a traffic cone and road sign shapes without symbols in the background, muted navy, yellow and grey tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-steinach-trauer": {
+        "path": "media/regionen-steinach-trauer-1024-r01.jpg",
+        "sha256": "9125d216793cab97aa3386311984caeabbfda01761021744ae50d83b0a439121",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-14T07:01:21+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-14T06:59:05+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/f94420a549227138c0548c692421eb4ea7812a281eba65697ec88b1cd97c5f82.jpg",
+        "original_sha256": "f94420a549227138c0548c692421eb4ea7812a281eba65697ec88b1cd97c5f82",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A quiet winter field at dusk with a single bare tree and a lit candle in a glass lantern in the foreground, calm and respectful mood, muted indigo, grey and soft candlelight tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "gesellschaft-adelboden-prozess": {
+        "path": "media/gesellschaft-adelboden-prozess-1024-r01.jpg",
+        "sha256": "58a8d1da4c2bd9b79c0877f2e122bcb71db3ca0e441653b634ad09b86089ce3c",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-14T07:01:21+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-14T06:59:14+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/b19d28299d8017afd03f77859979cd2ef79e10ad0cedcf9ab434e883cb441f23.jpg",
+        "original_sha256": "b19d28299d8017afd03f77859979cd2ef79e10ad0cedcf9ab434e883cb441f23",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A courtroom with an empty judge's bench, a wooden gavel, a closed file folder, tall windows with mountain silhouettes outside, muted brown, slate blue and cream tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "gesellschaft-christbaum-trockenheit": {
+        "path": "media/gesellschaft-christbaum-trockenheit-1024-r01.jpg",
+        "sha256": "54393d227a651066a4f8416fe1ab0c86bc87581f6bb4b88dbb05920fec46b991",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-14T07:01:21+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-14T06:59:20+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/af914994526531a181887901fea53a35c015c595b3a13e3d5df5b299af0b3a98.jpg",
+        "original_sha256": "af914994526531a181887901fea53a35c015c595b3a13e3d5df5b299af0b3a98",
+        "reused": false,
+        "style": "photo-like",
+        "prompt": "Realistic photo-like symbolic image, natural light, shallow depth of field, generic scene. A Christmas tree plantation in winter, rows of young fir trees, several of them dried out and brown between healthy green ones, frosty grass, overcast Swiss Jura hills in the distance. No people, no text, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-ski-fussball": {
+        "path": "media/sport-ski-fussball-1024-r01.jpg",
+        "sha256": "1200ace83321fd27c65faf7163d3670c8b176167a2d7d3d9ef89c7d09d41b324",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-14T07:01:21+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-14T06:59:32+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/f5a0611d614b14aba885cef34b498646270eef7f145581711fc0c6f838e31207.jpg",
+        "original_sha256": "f5a0611d614b14aba885cef34b498646270eef7f145581711fc0c6f838e31207",
+        "reused": false,
+        "style": "photo-like",
+        "prompt": "Realistic photo-like symbolic image, natural light, shallow depth of field, generic scene. A pair of racing skis and ski poles leaning in fresh snow next to a blue race gate flag without markings on a sunny groomed slope, a football resting in the snow beside them, mountains in the background. No people, no text, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      }
+    }
+  }
+}
