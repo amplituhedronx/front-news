@@ -1,0 +1,615 @@
+{
+  "schema_version": "1.0",
+  "edition": "evening",
+  "published_at": "2026-12-15T17:59:01+01:00",
+  "language": "de-CH",
+  "publish": true,
+  "items": [
+    {
+      "id": "politik-armeefonds",
+      "section": "Politik",
+      "headline": "Armeefonds: Nationalrat lenkt ein – Fonds soll unabhängig von der Mehrwertsteuer starten",
+      "summary": "Nach drei Runden zwischen den Räten hat der Nationalrat am Dienstag einem Kompromiss zum geplanten Armeefonds zugestimmt; die Fraktionen von GLP bis SVP stimmten geschlossen dafür. Der Fonds soll 2027 in Kraft treten, 18 Jahre bestehen und unabhängig von der geplanten Erhöhung der Mehrwertsteuer um 0,2 Prozentpunkte starten können; gespeist werden soll er aus Überschüssen, ordentlichen Budgeteinlagen und gegebenenfalls Mehrwertsteuereinnahmen. Verteidigungsminister Martin Pfister sprach gegenüber SRF von einem Durchbruch für dringende Rüstungsbeschaffungen. SVP und FDP lehnen Steuererhöhungen weiterhin ab und dürften in der Schlussabstimmung vom Freitag dagegen stimmen; ob das Volk über die höhere Mehrwertsteuer abstimmt, bleibt offen.",
+      "sources": [
+        {
+          "name": "NZZ: Bürgerliche einigen sich auf Fonds für die Armee (Paywall möglich)",
+          "url": "https://www.nzz.ch/schweiz/buergerliche-einigen-sich-auf-fonds-fuer-die-armee-ld.10092851",
+          "published_at": "2026-12-15T17:00:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "SRF: Einigung bei der Armeefinanzierung – Interview mit Bundesrat Pfister",
+          "url": "https://www.srf.ch/news/schweiz/einigung-bei-armeefinanzierung-haben-sie-noch-an-eine-loesung-geglaubt-bundesrat-pfister",
+          "published_at": null,
+          "updated_at": "2026-12-15T13:16:54+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-15-evening/politik-armeefonds-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: Tresor mit Schildsymbol, Münzstapel und im Hintergrund Silhouetten einer Drohne und einer Radarantenne",
+        "caption": "Symbolbild zum geplanten Armeefonds",
+        "credit": "Front News",
+        "status": "ready"
+      },
+      "lead": true
+    },
+    {
+      "id": "politik-eu-paket-kohaesion",
+      "section": "Politik",
+      "headline": "EU-Paket: Nationalrat debattiert über Kohäsionsmilliarden, Mitsprache und Verkehr",
+      "summary": "Der Nationalrat hat am Dienstag über fünf Stunden lang den vierten und zweitletzten Detailblock der Bilateralen III beraten, Entscheide fielen aber noch keine. Im Zentrum stehen Verpflichtungskredite für Kohäsion und Migration von rund 3,3 Milliarden Franken für die Jahre 2030 bis 2036 sowie neue Mitwirkungsrechte von Parlament und Kantonen und die Abkommen zum Land- und Luftverkehr. Befürworter verwiesen auf den Nutzen des gesicherten Binnenmarktzugangs, die SVP lehnt die wiederkehrenden Zahlungen ab und warnt vor eingeengten finanzpolitischen Spielräumen. Wegen zahlreicher Zwischenfragen finden die Abstimmungen erst am Mittwoch statt.",
+      "sources": [
+        {
+          "name": "Nau.ch/Keystone-SDA: Nationalrat debattiert über EU-Milliarden, Mitsprache und Verkehr",
+          "url": "https://www.nau.ch/politik/bundeshaus/nationalrat-debattiert-uber-eu-milliarden-mitsprache-und-verkehr-67215636",
+          "published_at": "2026-12-15T14:43:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "20 Minuten: EU-Verträge im Parlament – Live-Ticker",
+          "url": "https://www.20min.ch/story/neue-eu-vertraege-eu-schlacht-jetzt-tobt-der-kampf-im-nationalrat-103677695",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-15-evening/politik-eu-paket-kohaesion-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: zwei stilisierte Landkarten, verbunden durch eine Brücke und eine Flugroute mit Münzsymbolen, davor ein Parlamentspult mit Mikrofon",
+        "caption": "Symbolbild zur Debatte über das EU-Vertragspaket",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "politik-arbeitsgesetz-homeoffice",
+      "section": "Politik",
+      "headline": "Ständerat lockert Regeln fürs Homeoffice – mehr Sonntagsverkäufe endgültig vom Tisch",
+      "summary": "Wie zuvor der Nationalrat will auch der Ständerat das Arbeitsgesetz an die Telearbeit anpassen: Wer im Homeoffice seine Arbeitszeit weitgehend selbst bestimmt, soll innerhalb von 17 statt 14 Stunden arbeiten dürfen, die Mindestruhezeit soll von 11 auf 9 Stunden sinken. Die vom Nationalrat beschlossene bewilligungsfreie Sonntagsarbeit strich die kleine Kammer, ebenso verzichtete sie auf ein ausdrückliches Recht auf Nichterreichbarkeit. Eine Zürcher Standesinitiative für bis zu zwölf statt vier verkaufsoffene Sonntage lehnte der Ständerat mit 25 zu 19 Stimmen zum zweiten Mal ab und versenkte sie damit. Der Gewerkschaftsbund begrüsst das Nein zu mehr Sonntagsverkäufen, kritisiert aber die übrigen Lockerungen als Schwächung des Gesundheitsschutzes.",
+      "sources": [
+        {
+          "name": "NZZ: Weniger strenge Auflagen für Homeoffice, keine zusätzlichen Sonntagsverkäufe (Paywall möglich)",
+          "url": "https://www.nzz.ch/schweiz/weniger-strenge-auflagen-fuer-homeoffice-aber-keine-zusaetzlichen-sonntagsverkaeufe-ld.10093339",
+          "published_at": "2026-12-15T17:10:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Nau.ch: Parlament lockert Regeln für Arbeit im Homeoffice",
+          "url": "https://www.nau.ch/politik/bundeshaus/parlament-lockert-regeln-fur-arbeit-im-homeoffice-67215589",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-15-evening/politik-arbeitsgesetz-homeoffice-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: Homeoffice-Schreibtisch mit Laptop und Wanduhr in der Abenddämmerung, daneben ein geschlossener Rollladen und ein Kalenderblatt",
+        "caption": "Symbolbild zum Arbeitsgesetz und zur Telearbeit",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "politik-demokratie-initiative",
+      "section": "Politik",
+      "headline": "Abstimmungskampf zur Demokratie-Initiative lanciert",
+      "summary": "Eine Allianz aus SP, Grünen, Gewerkschaftsbund, Unia, Operation Libero und Migrationsorganisationen hat am Dienstag in Bern ihre Kampagne für die «Demokratie-Initiative» gestartet. Das Volksbegehren verlangt schweizweit einheitliche Einbürgerungskriterien: Anspruch auf den Pass soll haben, wer seit fünf Jahren rechtmässig in der Schweiz lebt und Grundkenntnisse einer Landessprache hat, sofern keine längere Freiheitsstrafe oder Sicherheitsgefährdung vorliegt. Die Befürworter kritisieren die heutige, je nach Gemeinde unterschiedliche Praxis als willkürlich; Bundesrat und die bürgerliche Parlamentsmehrheit lehnen die Initiative ab. Abgestimmt wird am 28. Februar 2027.",
+      "sources": [
+        {
+          "name": "20 Minuten: Linke Allianz kämpft für Einbürgerung nach fünf Jahren",
+          "url": "https://www.20min.ch/story/demokratie-initiative-linke-allianz-lanciert-kampf-fuer-einbuergerung-nach-fuenf-jahren-103685889",
+          "published_at": "2026-12-15T17:28:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "swissinfo/Keystone-SDA: Initiative fordert einheitliche Kriterien für die Einbürgerung",
+          "url": "https://www.swissinfo.ch/ger/initiative-fordert-einheitliche-kriterien-f%c3%bcr-die-einb%c3%bcrgerung/92546053",
+          "published_at": "2026-12-15T14:33:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-15-evening/politik-demokratie-initiative-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: Urne mit Stimmcouvert, ein unbeschrifteter Pass und ein Kalender vor gesichtslosen Silhouetten",
+        "caption": "Symbolbild zur Abstimmung über die Demokratie-Initiative",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "politik-freiburg-staatsrat",
+      "section": "Politik",
+      "headline": "Freiburg: Kantonsgericht stoppt Vereidigung des neuen Staatsrats vorerst",
+      "summary": "Nach den Beschwerden der kantonalen SVP und einer Privatperson gegen das Ergebnis der Freiburger Staatsratswahl hat das Kantonsgericht die für Donnerstag geplante Vereidigung der neuen Regierung superprovisorisch und bis auf Weiteres ausgesetzt. Die SVP begründet ihre Beschwerde mit zweimal korrigierten Resultaten des zweiten Wahlgangs, in dem der bisherige Regierungspräsident Philippe Demierre (SVP) die Wiederwahl um 247 Stimmen verpasste. Gemäss kantonalem Recht bleibt die bisherige Regierung bis zum Amtsantritt der Nachfolger im Amt. Laut NZZ rechnen Staatskanzlei und künftiger Grossratspräsident damit, dass die Vereidigung nach einem Gerichtsentscheid Anfang 2027 erfolgen könnte.",
+      "sources": [
+        {
+          "name": "NZZ: Die neugewählte Freiburger Regierung kann nicht regieren (Paywall möglich)",
+          "url": "https://www.nzz.ch/schweiz/die-neugewaehlte-freiburger-regierung-kann-nicht-regieren-ld.10092996",
+          "published_at": "2026-12-15T17:44:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-15-evening/politik-freiburg-staatsrat-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: Eingang eines Regierungsgebäudes mit Pausensymbol, davor ein Tisch mit Mappe, Siegel und Richterhammer und leere Stuhlreihen",
+        "caption": "Symbolbild zur verschobenen Vereidigung in Freiburg",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wirtschaft-snb-banknotenpapier",
+      "section": "Wirtschaft",
+      "headline": "SNB verkauft Banknotenpapier-Hersteller Landqart – neue Noten auf Baumwollbasis",
+      "summary": "Die Schweizerische Nationalbank und Orell Füssli verkaufen sämtliche Aktien der Landqart AG an Mitglieder von Geschäftsleitung und Verwaltungsrat des Bündner Unternehmens. Die SNB hatte die Mehrheit 2017 übernommen, als Landqart in finanziellen Schwierigkeiten steckte, um das Spezialsubstrat Durasafe für die aktuelle 9. Banknotenserie zu sichern. Für die 10. Serie entwickelt die SNB gemeinsam mit Landqart ein neues Substrat auf Baumwollbasis; Landqart und Orell Füssli bleiben Partner der Banknotenproduktion. Die neuen Noten sollen in den 2030er-Jahren ausgegeben werden.",
+      "sources": [
+        {
+          "name": "SNB-Medienmitteilung: Übernahme der Landqart AG durch Management",
+          "url": "https://www.snb.ch/de/publications/communication/press-releases/2026/pre_20261215",
+          "published_at": null,
+          "updated_at": null
+        },
+        {
+          "name": "NZZ: Die nächsten Banknoten sind wieder aus Baumwolle (Paywall möglich)",
+          "url": "https://www.nzz.ch/wirtschaft/die-naechsten-banknoten-sind-wieder-aus-baumwolle-die-snb-beendet-einen-teuren-ausflug-in-die-papierindustrie-ld.10092917",
+          "published_at": null,
+          "updated_at": "2026-12-15T16:41:24+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-15-evening/wirtschaft-snb-banknotenpapier-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: Baumwollpflanze, die in eine Rolle Sicherheitspapier mit Wellenmuster übergeht, dahinter eine Fabrik vor Bergen",
+        "caption": "Symbolbild zum Banknotenpapier der nächsten Serie",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wirtschaft-abb-rechenzentren",
+      "section": "Wirtschaft",
+      "headline": "ABB investiert 200 Millionen Dollar in europäische Werke",
+      "summary": "Der Technologiekonzern ABB investiert in den kommenden drei Jahren rund 200 Millionen US-Dollar in den Ausbau seiner Produktion in Europa, darunter in der Schweiz, Italien, Deutschland, Finnland, Frankreich, Bulgarien und Tschechien. Hintergrund ist die stark gestiegene Nachfrage nach Elektrokomponenten für Rechenzentren, deren Zahl mit dem Aufschwung von KI und Cloud-Diensten wächst. Auch die Elektrifizierung der Industrie, etwa beim Ersatz fossiler Brennstoffe in der Lebensmittelproduktion, treibt das Geschäft. ABB erwartet laut Spartenleiter Massimiliano Cifalitti, dass die Rechenzentrumskapazität in Europa bis 2030 das heutige US-Niveau erreicht.",
+      "sources": [
+        {
+          "name": "SRF: ABB investiert 200 Millionen Dollar in europäische Produktion",
+          "url": "https://www.srf.ch/news/schweiz/boom-von-rechenzentren-abb-investiert-200-millionen-dollar-in-europaeische-produktion",
+          "published_at": null,
+          "updated_at": "2026-12-15T10:34:40+01:00"
+        },
+        {
+          "name": "ABB-Medienmitteilung (englisch): ABB invests $200 million in European production",
+          "url": "https://new.abb.com/news/detail/141169/abb-invests-200-million-in-european-production-to-support-data-centers-and-industrial-electrification",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-15-evening/wirtschaft-abb-rechenzentren-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: Serverschränke in einem Rechenzentrum, verbunden mit Schaltanlagen und Transformatoren, im Hintergrund Fabrikdächer",
+        "caption": "Symbolbild zur Nachfrage aus Rechenzentren",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-zuerich-wohnungsbelegung",
+      "section": "Zürich & Regionen",
+      "headline": "Kanton Zürich: Rund 40 Prozent der Wohnungen sind unterbelegt",
+      "summary": "Gemäss einer neuen Auswertung des kantonalen Statistikamts sind im Kanton Zürich rund 40 Prozent der Wohnungen und Einfamilienhäuser unterbelegt oder schwach unterbelegt, haben also zwei oder mehr Zimmer mehr als Bewohnerinnen und Bewohner. In etwa der Hälfte dieser Wohnungen leben Personen über 60, oft nach dem Auszug der Kinder oder dem Tod des Partners. Laut den Statistikern liesse sich die Unterbelegung aber auch durch eine vollständige Umverteilung nicht beseitigen: Rund 270'000 Einpersonenhaushalten stehen nur rund 43'000 Ein- und 117'000 Zweizimmerwohnungen gegenüber. Es fehle vor allem an kleinen Wohnungen, während grosse mit fünf oder mehr Zimmern im Überfluss vorhanden seien.",
+      "sources": [
+        {
+          "name": "Kanton Zürich: Kleine Haushalte in grossen Wohnungen (Medienmitteilung)",
+          "url": "https://www.zh.ch/de/news-uebersicht/medienmitteilungen/2026/12/kleine-haushalte-in-grossen-wohnungen.html",
+          "published_at": null,
+          "updated_at": null
+        },
+        {
+          "name": "NZZ: Zehntausende Zürcher Kleinhaushalte leben auf zu grosser Fläche (Paywall möglich)",
+          "url": "https://www.nzz.ch/zuerich/die-senioren-sind-nicht-schuld-an-der-wohnungsnot-zehntausende-zuercher-kleinhaushalte-sind-gezwungen-auf-zu-grosser-flaeche-zu-leben-ld.10092981",
+          "published_at": "2026-12-15T15:46:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-15-evening/regionen-zuerich-wohnungsbelegung-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: Querschnitt eines Mehrfamilienhauses mit grossen, spärlich möblierten und kleinen, vollgestellten Räumen sowie Puzzleteilen",
+        "caption": "Symbolbild zur Wohnungsbelegung im Kanton Zürich",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-moutier-waffengeschaeft",
+      "section": "Zürich & Regionen",
+      "headline": "Moutier: Vier Festnahmen nach Einbruch in Waffengeschäft",
+      "summary": "In der Nacht auf Dienstag haben mehrere Personen gegen 3 Uhr die Schaufenster eines Waffengeschäfts in Moutier JU eingeschlagen und Waffen gestohlen, wie die Kantonspolizei Jura mitteilte. Nachbarn alarmierten die Polizei, die zwei Verdächtige nach einer Verfolgung in Soyhières festnahm; eine dritte Person wurde nach einer Suche in den umliegenden Wäldern, eine vierte kurz nach Mittag in einem Zug zwischen Delémont und Porrentruy gefasst. Am Einsatz beteiligt waren auch die Interventionseinheit und Mitarbeitende des Bundesamts für Zoll und Grenzsicherheit mit Hunden. Alle gestohlenen Waffen wurden laut Polizei sichergestellt; die Staatsanwaltschaft ermittelt.",
+      "sources": [
+        {
+          "name": "Blick: Einbruch in Waffengeschäft in Moutier JU – vier Festnahmen",
+          "url": "https://www.blick.ch/schweiz/westschweiz/jura/einbruch-in-waffengeschaeft-in-moutier-ju-vier-festnahmen/zv561hl",
+          "published_at": null,
+          "updated_at": "2026-12-15T16:37:23+01:00"
+        },
+        {
+          "name": "20 minutes (französisch): Moutier – quatre suspects arrêtés après un vol d'armes",
+          "url": "https://www.20min.ch/fr/story/jura-une-armurerie-cambriolee-a-moutier-quatre-suspects-arretes-103686019",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-15-evening/regionen-moutier-waffengeschaeft-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: nächtliche, menschenleere Strasse mit zerbrochenem Schaufenster und blauem Lichtschein auf nassem Asphalt",
+        "caption": "Symbolbild zum Einbruch in Moutier",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "gesellschaft-reifenabrieb",
+      "section": "Gesellschaft",
+      "headline": "Empa-Studie: Ein Viertel des Reifenabriebs verteilt sich über die Luft",
+      "summary": "Auf Schweizer Strassen entstehen jährlich zwischen 8800 und 10'100 Tonnen Reifenabrieb; bisher ging man davon aus, dass nur 1 bis 5 Prozent davon über grössere Distanzen durch die Luft getragen werden. Eine Untersuchung von Empa, Eawag und Particle Vision im Auftrag des Bundesamts für Strassen zeigt nun, dass sich unterhalb von 2000 Metern jährlich rund 2410 Tonnen aus der Atmosphäre ablagern, etwa ein Viertel der Gesamtmenge. Messungen an sechs Standorten über ein Jahr fanden die Partikel nicht nur am Strassenrand, sondern auch in ländlichen und alpinen Gebieten. Das abgelagerte Reifenmaterial übertrifft laut der Studie andere Mikroplastikarten um etwa das Zehnfache.",
+      "sources": [
+        {
+          "name": "SRF: Vom Strassenrand in die Berge – die Luftfracht des Reifenabriebs",
+          "url": "https://www.srf.ch/news/schweiz/bericht-der-empa-vom-strassenrand-in-die-berge-die-luftfracht-des-reifenabriebs",
+          "published_at": "2026-12-15T04:32:00+01:00",
+          "updated_at": "2026-12-15T08:33:00+01:00"
+        },
+        {
+          "name": "Eawag: Atmosphäre verteilt mehr Reifenpartikel als angenommen",
+          "url": "https://www.eawag.ch/de/info/portal/aktuelles/news/atmosphaere-verteilt-mehr-reifenpartikel-als-angenommen/",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-15-evening/gesellschaft-reifenabrieb-1024-r01.jpg",
+        "alt": "KI-generiertes symbolisches Bild im Fotostil: Nahaufnahme eines Autoreifens auf Asphalt mit feinen Partikeln in der Luft, dahinter unscharfe Hügel",
+        "caption": "Symbolbild zum Reifenabrieb in der Umwelt",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "verkehr-wetter-weisse-weihnachten",
+      "section": "Verkehr & Wetter",
+      "headline": "Weisse Weihnachten im Flachland wieder etwas wahrscheinlicher",
+      "summary": "Die Wettermodelle zeigen rund um den 23. und 24. Dezember eine Kaltfront mit Niederschlägen, die die Schneefallgrenze bis ins Flachland senken könnte. Laut Meteorologe Peter Wick wären dann selbst in Zürich, Bern oder St. Gallen Schneeflocken möglich; die Chancen auf weisse Weihnachten seien wieder etwas gestiegen. Ob eine Schneedecke liegen bleibt, hängt von genügend Kälte ab, da der Boden vielerorts noch warm ist. Die Prognosen schwanken von Tag zu Tag, eine verlässliche Aussage ist gut eine Woche vor dem Fest noch nicht möglich.",
+      "sources": [
+        {
+          "name": "20 Minuten: Weisse Weihnachten – Chancen im Flachland leicht gestiegen",
+          "url": "https://www.20min.ch/story/weisse-weihnachten-2026-chancen-im-flachland-leicht-gestiegen-103685760",
+          "published_at": null,
+          "updated_at": "2026-12-15T12:18:27+01:00"
+        },
+        {
+          "name": "swissinfo/Keystone-SDA: Wetterbericht lässt auf Schnee an den Festtagen hoffen",
+          "url": "https://www.swissinfo.ch/ger/wetterbericht-l%c3%a4sst-auf-schnee-an-den-festtagen-hoffen/92542978",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-15-evening/verkehr-wetter-weisse-weihnachten-1024-r01.jpg",
+        "alt": "KI-generiertes symbolisches Bild im Fotostil: ländliche Landschaft im Mittelland mit leicht verschneiten Wiesen, kahlen Bäumen und Holzzaun unter grauem Winterhimmel",
+        "caption": "Symbolbild zu den Schneeaussichten über Weihnachten",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-olympia-2038",
+      "section": "Sport",
+      "headline": "Olympia 2038: IOC nimmt «gezielten Dialog» mit der Schweiz auf",
+      "summary": "Die IOC-Spitze hat am Dienstag beschlossen, mit der Schweizer Kandidatur «Switzerland 2038» in den sogenannten gezielten Dialog für die Olympischen und Paralympischen Winterspiele 2038 einzutreten. Das IOC nennt als Gründe unter anderem die Wintersporttradition, bestehende Sportstätten und die Zusicherung der Unterstützung durch Bund, Kantone und Städte; andere Kandidaten gibt es weiterhin nicht. In dieser Phase sollen die letzten Details geregelt werden. Anfang 2027 entscheidet der IOC-Exekutivrat, ob er die Kandidatur der IOC-Vollversammlung Ende April zur Wahl vorlegt.",
+      "sources": [
+        {
+          "name": "SRF: Schweizer Olympiakandidatur geht in den «gezielten Dialog»",
+          "url": "https://www.srf.ch/sport/mehr-sport/switzerland-2038-schweizer-olympiakandidatur-geht-in-den-gezielten-dialog",
+          "published_at": "2026-12-15T11:09:00+01:00",
+          "updated_at": "2026-12-15T17:09:16+01:00"
+        },
+        {
+          "name": "RTS (französisch): JO 2038 – la Suisse entre en «dialogue ciblé» avec le CIO",
+          "url": "https://www.rts.ch/sport/jo/2026/article/jo-2038-la-suisse-entre-en-dialogue-cible-avec-le-cio-29449188.html",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-15-evening/sport-olympia-2038-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: verschneite Berge mit Skisprungschanze, gekreuzten Skiern, Curlingstein, Hockeystock und einer Fackel",
+        "caption": "Symbolbild zur Schweizer Olympiakandidatur 2038",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    }
+  ],
+  "handoff": {
+    "edition_id": "2026-12-15-evening",
+    "revision": 1,
+    "research_completed_at": "2026-12-15T17:55:15+01:00",
+    "ready_at": "2026-12-15T17:59:01+01:00",
+    "content_hash": "sha256:6fd6a30d264a4ceed2a7fceae4341736879d798aaafb978eb479c7ad8f1434e9",
+    "image_rights": {
+      "politik-armeefonds": {
+        "rights": "ai_generated_own"
+      },
+      "politik-eu-paket-kohaesion": {
+        "rights": "ai_generated_own"
+      },
+      "politik-arbeitsgesetz-homeoffice": {
+        "rights": "ai_generated_own"
+      },
+      "politik-demokratie-initiative": {
+        "rights": "ai_generated_own"
+      },
+      "politik-freiburg-staatsrat": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-snb-banknotenpapier": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-abb-rechenzentren": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-zuerich-wohnungsbelegung": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-moutier-waffengeschaeft": {
+        "rights": "ai_generated_own"
+      },
+      "gesellschaft-reifenabrieb": {
+        "rights": "ai_generated_own"
+      },
+      "verkehr-wetter-weisse-weihnachten": {
+        "rights": "ai_generated_own"
+      },
+      "sport-olympia-2038": {
+        "rights": "ai_generated_own"
+      }
+    },
+    "media": {
+      "politik-armeefonds": {
+        "path": "media/politik-armeefonds-1024-r01.jpg",
+        "sha256": "72ec6e2cc3bf7942305a0d2d7e1cbe1d688240c5073b6030d5e204c15e1ae2c0",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-15T17:59:00+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-15T17:55:54+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/830fc1051f78d853bc6dd4559f324647bd1ed9a6eb42aeaafef762c681201877.jpg",
+        "original_sha256": "830fc1051f78d853bc6dd4559f324647bd1ed9a6eb42aeaafef762c681201877",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A sturdy steel vault-style fund box with a shield emblem, stacked coins flowing into it, abstract silhouettes of a drone and radar dish in the background, olive green, slate grey and warm gold tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-eu-paket-kohaesion": {
+        "path": "media/politik-eu-paket-kohaesion-1024-r01.jpg",
+        "sha256": "f83b90b1e172eb82f315638e73d285a3ea6fcb4bd89cb2298d18e84588d40287",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-15T17:59:00+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-15T17:55:50+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/2bb70b1e1f5ef15183c7f1c6ca323a581cae22dd053ed33a6b8ae4a687cf05a6.jpg",
+        "original_sha256": "2bb70b1e1f5ef15183c7f1c6ca323a581cae22dd053ed33a6b8ae4a687cf05a6",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. Two stylized map shapes connected by a bridge made of a railway track and a flight path, small coin symbols travelling across, a large parliamentary desk with a microphone in the foreground, navy blue, soft gold and light grey. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-arbeitsgesetz-homeoffice": {
+        "path": "media/politik-arbeitsgesetz-homeoffice-1024-r01.jpg",
+        "sha256": "48cb5829ea3fa99610040341be42b50f9357bc0bc64a0818004475d9e79377a6",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-15T17:59:00+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-15T17:56:06+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/44f72a52cc8ef214afb6e8f04dcc4bae096b9899ff2daefed64681fca036a16e.jpg",
+        "original_sha256": "44f72a52cc8ef214afb6e8f04dcc4bae096b9899ff2daefed64681fca036a16e",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A home office desk with laptop beside a window at dusk, a wall clock and a stretched timeline band, a closed shop shutter with a calendar page showing a Sunday symbol (no letters), teal, sand and muted coral tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-demokratie-initiative": {
+        "path": "media/politik-demokratie-initiative-1024-r01.jpg",
+        "sha256": "b3b595964e885b6bc84107a1745415ae0c76126901f7ff297c52e282e6aeb545",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-15T17:59:00+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-15T17:56:09+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/8cadf5fcd83362aa81c3a675e23abc09e965d8312024d75ee2f815be427477bf.jpg",
+        "original_sha256": "8cadf5fcd83362aa81c3a675e23abc09e965d8312024d75ee2f815be427477bf",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A ballot box with an envelope going in, a stylized passport booklet without any markings and a calendar silhouette, diverse abstract figure outlines without faces in the background, red, white-grey and deep blue palette. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-freiburg-staatsrat": {
+        "path": "media/politik-freiburg-staatsrat-1024-r01.jpg",
+        "sha256": "0b40e0af688656acffb06ea51be9527bc1b0d79aad071039c1da18b4cc598ec6",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-15T17:59:00+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-15T17:56:20+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/b9458b37bb53a689b7a833a1588c16a899ef1ac5ef9a426240d3fa223231e23b.jpg",
+        "original_sha256": "b9458b37bb53a689b7a833a1588c16a899ef1ac5ef9a426240d3fa223231e23b",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A government hall entrance with columns, a pause symbol and a closed folder with a seal and gavel on a table, an empty row of chairs awaiting a ceremony, black, cream and muted burgundy tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-snb-banknotenpapier": {
+        "path": "media/wirtschaft-snb-banknotenpapier-1024-r01.jpg",
+        "sha256": "46f9c36a783b73886ba65f36c3139db1cd089fa3da13567265add8a79f749ee1",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-15T17:59:00+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-15T17:56:25+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/72d049eca8a35ba7ec30fef1388b0a1fbfaa9f2e613301ece123c2be6e0f5f00.jpg",
+        "original_sha256": "72d049eca8a35ba7ec30fef1388b0a1fbfaa9f2e613301ece123c2be6e0f5f00",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. Cotton plant bolls turning into a blank sheet of security paper on a roll, abstract guilloche wave patterns, a small factory silhouette by mountains, soft green, cream and violet tones, no currency symbols. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-abb-rechenzentren": {
+        "path": "media/wirtschaft-abb-rechenzentren-1024-r01.jpg",
+        "sha256": "b033bf8f509873b51bb4f37e55aa3a839bca02497dcc9424dd425cb558aae684",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-15T17:59:00+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-15T17:56:41+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/aa131f37013cff57347d3a8c894508fc3a176175af604ac75e34a21016a852bc.jpg",
+        "original_sha256": "aa131f37013cff57347d3a8c894508fc3a176175af604ac75e34a21016a852bc",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. Rows of server racks in a data centre with glowing cables leading to electrical switchgear cabinets and power transformers, factory roofs in the background, cool blue, white and electric orange accents. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-zuerich-wohnungsbelegung": {
+        "path": "media/regionen-zuerich-wohnungsbelegung-1024-r01.jpg",
+        "sha256": "e65c0fca7cc2ee9ea22058445513649757414637bb6f681d1acae1ca8285a550",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-15T17:59:00+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-15T17:56:43+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/a3d5cb57417838479f1b0b238399a0f304dc06d7374c82586f235f059563b3b1.jpg",
+        "original_sha256": "a3d5cb57417838479f1b0b238399a0f304dc06d7374c82586f235f059563b3b1",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. Cross-section of an apartment building showing large rooms with a single armchair and small rooms crowded, puzzle pieces that do not fit, city rooftops and a lake behind, warm terracotta, sage and cream tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-moutier-waffengeschaeft": {
+        "path": "media/regionen-moutier-waffengeschaeft-1024-r01.jpg",
+        "sha256": "19051df4b00ac7aa2173f3f656e3e2dc6c27ebe0fe2c0fc407925d7db8053141",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-15T17:59:00+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-15T17:56:55+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/b77f2c031def1f2033810214c41e04eadb45bf55db577369ecf51c295f3a9ab2.jpg",
+        "original_sha256": "b77f2c031def1f2033810214c41e04eadb45bf55db577369ecf51c295f3a9ab2",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. Night town street with a shattered shop window outline, police blue light glow reflected on wet pavement, forest edge in the distance, no people, deep navy and cold blue tones with subtle amber. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "gesellschaft-reifenabrieb": {
+        "path": "media/gesellschaft-reifenabrieb-1024-r01.jpg",
+        "sha256": "ef6994e933d05fbf37cd9b470d162e0e0470a030f181125c43bae518722f8290",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-15T17:59:00+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-15T17:56:55+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/8dd5337115884c4964c7653e91c920ba691819fe34940af243857b597ce68bed.jpg",
+        "original_sha256": "8dd5337115884c4964c7653e91c920ba691819fe34940af243857b597ce68bed",
+        "reused": false,
+        "style": "photo-style",
+        "prompt": "Photorealistic generic stock-style photograph, natural light, shallow depth of field. Extreme close-up of a worn car tyre tread on asphalt with fine dark rubber dust particles drifting in the backlit air, blurred alpine meadow and hills in the far background. No people, no text, no logos, no brand markings, no licence plates.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "verkehr-wetter-weisse-weihnachten": {
+        "path": "media/verkehr-wetter-weisse-weihnachten-1024-r01.jpg",
+        "sha256": "a6e50f481d7ee2b7430f1d57aeded5a3cba50416b28f1f3ac18fb71d27befb9f",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-15T17:59:01+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-15T17:57:09+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/aa5c20b237513dad870fb006c7a3d39426a83d61d79df53883d42b63be5bc7a0.jpg",
+        "original_sha256": "aa5c20b237513dad870fb006c7a3d39426a83d61d79df53883d42b63be5bc7a0",
+        "reused": false,
+        "style": "photo-style",
+        "prompt": "Photorealistic generic stock-style photograph, natural light, shallow depth of field. A quiet generic Swiss Plateau rural landscape at dawn with the first light snowflakes falling over green fields barely dusted with snow, a few bare trees and a wooden fence, grey winter sky. No people, no buildings with signs, no text, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-olympia-2038": {
+        "path": "media/sport-olympia-2038-1024-r01.jpg",
+        "sha256": "0639c32c98fd992057863cd5c77c73d70b18c74fc58cc597dc6a8088b7ee2750",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-15T17:59:01+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-15T17:57:07+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/f6590a0df449288eed9bc975757ce2f21565f0fe9ac5ec0dbd04815b06353438.jpg",
+        "original_sha256": "f6590a0df449288eed9bc975757ce2f21565f0fe9ac5ec0dbd04815b06353438",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. Snowy mountain range with a ski jump silhouette, crossed skis, a curling stone and an ice hockey stick, five abstract interlocking circles avoided — instead a single glowing torch flame, icy blue, white and warm gold tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      }
+    }
+  }
+}
