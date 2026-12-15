@@ -1,0 +1,553 @@
+{
+  "schema_version": "1.0",
+  "edition": "morning",
+  "published_at": "2026-12-15T06:53:01+01:00",
+  "language": "de-CH",
+  "publish": true,
+  "items": [
+    {
+      "id": "politik-personenfreizuegigkeit",
+      "section": "Politik",
+      "headline": "EU-Paket: Nationalrat schwächt Verschärfungen bei der Personenfreizügigkeit ab",
+      "summary": "Der Nationalrat hat in der Nacht auf Dienstag bis 1.23 Uhr über die Personenfreizügigkeit im neuen EU-Vertragspaket beraten und mehrere Verschärfungen des Ständerats abgeschwächt. Nicht übernommen hat er etwa die zwingende Pflicht für EU-Bürgerinnen und -Bürger, vor der Einwanderung einen Strafregisterauszug vorzulegen, sowie eine Abgabe für Firmen, die ausländische Arbeitskräfte beschäftigen. Die SVP scheiterte mit mehreren Anträgen für strengere Regeln und warnt vor dem gesamten Vertragswerk; SP, Grüne und weitere Befürworter verteidigten die Personenfreizügigkeit als Erfolgsmodell. Am Dienstag folgt der Teil zu Land- und Luftverkehr, Kohäsionszahlungen und Mitwirkung; die Differenzen zum Ständerat dürften im neuen Jahr bereinigt werden.",
+      "sources": [
+        {
+          "name": "SRF: Personenfreizügigkeit – Nationalrat korrigiert Kurs des Ständerats",
+          "url": "https://www.srf.ch/news/schweiz/debatte-bis-tief-in-die-nacht-personenfreizuegigkeit-nationalrat-korrigiert-kurs-des-staenderats",
+          "published_at": "2026-12-15T05:37:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "NZZ: Mammutdebatte über die EU-Verträge – die wichtigsten Entscheide (Paywall möglich)",
+          "url": "https://www.nzz.ch/schweiz/im-nationalrat-geht-die-mammutdebatte-ueber-die-eu-vertraege-in-die-entscheidende-phase-ld.10092003",
+          "published_at": null,
+          "updated_at": "2026-12-15T05:30:00+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-15-morning/politik-personenfreizuegigkeit-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: nächtlicher Ratssaal mit leeren Pulten, Wanduhr und stilisierten Pfeilen, die eine offene Grenzlinie überqueren",
+        "caption": "Symbolbild zur Debatte über die Personenfreizügigkeit",
+        "credit": "Front News",
+        "status": "ready"
+      },
+      "lead": true
+    },
+    {
+      "id": "politik-kkw-laufzeit",
+      "section": "Politik",
+      "headline": "Ständerat will Gösgen und Leibstadt bis zu 80 Jahre laufen lassen",
+      "summary": "Der Ständerat hat am Montag mit 29 zu 12 Stimmen bei 2 Enthaltungen eine Motion seiner Energiekommission angenommen, die verlässliche Rahmenbedingungen für einen Langzeitbetrieb der Kernkraftwerke Gösgen (SO) und Leibstadt (AG) verlangt. Hintergrund ist ein Bericht des Bundesrats vom Mai, wonach beide Werke bis zu 80 statt der bisher angenommenen 60 Jahre betrieben werden könnten. Die bürgerliche Mehrheit verweist auf die Bedeutung der Kernkraft für die Winterstromversorgung und fordert Investitionsanreize; die Ratslinke und zwei Mitte-Ständerätinnen lehnten ab und äusserten Bedenken zum Ausbau der erneuerbaren Energien. Bundesrat Albert Rösti beantragte ein Nein, weil die Betreiber die nötigen Investitionen von 0,7 bis 1,2 Milliarden Franken pro Werk in erster Linie selbst tragen sollten; nun ist der Nationalrat am Zug.",
+      "sources": [
+        {
+          "name": "Parlamentsdienste/SDA: Ständerat setzt Zeichen für längere Laufzeit von Kernkraftwerken",
+          "url": "https://www.parlament.ch/de/services/news/Seiten/2026/20261214175226906194158159026_bsd143.aspx",
+          "published_at": null,
+          "updated_at": null
+        },
+        {
+          "name": "SRF: KKW Gösgen und Leibstadt sollen deutlich länger am Netz bleiben",
+          "url": "https://www.srf.ch/news/schweiz/80-statt-60-jahre-kkw-goesgen-und-leibstadt-sollen-deutlich-laenger-am-netz-bleiben",
+          "published_at": "2026-12-14T19:06:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-15-morning/politik-kkw-laufzeit-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: zwei generische Kühltürme in Winterlandschaft, Stromleitungen zu beleuchteten Häusern und eine Sanduhr",
+        "caption": "Symbolbild zur Laufzeit der Kernkraftwerke",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "politik-eu-sanktionen-sport",
+      "section": "Politik",
+      "headline": "Neue EU-Sanktionen treffen russische Sportfunktionäre – Bern soll nachziehen",
+      "summary": "Die EU-Staaten haben sich auf ein 22. Sanktionspaket gegen Russland geeinigt, das auch den Sport betrifft. Russische Teams sollen von internationalen Wettbewerben ausgeschlossen werden, Einzelsportlerinnen und -sportler nur unter neutraler Flagge antreten, und russische Funktionäre sollen nicht mehr in Vorständen internationaler Verbände sitzen. Weil rund um Lausanne über 50 internationale Sportverbände ihren Sitz haben, erwartet die EU-Aussenbeauftragte Kaja Kallas, dass die Schweiz die Massnahmen übernimmt. Laut Seco prüft der Bundesrat das Paket, sobald es vorliegt; die Schweiz hat EU-Sanktionen bisher fast immer, aber nicht automatisch übernommen.",
+      "sources": [
+        {
+          "name": "SRF: EU sanktioniert Sportverbände – und verlangt dasselbe von Bern",
+          "url": "https://www.srf.ch/news/international/russland-sanktionen-der-eu-eu-sanktioniert-sportverbaende-und-verlangt-dasselbe-von-bern",
+          "published_at": "2026-12-14T20:10:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Tages-Anzeiger: EU-Sanktionen gegen Russland – Soldaten bleiben draussen (Paywall möglich)",
+          "url": "https://www.tagesanzeiger.ch/visaverbot-eu-sperrt-russische-soldaten-nicht-touristen-162690234323",
+          "published_at": "2026-12-14T18:58:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-15-morning/politik-eu-sanktionen-sport-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: leerer Sitzungstisch mit Richterhammer, daneben Lorbeerkranz, Medaille und Aktenmappe vor See- und Bergkulisse",
+        "caption": "Symbolbild zu Sanktionen im internationalen Sport",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "politik-ungueltige-unterschriften",
+      "section": "Politik",
+      "headline": "Stiftung reicht Petition gegen strengere Prüfung von Unterschriften ein",
+      "summary": "Die Stiftung für direkte Demokratie hat am Montag in Bern eine Petition eingereicht und verlangt einen sofortigen Stopp bestimmter Ungültigerklärungen von Unterschriften für Initiativen und Referenden. Nach ihren Hochrechnungen hat die Bundeskanzlei innert zwölf Monaten rund 10'000 Unterschriften für ungültig erklärt, die vor Herbst 2025 noch gültig gewesen wären; der Anteil ungültiger Unterschriften sei von 0,65 auf 1,30 Prozent gestiegen. Hintergrund ist die nach der Affäre um gefälschte Unterschriften von 2024 verschärfte Praxis, etwa wenn Vor- und Nachname nicht eigenhändig eingetragen wurden. Die Bundeskanzlei weist die Kritik zurück und verweist auf die geltenden gesetzlichen Vorgaben.",
+      "sources": [
+        {
+          "name": "20 Minuten: Ungültige Unterschriften – Stiftung reicht Petition gegen Bundeskanzlei ein",
+          "url": "https://www.20min.ch/story/bei-initiativen-10-000-unterschriften-ungueltig-stiftung-und-bern-zoffen-sich-103685314",
+          "published_at": "2026-12-14T17:44:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-15-morning/politik-ungueltige-unterschriften-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: Stapel leerer Unterschriftenbogen mit rotem Kreuz und grünem Haken, Füllfeder und Lupe",
+        "caption": "Symbolbild zur Prüfung von Unterschriftenbogen",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wirtschaft-ki-arbeitslosigkeit",
+      "section": "Wirtschaft",
+      "headline": "Studie: Generative KI erhöht die Arbeitslosigkeit in der Schweiz spürbar",
+      "summary": "Ökonomen der Universität Zürich und der KOF der ETH Zürich haben untersucht, wie sich generative KI seit der Lancierung von ChatGPT im November 2022 auf die Schweizer Arbeitslosigkeit ausgewirkt hat. In stark KI-exponierten Berufen stieg die Arbeitslosigkeit bis Oktober 2026 um 44 Prozent stärker als in wenig exponierten, besonders bei Personen mit Hochschulabschluss. Insgesamt schätzen die Autoren den Effekt auf 0,8 Prozentpunkte, laut Tages-Anzeiger entspricht das mindestens rund 20'000 zusätzlichen Arbeitslosen. Die Forschenden bezeichnen die Arbeit als vorläufiges Diskussionspapier und sehen bisher kaum Anzeichen für eine Abflachung.",
+      "sources": [
+        {
+          "name": "UZH/KOF: Diskussionspapier «Generative AI and Unemployment» (PDF, Englisch)",
+          "url": "https://www.urpp-equality.uzh.ch/dam/jcr:c3eb31e1-95cf-40d9-91d2-8b696fcb51a9/105_DEKMS-Unemployment.pdf",
+          "published_at": null,
+          "updated_at": null
+        },
+        {
+          "name": "Tages-Anzeiger: Wegen der KI gibt es 20'000 zusätzliche Arbeitslose (Paywall möglich)",
+          "url": "https://www.tagesanzeiger.ch/ai-studie-20000-zusaetzliche-arbeitslose-in-der-schweiz-837885467086",
+          "published_at": "2026-12-15T05:48:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-15-morning/wirtschaft-ki-arbeitslosigkeit-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: Bürotisch mit Laptop, der ein leuchtendes Netzwerkmuster zeigt, leerer Stuhl und Umzugskarton",
+        "caption": "Symbolbild zu KI und Arbeitsmarkt",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wirtschaft-made-in-europe",
+      "section": "Wirtschaft",
+      "headline": "«Made in Europe»: EU-Parlamentsausschüsse wollen Schweiz einbeziehen",
+      "summary": "Drei Ausschüsse des Europäischen Parlaments haben am Montagabend in Strassburg mit 106 zu 54 Stimmen bei 15 Enthaltungen einer Position zum geplanten Industriebeschleunigungsgesetz zugestimmt, wonach auch Produkte aus der Schweiz als «Made in Europe» gelten sollen. Das Gesetz will öffentliche Gelder bei Ausschreibungen in strategischen Sektoren wie Baustoffen oder Elektroautos bevorzugt für europäische Produkte einsetzen. Bei Baustoffen sollen neben den EU-Staaten auch die Efta-Staaten als europäisch gelten, auch bei Elektroautos wäre die Schweiz eingeschlossen. Die Position der Ausschüsse ist noch nicht endgültig, am Gesetzgebungsverfahren ist neben dem Europäischen Parlament auch der Rat der EU beteiligt.",
+      "sources": [
+        {
+          "name": "cash.ch/SDA: «Made in Europe» – Schweiz kann auf Gleichbehandlung hoffen",
+          "url": "https://www.cash.ch/news/made-in-europe-schweiz-kann-auf-gleichbehandlung-hoffen-992836",
+          "published_at": null,
+          "updated_at": null
+        },
+        {
+          "name": "Tages-Anzeiger: EU-Ausschüsse wollen die Schweiz bei «Made in Europe» dabeihaben (Paywall möglich)",
+          "url": "https://www.tagesanzeiger.ch/made-in-europe-eu-ausschuesse-stellen-schweiz-gleich-772302734147",
+          "published_at": "2026-12-15T05:58:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-15-morning/wirtschaft-made-in-europe-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: Fabrik, Baukran, Elektroauto und Container, verbunden durch Pfeile über einer stilisierten Europakarte",
+        "caption": "Symbolbild zu europäischen Lieferketten",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-zuerich-wohnkosten-umfrage",
+      "section": "Zürich & Regionen",
+      "headline": "Umfrage: Wohnkosten sind die grösste Sorge im Kanton Zürich",
+      "summary": "Laut einer Umfrage des Forschungsinstituts Sotomo im Auftrag von NZZ und Tele Züri machen sich 64 Prozent der Zürcher Bevölkerung Sorgen wegen der Wohnkosten, mehr als über jedes andere Thema. Bei Sympathisierenden der SP sind es 82 Prozent, bei FDP und SVP rund die Hälfte. Die im August eingereichte SVP-Initiative, die auf dem Wohnungsmarkt Schweizern und seit über zehn Jahren in Zürich lebenden Ausländern Vorrang geben will, hätte Mitte Oktober 57 Prozent Zustimmung erhalten. Frühere wohnpolitische Vorlagen fanden an der Urne keine Mehrheit; wann über die Initiative abgestimmt wird, ist noch offen.",
+      "sources": [
+        {
+          "name": "NZZ: Umfrage zeigt – Wohnkosten sind grösste Sorge der Zürcher Bevölkerung (Paywall möglich)",
+          "url": "https://www.nzz.ch/zuerich/umfrage-zeigt-wohnkosten-sind-die-sorge-in-zuerich-ld.10085535",
+          "published_at": "2026-12-15T05:05:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-15-morning/regionen-zuerich-wohnkosten-umfrage-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: Häuserzeile in der Dämmerung mit grossem Schlüssel, Fragezeichen-Sprechblase und einfachem Balkendiagramm",
+        "caption": "Symbolbild zu Wohnkosten in Zürich",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-zh7-kontrollschild",
+      "section": "Zürich & Regionen",
+      "headline": "Kontrollschild «ZH 7» erreicht Zürcher Rekordgebot",
+      "summary": "Bei der Versteigerung des Kontrollschilds «ZH 7» liegt das Höchstgebot mit 302'000 Franken bereits über dem bisherigen Zürcher Rekord von 299'000 Franken für «ZH 24». Es ist das erste Mal, dass der Kanton Zürich ein einstelliges Nummernschild versteigert; bis Montagnachmittag gingen 115 Gebote ein. Das Strassenverkehrsamt versteigert seit über 30 Jahren wöchentlich Schilder, die Erlöse von jährlich rund fünf Millionen Franken fliessen in die Staatskasse. Die Auktion endet am Mittwoch um 19 Uhr; den Schweizer Rekord hält «SO 1» mit 390'000 Franken.",
+      "sources": [
+        {
+          "name": "swissinfo.ch/Keystone-SDA: «ZH 7» ist schon jetzt teuerstes Zürcher Kontrollschild",
+          "url": "https://www.swissinfo.ch/ger/%22zh-7%22-ist-schon-jetzt-teuerstes-z%c3%bcrcher-kontrollschild/92539505",
+          "published_at": null,
+          "updated_at": null
+        },
+        {
+          "name": "Tages-Anzeiger: Nummernschild «ZH 7» knackt Rekord – Verkauf läuft weiter (Paywall möglich)",
+          "url": "https://www.tagesanzeiger.ch/nummernschild-zh-7-gebot-von-302000-franken-in-zuerich-528813354919",
+          "published_at": "2026-12-14T19:46:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-15-morning/regionen-zh7-kontrollschild-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: leeres weisses Nummernschild auf einem Auktionspodest mit Auktionshammer und Münzstapeln",
+        "caption": "Symbolbild zur Versteigerung von Kontrollschildern",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-club-pfefferspray",
+      "section": "Zürich & Regionen",
+      "headline": "Erneute Pfefferspray-Vorfälle im Zürcher Club Warehouse",
+      "summary": "Im Club Warehouse in Zürich-Altstetten ist es seit der Eröffnung Mitte November wiederholt zu Pfefferspray-Vorfällen gekommen, zuletzt in der Nacht auf Sonntag während eines DJ-Auftritts, der nach rund 80 Minuten abgebrochen werden musste. Die Veranstalter vermuten organisierte Diebesbanden, da Gäste meldeten, dass ihnen Goldketten entrissen worden seien; polizeilich bestätigt ist dies nicht. Die Sicherheitskontrollen wurden bereits mit Abtasten, Taschenkontrollen und Metalldetektoren verschärft. Für die letzte Veranstaltung am 19. Dezember gilt ein Verbot für Goldketten, die Polizei ermittelt.",
+      "sources": [
+        {
+          "name": "SRF: Pfefferspray-Attacken – was im Zürcher Club Warehouse los ist",
+          "url": "https://www.srf.ch/news/schweiz/vorfall-an-event-in-altstetten-pfefferspray-attacken-was-im-zuercher-club-warehouse-los-ist",
+          "published_at": "2026-12-14T18:08:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "20 Minuten: Pfefferspray-Attacke stoppt DJ-Auftritt im Warehouse",
+          "url": "https://www.20min.ch/story/zuerich-pfefferspray-attacke-stoppt-star-dj-peggy-gou-im-warehouse-103684362",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-15-morning/regionen-club-pfefferspray-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: leere Industriehalle mit DJ-Pult, Bühnenlicht, leichtem Dunst und Metalldetektor am Eingang",
+        "caption": "Symbolbild zu Sicherheitskontrollen im Nachtleben",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "gesellschaft-lawinengefahr-freerider",
+      "section": "Gesellschaft",
+      "headline": "Video aus Grindelwald: Freerider lösen Lawine abseits der Piste aus",
+      "summary": "Ein Video, in dem ein Influencer und ein Begleiter am Samstag abseits der Pisten in Grindelwald BE eine Lawine auslösen, hat in sozialen Medien über zwei Millionen Aufrufe erreicht. Laut dem Skifahrer kam die Lawine nach rund 40 Metern zum Stillstand; die Gruppe sei mit Lawinenausrüstung unterwegs gewesen, habe nach dem Abgang aber nicht geprüft, ob sich jemand darunter befand. Die Jungfraubahnen raten Gästen, auf den markierten Pisten zu bleiben. Das SLF stuft die Lawinengefahr derzeit als verbreitet erheblich ein, abseits gesicherter Pisten kann schon eine einzelne Person eine Lawine auslösen.",
+      "sources": [
+        {
+          "name": "20 Minuten: Influencer löst in Grindelwald Lawine aus",
+          "url": "https://www.20min.ch/story/grindelwald-be-influencer-loest-lawine-aus-wir-waren-uns-des-risikos-bewusst-103685301",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-15-morning/gesellschaft-lawinengefahr-freerider-1024-r01.jpg",
+        "alt": "KI-generiertes symbolisches Bild im Fotostil: unberührter verschneiter Alpenhang mit Anrisskante eines Schneebretts und Skispuren, ohne Personen",
+        "caption": "Symbolbild zur Lawinengefahr abseits der Pisten",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-hischier-nhl",
+      "section": "Sport",
+      "headline": "Nico Hischier zum besten NHL-Spieler der Woche gewählt",
+      "summary": "Die NHL hat Nico Hischier von den New Jersey Devils am Montag zum «First Star of the Week» ernannt. Der Walliser Captain kam in den Partien gegen die New York Rangers (9:2), Detroit (7:1) und Boston (5:3) auf 9 Skorerpunkte, darunter 5 Tore. Für Hischier ist es nach Februar 2018 die zweite solche Auszeichnung; vor ihm wurden auch Roman Josi und Kevin Fiala geehrt. Die Devils haben inzwischen zehn Spiele in Folge gewonnen.",
+      "sources": [
+        {
+          "name": "SRF Sport: Hischier in der NHL zum besten Spieler der Woche gewählt",
+          "url": "https://www.srf.ch/sport/eishockey/nhl/zum-2-mal-nach-2018-hischier-in-der-nhl-zum-besten-spieler-der-woche-gewaehlt",
+          "published_at": "2026-12-14T22:24:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "NHL.com: Hischier ist der First Star of the Week",
+          "url": "https://www.nhl.com/de/news/nico-hischier-zum-first-star-of-the-week-in-der-nhl-ernannt",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-15-morning/sport-hischier-nhl-1024-r01.jpg",
+        "alt": "KI-generiertes symbolisches Bild im Fotostil: Eishockeystock und Puck auf dem Eis vor einem Tor, ohne Personen",
+        "caption": "Symbolbild zum Eishockey in der NHL",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    }
+  ],
+  "handoff": {
+    "edition_id": "2026-12-15-morning",
+    "revision": 1,
+    "research_completed_at": "2026-12-15T06:49:41+01:00",
+    "ready_at": "2026-12-15T06:53:01+01:00",
+    "content_hash": "sha256:9341a56e4a798a7ee3726789c513d5ad85112aee4a48feae750c0ece7358ba69",
+    "image_rights": {
+      "politik-personenfreizuegigkeit": {
+        "rights": "ai_generated_own"
+      },
+      "politik-kkw-laufzeit": {
+        "rights": "ai_generated_own"
+      },
+      "politik-eu-sanktionen-sport": {
+        "rights": "ai_generated_own"
+      },
+      "politik-ungueltige-unterschriften": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-ki-arbeitslosigkeit": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-made-in-europe": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-zuerich-wohnkosten-umfrage": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-zh7-kontrollschild": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-club-pfefferspray": {
+        "rights": "ai_generated_own"
+      },
+      "gesellschaft-lawinengefahr-freerider": {
+        "rights": "ai_generated_own"
+      },
+      "sport-hischier-nhl": {
+        "rights": "ai_generated_own"
+      }
+    },
+    "media": {
+      "politik-personenfreizuegigkeit": {
+        "path": "media/politik-personenfreizuegigkeit-1024-r01.jpg",
+        "sha256": "2ac6689b79754f2a5843270d705f52a7a0ba8cdfe018917ab4b3bcbce39beffb",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-15T06:53:01+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-15T06:49:56+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/26e98d91a79b88d4a8b4b2faa0ee97e32c4b35096b3f44978ecbe3b7a202ce06.jpg",
+        "original_sha256": "26e98d91a79b88d4a8b4b2faa0ee97e32c4b35096b3f44978ecbe3b7a202ce06",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A parliament chamber at night with rows of empty desks under warm lamps, a large wall clock showing late hour, an open border gate symbol with stylized walking arrows crossing a dotted line between two map shapes, deep navy, gold and soft grey tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-kkw-laufzeit": {
+        "path": "media/politik-kkw-laufzeit-1024-r01.jpg",
+        "sha256": "1186e07ef6d2892542d5db32cd4af9d5d2ef9dd1ce7fe21d79e37b4f907a9a19",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-15T06:53:01+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-15T06:49:56+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/d3fc59f29b715bb74c2a49ebda2b26118009e03c4cd1f762e009c7e8cb243e29.jpg",
+        "original_sha256": "d3fc59f29b715bb74c2a49ebda2b26118009e03c4cd1f762e009c7e8cb243e29",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. Two generic nuclear power plant cooling towers emitting soft steam under a winter evening sky, power lines leading to a cluster of warm-lit houses, a large hourglass in the foreground, slate blue, teal and amber tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-eu-sanktionen-sport": {
+        "path": "media/politik-eu-sanktionen-sport-1024-r01.jpg",
+        "sha256": "b42087248b3d5d458bf10354a292fe3a2f7f7bf650587dba5e35e834eb6da148",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-15T06:53:01+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-15T06:50:08+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/6f86ef1fbcb1b08f156a25983c1baaf55ad78a97b013d5cab8135545f28be75a.jpg",
+        "original_sha256": "6f86ef1fbcb1b08f156a25983c1baaf55ad78a97b013d5cab8135545f28be75a",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. An empty boardroom table with chairs and a single gavel, next to a stack of sports equipment: a ball, a laurel wreath and a medal ribbon, a large stamped document folder in the corner, lake and mountain silhouette through the window, muted blue, burgundy and beige tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-ungueltige-unterschriften": {
+        "path": "media/politik-ungueltige-unterschriften-1024-r01.jpg",
+        "sha256": "f80fff81715e42b024cf49581b0ab91c5bc801c399682e97af4a0579176325f7",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-15T06:53:01+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-15T06:50:09+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/459fe2af9e30ce25079b4e365e56ac9c9c1eaebb3dc26dd85c258c6ad935e7f6.jpg",
+        "original_sha256": "459fe2af9e30ce25079b4e365e56ac9c9c1eaebb3dc26dd85c258c6ad935e7f6",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. Stacks of blank signature forms on a desk with a fountain pen, some sheets marked with a red cross symbol and others with a green check symbol, a magnifying glass resting on top, calm green, red and cream tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-ki-arbeitslosigkeit": {
+        "path": "media/wirtschaft-ki-arbeitslosigkeit-1024-r01.jpg",
+        "sha256": "b0028689d277247fee9e432142b1fffc7ed30f4e907d619d081883a673ba80ce",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-15T06:53:01+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-15T06:50:21+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/00611e1fd974aa4494e0632602f92fc6684e8835b56febd31278c4c1964b2df9.jpg",
+        "original_sha256": "00611e1fd974aa4494e0632602f92fc6684e8835b56febd31278c4c1964b2df9",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. An office desk with a laptop showing an abstract glowing neural network pattern, an empty office chair pushed back, a cardboard box with a plant on the desk, soft purple, teal and grey tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-made-in-europe": {
+        "path": "media/wirtschaft-made-in-europe-1024-r01.jpg",
+        "sha256": "e6025eaa75911580b20330885d34f3c37065f8803649d84bc67f55d3b0ee9809",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-15T06:53:01+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-15T06:50:24+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/845f2cebe46b38ad05880d2b4b341c91fb9b716a83d07fd53a234c571d2ed634.jpg",
+        "original_sha256": "845f2cebe46b38ad05880d2b4b341c91fb9b716a83d07fd53a234c571d2ed634",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. Industrial supply chain scene: a factory with steel beams, a construction crane, an electric car on an assembly line and shipping containers connected by flowing arrows across stylized map outlines of Europe, cobalt blue, steel grey and orange tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-zuerich-wohnkosten-umfrage": {
+        "path": "media/regionen-zuerich-wohnkosten-umfrage-1024-r01.jpg",
+        "sha256": "99bc6e406bdb483155cb61526eb48316748837052d418718ae7da344c7eed33e",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-15T06:53:01+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-15T06:50:32+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/f19e626e4148531c671f60f4eafbdfb9b93168e5aeeee998d01c52dc3c6e804c.jpg",
+        "original_sha256": "f19e626e4148531c671f60f4eafbdfb9b93168e5aeeee998d01c52dc3c6e804c",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A row of generic apartment buildings at dusk with lit windows, a large house key and a speech bubble with a question mark floating above, a simple bar chart shape without numbers in the foreground, warm terracotta, navy and sand tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-zh7-kontrollschild": {
+        "path": "media/regionen-zh7-kontrollschild-1024-r01.jpg",
+        "sha256": "59ed7aab3e93947ca7524be50655546b36df6a963fb93ff0a7370acae0925cb9",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-15T06:53:01+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-15T06:50:37+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/ef73f580d460a84c01e6b263b197916617c64dfe104c98224b92ef54223c4284.jpg",
+        "original_sha256": "ef73f580d460a84c01e6b263b197916617c64dfe104c98224b92ef54223c4284",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A blank white car licence plate without any characters on an auction podium, a wooden auction gavel beside it and rising coin stacks in the background, elegant dark green, gold and white tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-club-pfefferspray": {
+        "path": "media/regionen-club-pfefferspray-1024-r01.jpg",
+        "sha256": "41ae87b2617873dbb3e6f2d818a66e07a39109f4c17c8a157502caa540956b6f",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-15T06:53:01+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-15T06:50:57+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/7d7f068f10cc468234b47c9ea4f9ec1b534a227a7a29dc358a5a9c3b3fbf5738.jpg",
+        "original_sha256": "7d7f068f10cc468234b47c9ea4f9ec1b534a227a7a29dc358a5a9c3b3fbf5738",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. An empty industrial dance hall with a DJ booth and colourful stage lights, a faint haze in the air, a security checkpoint with a metal detector arch and a bag tray at the entrance, magenta, deep blue and grey tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "gesellschaft-lawinengefahr-freerider": {
+        "path": "media/gesellschaft-lawinengefahr-freerider-1024-r01.jpg",
+        "sha256": "b8920658e3e499475635eafdda68c056bb141b1f308603e4672b42987e0d24f2",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-15T06:53:01+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-15T06:50:54+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/1e2e924c93c6841d2dba11cf55311b6933074ed52976f91b0436ef6e7c6ee689.jpg",
+        "original_sha256": "1e2e924c93c6841d2dba11cf55311b6933074ed52976f91b0436ef6e7c6ee689",
+        "reused": false,
+        "style": "photo-realistic",
+        "prompt": "Realistic photo-like image, natural light, shallow depth of field, editorial photography style. A steep untouched snowy mountain slope in the Alps with a fresh slab avalanche fracture line and loose snow debris below, a pair of ski tracks leading off a groomed piste edge, overcast winter light, no people, no buildings, no signs, no text, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-hischier-nhl": {
+        "path": "media/sport-hischier-nhl-1024-r01.jpg",
+        "sha256": "df1fe9ba4994792ba22571ee0c9b9ede487971e3f26c889027b0197c1c55266c",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-15T06:53:01+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-15T06:51:02+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/acf2e00cfef30baafbddcd6cf46d5ab7ebd51ac2f1879261e3729026e9970519.jpg",
+        "original_sha256": "acf2e00cfef30baafbddcd6cf46d5ab7ebd51ac2f1879261e3729026e9970519",
+        "reused": false,
+        "style": "photo-realistic",
+        "prompt": "Realistic photo-like image, natural light, shallow depth of field, editorial photography style. Close-up of an ice hockey stick and a black puck on scratched arena ice near a goal net, bright arena lights blurred in the background, no people, no faces, no jerseys, no text, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      }
+    }
+  }
+}
