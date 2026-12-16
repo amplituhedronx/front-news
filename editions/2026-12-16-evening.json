@@ -1,0 +1,591 @@
+{
+  "schema_version": "1.0",
+  "edition": "evening",
+  "published_at": "2026-12-16T18:00:38+01:00",
+  "language": "de-CH",
+  "publish": true,
+  "items": [
+    {
+      "id": "politik-gpk-zollstreit",
+      "section": "Politik",
+      "headline": "GPK-Bericht zum US-Zollstreit: Kritik an Rolle von Seco-Chefin und Privaten",
+      "summary": "Die Geschäftsprüfungskommission des Ständerats hat ihren Bericht zum Vorgehen der Bundesbehörden im Zollstreit mit den USA bis zur vorläufigen Einigung vom November 2025 veröffentlicht. Sie anerkennt ein rasches und flexibles Vorgehen des Bundesrats, kritisiert aber, dass Unternehmer ohne institutionelle Grundlage in die Gespräche eingebunden wurden und von Seco-Direktorin Helene Budliger Artieda ausführlich über die Verhandlungen informiert worden seien. Laut Bericht organisierte das Seco auch den Besuch von Schweizer Unternehmern im Oval Office samt Goldbarren und goldener Tischuhr als Geschenk. Die Grünen fordern die Freistellung Budligers, die SP verlangt klare Regeln, und die FDP will klären, was Wirtschaftsminister Guy Parmelin wusste; die GPK richtet acht Empfehlungen an den Bundesrat.",
+      "sources": [
+        {
+          "name": "Blick: GPK rügt Rolle Privater bei Zollgesprächen",
+          "url": "https://www.blick.ch/politik/schweiz-und-usa-gpk-ruegt-rolle-privater-bei-zollgespraechen/yzjdbjk",
+          "published_at": null,
+          "updated_at": null
+        },
+        {
+          "name": "20 Minuten: «Per sofort freistellen» – Budliger nach GPK-Bericht unter Druck",
+          "url": "https://www.20min.ch/story/geschenke-an-trump-per-sofort-freistellen-budliger-nach-gpk-bericht-unter-druck-103686418",
+          "published_at": "2026-12-16T15:38:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-16-evening/politik-gpk-zollstreit-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: Stapel Aktenmappen mit Lupe, ein Goldbarren und ein verzierter goldener Gegenstand auf einem Tisch, im Hintergrund Umrisse von Frachtcontainern",
+        "caption": "Symbolbild zum GPK-Bericht über den Zollstreit",
+        "credit": "Front News",
+        "status": "ready"
+      },
+      "lead": true
+    },
+    {
+      "id": "politik-grenzschutz-staenderat",
+      "section": "Politik",
+      "headline": "Ständerat lehnt Grenzschutz-Initiative mit 38 zu 5 Stimmen ab",
+      "summary": "Der Ständerat hat als Erstrat die SVP-Volksinitiative «Asylmissbrauch stoppen! (Grenzschutzinitiative)» mit 38 zu 5 Stimmen zur Ablehnung empfohlen und auf einen Gegenvorschlag verzichtet. Die Initiative verlangt unter anderem systematische Grenzkontrollen, keine Einreise für Asylsuchende aus sicheren Drittstaaten und höchstens 5000 Asylgewährungen pro Jahr; die Befürworter wollen so nach eigenen Angaben Missbrauch im Asylwesen bekämpfen. Die Mehrheit folgte dem Bundesrat, der auf Kosten, Wartezeiten an der Grenze und Konflikte mit Schengen/Dublin sowie dem Völkerrecht verweist. Als Nächstes berät der Nationalrat die Vorlage.",
+      "sources": [
+        {
+          "name": "NZZ: Ständerat zerpflückt die Grenzschutzinitiative (Paywall möglich)",
+          "url": "https://www.nzz.ch/schweiz/der-staenderat-betreibt-eine-strenge-asylpolitik-doch-nun-zerpflueckt-er-die-grenzschutzinitiative-der-svp-ld.10094020",
+          "published_at": "2026-12-16T16:35:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "SRF: Ständerat sagt Nein zur SVP-Grenzschutzinitiative",
+          "url": "https://www.srf.ch/news/schweiz/verschaerfungen-im-asylwesen-staenderat-sagt-nein-zur-svp-grenzschutzinitiative",
+          "published_at": "2026-12-16T07:19:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-16-evening/politik-grenzschutz-staenderat-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: leerer halbrunder Parlamentssaal, davor eine geschlossene Grenzschranke und eine Abstimmungstafel mit vielen roten und wenigen grünen Punkten",
+        "caption": "Symbolbild zum Ständeratsentscheid über die Grenzschutz-Initiative",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "politik-tierversuch-initiative",
+      "section": "Politik",
+      "headline": "Nationalrat empfiehlt Nein zur Tierversuchsverbots-Initiative",
+      "summary": "Der Nationalrat empfiehlt die Volksinitiative «Ja zur tierversuchsfreien Zukunft» mit 159 zu 13 Stimmen bei 11 Enthaltungen zur Ablehnung; Unterstützung kam nur aus der Fraktion der Grünen. Die Initiative will Tierversuche, die Zucht von Versuchstieren und den Handel damit verbieten, wobei schwerst belastende Versuche sowie Versuche für Grundlagenforschung und Bildung sofort und alle übrigen spätestens nach sieben Jahren untersagt wären. Die Ratsmehrheit argumentierte, ein pauschales Verbot verlagere Forschung ins Ausland und gefährde medizinische Fortschritte; die Befürworter verweisen auf das Tierwohl und tierversuchsfreie Methoden. Nun ist der Ständerat am Zug.",
+      "sources": [
+        {
+          "name": "SRF: Nationalrat will kein starres und pauschales Tierversuchsverbot",
+          "url": "https://www.srf.ch/news/schweiz/nein-zu-volksinitiative-nationalrat-will-kein-starres-und-pauschales-tierversuchsverbot",
+          "published_at": "2026-12-16T08:02:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-16-evening/politik-tierversuch-initiative-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: Laborbank mit Mikroskop, Reagenzgläsern und einer kleinen weissen Maus, daneben eine Urne",
+        "caption": "Symbolbild zur Tierversuchsverbots-Initiative",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "politik-internet-initiative",
+      "section": "Politik",
+      "headline": "Internet-Initiative mit über 105'000 Unterschriften eingereicht",
+      "summary": "Ein überparteiliches Komitee um den Unternehmer Guido Fluri hat bei der Bundeskanzlei die Volksinitiative zum Schutz vor Gefahren im Internet eingereicht. Nach Angaben des Komitees kamen in neun Monaten über 105'000 Unterschriften zusammen. Die Initiative will marktbeherrschende Anbieter von Social-Media-Plattformen, Suchmaschinen und KI-Systemen verpflichten, gegen illegale Inhalte, betrügerische Werbung und sexualisierte Gewalt vorzugehen sowie Manipulationen demokratischer Prozesse einzudämmen. Die Bundeskanzlei prüft nun das Zustandekommen, danach befassen sich Bundesrat und Parlament mit der Vorlage.",
+      "sources": [
+        {
+          "name": "Watson: Internet-Initiative von Guido Fluri bei der Bundeskanzlei eingereicht",
+          "url": "https://www.watson.ch/schweiz/digital/338619145-internet-initiative-von-guido-fluri-bei-der-bundeskanzlei-eingereicht",
+          "published_at": "2026-12-16T13:00:00+01:00",
+          "updated_at": "2026-12-16T15:30:00+01:00"
+        },
+        {
+          "name": "20 Minuten: Über 100'000 wollen Macht von Google, Meta und Co. begrenzen",
+          "url": "https://www.20min.ch/story/initiative-eingereicht-ueber-100-000-wollen-macht-von-google-meta-und-co-begrenzen-103686229",
+          "published_at": "2026-12-16T16:29:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-16-evening/politik-internet-initiative-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: Stapel von Unterschriftenboxen vor einem Regierungsgebäude, darüber ein Smartphone, eine Weltkugel mit Netzlinien und ein Schutzschild",
+        "caption": "Symbolbild zur eingereichten Internet-Initiative",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wirtschaft-axpo-cyberangriff",
+      "section": "Wirtschaft",
+      "headline": "Energiekonzern Axpo von Cyberangriff betroffen",
+      "summary": "Die Axpo, grösste Stromproduzentin der Schweiz, ist Ziel eines Cyberangriffs geworden. Nach Angaben des Unternehmens wurden umgehend Massnahmen eingeleitet; Stromversorgung, Netze und Kraftwerke seien nicht betroffen und funktionierten normal. Die zuständigen Behörden sind informiert, weitere Angaben zu Art und Umfang des Angriffs will Axpo später machen. Der Vorfall fällt in eine Phase, in der das Bundesamt für Cybersicherheit für November eine Rekordzahl meldepflichtiger Angriffe verzeichnet hat.",
+      "sources": [
+        {
+          "name": "Nau.ch: Axpo wird Opfer einer Cyber-Attacke",
+          "url": "https://www.nau.ch/news/schweiz/jetzt-wird-auch-axpo-opfer-von-cyber-attacke-67216135",
+          "published_at": "2026-12-16T16:35:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "20 Minuten: Hackerangriff auf Axpo",
+          "url": "https://www.20min.ch/story/hackerangriff-auf-axpo-groesster-stromversorger-der-schweiz-im-visier-103686501",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-16-evening/wirtschaft-axpo-cyberangriff-1024-r01.jpg",
+        "alt": "KI-generiertes symbolisches Bild im Fotostil: Hochspannungsmasten und Stromleitungen in einem verschneiten Alpental in der Abenddämmerung",
+        "caption": "Symbolbild zum Cyberangriff auf einen Energiekonzern",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wirtschaft-medien-mindestloehne",
+      "section": "Wirtschaft",
+      "headline": "Private Medien in der Deutschschweiz und im Tessin erhalten Mindestlöhne",
+      "summary": "Die Branchenvereinbarung über verbindliche Mindeststandards für Angestellte privater Medien hat das nötige Quorum erreicht, wie der Verlegerverband Schweizer Medien (VSM) und die Gewerkschaft Syndicom mitteilten. 77 Prozent der Angestellten werden von zustimmenden Unternehmen erfasst, verlangt waren drei Viertel. Die Vereinbarung mit Mindestlöhnen gilt nach einer Übergangsphase ab April 2027 in der Deutschschweiz und im Tessin und läuft bis Ende 2029. Der VSM spricht von einem Zeichen gemeinsamer Verantwortung für attraktive Arbeitsbedingungen im Journalismus.",
+      "sources": [
+        {
+          "name": "Watson: Schweizer Medienbranche führt 2027 Mindestlöhne ein",
+          "url": "https://www.watson.ch/schweiz/medien/903383999-schweizer-medienbranche-fuehrt-2027-mindestloehne-ein",
+          "published_at": "2026-12-16T16:37:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-16-evening/wirtschaft-medien-mindestloehne-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: Zeitung, Laptop und Mikrofon auf einem Schreibtisch neben Münzstapeln und einem unterschriebenen Vertrag",
+        "caption": "Symbolbild zu Mindestlöhnen in der Medienbranche",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-spital-wetzikon",
+      "section": "Zürich & Regionen",
+      "headline": "Spital Wetzikon: Gericht vertagt Entscheid, Konkurs zeichnet sich ab",
+      "summary": "Das Bezirksgericht Hinwil hat nach der Verhandlung vom Mittwoch seinen Entscheid über einen Konkurs des Spitals Wetzikon nochmals vertagt. Das Spital hat Schulden von über 220 Millionen Franken; für den Sanierungsplan wären Gläubiger nötig gewesen, die mindestens zwei Drittel dieser Summe vertreten. Zugestimmt haben laut NZZ Gläubiger mit rund 12 Prozent der Forderungen, während Grossgläubiger wie Postfinance, Helsana, Helvetia Baloise, die Pensionskasse Publica und die Deutsche Bank bisher ablehnten. Damit wird ein Konkurs wahrscheinlich; der Gerichtsentscheid steht noch aus.",
+      "sources": [
+        {
+          "name": "NZZ: Gläubiger wollen das Spital Wetzikon in den Konkurs schicken (Paywall möglich)",
+          "url": "https://www.nzz.ch/zuerich/die-glaeubiger-wollen-das-spital-wetzikon-definitiv-in-den-konkurs-schicken-nur-noch-ein-gerichtsentscheid-steht-aus-ld.10093305",
+          "published_at": "2026-12-16T17:00:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-16-evening/regionen-spital-wetzikon-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: generisches Spitalgebäude mit unfertigem Anbau und Kran, im Vordergrund ein Richterhammer und Akten",
+        "caption": "Symbolbild zur Konkursverhandlung um das Spital Wetzikon",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-zuerich-steuerfuss",
+      "section": "Zürich & Regionen",
+      "headline": "Stadt Zürich belässt Steuerfuss bei 119 Prozent",
+      "summary": "Der Zürcher Gemeinderat hat in der Budgetdebatte den städtischen Steuerfuss zum 19. Mal in Folge bei 119 Prozent belassen. Die SVP hatte eine Senkung um 10 Prozentpunkte beantragt, FDP, Mitte und GLP um 3 Prozentpunkte; die knappe linke Ratsmehrheit lehnte die Anträge mit 63 zu 59 Stimmen ab. Die Stadt rechnet für 2027 mit einem Plus von rund 1,5 Milliarden Franken, das Parlament verbesserte den Budgetantrag des Stadtrats um 149 Millionen Franken.",
+      "sources": [
+        {
+          "name": "Nau.ch (Keystone-SDA): Zürcher Bevölkerung erhält keine Steuersenkung",
+          "url": "https://www.nau.ch/politik/regional/zurcher-bevolkerung-erhalt-keine-steuersenkung-67216147",
+          "published_at": "2026-12-16T17:17:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Tages-Anzeiger: Entscheid um Mitternacht – keine Steuersenkung (Paywall möglich)",
+          "url": "https://www.tagesanzeiger.ch/zuercher-bevoelkerung-erhaelt-keine-steuersenkung-992751417178",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-16-evening/regionen-zuerich-steuerfuss-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: abstrakte Stadtsilhouette am See, davor eine Waage mit Münzen auf der einen und einer Budgetmappe auf der anderen Seite",
+        "caption": "Symbolbild zum Zürcher Steuerfuss",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "gesellschaft-hamas-verfahren",
+      "section": "Gesellschaft",
+      "headline": "Drei Festnahmen in Basel wegen Verdachts auf Hamas-Unterstützung",
+      "summary": "Die Bundesanwaltschaft hat in Zusammenarbeit mit Fedpol und der Kriminalpolizei Basel-Stadt drei Hausdurchsuchungen und drei Festnahmen durchgeführt. Den Beschuldigten wird ein Verstoss gegen das seit Mai 2025 geltende Hamas-Verbotsgesetz vorgeworfen; eine Person soll sich laut SRF und NZZ im Sommer 2025 an einer Kundgebung in Basel positiv über die Hamas geäussert haben. Das befristete Gesetz stellt Unterstützungshandlungen wie Geldsammlungen oder Propaganda unter Strafe. Für die Beschuldigten gilt die Unschuldsvermutung.",
+      "sources": [
+        {
+          "name": "SRF: Verdacht auf Hamas-Unterstützung – Festnahmen in Basel-Stadt",
+          "url": "https://www.srf.ch/news/schweiz/razzien-in-der-schweiz-verdacht-auf-hamas-unterstuetzung-festnahmen-in-basel-stadt",
+          "published_at": "2026-12-16T06:15:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Watson: Drei Personen wegen Verdacht auf Hamas-Unterstützung festgenommen",
+          "url": "https://www.watson.ch/schweiz/basel/836885509-moegliche-hamas-unterstuetzung-drei-personen-in-der-schweiz-festgenommen",
+          "published_at": "2026-12-16T13:05:00+01:00",
+          "updated_at": "2026-12-16T13:51:00+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-16-evening/gesellschaft-hamas-verfahren-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: geschlossene Fallakte mit Siegel, Justizwaage und die Silhouette eines Polizeiautos in einer anonymen Stadtstrasse",
+        "caption": "Symbolbild zum Strafverfahren nach dem Hamas-Verbot",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "gesellschaft-crans-montana-bundesgericht",
+      "section": "Gesellschaft",
+      "headline": "Crans-Montana: Staatsanwältinnen dürfen weiter ermitteln",
+      "summary": "Das Bundesgericht hat ein Ausstandsbegehren gegen die Walliser Generalstaatsanwältin Beatrice Pilloud, ihre Stellvertreterin und drei weitere Staatsanwältinnen im Fall der Brandkatastrophe von Crans-Montana abgewiesen. Der Vater eines 15-jährigen Opfers hatte ihnen Befangenheit vorgeworfen und unter anderem zu spät durchgeführte Hausdurchsuchungen bemängelt. Das Bundesgericht stützt damit das Walliser Kantonsgericht, das das Gesuch im April abgelehnt hatte. Die Strafuntersuchung wird somit von denselben Staatsanwältinnen fortgeführt.",
+      "sources": [
+        {
+          "name": "SRF: Crans-Montana – Staatsanwältinnen dürfen weiter ermitteln",
+          "url": "https://www.srf.ch/news/schweiz/bundesgerichtsurteil-crans-montana-staatsanwaeltinnen-duerfen-weiter-ermitteln",
+          "published_at": "2026-12-16T06:00:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-16-evening/gesellschaft-crans-montana-bundesgericht-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: Säulen eines Gerichtsgebäudes mit Justizwaage und Aktenstapel, im Hintergrund verschneite Berge",
+        "caption": "Symbolbild zum Bundesgerichtsurteil im Fall Crans-Montana",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "gesellschaft-speicher-helikopter",
+      "section": "Gesellschaft",
+      "headline": "Restaurierter Speicher fliegt per Helikopter zurück nach Bourg-Saint-Pierre",
+      "summary": "Ein historischer Holzspeicher ist nach einjähriger Restaurierung mit einem Super-Puma-Helikopter an seinen ursprünglichen Standort im Walliser Dorf Bourg-Saint-Pierre zurückgebracht worden. Der Speicher war im Dezember 2025 abgebaut und in einer Werkstatt in Liddes saniert worden; die Arbeiten kosteten 350'000 Franken, der Flug weitere 8000 Franken. Er ist Auftakt des Projekts RÂKÂ, das vier traditionelle Speicher und das ehemalige Hotel «Le Déjeuner de Napoléon» zu Unterkünften umbauen will. Der Speicher soll Anfang nächsten Sommers bezugsbereit sein.",
+      "sources": [
+        {
+          "name": "swissinfo.ch (Keystone-SDA): Ein Speicher hebt ab und kehrt in Walliser Bergdorf zurück",
+          "url": "https://www.swissinfo.ch/ger/ein-speicher-hebt-ab-und-kehrt-in-walliser-bergdorf-zur%c3%bcck/92554675",
+          "published_at": "2026-12-16T16:32:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-16-evening/gesellschaft-speicher-helikopter-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: kleiner traditioneller Holzspeicher auf Steinstelzen hängt an Seilen unter einem Helikopter über einem Bergdorf",
+        "caption": "Symbolbild zum Rücktransport eines historischen Speichers",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "verkehr-wetter-neuschnee-sueden",
+      "section": "Verkehr & Wetter",
+      "headline": "Südstau bringt ab Donnerstag viel Neuschnee auf der Alpensüdseite",
+      "summary": "Nach den Schneefällen am Alpennordhang dreht die Wetterlage: Ab Donnerstag setzt eine Südstaulage ein. Von der Simplonsüdseite über das Nordtessin bis in die Bündner Südtäler rechnet SRF Meteo bis zum Wochenende oberhalb von etwa 1000 bis 1400 Metern mit 50 bis lokal 100 Zentimetern Neuschnee, in angrenzenden Regionen mit 20 bis 50 Zentimetern. Am Alpensüdhang lag bisher deutlich weniger Schnee als üblich. Die Mengen sind laut Prognosen noch unsicher, da die Wettermodelle voneinander abweichen.",
+      "sources": [
+        {
+          "name": "SRF Meteo: Viel Neuschnee am Alpensüdhang",
+          "url": "https://www.srf.ch/meteo/meteo-stories/suedstaulage-viel-neuschnee-am-alpensuedhang",
+          "published_at": "2026-12-15T11:27:00+01:00",
+          "updated_at": "2026-12-15T11:29:00+01:00"
+        },
+        {
+          "name": "20 Minuten: Bis zu einem Meter Neuschnee – jetzt trifft es die Alpensüdseite",
+          "url": "https://www.20min.ch/story/wetter-schweiz-bis-zu-einem-meter-neuschnee-jetzt-trifft-es-die-alpensuedseite-103686247",
+          "published_at": "2026-12-16T10:05:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-16-evening/verkehr-wetter-neuschnee-sueden-1024-r01.jpg",
+        "alt": "KI-generiertes symbolisches Bild im Fotostil: starker Schneefall in einem ruhigen Alpental mit Steinhäusern, verschneiten Tannen und einer schneebedeckten Strasse",
+        "caption": "Symbolbild zum Neuschnee auf der Alpensüdseite",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    }
+  ],
+  "handoff": {
+    "edition_id": "2026-12-16-evening",
+    "revision": 1,
+    "research_completed_at": "2026-12-16T17:58:03+01:00",
+    "ready_at": "2026-12-16T18:00:38+01:00",
+    "content_hash": "sha256:2d1febba4d642afd4283556398a5fd71e2551130fa85694684820a7db600566a",
+    "image_rights": {
+      "politik-gpk-zollstreit": {
+        "rights": "ai_generated_own"
+      },
+      "politik-grenzschutz-staenderat": {
+        "rights": "ai_generated_own"
+      },
+      "politik-tierversuch-initiative": {
+        "rights": "ai_generated_own"
+      },
+      "politik-internet-initiative": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-axpo-cyberangriff": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-medien-mindestloehne": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-spital-wetzikon": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-zuerich-steuerfuss": {
+        "rights": "ai_generated_own"
+      },
+      "gesellschaft-hamas-verfahren": {
+        "rights": "ai_generated_own"
+      },
+      "gesellschaft-crans-montana-bundesgericht": {
+        "rights": "ai_generated_own"
+      },
+      "gesellschaft-speicher-helikopter": {
+        "rights": "ai_generated_own"
+      },
+      "verkehr-wetter-neuschnee-sueden": {
+        "rights": "ai_generated_own"
+      }
+    },
+    "media": {
+      "politik-gpk-zollstreit": {
+        "path": "media/politik-gpk-zollstreit-1024-r01.jpg",
+        "sha256": "a70c6e984a8b81e8baf191bc47e1847fac8548f0c5aea1601b41ebae254caee8",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-16T18:00:38+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-16T17:58:15+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/884b483d7ede0d2016bc6cf02783115701a99a1ce5bbb64f49f41045831118c6.jpg",
+        "original_sha256": "884b483d7ede0d2016bc6cf02783115701a99a1ce5bbb64f49f41045831118c6",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A stack of official document folders with a magnifying glass, a gold bar and an ornate golden desk clock on a meeting table, abstract silhouettes of cargo containers in the background, navy blue, gold and warm grey tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-grenzschutz-staenderat": {
+        "path": "media/politik-grenzschutz-staenderat-1024-r01.jpg",
+        "sha256": "2a8f5ec8d1134c64c29e6ee565396db77386d2a5885dd289e974019dc785825f",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-16T18:00:38+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-16T17:58:14+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/13dcb2711f327ca99d0f063c574b1b26c7fa495b69d9feba15eceb476836373b.jpg",
+        "original_sha256": "13dcb2711f327ca99d0f063c574b1b26c7fa495b69d9feba15eceb476836373b",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. Abstract semicircular parliament chamber with small rows of empty seats, in front a stylized border barrier gate lowered across a road, a large voting panel shape with many red and few green dots, slate blue and muted red tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-tierversuch-initiative": {
+        "path": "media/politik-tierversuch-initiative-1024-r01.jpg",
+        "sha256": "52134dd6af0a854ceafe2af37ba5ce43fb4927707b8558cb02dafe55da2a18a7",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-16T18:00:38+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-16T17:58:25+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/fca1358d87ff3ee8eb03d753d3b6dc5cd7f6eecf15694d117580a0fe3c1d5b92.jpg",
+        "original_sha256": "fca1358d87ff3ee8eb03d753d3b6dc5cd7f6eecf15694d117580a0fe3c1d5b92",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. Laboratory bench with test tubes, a microscope and a small white mouse silhouette, beside it a ballot box, soft teal, white and lavender tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-internet-initiative": {
+        "path": "media/politik-internet-initiative-1024-r01.jpg",
+        "sha256": "a7a002127ae285ffec82e313d6a00e7424dcf63d2db01f77b3f3a29906ef1719",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-16T18:00:38+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-16T17:58:29+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/8e4fb28d3a7ced8450dd4dedca79d3e582fa1a5fe530cce2fccd1ae437274735.jpg",
+        "original_sha256": "8e4fb28d3a7ced8450dd4dedca79d3e582fa1a5fe530cce2fccd1ae437274735",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. Large stack of signature sheet boxes in front of an abstract government building outline, above it a smartphone and a globe with network lines and a protective shield shape, purple, blue and soft orange tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-axpo-cyberangriff": {
+        "path": "media/wirtschaft-axpo-cyberangriff-1024-r01.jpg",
+        "sha256": "d8e5349703402af23e0a114848a8fc9c0d39316597891cc10a688b379528d909",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-16T18:00:38+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-16T17:58:36+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/1784d484f4dec2d2c8165352a55e5a92e61098a9de0ac2917abb7da08083fc0c.jpg",
+        "original_sha256": "1784d484f4dec2d2c8165352a55e5a92e61098a9de0ac2917abb7da08083fc0c",
+        "reused": false,
+        "style": "photo-like",
+        "prompt": "Photorealistic symbolic image, natural light, generic scene. High-voltage electricity pylons and power lines crossing a snowy Alpine valley at dusk, cold blue light, a faint digital padlock-like glow reflected in the frosty air, calm atmosphere. No people, no text, no letters, no logos, no flags, no recognizable landmarks.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-medien-mindestloehne": {
+        "path": "media/wirtschaft-medien-mindestloehne-1024-r01.jpg",
+        "sha256": "e3afe76e2704ee5f70edca4c93d0056b8ffa1def62aa423da8e59f252ba62e52",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-16T18:00:38+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-16T17:58:43+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/95d07e17ac020ea4db3d652b4757acfcd80c190aaaad15ee195b3e671695883a.jpg",
+        "original_sha256": "95d07e17ac020ea4db3d652b4757acfcd80c190aaaad15ee195b3e671695883a",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A folded newspaper, a laptop and a microphone on a desk beside a stack of coins and a signed contract with a pen, warm beige, coral and dark blue tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-spital-wetzikon": {
+        "path": "media/regionen-spital-wetzikon-1024-r01.jpg",
+        "sha256": "dfdee52e6b38072cc9d75a4cbfba4f1ff3d643bbbb2cd4f36bdd49f59f713011",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-16T18:00:38+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-16T17:58:55+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/6500a6b1e7c8ef34495a57c21dd83b2691d4efb7a4b58b414e393a18c394ac60.jpg",
+        "original_sha256": "6500a6b1e7c8ef34495a57c21dd83b2691d4efb7a4b58b414e393a18c394ac60",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. Generic modern hospital building with a partially finished construction wing and a crane, in the foreground a court gavel and a folder of papers, muted green, grey and blue tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-zuerich-steuerfuss": {
+        "path": "media/regionen-zuerich-steuerfuss-1024-r01.jpg",
+        "sha256": "df19948f2f9a27fb3f1737c62fe968edc9de0161e4be063e764ca90e4d265ba4",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-16T18:00:38+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-16T17:58:56+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/613bac18f476448ea0d3b27b65cbb9b7df089337d35adce8d949640ff86d0836.jpg",
+        "original_sha256": "613bac18f476448ea0d3b27b65cbb9b7df089337d35adce8d949640ff86d0836",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. Abstract city skyline silhouette by a lake with a large balanced scale in front, coins on one side and a budget folder on the other, calm blue, white and sand tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "gesellschaft-hamas-verfahren": {
+        "path": "media/gesellschaft-hamas-verfahren-1024-r01.jpg",
+        "sha256": "360d213fa087d3685db06eed1811e0627411a316f1b3e050c1ffcad3f4628e9a",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-16T18:00:38+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-16T17:59:06+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/45587d3938b2d65a74610514cb34f8f99ced788d20bd63cc8fdb06216945bac0.jpg",
+        "original_sha256": "45587d3938b2d65a74610514cb34f8f99ced788d20bd63cc8fdb06216945bac0",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. Abstract justice symbols: a closed case file with a seal, a scale of justice and a stylized police car silhouette at dawn in an anonymous city street, dark blue and muted grey tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "gesellschaft-crans-montana-bundesgericht": {
+        "path": "media/gesellschaft-crans-montana-bundesgericht-1024-r01.jpg",
+        "sha256": "3015ba765326eb0c339cb15abf801141e5df209c18c7a0deff0947d924f83672",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-16T18:00:38+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-16T17:59:07+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/ced66c3da9659a042def242a833413adc12cf0b344066541eeeb5785307113aa.jpg",
+        "original_sha256": "ced66c3da9659a042def242a833413adc12cf0b344066541eeeb5785307113aa",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. Classical courthouse columns with a scale of justice and a stack of legal files, a snowy mountain silhouette in the background, muted grey, slate blue and soft gold tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "gesellschaft-speicher-helikopter": {
+        "path": "media/gesellschaft-speicher-helikopter-1024-r01.jpg",
+        "sha256": "a1c4fbd6cadd90b9c6d052e360f2e700d59d8af814546259eaff771f8c432ddb",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-16T18:00:38+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-16T17:59:19+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/5ef5caebc5fb5e179d36bb4486b7bae13f558d3b2b7210a33b49dc166511ac96.jpg",
+        "original_sha256": "5ef5caebc5fb5e179d36bb4486b7bae13f558d3b2b7210a33b49dc166511ac96",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A small traditional dark wooden Alpine granary on stone stilts being carried through the air by a large helicopter on cables above a mountain village with snowy peaks, warm brown, white and sky blue tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "verkehr-wetter-neuschnee-sueden": {
+        "path": "media/verkehr-wetter-neuschnee-sueden-1024-r01.jpg",
+        "sha256": "aa18681040a810513902c6d8af966ca9e5ce5e8afd14fec33aca9e6c1b545848",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-16T18:00:38+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-16T17:59:18+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/be5aaa512492269023824883571b720714c03f7a7407daa71fb0cc9c6129465a.jpg",
+        "original_sha256": "be5aaa512492269023824883571b720714c03f7a7407daa71fb0cc9c6129465a",
+        "reused": false,
+        "style": "photo-like",
+        "prompt": "Photorealistic symbolic image, natural light, generic scene. Heavy snowfall in a quiet southern Alpine valley with stone-roofed houses, snow-laden pine trees and a snow-covered mountain road, overcast sky, soft diffuse winter light. No people, no text, no letters, no logos, no flags, no recognizable landmarks.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      }
+    }
+  }
+}
