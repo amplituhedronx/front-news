@@ -1,0 +1,579 @@
+{
+  "schema_version": "1.0",
+  "edition": "morning",
+  "published_at": "2026-12-16T06:53:52+01:00",
+  "language": "de-CH",
+  "publish": true,
+  "items": [
+    {
+      "id": "politik-grenzschutz-initiative",
+      "section": "Politik",
+      "headline": "Ständerat berät heute die Grenzschutz-Initiative der SVP",
+      "summary": "Der Ständerat behandelt am Mittwoch als Erstrat die Volksinitiative «Asylmissbrauch stoppen! (Grenzschutzinitiative)». Sie verlangt systematische Personenkontrollen an der Grenze, Einreisesperren für Asylsuchende aus sicheren Drittstaaten, eine Obergrenze von jährlich höchstens 5000 Asylgewährungen und die Abschaffung der vorläufigen Aufnahme; die Initianten wollen damit nach eigenen Angaben Asylmissbrauch bekämpfen. Bundesrat und die vorberatende Staatspolitische Kommission (8 zu 2 Stimmen) empfehlen ein Nein ohne Gegenvorschlag, weil die Schweiz damit wohl zur Schengen-Aussengrenze würde und hohe Kosten sowie Nachteile bei Sicherheit und Grenzverkehr drohten. Im Vorfeld wurde zudem diskutiert, ob die Initiative mit zwingendem Völkerrecht vereinbar ist; nach dem Ständerat ist der Nationalrat am Zug.",
+      "sources": [
+        {
+          "name": "Parlament.ch: Grenzschutzinitiative – Kommission empfiehlt Ablehnung ohne Gegenentwurf",
+          "url": "https://www.parlament.ch/press-releases/Pages/mm-spk-s-2026-10-16.aspx?lang=1031",
+          "published_at": "2026-10-16T17:30:00+02:00",
+          "updated_at": null
+        },
+        {
+          "name": "Schweizerische Flüchtlingshilfe: Sessionsausblick mit Traktandierung im Ständerat am 16. Dezember",
+          "url": "https://www.fluechtlingshilfe.ch/publikationen/sessionsausblicke/wintersession-2026",
+          "published_at": null,
+          "updated_at": null
+        },
+        {
+          "name": "NZZ: Bundesrat lehnt die Grenzschutzinitiative ohne Gegenvorschlag ab (Paywall möglich)",
+          "url": "https://www.nzz.ch/schweiz/bundesrat-lehnt-die-grenzschutzinitiative-ohne-gegenvorschlag-ab-ld.10024408",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-16-morning/politik-grenzschutz-initiative-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: geöffnete Grenzschranke an einer Bergstrasse, daneben eine Urne, im Hintergrund die Umrisse eines Parlamentssaals",
+        "caption": "Symbolbild zur Debatte über die Grenzschutz-Initiative",
+        "credit": "Front News",
+        "status": "ready"
+      },
+      "lead": true
+    },
+    {
+      "id": "politik-rechenzentren-berggebiete",
+      "section": "Politik",
+      "headline": "Rechenzentren im Berggebiet: Bundesrat unterstützt Prüfauftrag",
+      "summary": "Mitte-Nationalrat Martin Candinas verlangt mit einem Vorstoss, dass der Bundesrat prüft, unter welchen Bedingungen Berggebiete zu geeigneten Standorten für Rechenzentren werden könnten. Der Bundesrat empfiehlt den Vorstoss zur Annahme. Befürworter verweisen auf die Nähe zu Wasserkraftwerken, kühleres Klima und die Möglichkeit, Anlagen geschützt im Fels zu bauen; ein Experte der Hochschule Luzern nennt als Nachteil den logistischen Aufwand, da Server alle drei bis fünf Jahre ersetzt werden. Über den Vorstoss entscheidet als Nächstes das Parlament.",
+      "sources": [
+        {
+          "name": "SRF: Sollen Rechenzentren in den Berggebieten gebaut werden?",
+          "url": "https://www.srf.ch/news/schweiz/vorstoss-im-parlament-sollen-rechenzentren-in-den-berggebieten-gebaut-werden",
+          "published_at": null,
+          "updated_at": "2026-12-16T05:49:55+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-16-morning/politik-rechenzentren-berggebiete-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: Rechenzentrum mit Serverreihen in einem Felsstollen, daneben Staumauer und Stromleitungen in den Bergen",
+        "caption": "Symbolbild zu Rechenzentren im Berggebiet",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "politik-freiheitsindex",
+      "section": "Politik",
+      "headline": "Freiheitsindex von Avenir Suisse: Aargau erneut vorne, Genf und Basel-Stadt am Schluss",
+      "summary": "Die Denkfabrik Avenir Suisse hat am Mittwoch ihren kantonalen Freiheitsindex veröffentlicht, der wirtschaftliche und gesellschaftliche Freiheiten anhand von 35 Indikatoren vergleicht. Der Aargau liegt zum dritten Mal in Folge auf dem ersten Platz, gefolgt von Schwyz und Liechtenstein; Basel-Stadt und Genf bilden die Schlusslichter. Am stärksten verbessert hat sich Appenzell Innerrhoden, am meisten verloren hat Obwalden. Die Methodik wurde grundlegend überarbeitet, die Vorjahreswerte wurden zum Vergleich neu berechnet.",
+      "sources": [
+        {
+          "name": "Nau.ch/Keystone-SDA: Aargau liegt im kantonalen Freiheitsindex erneut vorne",
+          "url": "https://www.nau.ch/news/schweiz/aargau-liegt-im-kantonalen-freiheitsindex-erneut-vorne-67215814",
+          "published_at": "2026-12-16T06:29:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "20 Minuten: Freiheitsindex 2026 – Aargau bleibt der freiste Kanton",
+          "url": "https://www.20min.ch/story/freiheitsindex-2026-aargau-bleibt-der-freiste-kanton-der-schweiz-103685457",
+          "published_at": "2026-12-16T05:00:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-16-morning/politik-freiheitsindex-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: Flickenteppich aus unterschiedlich gefärbten Flächen, darüber eine Waage und ein offener Vogelkäfig mit davonfliegendem Vogel",
+        "caption": "Symbolbild zum kantonalen Freiheitsindex",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wirtschaft-heizkosten",
+      "section": "Wirtschaft",
+      "headline": "Heizöl so teuer wie nie – andere Heizformen teils günstiger",
+      "summary": "Heizöl kostet rund 66 Prozent mehr als vor einem Jahr und erreichte im November einen Rekordpreis; als Gründe gelten der Krieg im Iran und höhere Transportkosten wegen tiefer Rheinpegel nach dem Hitzesommer. Betroffen sind knapp 31 Prozent der Bevölkerung, die in Gebäuden mit Ölheizung wohnen; bei Mieterinnen und Mietern zeigt sich der Anstieg erst verzögert in der Nebenkostenabrechnung. Der Gaspreis blieb dieses Jahr relativ stabil, Wärmepumpen profitieren von tieferen Strompreisen. Fernwärme verteuerte sich um rund 5 Prozent, Holzpellets um 18 Prozent.",
+      "sources": [
+        {
+          "name": "SRF: Heizen im Winter – Preisschock trifft Haushalte unterschiedlich",
+          "url": "https://www.srf.ch/news/wirtschaft/heizkosten-in-der-schweiz-heizen-im-winter-preisschock-trifft-haushalte-unterschiedlich",
+          "published_at": null,
+          "updated_at": "2026-12-16T05:55:00+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-16-morning/wirtschaft-heizkosten-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: Querschnitt eines Wohnhauses im Winter mit Öltank, Wärmepumpe, Pelletofen und Fernwärmeleitung",
+        "caption": "Symbolbild zu den Heizkosten im Winter",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "gesellschaft-cyberangriffe",
+      "section": "Gesellschaft",
+      "headline": "Rekord bei gemeldeten Cyberangriffen im November",
+      "summary": "Das Bundesamt für Cybersicherheit (Bacs) hat im November mehr als 80 Meldungen zu meldepflichtigen Cyberangriffen bearbeitet, mehr als doppelt so viele wie im Monatsdurchschnitt der ersten zehn Monate (rund 39). Auch freiwillige Meldungen aus der Bevölkerung erreichten mit über 6200 einen Jahreshöchststand, vor allem wegen Phishing und sogenannter Callback-Scams, bei denen Opfer zu einem Rückruf verleitet werden. Hacking-Versuche wurden in den letzten Wochen mehrfach über 40-mal pro Woche gemeldet, gegenüber rund zehn vor einem Jahr. Wegen des zunehmenden Einsatzes von künstlicher Intelligenz rechnet der Bund mit einer weiteren Zunahme.",
+      "sources": [
+        {
+          "name": "SRF: Bund verzeichnet im November Rekord bei den Cyberangriffen",
+          "url": "https://www.srf.ch/news/wirtschaft/zunehmender-einsatz-von-ki-bund-verzeichnet-im-november-rekord-bei-den-cyberangriffen",
+          "published_at": "2026-12-15T12:44:00+01:00",
+          "updated_at": "2026-12-15T18:44:25+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-16-morning/gesellschaft-cyberangriffe-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: Laptop mit Schildsymbol, ein Angelhaken mit Briefumschlag und Warndreiecke in einem Netzwerk",
+        "caption": "Symbolbild zu Cyberangriffen und Phishing",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-masern-basel",
+      "section": "Zürich & Regionen",
+      "headline": "Drei Masernfälle in der Region Basel – Kontaktpersonen gesucht",
+      "summary": "In der Region Basel sind in den letzten Tagen drei Masernfälle aufgetreten, wie die Gesundheitsbehörden beider Basel mitteilten. Eine erkrankte Person hielt sich in mehreren Spitälern auf, darunter das Universitäts-Kinderspital beider Basel, das Universitätsspital Basel und das Kantonsspital Baselland in Liestal. Das Contact Tracing läuft, doch nicht alle möglichen Kontaktpersonen konnten erreicht werden; für sie ist eine Hotline eingerichtet. Geimpfte und vor 1964 Geborene gelten als geschützt, gefährdet sind vor allem Ungeimpfte, Säuglinge, Schwangere und Immungeschwächte.",
+      "sources": [
+        {
+          "name": "Kanton Basel-Stadt: Medienmitteilung «Drei Masernfälle in der Region Basel»",
+          "url": "https://www.bs.ch/medienmitteilungen/gd/2026-drei-masernfaelle-der-region-basel",
+          "published_at": "2026-12-15T18:00:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Blick: Drei Masernfälle in Basel – Behörden suchen Kontaktpersonen",
+          "url": "https://www.blick.ch/schweiz/basel-landschaft/drei-masernfaelle-in-basel-behoerden-suchen-kontaktpersonen/mmzlv7w",
+          "published_at": "2026-12-15T18:27:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-16-morning/regionen-masern-basel-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: Impfstofffläschchen, Spritze, Klemmbrett, Stethoskop und ein stilisiertes Viruspartikel",
+        "caption": "Symbolbild zu den Masernfällen in Basel",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "gesellschaft-bundesgericht-kindesrueckfuehrung",
+      "section": "Gesellschaft",
+      "headline": "Bundesgericht: Entführter Fünfjähriger muss nach Italien zurück",
+      "summary": "Das Bundesgericht hat mit 3 zu 2 Stimmen die Beschwerde einer Mutter abgewiesen, die ihren Sohn wiederholt aus Italien in andere Länder gebracht und sich zuletzt zwei Jahre mit ihm in der Schweiz versteckt hatte. Der Vater hatte versucht, das Kind eigenmächtig per Auto und Helikopter über die Grenze zu bringen, was die Schweizer Behörden stoppten. Die Mehrheit stützte sich auf die internationalen Abmachungen zur Rückführung entführter Kinder; die Minderheit wollte das Kind wegen der Selbstjustiz des Vaters und seiner zwei Jahre in der Schweiz hier belassen. Das Kind wird nun nach Italien gebracht, die Mutter darf es begleiten, und die italienischen Behörden entscheiden über Obhut und Sorgerecht.",
+      "sources": [
+        {
+          "name": "SRF: Bundesgericht entscheidet im Streit um entführten Sohn",
+          "url": "https://www.srf.ch/news/schweiz/streit-um-fuenfjaehrigen-bundesgericht-entscheidet-im-streit-um-entfuehrten-sohn",
+          "published_at": null,
+          "updated_at": "2026-12-15T20:11:37+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-16-morning/gesellschaft-bundesgericht-kindesrueckfuehrung-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: Richterhammer auf einem Pult neben Teddybär und Kinderrucksack, eine Strasse führt über Berge in die Ferne",
+        "caption": "Symbolbild zum Bundesgerichtsurteil über eine Kindesrückführung",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "gesellschaft-rechtsberatung-strafgefangene",
+      "section": "Gesellschaft",
+      "headline": "Der einzigen schweizweiten Rechtsberatung für Strafgefangene droht das Aus",
+      "summary": "Die Menschenrechtsorganisation humanrights.ch betreibt seit zehn Jahren eine kostenlose telefonische Rechtsberatung für Inhaftierte, die als einzige in der ganzen Schweiz tätig ist. Für die jährlich nötigen rund 120'000 Franken fehlt eine stabile Finanzierung, nachdem befristete Stiftungsbeiträge ausgelaufen sind; ohne Lösung soll das Angebot in einem Jahr eingestellt werden. 2025 gingen über die Hotline 216 telefonische Anfragen ein. Im Kanton Zürich finanziert der Kanton eine unabhängige Beratung direkt in der Justizvollzugsanstalt Pöschwies, die laut der Anstaltsleitung zur Beruhigung beiträgt.",
+      "sources": [
+        {
+          "name": "SRF: Beratung für Strafgefangene vor dem Aus",
+          "url": "https://www.srf.ch/news/schweiz/rechtshilfe-fuer-straftaeter-beratung-fuer-strafgefangene-vor-dem-aus",
+          "published_at": null,
+          "updated_at": "2026-12-16T05:52:28+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-16-morning/gesellschaft-rechtsberatung-strafgefangene-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: Wandtelefon in einem kahlen Korridor mit vergittertem Fenster, daneben ein aufgeschlagenes Gesetzbuch",
+        "caption": "Symbolbild zur Rechtsberatung im Strafvollzug",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "verkehr-tessin-ampeln",
+      "section": "Verkehr & Wetter",
+      "headline": "Tessin: Kritik an «intelligenten Ampeln» des Astra zwischen Bellinzona und Locarno",
+      "summary": "Das Bundesamt für Strassen ersetzt auf der Strecke zwischen Sant'Antonino, Cadenazzo und Quartino Kreisel durch neun algorithmisch gesteuerte Lichtsignalanlagen, vier davon sind in Betrieb. Anwohner, Firmen und Politiker der Region kritisieren längere Fahrzeiten; 2019 hatte das Tessiner Stimmvolk einen Kredit für den Rückbau der Kreisel mit 73 Prozent abgelehnt, bevor die Strasse an den Bund überging. Das Astra verweist auf erste Daten mit leicht kürzeren Fahrzeiten und mehr Sicherheit, eine verlässliche Bilanz sei erst 2028 möglich. Von rund 40 Millionen Franken Projektkosten entfallen laut Astra etwa 20 Prozent auf die Ampelanlage; im Nationalrat regt ein Vorstoss die Rückkehr zum früheren Zustand an.",
+      "sources": [
+        {
+          "name": "NZZ: Acht Millionen Franken für eine Ampel – Kritik im Tessin (Paywall möglich)",
+          "url": "https://www.nzz.ch/schweiz/acht-millionen-franken-fuer-eine-ampel-neues-verkehrssystem-sorgt-im-tessin-fuer-scharfe-kritik-ld.10091159",
+          "published_at": "2026-12-16T05:29:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-16-morning/verkehr-tessin-ampeln-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: Kreuzung mit Ampeln in einem breiten Tal, wartende Autos, ein kleiner Bahnhofsunterstand und Berge im Hintergrund",
+        "caption": "Symbolbild zur neuen Verkehrsregelung in der Magadinoebene",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "verkehr-wetter-nebelmeer",
+      "section": "Verkehr & Wetter",
+      "headline": "Wetter: Nebel im Flachland, darüber sonnig – ab Donnerstag feuchter",
+      "summary": "Am Mittwochmorgen liegt im Flachland verbreitet Nebel mit einer Obergrenze um 600 Meter, darüber ist es sonnig und in erhöhten Lagen deutlich milder als in den Niederungen. Ab Donnerstag gelangt von Süden her mildere, feuchtere Luft in den Alpenraum, die Bewölkung nimmt zu, im Süden und Westen ist Regen möglich und in den Alpen wird es föhnig. Bis zum Wochenende erwarten die Prognostiker in tiefen Lagen keinen Schnee, die Entwicklung für die Weihnachtswoche bleibt offen.",
+      "sources": [
+        {
+          "name": "MeteoNews auf X: Prognose für Mittwochmorgen",
+          "url": "https://x.com/MeteoNewsAG/status/2133062894720073941",
+          "published_at": "2026-12-16T05:53:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Watson: Wetter Schweiz – Sonne, Regen und Nebel, kein Schnee zum 4. Advent",
+          "url": "https://www.watson.ch/schweiz/wetter/647123399-wetter-schweiz-sonne-regen-und-nebel-bloss-kein-schnee-zum-4-advent",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-16-morning/verkehr-wetter-nebelmeer-1024-r01.jpg",
+        "alt": "KI-generiertes symbolisches Bild im Fotostil: Nebelmeer über einer Ebene bei Sonnenaufgang, kahle Bäume und Holzzaun im Vordergrund, Berge am Horizont",
+        "caption": "Symbolbild zum Nebel im Flachland",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-chl-eishockey",
+      "section": "Sport",
+      "headline": "Champions Hockey League: Davos und Gottéron scheitern im Viertelfinal",
+      "summary": "Erstmals seit der Saison 2021/22 ist kein Schweizer Team in den Halbfinals der Champions Hockey League vertreten. Der HC Davos verlor nach dem 1:4 im Hinspiel auch das Rückspiel bei den Adler Mannheim mit 2:3, nachdem er zwischenzeitlich ausgeglichen hatte. Meister Fribourg-Gottéron unterlag Skellefteå in Schweden nach dem 0:3 im Hinspiel klar mit 0:4 und kam nur auf 13 Torschüsse. Mannheim erreicht damit erstmals die Halbfinals.",
+      "sources": [
+        {
+          "name": "SRF Sport: Davos und Freiburg bleiben im Viertelfinal auf der Strecke",
+          "url": "https://www.srf.ch/sport/eishockey/champions-hockey-league/champions-hockey-league-davos-und-freiburg-bleiben-im-viertelfinal-auf-der-strecke",
+          "published_at": null,
+          "updated_at": "2026-12-15T22:13:23+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-16-morning/sport-chl-eishockey-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: leeres Eishockeyfeld von oben mit gekreuzten Schlägern, Puck, Tor und einer Pokal-Silhouette",
+        "caption": "Symbolbild zur Champions Hockey League",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-sfv-strategie",
+      "section": "Sport",
+      "headline": "Fussballverband will bis 2030 auf 425'000 lizenzierte Spielende wachsen",
+      "summary": "Der Schweizerische Fussballverband hat in Muri bei Bern seine Strategie für 2026 bis 2030 vorgestellt. Mit 386'657 lizenzierten Spielerinnen und Spielern, davon 51'000 Mädchen und Frauen, sowie über 35'000 Trainerinnen und Trainern verzeichnet er 2026 Rekordwerte; bis 2030 sollen es 425'000 Lizenzierte werden. Schwerpunkte sind mehr Trainer und Schiedsrichter, gezieltere Talentförderung, der Ausbau des Frauen- und Mädchenfussballs sowie mehr Spielfelder und das Projekt Swiss Football Home in Thun.",
+      "sources": [
+        {
+          "name": "SRF Sport: Strategie bis 2030 – SFV will den Boom nutzen",
+          "url": "https://www.srf.ch/sport/fussball/fussball-allgemein/strategie-bis-2030-sfv-will-den-boom-nutzen",
+          "published_at": "2026-12-15T14:06:00+01:00",
+          "updated_at": "2026-12-15T20:06:49+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-16-morning/sport-sfv-strategie-1024-r01.jpg",
+        "alt": "KI-generiertes symbolisches Bild im Fotostil: abgenutzter Lederfussball auf dem Rasen eines Amateurplatzes, dahinter unscharf Trainingshütchen und ein Tor",
+        "caption": "Symbolbild zur Strategie des Fussballverbands",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    }
+  ],
+  "handoff": {
+    "edition_id": "2026-12-16-morning",
+    "revision": 1,
+    "research_completed_at": "2026-12-16T06:50:36+01:00",
+    "ready_at": "2026-12-16T06:53:52+01:00",
+    "content_hash": "sha256:e99329b376460b934640d9ac4ca1caa446adcd23aa6dbe9ed5096d1c78571613",
+    "image_rights": {
+      "politik-grenzschutz-initiative": {
+        "rights": "ai_generated_own"
+      },
+      "politik-rechenzentren-berggebiete": {
+        "rights": "ai_generated_own"
+      },
+      "politik-freiheitsindex": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-heizkosten": {
+        "rights": "ai_generated_own"
+      },
+      "gesellschaft-cyberangriffe": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-masern-basel": {
+        "rights": "ai_generated_own"
+      },
+      "gesellschaft-bundesgericht-kindesrueckfuehrung": {
+        "rights": "ai_generated_own"
+      },
+      "gesellschaft-rechtsberatung-strafgefangene": {
+        "rights": "ai_generated_own"
+      },
+      "verkehr-tessin-ampeln": {
+        "rights": "ai_generated_own"
+      },
+      "verkehr-wetter-nebelmeer": {
+        "rights": "ai_generated_own"
+      },
+      "sport-chl-eishockey": {
+        "rights": "ai_generated_own"
+      },
+      "sport-sfv-strategie": {
+        "rights": "ai_generated_own"
+      }
+    },
+    "media": {
+      "politik-grenzschutz-initiative": {
+        "path": "media/politik-grenzschutz-initiative-1024-r01.jpg",
+        "sha256": "e7b67066665f2bdab1fc815625a07ea1f2e5c84ff90edbf6c93455f9b866f856",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-16T06:53:52+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-16T06:51:08+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/5c862a72937d544f24d90f99bb30ac0808a25b0beb3dd916804d9002571f16c5.jpg",
+        "original_sha256": "5c862a72937d544f24d90f99bb30ac0808a25b0beb3dd916804d9002571f16c5",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A stylized open border checkpoint barrier on a mountain road, a simple ballot box beside it, abstract outline of a parliament chamber with semicircular rows in the background, slate blue, warm grey and muted red tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-rechenzentren-berggebiete": {
+        "path": "media/politik-rechenzentren-berggebiete-1024-r01.jpg",
+        "sha256": "11250cede16e813b18798961ed2adee5f4fa9b77c32c7cb9d1deca4528f02bcc",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-16T06:53:52+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-16T06:51:12+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/54e6defb34ba098d69821020d07ab03d651990662c3049b93edfd9b5ce555bc3.jpg",
+        "original_sha256": "54e6defb34ba098d69821020d07ab03d651990662c3049b93edfd9b5ce555bc3",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. Alpine mountain cross-section with a data center carved into the rock, rows of server racks inside, a hydroelectric dam and power lines nearby, cool blue, granite grey and soft green. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-freiheitsindex": {
+        "path": "media/politik-freiheitsindex-1024-r01.jpg",
+        "sha256": "bdcaf7a19c5890b0fbd7c5396fe91732d90ff222532af8de2e73ddae7c1a037e",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-16T06:53:52+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-16T06:51:23+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/9b1dc9661711421d24d8bf11c823dc3ecc333018f6be2be22a7600a5d0357ef1.jpg",
+        "original_sha256": "9b1dc9661711421d24d8bf11c823dc3ecc333018f6be2be22a7600a5d0357ef1",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. An abstract patchwork map made of irregular tiles in different shades, a balance scale and a small open birdcage with a bird flying out above it, teal, sand and terracotta tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-heizkosten": {
+        "path": "media/wirtschaft-heizkosten-1024-r01.jpg",
+        "sha256": "8301e1b3ec535e34402b6369ff65fc43bfa8534d07884152d05786e842f446ea",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-16T06:53:52+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-16T06:51:27+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/c5fbb369e42e72efc148b488210257f749ea426b118dcade25d30dc12e8759af.jpg",
+        "original_sha256": "c5fbb369e42e72efc148b488210257f749ea426b118dcade25d30dc12e8759af",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. Cross-section of a residential house in winter showing different heating systems side by side: an oil tank, a heat pump unit, a wood pellet stove and a district heating pipe, small upward arrows above the oil tank, warm orange, cream and charcoal. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "gesellschaft-cyberangriffe": {
+        "path": "media/gesellschaft-cyberangriffe-1024-r01.jpg",
+        "sha256": "45382aa103d7743689e1426eba6929f565096428d46cf6c79dee6b1bf4a88943",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-16T06:53:52+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-16T06:51:34+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/5895f4e15b9a3adf0fcc1aca300d344b8ae1dc209657875688b97ebc4f84b620.jpg",
+        "original_sha256": "5895f4e15b9a3adf0fcc1aca300d344b8ae1dc209657875688b97ebc4f84b620",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A laptop with a glowing shield symbol, a fishing hook dangling an envelope icon, abstract network nodes and warning triangles around it, dark navy, electric cyan and amber. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-masern-basel": {
+        "path": "media/regionen-masern-basel-1024-r01.jpg",
+        "sha256": "81c2356753c714750b6fcce137514b81cdccbaf16c92d95e1d3b9cf64314eafe",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-16T06:53:52+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-16T06:51:42+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/25d4e1e1d916bd6dc2fd1b1bab37de51e9435f82a2c58c353258703207ad26e7.jpg",
+        "original_sha256": "25d4e1e1d916bd6dc2fd1b1bab37de51e9435f82a2c58c353258703207ad26e7",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. Medical still life: a vaccine vial and syringe, a clipboard with blank checkboxes, a stethoscope and an abstract round virus particle shape, soft teal, white and coral. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "gesellschaft-bundesgericht-kindesrueckfuehrung": {
+        "path": "media/gesellschaft-bundesgericht-kindesrueckfuehrung-1024-r01.jpg",
+        "sha256": "2972b17b6740224ce9395486a6f6dc3bf559f6fd1d61397bfae80000879d2961",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-16T06:53:52+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-16T06:51:57+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/43ae20026e20b6ff997d963c4c42652f09bd1c64941b5276159f6ef9f088ef09.jpg",
+        "original_sha256": "43ae20026e20b6ff997d963c4c42652f09bd1c64941b5276159f6ef9f088ef09",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A judge's gavel on a desk next to a small teddy bear and a child's backpack, a stylized road leading over mountains toward a distant southern landscape, muted navy, beige and soft gold. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "gesellschaft-rechtsberatung-strafgefangene": {
+        "path": "media/gesellschaft-rechtsberatung-strafgefangene-1024-r01.jpg",
+        "sha256": "c67504ed1980617c43a33682a6e226cf5e36a4331f671cd78207d282ad6aa54a",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-16T06:53:52+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-16T06:51:54+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/08d766f5f80d0e93ac7ddddf04962c35e6a39d3049dfd87cd73f32d9ab0c95dd.jpg",
+        "original_sha256": "08d766f5f80d0e93ac7ddddf04962c35e6a39d3049dfd87cd73f32d9ab0c95dd",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A wall-mounted telephone in a plain corridor with a barred window, an open law book with a section sign symbol shape on a small table, muted grey-green, ochre and off-white. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "verkehr-tessin-ampeln": {
+        "path": "media/verkehr-tessin-ampeln-1024-r01.jpg",
+        "sha256": "8c18061edff038898fde1118a998ca836a4536f25aa7ceabb95ab50772edf4ad",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-16T06:53:52+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-16T06:52:07+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/7469bf7929fae1690726459b0bb23b441d4e16c4b32b074aa49b5cd66f888f21.jpg",
+        "original_sha256": "7469bf7929fae1690726459b0bb23b441d4e16c4b32b074aa49b5cd66f888f21",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A wide valley road intersection with traffic lights replacing a roundabout, a queue of small generic cars, a small train station shelter and mountains in the background, sunny southern colors, olive, sky blue and warm yellow. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "verkehr-wetter-nebelmeer": {
+        "path": "media/verkehr-wetter-nebelmeer-1024-r01.jpg",
+        "sha256": "99cf31b12e64a22d7812d5de1f20c016e9dc73854ca4750bc1f2888a20210972",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-16T06:53:52+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-16T06:52:10+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/6377fd7ca768ab464f0ce0a1a58f6dcd8aab6323f8f3a1f94e64959855f23b32.jpg",
+        "original_sha256": "6377fd7ca768ab464f0ce0a1a58f6dcd8aab6323f8f3a1f94e64959855f23b32",
+        "reused": false,
+        "style": "photo-like",
+        "prompt": "Photorealistic symbolic image, natural light, shallow depth of field, generic scene. Sea of fog over a wide lowland valley seen from a hillside at sunrise, bare deciduous trees and a wooden fence in the foreground, sunny clear sky and snow-capped mountain range on the horizon, winter morning mood. No people, no text, no letters, no logos, no flags, no recognizable landmarks.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-chl-eishockey": {
+        "path": "media/sport-chl-eishockey-1024-r01.jpg",
+        "sha256": "3af0b4c5d721675bb2903c1da92a58e8ddc26cfc8c37955a73b3ab23a9891e3e",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-16T06:53:52+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-16T06:52:17+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/e9149c72fa60971d55d5ca9dcc3cedbe7d13f2bdaf58b2ea88c29551f8f69cec.jpg",
+        "original_sha256": "e9149c72fa60971d55d5ca9dcc3cedbe7d13f2bdaf58b2ea88c29551f8f69cec",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. An empty ice hockey rink seen from above with two crossed hockey sticks, a puck and a goal net, a trophy silhouette in the background, icy blue, white and deep red. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-sfv-strategie": {
+        "path": "media/sport-sfv-strategie-1024-r01.jpg",
+        "sha256": "7b9c571fab5a30bab1becb19cf8391aaa4ae7278dd953095a55987bac3b8e0b4",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-16T06:53:52+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-16T06:52:22+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/ea2dd1919167d7afdc6a323afd46f613903d4747006045889b4b641d35ffff11.jpg",
+        "original_sha256": "ea2dd1919167d7afdc6a323afd46f613903d4747006045889b4b641d35ffff11",
+        "reused": false,
+        "style": "photo-like",
+        "prompt": "Photorealistic symbolic image, natural light, shallow depth of field, generic scene. A worn leather football resting on fresh green grass of an amateur pitch, small training cones and a goal net slightly out of focus behind, soft late afternoon light. No people, no text, no letters, no numbers, no logos, no flags, no recognizable stadium.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      }
+    }
+  }
+}
