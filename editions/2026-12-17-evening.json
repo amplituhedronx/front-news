@@ -1,0 +1,627 @@
+{
+  "schema_version": "1.0",
+  "edition": "evening",
+  "published_at": "2026-12-17T18:00:21+01:00",
+  "language": "de-CH",
+  "publish": true,
+  "items": [
+    {
+      "id": "politik-bauernhaeuser-bauzone",
+      "section": "Politik",
+      "headline": "Parlament will Umbau stillgelegter Bauernhäuser zu Wohnraum erleichtern",
+      "summary": "Der Ständerat hat am Donnerstag zwei Motionen aus dem Nationalrat an den Bundesrat überwiesen, die den Umbau landwirtschaftlicher Gebäude ausserhalb der Bauzone zu Wohnungen erleichtern sollen. Die Motion von Thomas Burgherr (SVP/AG) für bereits mit Zufahrt, Strom und Wasser erschlossene Gebäude wurde mit 23 zu 19 Stimmen bei 2 Enthaltungen angenommen, jene von Jean-Daniel Ruch (FDP/VD) für Bauten, die schon ganz oder teilweise bewohnt waren, oppositionslos. Die Mehrheit verwies auf den Bedarf an Wohnraum ohne neue Gebäude und zusätzliche Bodenversiegelung, die Minderheit befürchtete eine ausufernde Wohnnutzung ausserhalb des Baugebiets; laut SRF lehnen Bauernverband und Umweltverbände die Lockerung ab. Der Bundesrat war mit den Aufträgen einverstanden und muss nun entsprechende Gesetzesanpassungen ausarbeiten.",
+      "sources": [
+        {
+          "name": "Nau.ch/Keystone-SDA: Räte wollen Umbau von landwirtschaftlichen Bauten erleichtern",
+          "url": "https://www.nau.ch/politik/bundeshaus/rate-wollen-umbau-von-landwirtschaftlichen-bauten-erleichtern-67216799",
+          "published_at": "2026-12-17T10:28:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "SRF: Parlament will den Umbau von alten Bauernhäusern erleichtern",
+          "url": "https://www.srf.ch/news/schweiz/bauen-ausserhalb-der-bauzone-parlament-will-den-umbau-von-alten-bauernhaeusern-erleichtern",
+          "published_at": "2026-12-17T09:20:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-17-evening/politik-bauernhaeuser-bauzone-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: ein altes Bauernhaus mit grossem Scheunenteil unter einem Dach, im Scheunenteil beleuchtete neue Fenster, umgeben von Wiesen",
+        "caption": "Symbolbild zum Umbau alter Bauernhäuser ausserhalb der Bauzone",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "politik-freiburg-staatsrat",
+      "section": "Politik",
+      "headline": "Freiburg: Kantonsgericht lehnt Nachzählung der Staatsratswahl ab",
+      "summary": "Das Freiburger Kantonsgericht hat zwei Beschwerden gegen den zweiten Wahlgang der Staatsratswahlen vom 29. November abgewiesen. Die SVP hatte eine Nachzählung verlangt, nachdem ihr bisheriger Staatsrat Philippe Demierre die Wiederwahl um 247 Stimmen gegenüber der bisherigen Staatsrätin Sylvie Bonvin-Sansonnens (Grüne) verpasst hatte; das Gericht fand keine Hinweise auf Unregelmässigkeiten. Eine Privatperson hatte eine Wiederholung der Wahl gefordert, weil Medienberichte die Wahl beeinflusst hätten; das Gericht folgte dieser Argumentation nicht. Die SVP verzichtet auf einen Weiterzug, und ein allfälliger Gang der Privatperson ans Bundesgericht hätte keine aufschiebende Wirkung mehr, womit die zuvor aufgeschobene Vereidigung der neuen Regierung möglich wird.",
+      "sources": [
+        {
+          "name": "SRF: Keine Nachzählung in Freiburg – Vereidigung der Regierung steht nichts mehr im Weg",
+          "url": "https://www.srf.ch/news/schweiz/keine-nachzaehlung-in-freiburg-vereidigung-der-freiburger-regierung-steht-nichts-mehr-im-weg",
+          "published_at": "2026-12-17T11:48:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Nau.ch/Keystone-SDA: Keine Nachzählung der Freiburger Staatsratswahlen",
+          "url": "https://www.nau.ch/politik/bundeshaus/keine-nachzahlung-der-freiburger-staatsratswahlen-67216974",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-17-evening/politik-freiburg-staatsrat-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: eine Waage auf einem Stapel Wahlcouverts vor einem schlichten Verwaltungsgebäude in Rot- und Cremetönen",
+        "caption": "Symbolbild zum Gerichtsentscheid über die Freiburger Staatsratswahl",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wirtschaft-seco-prognose",
+      "section": "Wirtschaft",
+      "headline": "Bund hebt Wachstumsprognose für 2027 leicht an",
+      "summary": "Die Expertengruppe des Bundes erwartet für 2027 ein Wachstum des sporteventbereinigten Bruttoinlandprodukts von 1,7 Prozent statt bisher 1,6 Prozent; für 2026 bleibt die Prognose bei 1,7 Prozent, für 2028 werden erstmals ebenfalls 1,7 Prozent vorausgesagt. Getragen werde das Wachstum vom Konsum, einer gut ausgelasteten Industrie, Bau- und KI-Investitionen sowie dem schwächeren Franken; das Seco betont aber, es handle sich nicht um einen Boom. Die Teuerung soll 2027 bei 0,8 und 2028 bei 0,5 Prozent liegen, die Arbeitslosenquote bis 2028 auf 2,9 Prozent sinken. Als Risiken nennt der Bund den Nahost-Konflikt mit möglichen Energiepreissprüngen, die US-Zollpolitik und hohe Finanzierungskosten.",
+      "sources": [
+        {
+          "name": "Cash/AWP: Bundesökonomen noch eine Spur optimistischer",
+          "url": "https://www.cash.ch/news/bundesokonomen-noch-eine-spur-optimistischer-993611",
+          "published_at": "2026-12-17T11:01:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "SRF: Seco-Prognose – Schweizer Wirtschaft wächst trotz globaler Risiken",
+          "url": "https://www.srf.ch/news/schweiz/seco-prognose-schweizer-wirtschaft-waechst-trotz-globaler-risiken",
+          "published_at": "2026-12-17T04:14:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-17-evening/wirtschaft-seco-prognose-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: eine ansteigende Linie aus Bausteinen mit Pfeil über einer stilisierten Landschaft mit Fabriken, Kränen und Häusern",
+        "caption": "Symbolbild zur Konjunkturprognose des Bundes",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wirtschaft-aleno-cyberangriff",
+      "section": "Wirtschaft",
+      "headline": "Cyberangriff auf Reservationssystem: Restaurantgäste erhalten Betrugsnachrichten",
+      "summary": "Die Zürcher Firma Aleno, deren Reservationssystem zahlreiche Schweizer Gastrobetriebe nutzen, ist Opfer eines Cyberangriffs geworden; das Unternehmen bestätigte den Vorfall gegenüber der NZZ und spricht von einem KI-basierten Angriff. Betroffen sind laut Medienberichten unter anderem das «Dolder Grand», die «Kronenhalle», Restaurants des Gastronomen Michel Péclard und das Chalet am Weihnachtsmarkt Bellevue Noël; dabei sind Kundendaten abgeflossen. Gäste erhalten gefälschte Reservationsbestätigungen per E-Mail, Whatsapp oder SMS, in denen Kreditkartenangaben oder Zahlungen verlangt werden. Die betroffenen Betriebe warnen ihre Gäste vor solchen Nachrichten, besonders wenn keine Reservation vorgenommen wurde.",
+      "sources": [
+        {
+          "name": "NZZ: «Dolder Grand» und «Kronenhalle» von Cyberattacke betroffen (Paywall)",
+          "url": "https://www.nzz.ch/zuerich/cyberangriff-dolder-grand-und-kronenhalle-betroffen-ld.10095349",
+          "published_at": "2026-12-17T16:48:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "20 Minuten: Aleno gehackt – Reservationssystem von Restaurants angegriffen",
+          "url": "https://www.20min.ch/story/cyberangriff-achtung-betrugsfalle-gastro-reservationssystem-gehackt-103686923",
+          "published_at": "2026-12-17T09:53:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-17-evening/wirtschaft-aleno-cyberangriff-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: ein gedeckter Restauranttisch neben einem Smartphone mit einem Briefumschlag und Angelhaken, darüber ein geöffnetes Vorhängeschloss",
+        "caption": "Symbolbild zum Cyberangriff auf ein Reservationssystem",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-walterswil-toetungsdelikt",
+      "section": "Zürich & Regionen",
+      "headline": "Walterswil SO: Frau nach Schüssen in Firma gestorben, Mann festgenommen",
+      "summary": "Eine 35-jährige Frau ist am Donnerstagmorgen in einem Unternehmen in Walterswil SO durch mehrere Schüsse schwer verletzt worden und später im Spital gestorben. Die Meldung ging kurz vor 7.20 Uhr bei den Behörden ein, die Rettungskräfte brachten die Frau nach einer Erstversorgung ins Spital. Die Kantonspolizei Solothurn nahm den mutmasslichen Täter, einen 52-jährigen Schweizer, noch vor Ort fest. Die Umstände und der genaue Tathergang sind Gegenstand laufender Ermittlungen.",
+      "sources": [
+        {
+          "name": "SRF: Frau stirbt nach Schüssen in Walterswil SO – Mann festgenommen",
+          "url": "https://www.srf.ch/news/schweiz/toetungsdelikt-frau-stirbt-nach-schuessen-in-walterswil-so-mann-festgenommen",
+          "published_at": "2026-12-17T08:53:00+01:00",
+          "updated_at": "2026-12-17T11:43:00+01:00"
+        },
+        {
+          "name": "Blick: Frau mit mehreren Schüssen getötet – Mann festgenommen",
+          "url": "https://www.blick.ch/schweiz/mittelland/solothurn/frau-35-stirbt-nach-schuessen-mann-52-festgenommen/w521l0f",
+          "published_at": "2026-12-17T12:08:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-17-evening/regionen-walterswil-toetungsdelikt-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: ein stilisiertes Blaulicht und ein Absperrband vor einem schlichten pastellfarbenen Hintergrund",
+        "caption": "Symbolbild zum Polizeieinsatz in Walterswil",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-zuerich-smart-glasses",
+      "section": "Zürich & Regionen",
+      "headline": "Zürcher Regierung lehnt Verbot von Smart Glasses ab",
+      "summary": "Der Zürcher Regierungsrat lehnt ein kantonales Verkaufsverbot für Brillen mit eingebauter Kamera und Mikrofon ab, wie er in seiner Antwort auf eine Anfrage aus dem Kantonsrat schreibt. Ein solches Verbot sei unverhältnismässig, würde Innovationen bremsen und liesse sich leicht umgehen; zudem könnten die Geräte etwa Menschen mit einer Sehbehinderung im Alltag helfen. Problematisch sei nicht das Gerät, sondern das heimliche Aufnehmen, wogegen das geltende Recht bereits Mittel biete. Gemeinden und Private könnten den Gebrauch selbst regeln, für eine allgemeine Regelung verweist die Regierung auf den Bund.",
+      "sources": [
+        {
+          "name": "Nau.ch/Keystone-SDA: Zürcher Regierung will kein Verbot von Smart Glasses",
+          "url": "https://www.nau.ch/politik/regional/zurcher-regierung-will-kein-verbot-von-smart-glasses-67216918",
+          "published_at": "2026-12-17T13:27:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Watson: Zürcher Regierung will kein Verbot von Smart Glasses",
+          "url": "https://www.watson.ch/schweiz/digital/450940495-zuercher-regierung-will-kein-verbot-von-smart-glasses",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-17-evening/regionen-zuerich-smart-glasses-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: eine Brille mit kleiner Kameralinse am Rahmen auf einem Schreibtisch, daneben ein durchgestrichenes Aufnahmesymbol",
+        "caption": "Symbolbild zur Debatte über Kamerabrillen",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "gesellschaft-titlis-sust-bericht",
+      "section": "Gesellschaft",
+      "headline": "Titlis-Gondelabsturz: Bahn lief trotz zweistündigem Windalarm weiter",
+      "summary": "Die Schweizerische Sicherheitsuntersuchungsstelle (Sust) hat ihren Schlussbericht zum Absturz einer Kabine des «Titlis Xpress» vom 18. März 2026 veröffentlicht, bei dem eine 61-jährige Frau ums Leben kam. Ursache waren laut Bericht starke Seitenwindböen von 70 bis 105 km/h: Die Gondel geriet ins Pendeln, kollidierte mit einer Stütze und stürzte ab; eine Funktionsstörung der Klemme schliesst die Sust aus. Obwohl der Windalarm seit über zwei Stunden aktiv war, wurde der Betrieb nicht eingestellt; weshalb, liess sich wegen stark voneinander abweichender Aussagen der Beteiligten nicht klären. Die Titlis-Bergbahnen haben nach eigenen Angaben das Personal geschult und die Windmessung verbessert, die Schuldfrage klärt die Staatsanwaltschaft Nidwalden in einem separaten Strafverfahren.",
+      "sources": [
+        {
+          "name": "SRF: Gondelunglück am Titlis – Windalarm wurde zwei Stunden lang ignoriert",
+          "url": "https://www.srf.ch/news/schweiz/gondelunglueck-am-titlis-windalarm-wurde-zwei-stunden-lang-ignoriert",
+          "published_at": "2026-12-17T03:52:00+01:00",
+          "updated_at": "2026-12-17T09:47:00+01:00"
+        },
+        {
+          "name": "NZZ: Tödlicher Seilbahnabsturz am Titlis – Windalarm schrillte über zwei Stunden (Paywall)",
+          "url": "https://www.nzz.ch/schweiz/toedlicher-seilbahn-absturz-am-titlis-der-windalarm-schrillte-ueber-zwei-stunden-lang-doch-die-bahn-fuhr-weiter-ld.10095276",
+          "published_at": "2026-12-17T14:22:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Blick: Bahn fuhr trotz stundenlangem Windalarm weiter",
+          "url": "https://www.blick.ch/schweiz/zentralschweiz/obwalden/titlis-gondelabsturz-sust-bericht-zeigt-versaeumnisse/pvy9shk",
+          "published_at": "2026-12-17T10:05:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-17-evening/gesellschaft-titlis-sust-bericht-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: eine leere Seilbahngondel an einem Seil zwischen zwei stilisierten Masten in einer windigen Berglandschaft",
+        "caption": "Symbolbild zum Untersuchungsbericht über den Gondelabsturz",
+        "credit": "Front News",
+        "status": "ready"
+      },
+      "lead": true
+    },
+    {
+      "id": "gesellschaft-8base-anklage",
+      "section": "Gesellschaft",
+      "headline": "Bundesanwaltschaft klagt zwei mutmassliche russische Hacker an",
+      "summary": "Die Bundesanwaltschaft hat beim Bundesstrafgericht Anklage gegen zwei russische Staatsangehörige erhoben, die der Hackergruppe «8Base» angehören sollen. Sie sollen in die Netzwerke mehrerer Schweizer Firmen eingedrungen sein, Daten gestohlen und verschlüsselt und Lösegeld in Kryptowährungen gefordert haben; der Schaden beläuft sich auf mehrere hunderttausend Franken. Thailändische Behörden hatten die Männer im Februar 2025 festgenommen und im Dezember 2025 an die Schweiz ausgeliefert, ermittelt wurde zusammen mit Fedpol sowie Behörden aus den USA, Japan und Deutschland. Weil beide gestanden haben, kommt es zu einem abgekürzten Verfahren; bis zu einem rechtskräftigen Urteil gilt die Unschuldsvermutung.",
+      "sources": [
+        {
+          "name": "Swissinfo/Keystone-SDA: Bundesanwaltschaft klagt zwei mutmassliche russische Hacker an",
+          "url": "https://www.swissinfo.ch/ger/bundesanwaltschaft-klagt-zwei-mutmassliche-russische-hacker-an/92561142",
+          "published_at": "2026-12-17T14:29:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "NZZ-Ticker: Anklage gegen zwei mutmassliche russische Hacker",
+          "url": "https://www.nzz.ch/schweiz/schweiz-die-neuesten-meldungen-ld.10054175",
+          "published_at": null,
+          "updated_at": "2026-12-17T17:46:00+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-17-evening/gesellschaft-8base-anklage-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: ein Bildschirm mit gesperrten Datenordnern und einer Kette, daneben eine Gerichtsakte und ein Richterhammer",
+        "caption": "Symbolbild zur Anklage gegen mutmassliche Hacker",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "gesellschaft-tessin-feier",
+      "section": "Gesellschaft",
+      "headline": "Tessin feiert seine zwei Bundesratsmitglieder in Bellinzona",
+      "summary": "Der designierte Bundespräsident Ignazio Cassis und der neu gewählte Bundesrat Marco Chiesa sind am Donnerstag mit einem Extrazug nach Bellinzona gereist, begleitet von Bundesrätin Elisabeth Baume-Schneider. Mit einem Umzug durch die Stadt bis vor das Regierungsgebäude und einem Volksfest feierte der Kanton ein Novum: Erstmals seit der Gründung des Bundesstaats 1848 gehören dem Bundesrat zwei italienischsprachige Mitglieder an. Zahlreiche Menschen säumten die Strassen der Tessiner Hauptstadt. Cassis übernimmt im Januar das Amt des Bundespräsidenten.",
+      "sources": [
+        {
+          "name": "SRF: Feier für Ignazio Cassis und Marco Chiesa in Bellinzona",
+          "url": "https://www.srf.ch/news/schweiz/umzug-durch-die-stadt-feier-fuer-ignazio-cassis-und-marco-chiesa-in-bellinzona",
+          "published_at": "2026-12-17T09:54:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Nau.ch/Keystone-SDA: Ignazio Cassis und Marco Chiesa in Bellinzona eingetroffen",
+          "url": "https://www.nau.ch/politik/bundeshaus/ignazio-cassis-und-marco-chiesa-in-bellinzona-eingetroffen-67216944",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-17-evening/gesellschaft-tessin-feier-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: ein festlich geschmückter Platz mit Arkaden, Burgtürmen auf Hügeln und einem roten Zug am Rand",
+        "caption": "Symbolbild zur Feier im Tessin",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "verkehr-astra-stau",
+      "section": "Verkehr & Wetter",
+      "headline": "Astra warnt vor Staus über die Festtage",
+      "summary": "Das Bundesamt für Strassen (Astra) rechnet zwischen Weihnachten und Neujahr mit erheblichen Verzögerungen auf den Routen in die Skigebiete und im Mittelland. Besonders zum Ferienbeginn dürfte es auf der A1, A2, A3, A9 und A13 sowie rund um Zürich, Bern, Basel, Luzern und Lugano stocken; heikel seien zudem der Gotthard, die San-Bernardino-Route zwischen Sargans und Rothenbrunnen und die Zufahrten ins Berner Oberland und ins Wallis. Die Rückreisewelle dürfte ab Neujahr bis zum 3. Januar 2027 andauern, beim Autoverlad drohen Wartezeiten. Das Astra rät, bei Stau auf der Autobahn zu bleiben statt über Kantons- und Gemeindestrassen auszuweichen, und frühzeitig eine Rettungsgasse zu bilden.",
+      "sources": [
+        {
+          "name": "Blick: Auf diesen Schweizer Autobahnen drohen lange Staus",
+          "url": "https://www.blick.ch/schweiz/skiferien-astra-warnt-vor-stau-auf-schweizer-autobahnen/1zwwrvj",
+          "published_at": "2026-12-17T15:34:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Imticker: Weihnachtsferien 2026/27 – Astra warnt vor Staus",
+          "url": "https://imticker.ch/weihnachtsferien-2026-27-astra-warnt-vor-staus-auf-den-autobahnen/",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-17-evening/verkehr-astra-stau-1024-r01.jpg",
+        "alt": "KI-generiertes symbolisches Bild im Fotostil: eine Autokolonne mit roten Rücklichtern auf einer nassen Autobahn in winterlicher Dämmerung, im Hintergrund verschneite Berge",
+        "caption": "Symbolbild zum Reiseverkehr über die Festtage",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-groeden-abfahrt",
+      "section": "Sport",
+      "headline": "Gröden: Odermatt in der ersten Abfahrt Zweiter hinter Paris",
+      "summary": "Marco Odermatt hat die erste von zwei Weltcup-Abfahrten in Gröden auf Rang 2 beendet, 0,16 Sekunden hinter dem Italiener Dominik Paris; Dritter wurde dessen Landsmann Mattia Casse. Paris ist mit 37 Jahren und 247 Tagen neu der älteste Sieger im Weltcup und löst damit Didier Cuche ab. Franjo von Allmen wurde Fünfter, Alexis Monney Achter und Sandro Manser Elfter; damit endete die Serie von drei Schweizer Doppelsiegen in den letzten Gröden-Abfahrten. Wegen Nebels im oberen Teil wurde vom Reservestart aus gefahren, die zweite Abfahrt steht noch auf dem Programm.",
+      "sources": [
+        {
+          "name": "SRF: Paris schnappt Odermatt den Gröden-Sieg weg",
+          "url": "https://www.srf.ch/sport/ski-alpin/weltcup-maenner/3-schweizer-in-den-top-8-paris-schnappt-odermatt-den-groeden-sieg-weg",
+          "published_at": "2026-12-17T07:27:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "20 Minuten: Paris gewinnt die Abfahrt in Gröden, Odermatt Zweiter",
+          "url": "https://www.20min.ch/story/abfahrt-groeden-paris-trocknet-odermatt-ab-und-wirft-von-allmen-vom-podest-103685452",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-17-evening/sport-groeden-abfahrt-1024-r01.jpg",
+        "alt": "KI-generiertes symbolisches Bild im Fotostil: Rennski und Skistöcke an einem roten Torflaggen-Panel auf einer steilen, präparierten Piste vor nebligen Felsgipfeln",
+        "caption": "Symbolbild zur Weltcup-Abfahrt in Gröden",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-world-cup-hockey",
+      "section": "Sport",
+      "headline": "Schweiz 2028 erstmals am World Cup of Hockey",
+      "summary": "Die Schweizer Eishockey-Nationalmannschaft nimmt im Februar 2028 erstmals am World Cup of Hockey teil, dem von der NHL und der Spielergewerkschaft NHLPA organisierten Länderturnier. Verbandspräsident Marc Lüthi bestätigte die Teilnahme, auch wenn das Feld von acht Teams noch nicht offiziell bekanntgegeben ist. Gespielt werden soll in Prag, Calgary und Edmonton, die National League plant vom 6. bis 21. Februar 2028 eine Pause. Bei der letzten Austragung 2016 waren Schweizer Spieler noch für ein gemeinsames Team Europa angetreten.",
+      "sources": [
+        {
+          "name": "SRF: Schweiz 2028 erstmals am World Cup of Hockey",
+          "url": "https://www.srf.ch/sport/eishockey/eishockey-allgemein/laenderturnier-der-nhl-schweiz-2028-erstmals-am-world-cup-of-hockey",
+          "published_at": "2026-12-17T02:19:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Zürcher Unterländer/Bote: Schweiz erstmals beim World Cup of Hockey 2028",
+          "url": "https://www.bote.ch/nachrichten/sport/schweiz-erstmals-beim-world-cup-of-hockey-2028-art-1737522",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-17-evening/sport-world-cup-hockey-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: zwei gekreuzte Eishockeystöcke und ein Puck auf einer stilisierten Eisfläche vor einem Globus-Umriss",
+        "caption": "Symbolbild zum World Cup of Hockey",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    }
+  ],
+  "handoff": {
+    "edition_id": "2026-12-17-evening",
+    "revision": 1,
+    "research_completed_at": "2026-12-17T17:56:32+01:00",
+    "ready_at": "2026-12-17T18:00:21+01:00",
+    "content_hash": "sha256:4d5ecdf17a166e450fd0f657b7f01931c7c90dbb7c1f25f436ae1c18612f1e17",
+    "image_rights": {
+      "politik-bauernhaeuser-bauzone": {
+        "rights": "ai_generated_own"
+      },
+      "politik-freiburg-staatsrat": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-seco-prognose": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-aleno-cyberangriff": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-walterswil-toetungsdelikt": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-zuerich-smart-glasses": {
+        "rights": "ai_generated_own"
+      },
+      "gesellschaft-titlis-sust-bericht": {
+        "rights": "ai_generated_own"
+      },
+      "gesellschaft-8base-anklage": {
+        "rights": "ai_generated_own"
+      },
+      "gesellschaft-tessin-feier": {
+        "rights": "ai_generated_own"
+      },
+      "verkehr-astra-stau": {
+        "rights": "ai_generated_own"
+      },
+      "sport-groeden-abfahrt": {
+        "rights": "ai_generated_own"
+      },
+      "sport-world-cup-hockey": {
+        "rights": "ai_generated_own"
+      }
+    },
+    "media": {
+      "politik-bauernhaeuser-bauzone": {
+        "path": "media/politik-bauernhaeuser-bauzone-1024-r01.jpg",
+        "sha256": "80ce3a50ae569f4806d33a9a85e039fa40b41a474ef8aba118696e95e77f10de",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-17T18:00:21+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-17T17:56:56+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/0b091558ca9b36aadfb0ab972d802f5922d2288e49e12b5825206d601b7ebf24.jpg",
+        "original_sha256": "0b091558ca9b36aadfb0ab972d802f5922d2288e49e12b5825206d601b7ebf24",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. An old traditional farmhouse with a large barn section under one roof, the barn part shown with new windows and warm light as living space, green meadows and hills around it, ochre, brown and green tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-freiburg-staatsrat": {
+        "path": "media/politik-freiburg-staatsrat-1024-r01.jpg",
+        "sha256": "1aca9f853f7476f1f69a047f09f0fc2a0e0670b47a810577d4af178c4ec965fb",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-17T18:00:21+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-17T17:58:19+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/c5ee0168fcc809b075cfd673c26de56983dac1cadb22de8660804a1833adbdf8.jpg",
+        "original_sha256": "c5ee0168fcc809b075cfd673c26de56983dac1cadb22de8660804a1833adbdf8",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A simple stylized balance scale standing on a stack of closed ballot envelopes, with a generic plain rectangular government building with rows of windows in the background, no domes, no towers, deep red, cream and grey tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-seco-prognose": {
+        "path": "media/wirtschaft-seco-prognose-1024-r01.jpg",
+        "sha256": "a36459f4b4badc51ecaadb506744cca7e4b69f214f6c11ef03da70177b51bb3a",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-17T18:00:21+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-17T17:56:42+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/b646c5b74efe055fc627374aa7c0ba3864bf1921b7518449adb207427984b0f1.jpg",
+        "original_sha256": "b646c5b74efe055fc627374aa7c0ba3864bf1921b7518449adb207427984b0f1",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. An abstract rising line made of small stacked blocks over a stylized landscape of factories, cranes and houses, a gentle upward arrow, green, navy and cream tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-aleno-cyberangriff": {
+        "path": "media/wirtschaft-aleno-cyberangriff-1024-r01.jpg",
+        "sha256": "323cb4f9ca0bd61b598b6ee5a8cc3a3db246ba43d11a7393b0509fd2ed93e16e",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-17T18:00:21+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-17T17:56:57+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/14d96d9cf2deca5572deff1d10b0e5162c00815335b09613b2cbe8c0d6fb1901.jpg",
+        "original_sha256": "14d96d9cf2deca5572deff1d10b0e5162c00815335b09613b2cbe8c0d6fb1901",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A set restaurant table with plates and wine glasses next to a large smartphone showing an abstract envelope with a hook symbol, a broken padlock icon floating above, dark teal, burgundy and gold tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-walterswil-toetungsdelikt": {
+        "path": "media/regionen-walterswil-toetungsdelikt-1024-r01.jpg",
+        "sha256": "060392a900c0c8a811a42c9953d477e089bd482716a3c3487fa5d83f815fda84",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-17T18:00:21+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-17T17:58:15+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/0f5ca3892334b9f6dc9d98eb18b3fabcefa248df4ae5b16b9cf892ec7d158c23.jpg",
+        "original_sha256": "0f5ca3892334b9f6dc9d98eb18b3fabcefa248df4ae5b16b9cf892ec7d158c23",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. Very simple minimal flat vector graphic: a stylized blue police light icon and a band of striped barrier tape across an empty plain pastel background with a few geometric shapes, calm and restrained, muted grey, blue and soft yellow tones, no buildings, no realism. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-zuerich-smart-glasses": {
+        "path": "media/regionen-zuerich-smart-glasses-1024-r01.jpg",
+        "sha256": "6d0995e0c2ccbe8a918ee270b646d53f6ac3260f3d5e2ff533ce2ee39fd44756",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-17T18:00:21+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-17T17:57:23+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/354ebd2cb3a98658e4b0972a70ea3b06b68ad4c7ee6627a84d5bc64d272aad80.jpg",
+        "original_sha256": "354ebd2cb3a98658e4b0972a70ea3b06b68ad4c7ee6627a84d5bc64d272aad80",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A pair of modern eyeglasses with a tiny camera lens on the frame lying on a desk, a crossed-out recording symbol hovering near it next to an abstract paragraph sign shape, purple, grey and white tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "gesellschaft-titlis-sust-bericht": {
+        "path": "media/gesellschaft-titlis-sust-bericht-1024-r01.jpg",
+        "sha256": "9864849adc9f5f7c374ba421b3fe43c31d8000ab05fdcd1d3c58e99549d334f7",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-17T18:00:21+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-17T17:56:44+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/0cc9fe85ba65cf9e9c6fc0004f39e09e9c86025b601851af9449e9de5699bfb8.jpg",
+        "original_sha256": "0cc9fe85ba65cf9e9c6fc0004f39e09e9c86025b601851af9449e9de5699bfb8",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A stylized empty cable car gondola hanging on a steel cable between two abstract pylons in a windy mountain landscape, wind lines and a small warning-light icon, slate blue, grey and amber tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "gesellschaft-8base-anklage": {
+        "path": "media/gesellschaft-8base-anklage-1024-r01.jpg",
+        "sha256": "08bcd8760e1e8e99c56a1d5a4b33ab35929968c1f65a16f772762cfa57bd24fe",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-17T18:00:21+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-17T17:57:09+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/7e549a2912aac243905925b3a730d769f607fa6d23e458574a4392fd18af00aa.jpg",
+        "original_sha256": "7e549a2912aac243905925b3a730d769f607fa6d23e458574a4392fd18af00aa",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A computer screen with abstract locked data folders and a chain, next to a closed legal file with a ribbon and a judge's gavel, dark blue, cyan and grey tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "gesellschaft-tessin-feier": {
+        "path": "media/gesellschaft-tessin-feier-1024-r01.jpg",
+        "sha256": "5f4ade695c68dda3134942dca2bad411631fe3af409754baa5fb6c0b8d023dff",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-17T18:00:21+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-17T17:57:35+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/9fbfcdb6083743918cb7f6889dcbe83712689d2b984ae2d1338eb28dd2cf937d.jpg",
+        "original_sha256": "9fbfcdb6083743918cb7f6889dcbe83712689d2b984ae2d1338eb28dd2cf937d",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A festive small town square with stylized arcades and medieval castle towers on hills behind it, colorful bunting and confetti, a red train arriving at the edge, warm red, yellow and blue tones, festive mood without visible people. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "verkehr-astra-stau": {
+        "path": "media/verkehr-astra-stau-1024-r01.jpg",
+        "sha256": "88465b00051646eaac99943df70399d1ad7ef0f5bccc6eabeb889dd39d9686ca",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-17T18:00:21+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-17T17:57:34+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/a2fcc6010b7f6838927a5eb695f14286a67d02108e2e315a6fa4c19c5193f8b7.jpg",
+        "original_sha256": "a2fcc6010b7f6838927a5eb695f14286a67d02108e2e315a6fa4c19c5193f8b7",
+        "reused": false,
+        "style": "photo-like",
+        "prompt": "Photorealistic symbolic image, natural light, generic scene. A long line of cars with red tail lights on a wet multi-lane motorway in winter dusk, snowy hills and mountains in the distance, light snowfall, seen from behind at a distance so that no number plates or signs are readable. No people, no text, no letters, no numbers, no logos, no flags, no recognizable landmarks.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-groeden-abfahrt": {
+        "path": "media/sport-groeden-abfahrt-1024-r01.jpg",
+        "sha256": "852fb648cd01ce773b329cce4407ea6187ab17ff656244796dfb053d9ac78684",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-17T18:00:21+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-17T17:57:45+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/dbb9076f1ea023344edf40a78424412633746f653a7d041005a08c7d3f640f1f.jpg",
+        "original_sha256": "dbb9076f1ea023344edf40a78424412633746f653a7d041005a08c7d3f640f1f",
+        "reused": false,
+        "style": "photo-like",
+        "prompt": "Photorealistic symbolic image, natural light, generic scene. A pair of racing skis and ski poles leaning against a red race gate panel on a steep groomed snowy slope, dolomite-like rocky peaks in soft morning fog in the background, crisp winter light. No people, no text, no letters, no numbers, no logos, no flags, no recognizable landmarks.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-world-cup-hockey": {
+        "path": "media/sport-world-cup-hockey-1024-r01.jpg",
+        "sha256": "630349058f2e3528ba8581123357832a430f7716beb44a2fe1f76c3542b4c593",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-17T18:00:21+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-17T17:57:44+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/23ce0073cc86c95a730a15c088a57f1dd5fd65e32a70c2b939dca51a95fed04d.jpg",
+        "original_sha256": "23ce0073cc86c95a730a15c088a57f1dd5fd65e32a70c2b939dca51a95fed04d",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. Two crossed ice hockey sticks and a puck on a stylized ice rink, with an abstract globe outline behind them, red, white and icy blue tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      }
+    }
+  }
+}
