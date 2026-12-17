@@ -1,0 +1,597 @@
+{
+  "schema_version": "1.0",
+  "edition": "morning",
+  "published_at": "2026-12-17T06:57:55+01:00",
+  "language": "de-CH",
+  "publish": true,
+  "items": [
+    {
+      "id": "politik-staendemehr-nationalrat",
+      "section": "Politik",
+      "headline": "Nationalrat will EU-Verträge ohne Ständemehr vors Volk bringen",
+      "summary": "Der Nationalrat hat am Mittwoch mit 104 zu 93 Stimmen entschieden, das Vertragspaket mit der EU (Bilaterale III) dem fakultativen Referendum zu unterstellen; damit würde an der Urne das Volksmehr genügen. Die SVP-Fraktion stimmte geschlossen für ein obligatorisches Referendum mit Ständemehr, SP, Grüne und GLP geschlossen dagegen, während Mitte und FDP gespalten waren. Befürworter des Ständemehrs argumentierten mit der grossen staatspolitischen Tragweite des Pakets und dem Schutz kleiner Kantone, Gegner mit der fehlenden verfassungsrechtlichen Grundlage. Weil der Ständerat im September das Ständemehr befürwortet hatte, ist diese Frage nun die Hauptdifferenz zwischen den Kammern und geht zurück an den Ständerat.",
+      "sources": [
+        {
+          "name": "Zürcher Unterländer/Bote: Nationalrat spricht sich gegen das Ständemehr aus",
+          "url": "https://www.bote.ch/nachrichten/schweizundwelt/nationalrat-lehnt-staendemehr-beim-eu-paket-ab-art-1737576",
+          "published_at": "2026-12-16T18:34:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "NZZ: Patt im Parlament – Nationalrat gegen das Ständemehr (Paywall)",
+          "url": "https://www.nzz.ch/schweiz/patt-im-parlament-der-nationalrat-spricht-sich-gegen-das-staendemehr-aus-ld.10094414",
+          "published_at": "2026-12-16T18:49:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "SRF: Bilaterale III – der Kampf ums Ständemehr spitzt sich zu",
+          "url": "https://www.srf.ch/news/schweiz/nationalrat-vs-staenderat-bilaterale-iii-der-kampf-ums-staendemehr-spitzt-sich-zu",
+          "published_at": "2026-12-16T19:25:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-17-morning/politik-staendemehr-nationalrat-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: eine Waage mit kleinen Hausformen auf der einen und einer Urne auf der anderen Seite vor einem stilisierten Parlamentssaal",
+        "caption": "Symbolbild zum Entscheid über das Ständemehr bei den EU-Verträgen",
+        "credit": "Front News",
+        "status": "ready"
+      },
+      "lead": true
+    },
+    {
+      "id": "politik-eu-kredite",
+      "section": "Politik",
+      "headline": "Parlament genehmigt Kohäsions- und Migrationskredite von rund 3,3 Milliarden Franken",
+      "summary": "Nach dem Ständerat hat am Mittwoch auch der Nationalrat den Krediten im Rahmen des EU-Vertragspakets zugestimmt, womit diese definitiv genehmigt sind. Vorgesehen sind rund zwei Milliarden Franken für den Kohäsionsbereich, rund 275 Millionen Franken für Migration sowie ein einmaliger Zusatzbeitrag von rund einer Milliarde Franken; die Auszahlungen erstrecken sich bis 2039. Laut Bundesrat fliesst das Geld nicht in den EU-Haushalt, sondern in vereinbarte Programme und Projekte in Partnerstaaten. Befürworter verwiesen auf den gesicherten Zugang zum Binnenmarkt; Gegnerinnen und Gegner aus der SVP sowie vereinzelt aus FDP und Mitte lehnten die Zahlungen ab und verwiesen auf die eingeschränkten finanzpolitischen Spielräume des Bundes.",
+      "sources": [
+        {
+          "name": "Nau.ch (Keystone-SDA): Parlament sagt Ja zu EU-Krediten",
+          "url": "https://www.nau.ch/politik/bundeshaus/parlament-sagt-ja-zu-eu-krediten-uber-rund-33-milliarden-franken-67216010",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-17-morning/politik-eu-kredite-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: stilisierte Münzen und Geldscheine fliessen zu einem Kreis aus Gebäude- und Brückensymbolen",
+        "caption": "Symbolbild zu den Kohäsionszahlungen an EU-Staaten",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "politik-zollstreit-telefonat",
+      "section": "Politik",
+      "headline": "Zollstreit: Bericht über umstrittenes Telefonat zwischen Gantner und Keller-Sutter",
+      "summary": "Laut «Tages-Anzeiger» soll Partners-Group-Mitgründer Alfred Gantner Bundesrätin Karin Keller-Sutter während des US-Zollstreits in einem Telefonat nahegelegt haben, US-Präsident Donald Trump nicht mehr zu treffen oder zu sprechen. Keller-Sutter bezeichnete das Gespräch gemäss dem am Mittwoch veröffentlichten Bericht der Geschäftsprüfungskommission des Ständerats als «problematisch»; der Bericht nennt Gantners Namen nur in einer Fussnote. Die Zeitung schreibt unter Berufung auf mehrere Quellen von einer Drohung, worin diese bestand, geht aus dem Bericht nicht hervor. Die GPK hatte die Einbindung von Unternehmern ohne institutionelle Grundlage in die Verhandlungen kritisiert.",
+      "sources": [
+        {
+          "name": "20 Minuten: Milliardär Gantner soll Keller-Sutter am Telefon gedroht haben",
+          "url": "https://www.20min.ch/story/zollstreit-mit-den-usa-milliardaer-gantner-soll-keller-sutter-am-telefon-gedroht-haben-103686610",
+          "published_at": "2026-12-16T19:25:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Tages-Anzeiger: Keller-Sutter beklagt «problematischen» Anruf (Paywall)",
+          "url": "https://www.tagesanzeiger.ch/gantner-keller-sutter-beklagt-problematischen-anruf-628874750486",
+          "published_at": "2026-12-16T18:24:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-17-morning/politik-zollstreit-telefonat-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: ein altes Tischtelefon mit abgehobenem Hörer neben einem geschlossenen Bericht auf einem Bürotisch",
+        "caption": "Symbolbild zum Telefonat im Zollstreit",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wirtschaft-bacs-ki-angriffe",
+      "section": "Wirtschaft",
+      "headline": "Bund meldet Höchststand bei Cyberangriffen und ruft Firmen zum Handeln auf",
+      "summary": "Das Bundesamt für Cybersicherheit (BACS) hat im Dezember bereits über 100 meldepflichtige Cyberangriffe registriert, nach 82 im November und durchschnittlich rund 40 pro Monat zuvor. Immer häufiger würden Angriffe mithilfe von KI-Agenten verübt, betroffen seien Organisationen aus allen Sektoren, darunter Betreiber kritischer Infrastrukturen. In einem neuen Bericht fasst das Amt Erkenntnisse aus einem Workshop mit über 500 Vertreterinnen und Vertretern von Unternehmen zusammen. BACS-Direktor Florian Schütz sagte gegenüber SRF, Organisationen müssten Sicherheitsmassnahmen nun rasch und konsequent umsetzen.",
+      "sources": [
+        {
+          "name": "admin.ch: BACS ruft Unternehmen zu raschem Handeln auf",
+          "url": "https://www.admin.ch/de/newnsb/e49tO-t4z6Nk",
+          "published_at": null,
+          "updated_at": null
+        },
+        {
+          "name": "SRF: Cyber-Chef des Bundes warnt vor automatisierten KI-Attacken",
+          "url": "https://www.srf.ch/news/wirtschaft/hacker-angriffe-cyber-chef-des-bundes-warnt-vor-automatisierten-ki-attacken",
+          "published_at": "2026-12-16T21:25:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-17-morning/wirtschaft-bacs-ki-angriffe-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: ein Schutzschild vor Serverschränken, auf Leiterbahnen nähern sich kleine Roboter-Symbole und Warndreiecke",
+        "caption": "Symbolbild zur Zunahme von Cyberangriffen",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wirtschaft-batterie-bonaduz",
+      "section": "Wirtschaft",
+      "headline": "Grossbatterie bei Chur soll ab März das Stromnetz stabilisieren",
+      "summary": "In Bonaduz GR entsteht auf einer Fläche von der Grösse eines Fussballfelds eine der grössten Batterien der Schweiz. Die Anlage besteht aus 28 verbundenen Containern mit Lithium-Eisenphosphat-Zellen, hat eine Leistung von 50 Megawatt und speichert rund 110 Megawattstunden. Sie soll ab März Schwankungen ausgleichen, die durch die wachsende Solarstromproduktion entstehen; die Kosten von 50 Millionen Franken trägt eine Schweizer Pensionskasse. Ein Energieexperte erwartet weiteren Bedarf an solchen Speichern, betont aber, dass für die Netzstabilität auch andere Kraftwerke nötig bleiben.",
+      "sources": [
+        {
+          "name": "SRF: Mega-Batterie bei Chur stabilisiert ab März das Stromnetz",
+          "url": "https://www.srf.ch/news/dialog/folge-der-energiewende-eine-mega-batterie-bei-chur-stabilisiert-ab-maerz-das-stromnetz",
+          "published_at": "2026-12-16T17:53:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-17-morning/wirtschaft-batterie-bonaduz-1024-r01.jpg",
+        "alt": "KI-generiertes symbolisches Bild im Fotostil: eine Reihe weisser Batteriecontainer auf einem Kiesplatz in einem verschneiten Alpental, keine Aufnahme der realen Anlage",
+        "caption": "Symbolbild zu einem Batteriespeicher im Alpenraum",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-zh7-kontrollschild",
+      "section": "Zürich & Regionen",
+      "headline": "Kontrollschild «ZH 7» für Rekordsumme von 502'000 Franken versteigert",
+      "summary": "Die Auktion des Zürcher Strassenverkehrsamts für das Kontrollschild «ZH 7» ist am Mittwochabend mit einem Höchstgebot von 502'000 Franken zu Ende gegangen. Es ist das erste einstellige Schild, das der Kanton Zürich versteigert hat, und die Summe übertrifft alle bisherigen Zürcher Auktionen deutlich. Kurz zuvor war «VD 7» für 463'400 Franken versteigert worden; der bisherige Zürcher Rekord lag bei 299'000 Franken für «ZH 24» im Jahr 2024.",
+      "sources": [
+        {
+          "name": "SRF: «ZH 7» geht für 502'000 Franken an «Trufflepizza»",
+          "url": "https://www.srf.ch/news/schweiz/teures-weihnachtsgeschenk-kontrollschild-zh-7-geht-an-trufflepizza-fuer-502-000-franken",
+          "published_at": "2026-12-16T21:03:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "NZZ: Die teuerste Autonummer des Landes liegt in Zürich (Paywall)",
+          "url": "https://www.nzz.ch/zuerich/eine-halbe-million-franken-fuer-zh-7-die-teuerste-autonummer-des-landes-liegt-seit-mittwochabend-in-zuerich-ld.10094124",
+          "published_at": "2026-12-16T19:33:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-17-morning/regionen-zh7-kontrollschild-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: ein leeres weisses Kontrollschild auf einem Auktionspult mit Hammer und ansteigendem Münzstapel",
+        "caption": "Symbolbild zur Versteigerung eines Kontrollschilds",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-zuerich-budget",
+      "section": "Zürich & Regionen",
+      "headline": "Zürcher Stadtparlament schliesst Budgetdebatte für 2027 ab",
+      "summary": "Nach rund 24 Stunden Beratung über dreieinhalb Tage hat der Zürcher Gemeinderat am Mittwoch die Debatte über das städtische Budget 2027 abgeschlossen; es weist nun einen Überschuss von 1,488 Milliarden Franken aus, 149 Millionen mehr als in der Vorlage des Stadtrats. Der Überschuss geht vor allem auf eine Neubewertung der städtischen Liegenschaften zurück, also auf einen Buchgewinn; ohne sie war ein Defizit von 407 Millionen Franken erwartet worden. Das Parlament erhöhte unter anderem die Prognose für die Grundstückgewinnsteuer und beschloss einen Pauschalabzug bei der Verwaltung, den der Stadtrat als rechtlich nicht haltbar bezeichnet; ein SP-Antrag, die Einlage in den Wohnraumfonds auf eine Milliarde Franken zu erhöhen, scheiterte am Nein der AL. Finanzvorsteher Daniel Leupi (Grüne) sprach von einer «Nullnummer», die SP sieht dagegen die Weichen für eine bessere Rechnung gestellt.",
+      "sources": [
+        {
+          "name": "NZZ: Fünf Erkenntnisse aus über 24 Stunden Budgetberatung (Paywall)",
+          "url": "https://www.nzz.ch/zuerich/die-zuercher-sp-wird-vorgefuehrt-5-erkenntnisse-aus-24-stunden-budgetberatung-ld.10091727",
+          "published_at": "2026-12-17T05:00:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Tages-Anzeiger: Budget 2027 – vier Tage Debatte für eine «Nullnummer» (Paywall)",
+          "url": "https://www.tagesanzeiger.ch/budgetdebatte-zuerich-al-stoppt-sp-beim-wohnraumfonds-896736198605",
+          "published_at": "2026-12-17T06:00:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-17-morning/regionen-zuerich-budget-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: ein offenes Kassenbuch mit Taschenrechner und Aktenstapeln, im Hintergrund stilisierte Stadtdächer",
+        "caption": "Symbolbild zur Budgetdebatte der Stadt Zürich",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-duebendorf-brand",
+      "section": "Zürich & Regionen",
+      "headline": "Autobrand in Dübendorfer Tiefgarage: 37 Personen evakuiert",
+      "summary": "In einer Tiefgarage an der Strehlgasse in Dübendorf ZH ist in der Nacht auf Donnerstag gegen 23 Uhr ein Auto in Brand geraten. Die Feuerwehr brachte das Feuer rasch unter Kontrolle und verhinderte ein Übergreifen auf andere Fahrzeuge; 18 weitere Autos wurden durch Rauch und Russ beschädigt. Wegen der starken Rauchentwicklung mussten 37 Bewohnerinnen und Bewohner ihre Wohnungen verlassen und wurden in einem Schulhaus betreut; zwei Personen wurden auf eine Rauchgasvergiftung untersucht, verletzt wurde niemand. Gegen 2.30 Uhr konnten alle zurückkehren, die Kantonspolizei Zürich klärt die Brandursache ab.",
+      "sources": [
+        {
+          "name": "Blick: Feuer in Tiefgarage in Dübendorf – Anwohner müssen raus",
+          "url": "https://www.blick.ch/schweiz/zuerich/feuer-in-tiefgarage-in-duebendorf-zh-anwohner-muessen-raus/5d81f94",
+          "published_at": "2026-12-17T03:19:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Tages-Anzeiger: 37 Personen nach Feuer in Tiefgarage evakuiert",
+          "url": "https://www.tagesanzeiger.ch/37-personen-nach-feuer-in-tiefgarage-evakuiert-100496427404",
+          "published_at": "2026-12-17T04:47:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-17-morning/regionen-duebendorf-brand-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: Rauch dringt nachts aus einer Tiefgarageneinfahrt, davor ein stilisiertes Feuerwehrauto mit Blaulicht",
+        "caption": "Symbolbild zum Tiefgaragenbrand",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-wallis-rhone",
+      "section": "Zürich & Regionen",
+      "headline": "Walliser Grossrat debattiert Untersuchungsbericht zur dritten Rhonekorrektion",
+      "summary": "Der Walliser Grosse Rat hat am Mittwoch den Bericht einer parlamentarischen Untersuchungskommission (PUK) zu den Hochwassern von Ende Juni 2024 in Siders und Chippis beraten. Die Kommission beurteilt es einstimmig als «kollektives Versagen», dass die schützenden Arbeiten im Rahmen der dritten Rhonekorrektion trotz öffentlicher Auflage im Jahr 2008 nie umgesetzt wurden; die Region gilt erst ab 2038 als gesichert. Staatsrat Franz Ruppen bestritt Teile der Schlussfolgerungen, stand aber zu seinen Entscheidungen und will die Arbeit fortsetzen, während der PUK-Präsident und linke Abgeordnete sich nicht überzeugt zeigten. Eine Gesamtrevision des Projekts wird im Januar erwartet.",
+      "sources": [
+        {
+          "name": "Le Temps: Franz Ruppen stellt sich dem Walliser Parlament zur Rhonekorrektion",
+          "url": "https://www.letemps.ch/de/schweiz/wallis/nach-den-hochwassern-in-siders-und-chippis-stellt-sich-franz-ruppen-dem-zorn-des-walliser-parlaments-zur-dritten-rhonekorrektion",
+          "published_at": "2026-12-16T19:45:00+01:00",
+          "updated_at": "2026-12-17T06:15:00+01:00"
+        },
+        {
+          "name": "SRF Regionaljournal: Dritte Rhonekorrektion sorgt für Unmut im Parlament",
+          "url": "https://www.srf.ch/audio/regionaljournal-bern-freiburg-wallis/dritte-rhonekorrektion-sorgt-fuer-unmut-im-parlament?id=AUDI20261216_NR_0021",
+          "published_at": "2026-12-16T17:30:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-17-morning/regionen-wallis-rhone-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: ein breiter Fluss in einem Bergtal mit Damm und Uferböschung, im Vordergrund ausgerollte Baupläne",
+        "caption": "Symbolbild zum Hochwasserschutz an der Rhone",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "gesellschaft-urteil-drogenring",
+      "section": "Gesellschaft",
+      "headline": "Fall «Presidente»: Hauptbeschuldigter zu zwölf Jahren Haft verurteilt",
+      "summary": "Das Bezirksgericht Lenzburg hat den 33-jährigen Hauptbeschuldigten im Aargauer Drogenhandelsfall «Presidente» zu zwölf Jahren Freiheitsstrafe und einem Landesverweis von zehn Jahren verurteilt. Er wurde unter anderem wegen Widerhandlungen gegen das Betäubungsmittelgesetz, qualifizierter Geldwäscherei, Urkundenfälschung und Verstössen gegen das Waffengesetz schuldig gesprochen, bei wenigen Freisprüchen. Die Staatsanwaltschaft hatte zwölf Jahre Haft und 15 Jahre Landesverweis beantragt, die Verteidigung fünf Jahre. Im Umfeld des lose organisierten Drogenrings wurden mehr als 30 Strafverfahren eröffnet; es handelt sich um ein erstinstanzliches Urteil.",
+      "sources": [
+        {
+          "name": "SRF: Fall «Presidente» – Drogenboss zu 12 Jahren Haft verurteilt",
+          "url": "https://www.srf.ch/news/schweiz/gerichtsprozess-lenzburg-ag-fall-presidente-drogenboss-zu-12-jahren-haft-verurteilt",
+          "published_at": "2026-12-16T18:14:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-17-morning/gesellschaft-urteil-drogenring-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: ein Richterhammer auf einem Gerichtspult neben Aktenstapeln und einer stilisierten Waage",
+        "caption": "Symbolbild zum Urteil im Drogenhandelsfall",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "verkehr-fahrpruefung-regeln",
+      "section": "Verkehr & Wetter",
+      "headline": "Neue Regeln auf dem Weg zum Führerausweis ab 2027",
+      "summary": "Ab 1. Januar 2027 müssen angehende Auto- und Motorradfahrerinnen und -fahrer den Verkehrskundeunterricht (VKU) vor der Theorieprüfung besuchen statt während der praktischen Ausbildung. Die Theorieprüfung umfasst neu 55 statt 50 Fragen, darunter auch Fragen zu VKU-Inhalten. Nothilfekurse werden künftig digital über die Plattform NoSe erfasst und direkt ans Strassenverkehrsamt übermittelt, Papierbestätigungen genügen nicht mehr. Fahrlehrpersonen und Kursanbieter kritisieren gegenüber «20 Minuten» die knappe Umsetzung durch das Bundesamt für Strassen und befürchten Mehrkosten für Lernende.",
+      "sources": [
+        {
+          "name": "20 Minuten: Neue Regeln für Fahrprüfung sorgen für Kritik",
+          "url": "https://www.20min.ch/story/fahrpruefung-fahrschulen-und-kursanbieter-kritisieren-chaos-bei-neuen-regeln-103686414",
+          "published_at": "2026-12-17T04:51:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-17-morning/verkehr-fahrpruefung-regeln-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: ein Lernfahrauto auf einer Landstrasse, im Vordergrund ein Prüfungsbogen mit Ankreuzfeldern und ein Erste-Hilfe-Koffer",
+        "caption": "Symbolbild zu den neuen Regeln für Neulenkende",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-national-league",
+      "section": "Sport",
+      "headline": "National League: ZSC verliert erneut, Langnau siegt 7:1 in Davos",
+      "summary": "Die ZSC Lions haben am Mittwoch in Genf nach einer 1:0-Führung verloren und damit die dritte Niederlage in Serie kassiert; Stürmer Denis Malgin erhielt nach einem Ellbogencheck einen Restausschluss. Verfolger Zug gewann 5:2 gegen Biel und Bern 2:1 gegen Lugano, womit beide näher an den Leader heranrückten. Die SCL Tigers siegten nach einem 0:1-Rückstand mit 7:1 in Davos, das den Anschluss an die Play-in-Plätze zu verlieren droht. Im Tabellenkeller gewann Kloten gegen Rapperswil-Jona nach Verlängerung, Ajoie in Ambri nach Penaltyschiessen.",
+      "sources": [
+        {
+          "name": "SRF Sport: Langnauer Festspiele in Davos – ZSC verliert erneut",
+          "url": "https://www.srf.ch/sport/eishockey/national-league/national-league-am-mitwoch-langnauer-festspiele-in-davos-zsc-verliert-erneut",
+          "published_at": "2026-12-17T00:34:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-17-morning/sport-national-league-1024-r01.jpg",
+        "alt": "KI-generiertes symbolisches Bild im Fotostil: ein Eishockey-Puck und eine Stockschaufel auf dem Eis einer leeren Halle, keine Aufnahme eines realen Spiels",
+        "caption": "Symbolbild zur Eishockey-Meisterschaft",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    }
+  ],
+  "handoff": {
+    "edition_id": "2026-12-17-morning",
+    "revision": 1,
+    "research_completed_at": "2026-12-17T06:54:18+01:00",
+    "ready_at": "2026-12-17T06:57:55+01:00",
+    "content_hash": "sha256:a5c9e35519e1a7eba61ab1b75e46234294bacf6453e91385342b0de61c908cab",
+    "image_rights": {
+      "politik-staendemehr-nationalrat": {
+        "rights": "ai_generated_own"
+      },
+      "politik-eu-kredite": {
+        "rights": "ai_generated_own"
+      },
+      "politik-zollstreit-telefonat": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-bacs-ki-angriffe": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-batterie-bonaduz": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-zh7-kontrollschild": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-zuerich-budget": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-duebendorf-brand": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-wallis-rhone": {
+        "rights": "ai_generated_own"
+      },
+      "gesellschaft-urteil-drogenring": {
+        "rights": "ai_generated_own"
+      },
+      "verkehr-fahrpruefung-regeln": {
+        "rights": "ai_generated_own"
+      },
+      "sport-national-league": {
+        "rights": "ai_generated_own"
+      }
+    },
+    "media": {
+      "politik-staendemehr-nationalrat": {
+        "path": "media/politik-staendemehr-nationalrat-1024-r01.jpg",
+        "sha256": "f043e4c792cab4b14d6a923544879373a719c3e8414d19387d19fa2ba1c0b959",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-17T06:57:55+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-17T06:54:53+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/5020a26c78839c02d9f766d7935f234d863af783c709d54fa8b141caf0b0d307.jpg",
+        "original_sha256": "5020a26c78839c02d9f766d7935f234d863af783c709d54fa8b141caf0b0d307",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. An abstract balance scale weighing a cluster of small stylized house shapes on one side against a single large ballot box on the other, a simplified semicircular parliament chamber in the background, slate blue, warm red and cream tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-eu-kredite": {
+        "path": "media/politik-eu-kredite-1024-r01.jpg",
+        "sha256": "699b84b42fb72a844b33efadb0df312bd0ecf5e661e09c584e86423a13a5ed26",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-17T06:57:55+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-17T06:54:53+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/7c1e425eefea484bfb15d4b1fd442fa83684b63ee864b88e2e3a82744bb57068.jpg",
+        "original_sha256": "7c1e425eefea484bfb15d4b1fd442fa83684b63ee864b88e2e3a82744bb57068",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. Stylized coins and banknote shapes flowing along a curved path toward a ring of abstract building and bridge icons representing infrastructure projects, deep blue and gold tones with soft grey. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-zollstreit-telefonat": {
+        "path": "media/politik-zollstreit-telefonat-1024-r01.jpg",
+        "sha256": "3af3c8c71b5ea15e47e32bc0ff186199e50de40e58497d77bcdaaa97d703c6e3",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-17T06:57:55+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-17T06:55:05+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/98d6b3cd8452eded6841945f1848178454729c364186371131a78120b2f22c48.jpg",
+        "original_sha256": "98d6b3cd8452eded6841945f1848178454729c364186371131a78120b2f22c48",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A vintage desk telephone with its receiver lifted on a government office desk beside a closed report folder, abstract silhouettes of shipping containers in the window behind, navy, ochre and warm grey tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-bacs-ki-angriffe": {
+        "path": "media/wirtschaft-bacs-ki-angriffe-1024-r01.jpg",
+        "sha256": "bc3e992acb149dff5699e7f9466024351ae6459c1b0b74a208af0b812125741c",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-17T06:57:55+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-17T06:55:04+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/21c342a1521347800e8dba4323b70cc8e881a0569f8da50fdc414de80472ef9d.jpg",
+        "original_sha256": "21c342a1521347800e8dba4323b70cc8e881a0569f8da50fdc414de80472ef9d",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A large shield in front of a network of server racks, small abstract robot-like agent icons approaching along glowing circuit lines, warning triangle shapes, dark teal, orange and white tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-batterie-bonaduz": {
+        "path": "media/wirtschaft-batterie-bonaduz-1024-r01.jpg",
+        "sha256": "de6ee4b8f2a472498d85b072ae645062b38141ad1ab0a70211db93101badec0d",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-17T06:57:55+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-17T06:55:20+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/da5c97dd49263dee9c024361e1d05b090c9d30d9a0492068d9c86bfd1b039fbe.jpg",
+        "original_sha256": "da5c97dd49263dee9c024361e1d05b090c9d30d9a0492068d9c86bfd1b039fbe",
+        "reused": false,
+        "style": "photo-like",
+        "prompt": "Photorealistic symbolic image, natural light, generic scene. A row of white industrial battery storage containers with cooling units standing on a gravel site in a wide alpine valley, snowy mountains in the background, overcast winter daylight, power line pylons in the distance. No people, no text, no letters, no numbers, no logos, no flags, no recognizable landmarks.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-zh7-kontrollschild": {
+        "path": "media/regionen-zh7-kontrollschild-1024-r01.jpg",
+        "sha256": "fd83a237497b9225854eb361830726588f1de3faedb1e4d21260fd14e9993921",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-17T06:57:55+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-17T06:55:18+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/de2d6634d2f94234de475662acb8bfe40c9fc187e0ec3e0d2a0cc0b33b7b181d.jpg",
+        "original_sha256": "de2d6634d2f94234de475662acb8bfe40c9fc187e0ec3e0d2a0cc0b33b7b181d",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A blank white vehicle licence plate shape placed on an auction podium with an auctioneer's gavel next to it and a rising bar of stylized coins, warm beige, deep blue and gold tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-zuerich-budget": {
+        "path": "media/regionen-zuerich-budget-1024-r01.jpg",
+        "sha256": "4740836dee60e1be808ed6c126f2f81fb303c131a3bd14ff2a0f19a78e33a418",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-17T06:57:55+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-17T06:55:34+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/96a1136e3a8697e422f03194c25c47dda26111bdccf2106fc4f87b227f54e045.jpg",
+        "original_sha256": "96a1136e3a8697e422f03194c25c47dda26111bdccf2106fc4f87b227f54e045",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. An open ledger book with a calculator and stacks of paper files on a council desk, abstract city rooftops and a church spire silhouette in soft shapes behind, muted blue, white and terracotta tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-duebendorf-brand": {
+        "path": "media/regionen-duebendorf-brand-1024-r01.jpg",
+        "sha256": "a9a5c34f6d7da44f23183028acdaa442f5608288bc3958f06e790e43d6792ec6",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-17T06:57:55+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-17T06:55:34+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/6efe2c6363a5466bee5b6c96613447638bba1dc0fbe930726ca67d33a93d2d5f.jpg",
+        "original_sha256": "6efe2c6363a5466bee5b6c96613447638bba1dc0fbe930726ca67d33a93d2d5f",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. An underground parking garage entrance at night with grey smoke drifting out, a stylized fire engine with blue light parked in front, apartment block silhouettes above, dark blue, grey and amber tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-wallis-rhone": {
+        "path": "media/regionen-wallis-rhone-1024-r01.jpg",
+        "sha256": "f531b521146cb1f6539937a7b96638562928f14823e5112c6c73f1116c44210c",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-17T06:57:55+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-17T06:55:45+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/717c70d92e9402e483b5a0d5241fe99d2cb1bc0a5589a5d0766f134a584e3a10.jpg",
+        "original_sha256": "717c70d92e9402e483b5a0d5241fe99d2cb1bc0a5589a5d0766f134a584e3a10",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A wide river running through a valley between steep mountains, a stylized flood protection dam and earth embankment along the riverbank, construction plans unrolled in the foreground, teal, olive green and sand tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "gesellschaft-urteil-drogenring": {
+        "path": "media/gesellschaft-urteil-drogenring-1024-r01.jpg",
+        "sha256": "c278da4e51cc3048d800df3c722af6bafe92fae21de6de04700f98ed263e70ea",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-17T06:57:55+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-17T06:55:46+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/d7df465c3dc8666345ade255a8a0cbf6c0fede5bcf2f841651047f3a4a577af3.jpg",
+        "original_sha256": "d7df465c3dc8666345ade255a8a0cbf6c0fede5bcf2f841651047f3a4a577af3",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A wooden judge's gavel on a courtroom bench next to a stack of legal files and an abstract set of scales of justice, muted burgundy, brown and cream tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "verkehr-fahrpruefung-regeln": {
+        "path": "media/verkehr-fahrpruefung-regeln-1024-r01.jpg",
+        "sha256": "06f415a4cada2aeeb41e8077446617889023589c83c58e84ad5d90f8f02c3597",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-17T06:57:55+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-17T06:55:57+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/91953d253eb6ac383cc421e03953f0cd729ceadaf1e12c07b9b199cb72a0e2c9.jpg",
+        "original_sha256": "91953d253eb6ac383cc421e03953f0cd729ceadaf1e12c07b9b199cb72a0e2c9",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A learner car with a blank L-style sign on the roof driving on a road toward a signpost, a clipboard with a multiple-choice test sheet with checkboxes and a first-aid kit icon in the foreground, light blue, green and white tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-national-league": {
+        "path": "media/sport-national-league-1024-r01.jpg",
+        "sha256": "7d3c53ff483335c7ca56b628b78a5e7a830df1940bfec2cbd8dcfd01dfc11f40",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-17T06:57:55+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-17T06:55:55+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/49badf35380a5f1b050bc3c20508acb0708805951235a1481e1a248f641f3159.jpg",
+        "original_sha256": "49badf35380a5f1b050bc3c20508acb0708805951235a1481e1a248f641f3159",
+        "reused": false,
+        "style": "photo-like",
+        "prompt": "Photorealistic symbolic image, natural light, generic scene. Close-up of a black ice hockey puck and the blade of a hockey stick on scratched white ice in an empty arena, shallow depth of field, cool arena lighting. No people, no text, no letters, no numbers, no logos, no flags, no recognizable landmarks.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      }
+    }
+  }
+}
