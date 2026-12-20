@@ -1,0 +1,615 @@
+{
+  "schema_version": "1.0",
+  "edition": "morning",
+  "published_at": "2026-12-20T07:00:09+01:00",
+  "language": "de-CH",
+  "publish": true,
+  "items": [
+    {
+      "id": "politik-ruestungsfonds-mwst",
+      "section": "Politik",
+      "headline": "Rüstungsfonds verabschiedet – Mehrwertsteuer-Erhöhung für die Armee scheitert im Nationalrat",
+      "summary": "Mit den Schlussabstimmungen am Freitag haben National- und Ständerat die Wintersession beendet und zehn Vorlagen verabschiedet, darunter das Gesetz über einen befristeten, verschuldungsfähigen Fonds für Sicherheit und Verteidigung (Nationalrat 127 zu 59, Ständerat 38 zu 4). Die dazugehörige Erhöhung der Mehrwertsteuer um 0,2 Prozentpunkte lehnte der Nationalrat dagegen mit 151 zu 44 Stimmen ab; SVP, FDP, SP und Grüne stimmten dagegen, Mitte und Grünliberale dafür. Laut VBS soll der Fonds über 18 Jahre zusätzlich rund 9 Milliarden Franken aus der Hälfte der jährlichen Finanzierungsüberschüsse erhalten, der Bundesrat muss innert eines Jahres eine Revision des Fondsgesetzes vorlegen. Das Gesetz untersteht dem fakultativen Referendum; kommt es zustande, wäre laut VBS eine Volksabstimmung im Juni 2027 möglich.",
+      "sources": [
+        {
+          "name": "Parlament.ch/Keystone-SDA: Parlament bringt zehn Vorlagen unter Dach und Fach",
+          "url": "https://www.parlament.ch/de/services/news/Seiten/2026/20261218095829598194158159026_bsd042.aspx",
+          "published_at": "2026-12-18T09:58:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "VBS: Fonds für Verteidigung und Sicherheit – ohne Mehrwertsteuererhöhung",
+          "url": "https://www.vbs.admin.ch/de/parlament-fonds-mwst",
+          "published_at": null,
+          "updated_at": null
+        },
+        {
+          "name": "Le Temps (deutsch): Die Finanzierung der Armee läuft nicht über die Mehrwertsteuer",
+          "url": "https://www.letemps.ch/de/schweiz/die-finanzierung-der-armee-lauft-nicht-uber-die-mehrwertsteuer",
+          "published_at": "2026-12-18T15:46:00+01:00",
+          "updated_at": "2026-12-18T16:44:00+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-20-morning/politik-ruestungsfonds-mwst-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: eine Abstimmungstafel mit grünen und roten Lichtern neben einem Sparschwein in Tresorform, einem Schild und einer durchgestrichenen Münze",
+        "caption": "Symbolbild zur Finanzierung des Rüstungsfonds",
+        "credit": "Front News",
+        "status": "ready"
+      },
+      "lead": true
+    },
+    {
+      "id": "politik-budliger-bundesanwaltschaft",
+      "section": "Politik",
+      "headline": "Zollstreit: Bundeskanzlei kontaktiert Bundesanwaltschaft wegen möglicher Amtsgeheimnisverletzung",
+      "summary": "Nach dem Bericht der Geschäftsprüfungskommission des Ständerats zu den US-Zollverhandlungen hat die Bundeskanzlei wegen einer möglichen Amtsgeheimnisverletzung durch Seco-Direktorin Helene Budliger Artieda die Bundesanwaltschaft kontaktiert. Die Bundesanwaltschaft bestätigte den Kontakt gegenüber Keystone-SDA, befasst sich laut SRF aber derzeit darüber hinaus nicht mit der Angelegenheit. Die GPK-S hatte kritisiert, dass Private des sogenannten «Team Switzerland» Zugang zu nicht öffentlichen Informationen über das Schweizer Angebot erhielten, und den Bundesrat aufgefordert, die Weitergabe zu untersuchen. Budliger hatte bereits angekündigt, das Seco Ende März 2027 zu verlassen; ob sie bis dahin im Amt bleibt, ist laut NZZ offen.",
+      "sources": [
+        {
+          "name": "SRF: Bundeskanzlei kontaktiert Bundesanwaltschaft wegen US-Zollstreit",
+          "url": "https://www.srf.ch/news/schweiz/amtsgeheimnisverletzung-bundeskanzlei-kontaktiert-bundesanwaltschaft-wegen-us-zollstreit",
+          "published_at": "2026-12-19T07:27:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "NZZ (Paywall möglich): Schweiz – die neuesten Meldungen, Eintrag zu Helene Budliger",
+          "url": "https://www.nzz.ch/schweiz/schweiz-die-neuesten-meldungen-ld.10096711",
+          "published_at": null,
+          "updated_at": "2026-12-19T10:00:00+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-20-morning/politik-budliger-bundesanwaltschaft-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: ein versiegelter Aktenordner mit Vorhängeschloss, dahinter eine Waage und ein Frachtcontainer",
+        "caption": "Symbolbild zur Untersuchung im Zollstreit",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "gesellschaft-kostenziele-gesundheit",
+      "section": "Gesellschaft",
+      "headline": "Bundesrat legt erstmals Kostenziele für die Grundversicherung fest",
+      "summary": "Der Bundesrat hat am Freitag erstmals Ziele für das Kostenwachstum in der obligatorischen Krankenpflegeversicherung festgelegt; sie gelten für die Jahre 2028 bis 2031. Er setzt damit den indirekten Gegenvorschlag zur Kostenbremse-Initiative um, die das Stimmvolk 2024 abgelehnt hatte. Neben einem Gesamtziel gibt es Werte für fünf Kostengruppen, für 2028 etwa 2,3 Prozent bei stationären und 4,6 Prozent bei ambulanten Spitalbehandlungen, womit die gewünschte Verlagerung in den ambulanten Bereich berücksichtigt wird. Abweichungen überwacht die Eidgenössische Kommission für das Kosten- und Qualitätsmonitoring, die auch kostendämpfende Massnahmen vorschlagen soll.",
+      "sources": [
+        {
+          "name": "Bundesrat: Gesundheitswesen – Bundesrat legt Kostenziele für 2028 bis 2031 fest",
+          "url": "https://www.admin.ch/de/newnsb/3Z-SGs2Rl9of",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-20-morning/gesellschaft-kostenziele-gesundheit-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: ein Stethoskop, das eine steigende Kurve über unterschiedlich hohen Säulen bildet, mit Spital- und Massstab-Symbolen",
+        "caption": "Symbolbild zu den Kostenzielen im Gesundheitswesen",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "politik-umwelt-pfas-verordnungen",
+      "section": "Politik",
+      "headline": "Bundesrat schränkt PFAS ein und passt sechs Umweltverordnungen an",
+      "summary": "Der Bundesrat hat am Freitag sechs Verordnungen im Umweltbereich revidiert. Neu gelten Beschränkungen für die langlebigen Chemikalien PFAS in Schaumlöschmitteln und Verpackungen, zudem regelt der Bund die Mitfinanzierung der Sanierung von Kinderspielplätzen und PFAS-belasteten Brand- und Löschübungsplätzen. Die revidierte Abfallverordnung setzt die vom Parlament beschlossene Lockerung des Monopols auf Siedlungsabfällen um, und die Gewässerschutzverordnung soll die Nutzung der Geothermie erleichtern. Die meisten Änderungen treten am 1. Februar 2027 in Kraft.",
+      "sources": [
+        {
+          "name": "Bundesrat: Umwelt – Bundesrat beschliesst neue Regelungen in mehreren Bereichen",
+          "url": "https://www.admin.ch/de/newnsb/928Yg0gmYhHW",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-20-morning/politik-umwelt-pfas-verordnungen-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: Wassertropfen über einem Bach, ein Recycling-Symbol und ein durchgestrichener Löschschaumbehälter in grüner Landschaft",
+        "caption": "Symbolbild zu den neuen Umweltregeln",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wirtschaft-swiss-piloten-gav",
+      "section": "Wirtschaft",
+      "headline": "GAV-Streit zwischen Swiss und Piloten verschärft sich vor dem vertragslosen Zustand",
+      "summary": "Die Pilotengewerkschaft Aeropers und die Swiss haben sich nicht auf einen neuen Gesamtarbeitsvertrag geeinigt; der geltende GAV läuft Ende Jahr aus, womit ab 1. Januar 2027 die Friedenspflicht entfällt. Aeropers verlangt unter anderem eine Lohnerhöhung von 1200 Franken pro Monat und besser planbare Einsätze; Arbeitskampfmassnahmen schliesst sie als letztes Mittel nicht aus. Die Swiss bezeichnet die Darstellung als unvollständig, beziffert die durchschnittliche Gesamtvergütung auf 240'000 Franken und warnt, die Forderungen würden rund 400 zusätzliche Vollzeitstellen im Cockpit erfordern. Neue Verhandlungstermine sind laut Aeropers nicht vereinbart.",
+      "sources": [
+        {
+          "name": "Swissinfo/Keystone-SDA: GAV-Streit zwischen Swiss und Piloten verschärft sich",
+          "url": "https://www.swissinfo.ch/ger/gav-streit-zwischen-swiss-und-piloten-versch%c3%a4rft-sich/92567673",
+          "published_at": "2026-12-18T18:55:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Swiss Newsroom: GAV-Verhandlungen – Swiss fordert von Aeropers vollständige Fakten",
+          "url": "https://newsroom.swiss.com/gav-verhandlungen-swiss-fordert-von-aeropers-vollstaendige-fakten-und-umsetzbare-loesungen/",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-20-morning/wirtschaft-swiss-piloten-gav-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: ein Passagierflugzeug am Gate neben einem leeren Verhandlungstisch mit zwei Stühlen und einem Vertrag",
+        "caption": "Symbolbild zum Arbeitskonflikt bei der Swiss",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-spital-wetzikon",
+      "section": "Zürich & Regionen",
+      "headline": "Spital Wetzikon bleibt offen – Swiss Medical Network führt Betrieb im Auftrag des Konkursamts",
+      "summary": "Das Konkursamt hat mit Swiss Medical Network und der Immobilienfirma Infracore einen Vertrag zur Fortführung des Spitals Wetzikon abgeschlossen. Ab Montag, 21. Dezember, führt Swiss Medical Network das Spital mit den bisherigen Teams und rund 900 Mitarbeitenden weiter; die Aufsicht bleibt beim Konkursamt, das wirtschaftliche Risiko tragen die beiden Firmen. Diese bieten 70 Millionen Franken für Liegenschaften und Betrieb und wollen eine Anzahlung von 15 Millionen leisten. Über den Verkauf entscheiden die Gläubiger laut 20 Minuten voraussichtlich Anfang Februar 2027.",
+      "sources": [
+        {
+          "name": "20 Minuten: Spital Wetzikon – Swiss Medical Network führt Betrieb ab 21. Dezember weiter",
+          "url": "https://www.20min.ch/story/swiss-medical-uebernimmt-betrieb-gesichert-spital-wetzikon-bleibt-trotz-konkurs-offen-103688349",
+          "published_at": "2026-12-19T16:45:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Kanton Zürich: Spital Wetzikon – Konkursamt lässt Betrieb weiterführen",
+          "url": "https://www.zh.ch/de/news-uebersicht/medienmitteilungen/2026/12/spital-wetzikon-konkursamt-laesst-betrieb-weiterfuehren.html",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-20-morning/regionen-spital-wetzikon-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: ein generisches Regionalspital in grüner Hügellandschaft, darüber ein symbolischer Schlüssel, der übergeben wird",
+        "caption": "Symbolbild zur Weiterführung des Spitals Wetzikon",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wetter-skigebiete-neuschnee",
+      "section": "Verkehr & Wetter",
+      "headline": "99 Skigebiete offen – bis Montag bis zu 40 Zentimeter Neuschnee erwartet",
+      "summary": "An diesem Wochenende sind in der Schweiz 99 von 183 Skigebieten geöffnet, rund 70 davon starten laut der Plattform SkiNow bis Sonntag in die Saison, die meisten im Wallis und in Graubünden. Laut Meteoschweiz fiel in den letzten 48 Stunden südlich der Alpen am meisten Schnee, etwa 45 Zentimeter in San Bernardino. Bis Montag werden die stärksten Schneefälle in den Waadtländer und Freiburger Voralpen erwartet, mit über 40 Zentimetern etwa am Moléson und bei den Rochers-de-Naye. Über 70 Gebiete rechnen mit mindestens zehn Zentimetern Neuschnee.",
+      "sources": [
+        {
+          "name": "Nau.ch/Keystone-SDA: Rund 70 Skigebiete sind am Wochenende in die Saison gestartet",
+          "url": "https://www.nau.ch/news/schweiz/rund-70-skigebiete-sind-am-wochenende-in-die-saison-gestartet-67217682",
+          "published_at": "2026-12-19T16:29:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Watson: Rund 70 Skigebiete sind am Wochenende in die Saison gestartet",
+          "url": "https://www.watson.ch/schweiz/winter/546599123-rund-70-skigebiete-sind-am-wochenende-in-die-saison-gestartet",
+          "published_at": "2026-12-19T16:21:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-20-morning/wetter-skigebiete-neuschnee-1024-r01.jpg",
+        "alt": "KI-generiertes fotorealistisches Symbolbild: eine leere, frisch präparierte Skipiste im Schneefall mit verschneiten Tannen und einem Sessellift im Hintergrund",
+        "caption": "Symbolbild zum Saisonstart in den Skigebieten",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "verkehr-a1-wasserstoff-lkw",
+      "section": "Verkehr & Wetter",
+      "headline": "Wasserstoff-Lastwagen brennt auf der A1 – Autobahn stundenlang gesperrt",
+      "summary": "Auf der A1 zwischen Avenches VD und Payerne VD ist am Samstagmorgen ein wasserstoffbetriebener Lastwagen in Brand geraten; der 33-jährige Chauffeur konnte das Fahrzeug unverletzt verlassen. Aus Sicherheitsgründen wurde die Autobahn in beiden Richtungen gesperrt, der Verkehr zwischen Bern und Lausanne wurde über die A12 umgeleitet. Die Fahrtrichtung Bern war gegen 9 Uhr wieder offen, am Samstagmittag auch die Gegenrichtung. Die Behörden gehen von einer technischen Ursache aus, eine Untersuchung soll diese klären.",
+      "sources": [
+        {
+          "name": "Kantonspolizei Freiburg: Lastwagen auf der A1 zwischen Avenches und Payerne in Brand",
+          "url": "https://www.fr.ch/de/sjsd/pol/news/lastwagen-auf-der-a1-zwischen-avenches-und-payerne-in-brand",
+          "published_at": null,
+          "updated_at": null
+        },
+        {
+          "name": "Swissinfo/Keystone-SDA: A1 nach Brand eines mit Wasserstoff betriebenen LKW wieder offen",
+          "url": "https://www.swissinfo.ch/ger/a1-nach-brand-eines-mit-wasserstoff-betriebenen-lkw-wieder-offen/92571946",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-20-morning/verkehr-a1-wasserstoff-lkw-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: ein Lastwagen auf einer gesperrten Autobahn mit Warndreieck, Leitkegeln und einem Wasserstoff-Molekül-Symbol",
+        "caption": "Symbolbild zur Sperrung der A1",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "politik-raumfahrtgesetz",
+      "section": "Politik",
+      "headline": "Erstes Schweizer Raumfahrtgesetz in der Schlussabstimmung einstimmig angenommen",
+      "summary": "Das Parlament hat am Freitag das erste Schweizer Raumfahrtgesetz in der Schlussabstimmung ohne Gegenstimme verabschiedet, mit 194 zu 0 Stimmen im Nationalrat und 44 zu 0 im Ständerat. Das Gesetz gibt den rund 250 Schweizer Akteuren in der Raumfahrt einen Rechtsrahmen und regelt unter anderem den Betrieb von Schweizer Satelliten im Weltraum. Ebenfalls einstimmig angenommen wurden etwa eine Sonderregelung, wonach für Iranerinnen und Iraner in der Schweiz künftig Schweizer statt iranisches Personen-, Familien- und Erbrecht gilt. Die Vorlagen unterstehen dem fakultativen Referendum.",
+      "sources": [
+        {
+          "name": "Parlament.ch/Keystone-SDA: Parlament bringt zehn Vorlagen unter Dach und Fach",
+          "url": "https://www.parlament.ch/de/services/news/Seiten/2026/20261218095829598194158159026_bsd042.aspx",
+          "published_at": "2026-12-18T09:58:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Parlament.ch/Keystone-SDA: Parlament winkt erstes Schweizer Raumfahrtgesetz durch",
+          "url": "https://www.parlament.ch/de/services/news/Seiten/2026/20261203095720813194158159026_bsd068.aspx",
+          "published_at": "2026-12-03T09:57:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-20-morning/politik-raumfahrtgesetz-1024-r01.jpg",
+        "alt": "KI-generiertes fotorealistisches Symbolbild: ein generischer Forschungssatellit mit Solarpanels in der Erdumlaufbahn über dem blauen Horizont",
+        "caption": "Symbolbild zum Raumfahrtgesetz",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-groeden-absagen",
+      "section": "Sport",
+      "headline": "Gröden: Nach dem Super-G fällt auch die zweite Abfahrt dem Wetter zum Opfer",
+      "summary": "Beim Männer-Weltcup in Gröden konnte nach dem Super-G vom Freitag auch die für Samstag geplante zweite Abfahrt auf der Saslong nicht stattfinden. Nach mehreren Startverschiebungen sagte die Rennjury das Rennen wegen Nebels im oberen Streckenteil und einer zu weichen Piste ab, am Freitag hatten anhaltender Schneefall, dichter Nebel und warme Temperaturen den Super-G verhindert. Damit bleibt es in Gröden bei der ersten Abfahrt vom Donnerstag. Am Sonntag folgt in Alta Badia der Riesenslalom, am Montag erstmals ein Slalom unter Flutlicht.",
+      "sources": [
+        {
+          "name": "SRF Sport: Nach dem Super-G kann auch die zweite Abfahrt nicht stattfinden",
+          "url": "https://www.srf.ch/sport/ski-alpin/weltcup-maenner/weltcup-der-maenner-in-groeden-nach-dem-super-g-kann-auch-die-zweite-abfahrt-nicht-stattfinden",
+          "published_at": null,
+          "updated_at": null
+        },
+        {
+          "name": "ORF Sport: Auch Herren-Abfahrt in Gröden abgesagt",
+          "url": "https://sport.orf.at/stories/3166467/",
+          "published_at": "2026-12-19T13:04:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-20-morning/sport-groeden-absagen-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: eine steile Rennpiste mit leerem Starttor und Absperrungen, die im Nebel und Schneefall verschwindet",
+        "caption": "Symbolbild zu den Rennabsagen in Gröden",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-national-league-zsc",
+      "section": "Sport",
+      "headline": "ZSC Lions verspielen in Ambri 5:2-Führung und verlieren zum fünften Mal in Folge",
+      "summary": "Leader ZSC Lions hat am Samstag in der National League beim HC Ambri-Piotta 5:6 nach Verlängerung verloren. Die Zürcher führten bis drei Minuten vor Schluss mit 5:2, kassierten dann innerhalb von 120 Sekunden drei Gegentore, jeweils gegen ein Ambri ohne Torhüter, und unterlagen schliesslich in der Verlängerung. Es ist die fünfte Niederlage der ZSC Lions in Folge. Zug gewann gegen die SCL Tigers 4:2, wobei Raphael Diaz sein 1000. Spiel bestritt, Bern schlug Ajoie 5:3 und bleibt in Reichweite der Tabellenspitze.",
+      "sources": [
+        {
+          "name": "SRF Sport: Zug stoppt die Tigers – ZSC gibt 5:2-Vorsprung preis",
+          "url": "https://www.srf.ch/sport/eishockey/national-league/national-league-am-samstag-zug-stoppt-die-tigers-zsc-gibt-5-2-vorsprung-preis",
+          "published_at": null,
+          "updated_at": null
+        },
+        {
+          "name": "Nau.ch: ZSC Lions verspielen in Ambri 5:2-Führung",
+          "url": "https://www.nau.ch/sport/eishockey/zsc-lions-verspielen-in-ambri-52-fuhrung-67217492",
+          "published_at": "2026-12-19T23:21:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-20-morning/sport-national-league-zsc-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: ein Eishockeyfeld von oben mit leerem Tor, mehreren Pucks und einem Stock auf dem Eis",
+        "caption": "Symbolbild zur National League",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "gesellschaft-fischadler-flugzeug",
+      "section": "Gesellschaft",
+      "headline": "Erster Schweizer Fischadler seit 1914 reist per Flugzeug ins Winterquartier",
+      "summary": "Im Frühling hat in der Schweiz erstmals seit 1914 wieder ein Fischadlerpaar gebrütet, Ende Mai schlüpften drei Küken. Eines davon, das Weibchen Somone, wurde Ende August entkräftet in der Drei-Seen-Region gefunden und erlitt in einer Pflegestation in Utzenstorf BE zwei Flügelbrüche, womit es den Vogelzug verpasste. Da eine Überwinterung in Gefangenschaft nicht infrage kam, wurde der Vogel am Dienstag via Brüssel nach Senegal geflogen und am Mittwoch in einem Naturschutzgebiet südlich von Dakar freigelassen. Seine beiden Geschwister waren bereits Ende August auf natürlichem Weg nach Afrika aufgebrochen.",
+      "sources": [
+        {
+          "name": "SRF: Fischadler verpasst Abflug gen Süden – und reist im Flugzeug nach Afrika",
+          "url": "https://www.srf.ch/news/schweiz/nachwuchs-nach-ueber-100-jahren-fischadler-verpasst-abflug-gen-sueden-und-reist-im-flugzeug-nach",
+          "published_at": "2026-12-19T09:55:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Swissinfo/Keystone-SDA: Erster Schweizer Fischadler seit 1914 reist im Flugzeug nach Afrika",
+          "url": "https://www.swissinfo.ch/ger/erster-schweizer-fischadler-seit-1914-reist-im-flugzeug-nach-afrika/92570976",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-20-morning/gesellschaft-fischadler-flugzeug-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: ein Fischadler mit ausgebreiteten Flügeln über einem Passagierflugzeug, darunter eine Landschaft von Europa bis zur afrikanischen Küste",
+        "caption": "Symbolbild zur Reise des Fischadlers",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    }
+  ],
+  "handoff": {
+    "edition_id": "2026-12-20-morning",
+    "revision": 1,
+    "research_completed_at": "2026-12-20T07:00:01+01:00",
+    "ready_at": "2026-12-20T07:00:09+01:00",
+    "content_hash": "sha256:3511b455841c086bb3ed777943046152a802b15e1a2d7815f50de458530aec05",
+    "image_rights": {
+      "politik-ruestungsfonds-mwst": {
+        "rights": "ai_generated_own"
+      },
+      "politik-budliger-bundesanwaltschaft": {
+        "rights": "ai_generated_own"
+      },
+      "gesellschaft-kostenziele-gesundheit": {
+        "rights": "ai_generated_own"
+      },
+      "politik-umwelt-pfas-verordnungen": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-swiss-piloten-gav": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-spital-wetzikon": {
+        "rights": "ai_generated_own"
+      },
+      "wetter-skigebiete-neuschnee": {
+        "rights": "ai_generated_own"
+      },
+      "verkehr-a1-wasserstoff-lkw": {
+        "rights": "ai_generated_own"
+      },
+      "politik-raumfahrtgesetz": {
+        "rights": "ai_generated_own"
+      },
+      "sport-groeden-absagen": {
+        "rights": "ai_generated_own"
+      },
+      "sport-national-league-zsc": {
+        "rights": "ai_generated_own"
+      },
+      "gesellschaft-fischadler-flugzeug": {
+        "rights": "ai_generated_own"
+      }
+    },
+    "media": {
+      "politik-ruestungsfonds-mwst": {
+        "path": "media/politik-ruestungsfonds-mwst-1024-r01.jpg",
+        "sha256": "36e6ded745112e7b761c1293bfda6c1c43dbbd1ae7c1da4406e9c549c6bace74",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-20T07:00:09+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-20T06:58:33+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/eb369d3e357f2d219be09e555371ae963b7fc6a8fd6b18f7c182f8aabdf7ce2f.jpg",
+        "original_sha256": "eb369d3e357f2d219be09e555371ae963b7fc6a8fd6b18f7c182f8aabdf7ce2f",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A stylized parliament voting board made of abstract green and red lights next to a large piggy bank shaped like a safe, a shield symbol and a crossed-out percentage coin, navy, olive and red tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-budliger-bundesanwaltschaft": {
+        "path": "media/politik-budliger-bundesanwaltschaft-1024-r01.jpg",
+        "sha256": "ec8ddf8022e018671c21aad71b29292f17d577b0055749584facf2f1bfff7911",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-20T07:00:09+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-20T06:58:30+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/712390da7a029672fd68f94a477a51ff750a0b8d4117b3b64eab0c44f33b8e5d.jpg",
+        "original_sha256": "712390da7a029672fd68f94a477a51ff750a0b8d4117b3b64eab0c44f33b8e5d",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A closed folder with a seal and a padlock on a desk, an abstract scale of justice in the background, a shipping container and a trade arrow silhouette faintly behind, dark blue, grey and gold tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "gesellschaft-kostenziele-gesundheit": {
+        "path": "media/gesellschaft-kostenziele-gesundheit-1024-r01.jpg",
+        "sha256": "831e2cd555ee1f0b00f5b27e4b17009e665fe16197f363cbed86e0453ec75b11",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-20T07:00:09+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-20T06:58:32+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/bc8898dbfc63765db2ea8daf242fc415b15ee74ae65b650aaed59c4c88a996ca.jpg",
+        "original_sha256": "bc8898dbfc63765db2ea8daf242fc415b15ee74ae65b650aaed59c4c88a996ca",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A stethoscope forming a gently rising curve over abstract bar columns of different heights, small hospital and pill icons, a measuring ruler at the side, teal, white and coral tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-umwelt-pfas-verordnungen": {
+        "path": "media/politik-umwelt-pfas-verordnungen-1024-r01.jpg",
+        "sha256": "6a867365a1289d9c021c0d9616d1464de6564990dd12e719937f3d15032b42ef",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-20T07:00:09+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-20T06:58:31+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/6616ffd3947ce6d0f8f96b25a3868cc0ad02789c8e828b324965ce1578113006.jpg",
+        "original_sha256": "6616ffd3947ce6d0f8f96b25a3868cc0ad02789c8e828b324965ce1578113006",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. Clear water droplets falling into a stream next to a recycling loop of arrows and a fire-extinguishing foam canister crossed out, green hills and a forest floor, blue, green and sand tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-swiss-piloten-gav": {
+        "path": "media/wirtschaft-swiss-piloten-gav-1024-r01.jpg",
+        "sha256": "2fc3274103b2cd5c4b6b2d40b71ac1bf7e9ae1f07e108f0db3e810b995a374c0",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-20T07:00:09+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-20T06:58:33+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/d79af32d71361a14201cb4ab2a1c1b8b61828a8c6f9e5cca5070303e56a21206.jpg",
+        "original_sha256": "d79af32d71361a14201cb4ab2a1c1b8b61828a8c6f9e5cca5070303e56a21206",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. An abstract passenger jet parked at a gate next to an empty negotiation table with two chairs facing each other and a paper contract between them, evening sky, navy, red-brown and cream tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-spital-wetzikon": {
+        "path": "media/regionen-spital-wetzikon-1024-r01.jpg",
+        "sha256": "7b2fe902629f4093010b3f986242c0138dde598e3bfa69e2e34748085aaea6c3",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-20T07:00:09+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-20T06:58:46+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/e4b65a4fa6060fb414f4ff2aaa02da9087836f34c04acae217f74e79eb6b7c2f.jpg",
+        "original_sha256": "e4b65a4fa6060fb414f4ff2aaa02da9087836f34c04acae217f74e79eb6b7c2f",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A generic modern regional hospital building with lit windows in a green hilly landscape, a key being handed over as a large symbolic icon above it, soft blue, white and green tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wetter-skigebiete-neuschnee": {
+        "path": "media/wetter-skigebiete-neuschnee-1024-r01.jpg",
+        "sha256": "0b1bf8d06ea065e2d7a2fb6c77767050518f63df2e13ed3853739aaca46af7e9",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-20T07:00:09+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-20T06:58:46+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/320b9b4f5227a33b3f3d140683dd6c079c3c763006e2a51bd9e95509e9bab668.jpg",
+        "original_sha256": "320b9b4f5227a33b3f3d140683dd6c079c3c763006e2a51bd9e95509e9bab668",
+        "reused": false,
+        "style": "photo-like",
+        "prompt": "Realistic photo-like image, natural light, high detail, symbolic generic scene. A freshly groomed empty ski slope in the Alps under heavy new snowfall, snow-covered fir trees along the piste, a generic chairlift fading into the falling snow, soft grey winter light. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "verkehr-a1-wasserstoff-lkw": {
+        "path": "media/verkehr-a1-wasserstoff-lkw-1024-r01.jpg",
+        "sha256": "7d618ae7080ccb803d50c3cd08816da3d95a348ac1a5a272210dada0b9b17c54",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-20T07:00:09+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-20T06:58:45+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/40777d6351f4d5e754cd6912cd5e37ac906ae4d87b707d2290f159f26249c1f1.jpg",
+        "original_sha256": "40777d6351f4d5e754cd6912cd5e37ac906ae4d87b707d2290f159f26249c1f1",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A generic truck silhouette on an empty motorway with a small hydrogen molecule symbol, a warning triangle and traffic cones blocking both lanes, early morning light, grey, orange and blue tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-raumfahrtgesetz": {
+        "path": "media/politik-raumfahrtgesetz-1024-r01.jpg",
+        "sha256": "d2b65a50a5c927a3706650df35efefc4d2e2ccf9416da2ef9b5afb20805cdf1f",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-20T07:00:09+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-20T06:58:28+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/f03a761952ee29b73aeef8a9937bcba6f98264d7e3326fd8febddfea310b6bdd.jpg",
+        "original_sha256": "f03a761952ee29b73aeef8a9937bcba6f98264d7e3326fd8febddfea310b6bdd",
+        "reused": false,
+        "style": "photo-like",
+        "prompt": "Realistic photo-like image, natural light, high detail, symbolic generic scene. A small generic research satellite with solar panels orbiting above the Earth, the curved blue horizon of the planet and thin atmosphere glowing, black space with stars, no markings on the satellite. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-groeden-absagen": {
+        "path": "media/sport-groeden-absagen-1024-r01.jpg",
+        "sha256": "3e80603debe0087e71b95b9d7f993c6a49f479e54b5f41d2fc0b40cb859a6c0c",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-20T07:00:09+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-20T06:58:48+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/e951288b248c68ad967bc5b648b7c4c8f27a8cc4f8e39505745fd6693283e160.jpg",
+        "original_sha256": "e951288b248c68ad967bc5b648b7c4c8f27a8cc4f8e39505745fd6693283e160",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A steep ski race course disappearing into thick fog and falling snow, an empty start gate and race fences, small snowflake and cloud icons, white, pale blue and grey tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-national-league-zsc": {
+        "path": "media/sport-national-league-zsc-1024-r01.jpg",
+        "sha256": "0be01b9f1d5352fb112e97e00d3ffcefd4644515bf11da2a9a2c8b45716daf08",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-20T07:00:09+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-20T06:58:47+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/a5f44b539f5555e1d6d7261523fc17f8179cde77c12a81502c726566727ac243.jpg",
+        "original_sha256": "a5f44b539f5555e1d6d7261523fc17f8179cde77c12a81502c726566727ac243",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. An ice hockey rink seen from above with an empty goal at one end, several pucks sliding toward it, a hockey stick lying on the ice and an abstract scoreboard without numbers, white, blue and red tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "gesellschaft-fischadler-flugzeug": {
+        "path": "media/gesellschaft-fischadler-flugzeug-1024-r01.jpg",
+        "sha256": "7a37ce6b0cd2e9390009d23f49698486111a9f8e42321f99a7f89742d383bd28",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-20T07:00:09+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-20T06:58:47+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/a101373fbd7af548ad3547c3c6878bf165279ce1ce5afdf6032a9de1f8aba42f.jpg",
+        "original_sha256": "a101373fbd7af548ad3547c3c6878bf165279ce1ce5afdf6032a9de1f8aba42f",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A stylized osprey with spread wings flying above a passenger airplane over a map-like landscape that turns from green European lakes to a warm African coastline, sky blue, brown and sand tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      }
+    }
+  }
+}
