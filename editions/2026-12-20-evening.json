@@ -1,0 +1,565 @@
+{
+  "schema_version": "1.0",
+  "edition": "evening",
+  "published_at": "2026-12-20T18:27:54+01:00",
+  "language": "de-CH",
+  "publish": true,
+  "items": [
+    {
+      "id": "politik-amaudruz-svp",
+      "section": "Politik",
+      "headline": "Nach der Bundesratswahl: Céline Amaudruz erhebt Vorwürfe gegen die SVP-Spitze",
+      "summary": "Die Genfer SVP-Nationalrätin Céline Amaudruz wirft der Parteiführung vor, sie habe Thomas Aeschi zur Wahl in den Bundesrat verhelfen und andere Kandidaturen gezielt verhindern wollen. Das sagte sie in einem Interview mit der «SonntagsZeitung» und «Le Matin Dimanche»; auch die Kandidatur des Berner Regierungsrats Pierre Alain Schnegg habe aus ihrer Sicht darauf abgezielt, sie aus dem Rennen zu nehmen. Kritik äusserte sie an einer Aussage von alt Bundesrat Christoph Blocher, wonach Schnegg nach einer Wahl als Sprengkandidat wieder aufgenommen würde; sie selbst habe sich schriftlich verpflichtet, eine wilde Wahl nicht anzunehmen. Einen Parteiaustritt schliesst Amaudruz aus, offen liess sie, ob sie Vizepräsidentin bleibt und 2027 erneut kandidiert; eine Stellungnahme der Parteispitze zu den Vorwürfen lag in den gesichteten Berichten nicht vor.",
+      "sources": [
+        {
+          "name": "SRF: Amaudruz wirft SVP gezielte Verhinderung ihrer Kandidatur vor",
+          "url": "https://www.srf.ch/news/schweiz/nach-der-bundesratswahl-amaudruz-wirft-svp-gezielte-verhinderung-ihrer-kandidatur-vor",
+          "published_at": "2026-12-20T04:57:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "swissinfo.ch/Keystone-SDA: Amaudruz wirft SVP gezielte Verhinderung ihrer Kandidatur vor",
+          "url": "https://www.swissinfo.ch/ger/amaudruz-wirft-svp-gezielte-verhinderung-ihrer-kandidatur-vor/92573118",
+          "published_at": "2026-12-20T02:30:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-20-evening/politik-amaudruz-svp-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: ein Schachbrett mit mehreren Bauernfiguren, eine davon abseits am Rand, daneben eine Urne und ein Klemmbrett",
+        "caption": "Symbolbild zum Streit in der SVP nach der Bundesratswahl",
+        "credit": "Front News",
+        "status": "ready"
+      },
+      "lead": true
+    },
+    {
+      "id": "politik-botschafter-belarus",
+      "section": "Politik",
+      "headline": "Schweizer Botschafter stösst mit Lukaschenko an – EDA verteidigt Auftritt",
+      "summary": "Der neue Schweizer Botschafter in Belarus, Stefan Estermann, hat Machthaber Alexander Lukaschenko in Minsk sein Beglaubigungsschreiben überreicht und dabei laut «SonntagsBlick» mit Sekt angestossen. Gemäss dem Bericht lobte er Lukaschenkos «klare Haltung zum Frieden in Europa»; das belarussische Staatsfernsehen zeigte den Empfang. Die Menschenrechtsorganisation Libereco bezeichnete den Auftritt als «zynisch, instinktlos und falsch» und verwies auf rund 900 politische Gefangene. Das EDA erklärte, die Schweiz anerkenne Staaten, nicht Regierungen, und die Übergabe sei ein protokollarischer Akt, der offizielle Kommunikationskanäle offenhalte; die Schweiz hat seit 2006 Sanktionen gegen Belarus in Kraft.",
+      "sources": [
+        {
+          "name": "20 Minuten: Schweizer Botschafter stösst mit Lukaschenko an – Kritik folgt",
+          "url": "https://www.20min.ch/story/belarus-schweizer-botschafter-prostet-lukaschenko-zu-103688571",
+          "published_at": "2026-12-20T07:45:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Blick: Schweizer Belarus-Botschafter trinkt Cüpli mit Lukaschenko",
+          "url": "https://www.blick.ch/schweiz/schweizer-belarus-botschafter-trinkt-cuepli-mit-lukaschenko/nb3f4hg",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-20-evening/politik-botschafter-belarus-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: zwei erhobene Sektgläser über einem Schreibtisch mit versiegeltem Brief, im Hintergrund ein stilisierter Globus",
+        "caption": "Symbolbild zur Akkreditierung des Botschafters in Minsk",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-wallis-cyberangriff",
+      "section": "Zürich & Regionen",
+      "headline": "Cyberangriff im Wallis: Daten von Tausenden Staatsangestellten entwendet",
+      "summary": "Bei einem Cyberangriff auf den Zentralverband der Magistraten, der Lehrerschaft und des Personals des Staates Wallis (ZMLP) sind Personendaten von Tausenden Angestellten des Kantons gestohlen worden. Laut den Angreifern, die das Archiv im Darknet verbreiteten, wurden fast 20'000 E-Mail-Adressen erbeutet, darunter über 10'000 berufliche; Bankdaten oder Passwörter sind laut Verband nicht betroffen. Der Angriff vom 9. Dezember traf auch weitere Organisationen, darunter die Gemeinde Liddes und den Tunnel am Grossen St. Bernhard. Der ZMLP und die Gemeinde Liddes haben Strafanzeige eingereicht, die Polizei ermittelt.",
+      "sources": [
+        {
+          "name": "swissinfo.ch/Keystone-SDA: Cyberattacke im Wallis – fast 20'000 E-Mail-Adressen gestohlen",
+          "url": "https://www.swissinfo.ch/ger/cyberattacke-im-wallis%3a-fast-20%27000-e-mail-adressen-gestohlen/92573857",
+          "published_at": "2026-12-20T10:21:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Le Temps (deutsch): Daten von Tausenden Walliser Staatsangestellten gestohlen",
+          "url": "https://www.letemps.ch/de/schweiz/wallis/daten-von-tausenden-walliser-staatsangestellten-bei-cyberangriff-gestohlen",
+          "published_at": "2026-12-20T10:01:00+01:00",
+          "updated_at": "2026-12-20T16:42:00+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-20-evening/regionen-wallis-cyberangriff-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: ein Laptop mit geöffnetem Schloss, aus dem Briefumschläge fliegen, daneben ein gesprungener Schild vor Bergsilhouetten",
+        "caption": "Symbolbild zum Datendiebstahl im Wallis",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-basel-festnahme",
+      "section": "Zürich & Regionen",
+      "headline": "Basel: Tatverdächtiger nach Tötungsdelikt festgenommen",
+      "summary": "Nach dem Fund eines toten 67-jährigen Mannes in einer Wohnung an der Schwörstadterstrasse in Basel hat die Kantonspolizei am Samstagabend einen 59-jährigen Schweizer festgenommen. Er wird laut Staatsanwaltschaft Basel-Stadt dringend verdächtigt, den Mann in dessen Wohnung getötet zu haben; die Tat ereignete sich nach bisherigem Ermittlungsstand bereits am vergangenen Montagabend. Die Leiche war am Freitag entdeckt worden, nachdem eine Bekannte des Opfers die Polizei alarmiert hatte. Hintergründe und Hergang sind unklar, die Staatsanwaltschaft beantragt Untersuchungshaft und sucht Zeugen.",
+      "sources": [
+        {
+          "name": "Kanton Basel-Stadt (Staatsanwaltschaft): Festnahme nach Tötungsdelikt",
+          "url": "https://www.bs.ch/medienmitteilungen/2026-festnahme-nach-toetungsdelikt",
+          "published_at": "2026-12-20T15:34:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "20 Minuten: Mann (67) tot in Wohnung entdeckt – Schweizer (59) festgenommen",
+          "url": "https://www.20min.ch/story/basel-mann-67-tot-in-wohnung-entdeckt-schweizer-59-festgenommen-103688853",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-20-evening/regionen-basel-festnahme-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: Absperrband vor dem Eingang eines generischen Mehrfamilienhauses in der Dämmerung, daneben ein blaues Warnlicht und eine Lupe",
+        "caption": "Symbolbild zu den Ermittlungen in Basel",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-coupe-de-noel",
+      "section": "Zürich & Regionen",
+      "headline": "Coupe de Noël in Genf mit Teilnehmerrekord",
+      "summary": "An der 88. Coupe de Noël im Genfer Seebecken haben an diesem Wochenende rund 4500 Schwimmerinnen und Schwimmer teilgenommen, so viele wie noch nie. Laut «Tribune de Genève» waren 4507 Personen angemeldet, Hunderte weitere standen auf der Warteliste. Die Teilnehmenden legten bei einer Wassertemperatur von 8,3 Grad eine Strecke von 100 Metern entlang des Jardin anglais zurück.",
+      "sources": [
+        {
+          "name": "SRF: Weihnachtsschwimmen in Genf lockt 4500 Wagemutige ins Wasser",
+          "url": "https://www.srf.ch/news/schweiz/coupe-de-noel-weihnachtsschwimmen-in-genf-lockt-4500-wagemutige-ins-wasser",
+          "published_at": "2026-12-19T14:43:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Tribune de Genève (französisch): Un nombre record de givrés pour la Coupe de Noël 2026",
+          "url": "https://www.tdg.ch/un-nombre-record-de-givres-pour-la-coupe-de-noel-2026-494130429468",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-20-evening/regionen-coupe-de-noel-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: stilisierte Seewellen mit vielen roten und weissen Badekappen, an einem Steg ein geschmückter Weihnachtsbaum",
+        "caption": "Symbolbild zum Weihnachtsschwimmen in Genf",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "gesellschaft-fuchsraeude",
+      "section": "Gesellschaft",
+      "headline": "Fuchsräude breitet sich weiter aus – auch Hunde können sich anstecken",
+      "summary": "Die Fuchsräude, eine von der Grabmilbe Sarcoptes scabiei ausgelöste Hautkrankheit, breitet sich in der Schweiz weiter aus, wie SRF und RTR berichten. Hotspots sind laut dem Zentrum für Fisch- und Wildtiermedizin der Universität Bern heute Städte und Agglomerationen mit hoher Fuchsdichte; in Graubünden tritt die Krankheit dieses Jahr im ganzen Kanton auf. Für Füchse verläuft eine Infektion oft tödlich, Hunde können sich anstecken und zeigen typischerweise plötzlichen starken Juckreiz und Haarausfall. Fachleute raten, kranke Füchse der Wildhut zu melden, Abstand zu halten und Hunde an die Leine zu nehmen.",
+      "sources": [
+        {
+          "name": "SRF: Immer mehr Füchse infizieren sich mit hochansteckender Räude",
+          "url": "https://www.srf.ch/news/dialog/wildtierkrankheit-immer-mehr-fuechse-infizieren-sich-mit-hochansteckender-raeude",
+          "published_at": "2026-12-20T10:23:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-20-evening/gesellschaft-fuchsraeude-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: ein magerer Fuchs mit lückenhaftem Fell in einem Garten, daneben eine Lupe mit einer stilisierten Milbe und eine Hundeleine",
+        "caption": "Symbolbild zur Ausbreitung der Fuchsräude",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wetter-lawinengefahr-sueden",
+      "section": "Verkehr & Wetter",
+      "headline": "Bis zu einem Meter Neuschnee im Süden – grosse Lawinengefahr",
+      "summary": "Die seit Freitag anhaltende Südstaulage hat am Alpensüdhang mancherorts fast einen Meter Neuschnee gebracht, laut SRF Meteo etwa 94 Zentimeter in Maloja und 82 Zentimeter in San Bernardino. Das SLF hat für das nördliche und mittlere Tessin sowie Teile Graubündens – Misox, Region Bivio und den Alpenhauptkamm vom Avers bis ins südliche Puschlav – die zweithöchste Gefahrenstufe 4 (gross) ausgegeben, im übrigen Alpenraum gilt verbreitet Stufe 3. In der Nacht auf Montag werden im Süden oberhalb von 1000 Metern nochmals 10 bis 20 Zentimeter erwartet. Danach dreht der Wind auf Nord, und im Süden wird es sonnig.",
+      "sources": [
+        {
+          "name": "SRF: Viel Neuschnee im Süden – wo gibt es weisse Weihnachten?",
+          "url": "https://www.srf.ch/news/schweiz/schneelage-in-der-schweiz-viel-neuschnee-im-sueden-wo-gibt-es-weisse-weihnachten",
+          "published_at": "2026-12-20T09:55:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Watson/SDA: Schneefälle führen zu hoher Lawinengefahr im Tessin und Graubünden",
+          "url": "https://www.watson.ch/schweiz/tessin/505085526-schneefaelle-fuehren-zu-hoher-lawinengefahr-im-tessin-und-graubuenden",
+          "published_at": "2026-12-20T09:09:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-20-evening/wetter-lawinengefahr-sueden-1024-r01.jpg",
+        "alt": "KI-generiertes fotorealistisches Symbolbild: ein steiler, tief verschneiter Berghang bei dichtem Schneefall mit verschneiten Tannen und einer Markierungsstange, keine Aufnahme eines realen Ortes",
+        "caption": "Symbolbild zur Lawinengefahr auf der Alpensüdseite",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wetter-weihnachten-gruen",
+      "section": "Verkehr & Wetter",
+      "headline": "Weisse Weihnachten im Flachland unwahrscheinlich",
+      "summary": "Im Flachland dürfte Weihnachten grün ausfallen: Laut MeteoSchweiz sind weisse Weihnachten in tiefen Lagen aus heutiger Sicht zu bis zu 70 Prozent auszuschliessen. Die Schneefallgrenze sinkt zwar vorübergehend auf 900 Meter am Montag und 700 Meter am Dienstag, zwischen 800 und 1200 Metern sind aber meist nur wenige Zentimeter zu erwarten. Ab Heiligabend zeichnet sich nochmals Schneefall ab, Ort und Menge sind laut MeteoSchweiz noch unsicher. In den Bergen sind weisse Weihnachten laut SRF Meteo oberhalb von rund 1500 Metern praktisch sicher.",
+      "sources": [
+        {
+          "name": "swissinfo.ch/Keystone-SDA: Weisse Weihnachten im Flachland so gut wie ausgeschlossen",
+          "url": "https://www.swissinfo.ch/ger/weisse-weihnachten-im-flachland-so-gut-wie-ausgeschlossen/92573811",
+          "published_at": "2026-12-20T10:09:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Nau.ch/Keystone-SDA: Weisse Weihnachten im Flachland so gut wie ausgeschlossen",
+          "url": "https://www.nau.ch/news/schweiz/weisse-weihnachten-im-flachland-so-gut-wie-ausgeschlossen-67217784",
+          "published_at": "2026-12-20T10:13:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-20-evening/wetter-weihnachten-gruen-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: ein geschmückter Weihnachtsbaum auf einer grünen Wiese, im Hintergrund verschneite Berggipfel, ein Thermometer und eine kleine Schneewolke",
+        "caption": "Symbolbild zur Weihnachtsprognose",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-alta-badia-meillard",
+      "section": "Sport",
+      "headline": "Riesenslalom Alta Badia: Meillard Zweiter hinter Pinheiro Braathen",
+      "summary": "Loïc Meillard hat beim Weltcup-Riesenslalom in Alta Badia den zweiten Rang belegt, 0,17 Sekunden hinter dem Brasilianer Lucas Pinheiro Braathen. Dritter wurde der Österreicher Stefan Brennsteiner; Marco Odermatt kam laut SRF auf Rang 8. Für Pinheiro Braathen war es der sechste Saisonsieg, Meillard erreichte seinen fünften Podestplatz des Winters, wie schon in Val d'Isère als Zweiter hinter dem Brasilianer. Am Montag folgt in Alta Badia ein Nacht-Slalom.",
+      "sources": [
+        {
+          "name": "SRF: Einzig Pinheiro Braathen stellt Meillard in den Schatten",
+          "url": "https://www.srf.ch/sport/ski-alpin/weltcup-maenner/riesenslalom-in-alta-badia-einzig-pinheiro-braathen-stellt-meillard-in-den-schatten",
+          "published_at": null,
+          "updated_at": null
+        },
+        {
+          "name": "NZZ (Paywall möglich): Meillard im Riesenslalom von Alta Badia erneut nur von Braathen geschlagen",
+          "url": "https://www.nzz.ch/sport/ski/meillard-im-riesenslalom-von-alta-badia-erneut-nur-von-braathen-geschlagen-ld.10098072",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-20-evening/sport-alta-badia-meillard-1024-r01.jpg",
+        "alt": "KI-generiertes fotorealistisches Symbolbild: rote und blaue Riesenslalomtore auf einer vereisten Rennpiste bei leichtem Regen, keine Aufnahme des Rennens",
+        "caption": "Symbolbild zum Riesenslalom von Alta Badia",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-super-league-winterpause",
+      "section": "Sport",
+      "headline": "Super League: YB überwintert nach Sieg in Genf an der Tabellenspitze",
+      "summary": "Die Young Boys haben im letzten Spiel vor der Winterpause bei Servette 2:1 gewonnen und übernehmen damit laut SRF die Tabellenführung. Samuel Essende traf für die Berner zweimal per Penalty, zwischenzeitlich hatte Rouiller für Servette ausgeglichen. Der bisherige Leader Lugano kam in Vaduz trotz über 75 Minuten Überzahl nach einem 0:2-Rückstand nur zu einem 2:2, Sion gewann in Thun 1:0. Der Klassiker zwischen dem FC Basel und dem FC Zürich war am Samstag nach einer Viertelstunde beim Stand von 1:0 abgebrochen worden, weil der Rasen nach starkem Regen unbespielbar war; die Partie wird 2027 fortgesetzt.",
+      "sources": [
+        {
+          "name": "SRF: Servette FC – BSC Young Boys 1:2 (Spielbericht und Ticker)",
+          "url": "https://www.srf.ch/sport/resultcenter/live/football/1844993",
+          "published_at": null,
+          "updated_at": null
+        },
+        {
+          "name": "Watson: FC Lugano dreht spät auf und rettet in Vaduz einen Punkt",
+          "url": "https://www.watson.ch/sport/super-league/867666113-super-league-fc-lugano-dreht-spaet-auf-und-rettet-in-vaduz-einen-punkt",
+          "published_at": "2026-12-20T13:00:00+01:00",
+          "updated_at": "2026-12-20T16:19:00+01:00"
+        },
+        {
+          "name": "SFL: Spiel Basel–Zürich abgebrochen",
+          "url": "https://sfl.ch/de/articles/spiel-baselzurich-abgebrochen",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-20-evening/sport-super-league-winterpause-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: ein Fussball auf einem nassen Rasen mit Pfützen, ein leeres Tor und Flutlichtmasten im Regen",
+        "caption": "Symbolbild zur Super League vor der Winterpause",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "gesellschaft-70-jahre-wetterbericht",
+      "section": "Gesellschaft",
+      "headline": "Vor 70 Jahren kam der erste Wetterbericht ins Schweizer Fernsehen",
+      "summary": "Am 21. Dezember 1956 strahlte das Schweizer Fernsehen im Anschluss an das «Téléjournal» erstmals einen «Allgemeinen Bericht über die Wetterlage» aus, wie Keystone-SDA zum Jubiläum in Erinnerung ruft. Der Bericht kam ohne Moderation aus und wurde nur von einem Kommentar aus dem Off begleitet. Moderierte Wetterberichte gab es erst später in der Sendung «Karussell», wo der Meteorologe Josef Strobel die Wetterlage an einer Schautafel erklärte. Ab 1973 lief der weiterhin unmoderierte Wettertrickfilm in der «Tagesschau» in Farbe; die Skizzen der Wetterkarten erreichten die Produktionsfirma in Wallisellen jeweils erst gegen 17 Uhr.",
+      "sources": [
+        {
+          "name": "swissinfo.ch/Keystone-SDA: Vor 70 Jahren kam das Wetter in die Tagesschau",
+          "url": "https://www.swissinfo.ch/ger/vor-70-jahren-kam-das-wetter-in-die-tagesschau/92574214",
+          "published_at": "2026-12-20T12:00:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-20-evening/gesellschaft-70-jahre-wetterbericht-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: ein alter Röhrenfernseher mit schwarz-weisser Wetterkarte neben einem modernen Bildschirm mit farbigen Wettersymbolen",
+        "caption": "Symbolbild zum Jubiläum des TV-Wetterberichts",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    }
+  ],
+  "handoff": {
+    "edition_id": "2026-12-20-evening",
+    "revision": 1,
+    "research_completed_at": "2026-12-20T18:27:48+01:00",
+    "ready_at": "2026-12-20T18:27:54+01:00",
+    "content_hash": "sha256:7f1665ce286cb1da64b4dc2396e4d4ad495111194551af97a66ee2e562a6fdd3",
+    "image_rights": {
+      "politik-amaudruz-svp": {
+        "rights": "ai_generated_own"
+      },
+      "politik-botschafter-belarus": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-wallis-cyberangriff": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-basel-festnahme": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-coupe-de-noel": {
+        "rights": "ai_generated_own"
+      },
+      "gesellschaft-fuchsraeude": {
+        "rights": "ai_generated_own"
+      },
+      "wetter-lawinengefahr-sueden": {
+        "rights": "ai_generated_own"
+      },
+      "wetter-weihnachten-gruen": {
+        "rights": "ai_generated_own"
+      },
+      "sport-alta-badia-meillard": {
+        "rights": "ai_generated_own"
+      },
+      "sport-super-league-winterpause": {
+        "rights": "ai_generated_own"
+      },
+      "gesellschaft-70-jahre-wetterbericht": {
+        "rights": "ai_generated_own"
+      }
+    },
+    "media": {
+      "politik-amaudruz-svp": {
+        "path": "media/politik-amaudruz-svp-1024-r01.jpg",
+        "sha256": "698d7aee79668c13420fb15f3d9839c696e707c34efd48984e0678a8fbf1a642",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-20T18:27:52+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-20T17:54:35+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/17ab2efdb4b328be5868400f8de7a4680b3d9e1f1214a1c4d4f74c9acf760faa.jpg",
+        "original_sha256": "17ab2efdb4b328be5868400f8de7a4680b3d9e1f1214a1c4d4f74c9acf760faa",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. An empty chessboard-like political arena with several abstract pawn pieces, one pawn standing aside near the edge, a ballot box and a list on a clipboard with blank lines, green, grey and dark blue tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-botschafter-belarus": {
+        "path": "media/politik-botschafter-belarus-1024-r01.jpg",
+        "sha256": "c3c520bd4f6fc47d0ad4662201b7fddb02adec7ab6be2fc287b476ee05ccb44d",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-20T18:27:53+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-20T17:54:38+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/7492b344038fbdf60540b1022fdf9214800c521f935f370091bc4b18191e2ea6.jpg",
+        "original_sha256": "7492b344038fbdf60540b1022fdf9214800c521f935f370091bc4b18191e2ea6",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. Two raised champagne glasses above a formal diplomatic desk with a sealed letter of credentials and a wax seal, an abstract globe in the background, muted burgundy, gold and grey tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-wallis-cyberangriff": {
+        "path": "media/regionen-wallis-cyberangriff-1024-r01.jpg",
+        "sha256": "9bc0334ecd1ae929a668e675b542bc1d50115dc01b1bedde434bb0c94ff6f15a",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-20T18:27:53+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-20T17:54:36+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/d96f66f4cf0df95aec22209c8c1fd031fceaef0558aecd4657b6e11daf6eea59.jpg",
+        "original_sha256": "d96f66f4cf0df95aec22209c8c1fd031fceaef0558aecd4657b6e11daf6eea59",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A laptop with an open digital lock and envelopes flying out of the screen, abstract mountain silhouettes in the background, a shield with a crack, dark blue, red and white tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-basel-festnahme": {
+        "path": "media/regionen-basel-festnahme-1024-r01.jpg",
+        "sha256": "83d7f7f775bb73e5ef15d4c838644aa5c739844a527ac8b758006e54ab2a037a",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-20T18:27:53+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-20T17:54:38+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/a16be2dbadb05865cc6ae94732c7a9bba5f8312ee9e06b75c637afc4a2ac1a0e.jpg",
+        "original_sha256": "a16be2dbadb05865cc6ae94732c7a9bba5f8312ee9e06b75c637afc4a2ac1a0e",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A police tape barrier in front of a generic apartment building doorway at dusk, a flashing blue light on the side, a magnifying glass icon, dark blue and grey tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-coupe-de-noel": {
+        "path": "media/regionen-coupe-de-noel-1024-r01.jpg",
+        "sha256": "ed0d255e0a9fcd077e6db91108e73d81ba6d20d3e81ac6dbc5bf9d0c033d31b3",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-20T18:27:53+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-20T17:54:38+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/da8fb21261747a33f3795b6907ac21d047ee421665f0bf934fd2a69f0c32838f.jpg",
+        "original_sha256": "da8fb21261747a33f3795b6907ac21d047ee421665f0bf934fd2a69f0c32838f",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. Stylized wavy lake water with many small abstract swimming caps in red and white, a decorated Christmas tree on a pier, cold winter sky, teal, red and white tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "gesellschaft-fuchsraeude": {
+        "path": "media/gesellschaft-fuchsraeude-1024-r01.jpg",
+        "sha256": "792496287ae8deccda13ddea7f307e4571d5afddc482b760dfef9c5698b29dfb",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-20T18:27:53+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-20T17:54:40+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/327f0e292506e8f9d5cc18626fe1c762f1eb90124ae212eb0f233ed54e47432f.jpg",
+        "original_sha256": "327f0e292506e8f9d5cc18626fe1c762f1eb90124ae212eb0f233ed54e47432f",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A thin red fox with patchy fur in a suburban garden at dusk, a magnifying glass showing a tiny abstract mite, a dog leash lying on the grass, orange, green and grey tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wetter-lawinengefahr-sueden": {
+        "path": "media/wetter-lawinengefahr-sueden-1024-r01.jpg",
+        "sha256": "89c6ddde70ce259c1bb18f3936cec4ddd2e5066be7a4735e57a215e2aaea4e6a",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-20T18:27:53+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-20T17:54:53+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/4803c0cfd40a77d7e925a6fcf1d393480e3bd540d301250fcd3afb9bb59e3638.jpg",
+        "original_sha256": "4803c0cfd40a77d7e925a6fcf1d393480e3bd540d301250fcd3afb9bb59e3638",
+        "reused": false,
+        "style": "photorealistic",
+        "prompt": "Photorealistic symbolic stock-style photograph, natural light, no identifiable place. Deep fresh powder snow covering a steep alpine mountain slope under heavy grey snowfall clouds, snow-laden fir trees in the foreground, a generic orange avalanche warning marker pole half buried in snow, no buildings, no signs with text. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wetter-weihnachten-gruen": {
+        "path": "media/wetter-weihnachten-gruen-1024-r01.jpg",
+        "sha256": "bc0d74f2d0835d6e82887491004ec27e79b04c20fab69f2170b0a374e6c906e6",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-20T18:27:53+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-20T17:54:51+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/927bfb4a81444ea8c0b25641e9d64d671626668f915cb6469e6e58792065ab54.jpg",
+        "original_sha256": "927bfb4a81444ea8c0b25641e9d64d671626668f915cb6469e6e58792065ab54",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A Christmas tree standing on a green meadow in a lowland landscape, snowy mountain peaks far in the background, a thermometer and a small cloud with a few snowflakes, green, white and red tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-alta-badia-meillard": {
+        "path": "media/sport-alta-badia-meillard-1024-r01.jpg",
+        "sha256": "32c95872c81ec01d6e2c204e1b95e441944c7ac02e9e10dcd44f4f05f5587a1f",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-20T18:27:54+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-20T17:54:51+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/a166ab87bd56cf41bbac1afc8f7c92b92dac071880a8ee9672c532ad0fc4db07.jpg",
+        "original_sha256": "a166ab87bd56cf41bbac1afc8f7c92b92dac071880a8ee9672c532ad0fc4db07",
+        "reused": false,
+        "style": "photorealistic",
+        "prompt": "Photorealistic symbolic stock-style photograph, natural light, no identifiable place. Close-up of red and blue giant slalom gates on an icy race slope in light rain, ski tracks carved in the snow, blurred empty finish area in the distance, overcast sky. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-super-league-winterpause": {
+        "path": "media/sport-super-league-winterpause-1024-r01.jpg",
+        "sha256": "46f648e98504dff6149e1b367171f8846b94b478a6846aea21ee6a9d258cbb71",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-20T18:27:54+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-20T17:55:21+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/44e247151d0e377202492246a778914d059dd6525dd7f38c08afc952d7dd11d6.jpg",
+        "original_sha256": "44e247151d0e377202492246a778914d059dd6525dd7f38c08afc952d7dd11d6",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat vector style with simple geometric shapes and no photographic detail, flat muted colors. A stylized football lying on a simple green pitch with flat blue puddles and diagonal rain lines, an empty goal outline and two simple floodlight masts, green, white and navy tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "gesellschaft-70-jahre-wetterbericht": {
+        "path": "media/gesellschaft-70-jahre-wetterbericht-1024-r01.jpg",
+        "sha256": "6e0af055bd5588c73fafaf3909db5cf32ca8ebaa998a85687471d2e8d6216198",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-20T18:27:54+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-20T17:54:55+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/7176ebc11420cf8ad0b8d730dd1ce0b45d0431dd8803e3fa8ce4e673d0839e01.jpg",
+        "original_sha256": "7176ebc11420cf8ad0b8d730dd1ce0b45d0431dd8803e3fa8ce4e673d0839e01",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A vintage 1950s black-and-white television set showing an abstract weather map with sun and cloud symbols, next to a modern flat screen with colorful weather icons, retro beige and blue tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      }
+    }
+  }
+}
