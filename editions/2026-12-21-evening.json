@@ -1,0 +1,615 @@
+{
+  "schema_version": "1.0",
+  "edition": "evening",
+  "published_at": "2026-12-21T17:53:51+01:00",
+  "language": "de-CH",
+  "publish": true,
+  "items": [
+    {
+      "id": "wirtschaft-migros-ceo",
+      "section": "Wirtschaft",
+      "headline": "Thomas Eisele wird neuer Chef der Migros",
+      "summary": "Die Verwaltung des Migros-Genossenschafts-Bundes hat Thomas Eisele per 1. Juli 2027 zum neuen CEO der Migros-Gruppe ernannt. Der 52-Jährige folgt auf Mario Irminger, der die Gruppe seit 2023 führt; Eisele ist seit 2024 Transformationschef des MGB und war zuvor unter anderem 16 Jahre bei Valora tätig. Gleichzeitig übernimmt Martin Lutz, heute Leiter der Migros Ostschweiz, das fusionierte Supermarktgeschäft als Nachfolger von Peter Diethelm. Zu Eiseles wichtigsten Aufgaben gehört der Aufbau der geplanten neuen Gruppenstruktur, die Entscheidungswege verkürzen soll.",
+      "sources": [
+        {
+          "name": "SRF: Migros ernennt Thomas Eisele zum neuen CEO",
+          "url": "https://www.srf.ch/news/wirtschaft/nachfolger-von-mario-irminger-migros-ernennt-thomas-eisele-zum-neuen-ceo",
+          "published_at": "2026-12-21T17:06:23+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "NZZ: Neues Führungsduo für die Migros (Bezahlschranke möglich)",
+          "url": "https://www.nzz.ch/wirtschaft/neues-fuehrungsduo-fuer-die-migros-thomas-eisele-wird-ceo-martin-lutz-uebernimmt-die-supermarkt-ag-ld.10098446",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-21-evening/wirtschaft-migros-ceo-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: ein Einkaufswagen, ein leerer Bürostuhl und zwei Hände, die einen Stab übergeben, im Hintergrund ein Kalenderblatt",
+        "caption": "Symbolbild zum Führungswechsel bei der Migros",
+        "credit": "Front News",
+        "status": "ready"
+      },
+      "lead": true
+    },
+    {
+      "id": "wirtschaft-just-eat-sozialplan",
+      "section": "Wirtschaft",
+      "headline": "Just Eat schliesst Sozialplan für 373 Stellen ab",
+      "summary": "Der Essenslieferdienst Just Eat hat für den angekündigten Abbau von 373 Stellen in der Schweiz einen Sozialplan abgeschlossen. Er umfasst Abfindungen, Kinderzulagen, einen Härtefallfonds, besondere Massnahmen für Mitarbeitende über 55 sowie Unterstützung bei Sprachkursen und Weiterbildungen; Details zu den Konditionen nannte das Unternehmen nicht. Den betroffenen Kurierinnen und Kurieren wurde nach dem Konsultationsverfahren gekündigt, künftig setzt Just Eat stärker auf selbstständige Kuriere. Das Unternehmen begründet den Umbau mit veränderten Kundenbedürfnissen und Wettbewerbsdruck, die Gewerkschaften Unia und Syndicom kritisieren ihn als Förderung von Scheinselbstständigkeit.",
+      "sources": [
+        {
+          "name": "SRF: Just Eat Schweiz schliesst Sozialplan ab",
+          "url": "https://www.srf.ch/news/schweiz/im-zuge-des-stellenabbaus-essenslieferant-just-eat-schweiz-schliesst-sozialplan-ab",
+          "published_at": "2026-12-21T15:18:28+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "watson: Just Eat Schweiz schliesst Sozialplan ab",
+          "url": "https://www.watson.ch/schweiz/arbeitswelt/532564059-just-eat-schweiz-schliesst-sozialplan-ab",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-21-evening/wirtschaft-just-eat-sozialplan-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: ein Lieferfahrrad mit Isoliertasche neben einem Stapel Dokumente und zwei sich schüttelnden Händen",
+        "caption": "Symbolbild zum Sozialplan bei Just Eat",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-winterthur-kita",
+      "section": "Zürich & Regionen",
+      "headline": "Winterthur: Kita schliesst Standort nach Missbrauchsvorwürfen",
+      "summary": "Die Winterthurer Kita, an deren Standort ein früherer Gruppenleiter mehrere Kleinkinder missbraucht und dabei gefilmt haben soll, stellt den Betrieb dort in den kommenden Monaten ein. Die Trägerorganisation bestätigte die Schliessung gegenüber SRF, nennt aber wirtschaftliche Gründe und bestreitet einen Zusammenhang mit den Vorwürfen; Abmeldungen von Kindern bestätigt sie. Gegen die Verantwortlichen der Kita liegt laut SRF inzwischen eine Strafanzeige vor. Der 33-jährige Beschuldigte soll laut Anklage mindestens 15 Kinder in Kitas im Raum Bern und Winterthur missbraucht haben, sein Prozess vor dem Regionalgericht Bern-Mittelland beginnt im Januar.",
+      "sources": [
+        {
+          "name": "SRF: Winterthurer Kita schliesst nach Missbrauchsvorwürfen",
+          "url": "https://www.srf.ch/news/schweiz/sexuelle-uebergriffe-in-kitas-winterthurer-kita-schliesst-nach-missbrauchsvorwuerfen",
+          "published_at": "2026-12-21T12:36:29+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "20 Minuten: Kita schliesst, Leitung nennt wirtschaftliche Gründe",
+          "url": "https://www.20min.ch/story/winterthur-missbrauchsvorwuerfe-gegen-ex-betreuer-jetzt-schliesst-kita-103689413",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-21-evening/regionen-winterthur-kita-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: ein leerer Kita-Raum mit kleinen Stühlen, Bauklötzen, einer geschlossenen Tür und einem Richterhammer auf einem Tisch",
+        "caption": "Symbolbild zur Schliessung der Kita",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-langmatt-einbruch",
+      "section": "Zürich & Regionen",
+      "headline": "Baden: Einbruchsversuch im Museum Langmatt, Fluchtwagen entkommt",
+      "summary": "In der Nacht auf Montag haben zwei vermummte Männer versucht, ins Museum Langmatt in Baden AG einzubrechen, das Werke des französischen Impressionismus zeigt. Nach dem Alarm um 3 Uhr flüchteten sie ohne Beute; der Fahrer eines Fluchtwagens mit französischen Kontrollschildern riss beim Wegfahren einen Polizisten mehrere Meter mit, eine Patrouille der Stadtpolizei Baden schoss erfolglos auf das Auto. Der Wagen hielt später in einem Gewerbegebiet bei Basel, der Fahrer entkam zu Fuss; laut «20 Minuten» wurden zwei Polizisten verletzt. Gestohlen wurde nichts, das Museum soll am Dienstag wieder öffnen.",
+      "sources": [
+        {
+          "name": "SRF: Raserfahrt nach versuchtem Einbruch in Badener Kunstmuseum",
+          "url": "https://www.srf.ch/news/schweiz/spektakulaere-flucht-raserfahrt-nach-versuchtem-einbruch-in-badener-kunstmuseum",
+          "published_at": "2026-12-21T15:15:55+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "20 Minuten: Museum Langmatt öffnet am Dienstag wieder",
+          "url": "https://www.20min.ch/story/langmatt-direktor-unsere-gemaelde-lassen-sich-nicht-zu-geld-machen-103689418",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-21-evening/regionen-langmatt-einbruch-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: ein nächtlicher Museumsraum mit leeren goldenen Bilderrahmen und blauem Licht durch ein Fenster",
+        "caption": "Symbolbild zum Einbruchsversuch im Museum",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-lausanne-demo",
+      "section": "Zürich & Regionen",
+      "headline": "Lausanne: Strafverfahren nach Ausschreitungen an unbewilligter Demo",
+      "summary": "Nach Ausschreitungen am Rand einer unbewilligten Kundgebung in Lausanne ermittelt die Staatsanwaltschaft wegen Landfriedensbruchs. Am Samstag hatten 400 bis 500 meist junge Personen unter dem Aufruf «Manif Gen Z» gegen hohe Lebenshaltungskosten demonstriert; laut Polizei waren 80 bis 100 Randalierer darunter, die Schaufenster einschlugen, Busse und Autos beschädigten und das Präventions-Chalet der Polizei am Weihnachtsmarkt in Brand setzten. Die Polizei setzte Tränengas und Gummigeschosse ein, Verletzte und Festnahmen gab es nach ihren Angaben keine. Stadt und Kanton verurteilten die Gewalt; laut «20 Minuten» war es seit Ende November die dritte Demonstration mit Gewalt gegen Polizisten.",
+      "sources": [
+        {
+          "name": "NZZ: Ermittlungen wegen Landfriedensbruchs nach Demo in Lausanne (Bezahlschranke möglich)",
+          "url": "https://www.nzz.ch/schweiz/ausschreitungen-an-unbewilligter-demo-in-lausanne-ermittlungen-wegen-landfriedensbruchs-eingeleitet-ld.10098755",
+          "published_at": "2026-12-21T17:07:36+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "20 Minuten: Staatsanwaltschaft ermittelt nach Gen-Z-Demo",
+          "url": "https://www.20min.ch/story/lausanne-gen-z-demo-mit-eisenstangen-gegen-schaufenster-103689339",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-21-evening/regionen-lausanne-demo-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: eine leere Altstadtgasse mit einem gesprungenen Schaufenster, Flugblättern am Boden und Lichterketten",
+        "caption": "Symbolbild zu den Ausschreitungen in Lausanne",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-blatten-seilbahn",
+      "section": "Zürich & Regionen",
+      "headline": "Blatten: Provisorische Seilbahn sichert Zugang im Winter",
+      "summary": "Anderthalb Jahre nach dem Bergsturz von Blatten im Lötschental ist die provisorische Luftseilbahn zwischen Wiler und dem Weiler Weissenried am Montag offiziell eingeweiht worden. Die 1,5 Kilometer lange Bahn mit zwei Kabinen für je acht Personen ist seit dem 13. Dezember in Betrieb; ab Weissenried führt eine ganzjährig befahrbare Notstrasse nach Blatten. Sie soll die Versorgung, den Zugang für Rettungskräfte und die schrittweise Rückkehr der Bevölkerung auch im Winter sichern. Die Kosten liegen mit 10,1 Millionen Franken über dem bewilligten Kredit von 9,3 Millionen, was die Behörden mit den geologischen Gegebenheiten und höheren Anforderungen begründen.",
+      "sources": [
+        {
+          "name": "swissinfo.ch/Keystone-SDA: Provisorische Seilbahn in Blatten eingeweiht",
+          "url": "https://www.swissinfo.ch/ger/in-blatten-vs-ist-die-provisorische-seilbahn-offiziell-eingeweiht/92577050",
+          "published_at": "2026-12-21T10:56:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "SRF: Eine Seilbahn bringt Blatten sicher durch den Winter",
+          "url": "https://www.srf.ch/news/schweiz/zehn-millionen-bahn-eine-seilbahn-bringt-blatten-sicher-durch-den-winter",
+          "published_at": "2026-12-21T16:55:32+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-21-evening/regionen-blatten-seilbahn-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: eine rote Seilbahnkabine über einem verschneiten Bergtal mit einigen Chalets",
+        "caption": "Symbolbild zur neuen Seilbahn nach Blatten",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-kriens-tiefgarage",
+      "section": "Zürich & Regionen",
+      "headline": "Kriens: Brand in Tiefgarage beschädigt über 40 Fahrzeuge",
+      "summary": "In einer Tiefgarage an der Sackweidhöhe in Kriens-Obernau LU ist in der Nacht auf Montag ein Feuer ausgebrochen. Der Alarm ging um 1.12 Uhr ein, über 70 Feuerwehrleute aus Kriens und der Stadt Luzern standen im Einsatz. Über 40 Fahrzeuge und die Tiefgarage selbst wurden beschädigt, verletzt wurde niemand. Die Brandursache ist noch unklar, die Luzerner Polizei sucht Zeugen.",
+      "sources": [
+        {
+          "name": "swissinfo.ch/Keystone-SDA: Feuer in Tiefgarage in Kriens beschädigt über 40 Fahrzeuge",
+          "url": "https://www.swissinfo.ch/ger/feuer-in-tiefgarage-in-kriens-lu-besch%c3%a4digt-%c3%bcber-40-fahrzeuge/92578217",
+          "published_at": "2026-12-21T16:00:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Blick: Tiefgaragenbrand in Kriens",
+          "url": "https://www.blick.ch/schweiz/zentralschweiz/luzern/kriens-tiefgaragenbrand-beschaedigt-ueber-40-fahrzeuge/s43jz4g",
+          "published_at": "2026-12-21T15:39:13+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-21-evening/regionen-kriens-tiefgarage-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: Querschnitt einer Tiefgarage mit stilisierten Autos, Rauchwolken und einem Feuerwehrschlauch",
+        "caption": "Symbolbild zum Tiefgaragenbrand",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "gesellschaft-hug-it-panne",
+      "section": "Gesellschaft",
+      "headline": "Informatikpanne legt Operationssäle am Genfer Unispital weitgehend lahm",
+      "summary": "Die Genfer Universitätsspitäler (HUG) kämpfen seit der Nacht auf Montag mit einer schweren Informatikpanne. Seit 3.45 Uhr sind zentrale IT-Systeme gestört; geplante Operationen wurden verschoben, durchgeführt werden nur noch Eingriffe bei Lebensgefahr. Das Spital arbeitet im Notfallmodus und hat einen Krisenstab eingesetzt; laut einem Spitalsprecher, zitiert von «20 Minuten», deutet alles auf eine Panne und nicht auf einen Cyberangriff hin. Bereits im November hatte das Spital mit Netzwerkproblemen zu kämpfen.",
+      "sources": [
+        {
+          "name": "SRF: Universitätsspital Genf kämpft mit IT-Ausfall",
+          "url": "https://www.srf.ch/news/schweiz/ursache-unklar-universitaetsspital-genf-kaempft-mit-it-ausfall",
+          "published_at": "2026-12-21T16:46:30+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "20 Minuten: IT-Panne am Unispital Genf, viele Operationen ausgesetzt",
+          "url": "https://www.20min.ch/story/genf-it-panne-sorgt-fuer-op-chaos-am-unispital-103689524",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-21-evening/gesellschaft-hug-it-panne-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: ein Spitalkorridor mit einem Bildschirm, der ein gestörtes Netzwerksymbol zeigt, daneben eine Akte, eine Rohrpostkapsel und ein Stethoskop",
+        "caption": "Symbolbild zur Informatikpanne im Spital",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "gesellschaft-hsg-zulassung",
+      "section": "Gesellschaft",
+      "headline": "HSG verschärft Studienbedingungen wegen Sparvorgaben",
+      "summary": "Die Universität St. Gallen (HSG) verschärft ihre Studienbedingungen, weil der Kanton ab 2027 nur noch 9500 Studierende finanzieren will. Im Herbst waren erstmals über 10'000 Studierende eingeschrieben, über 20 Prozent mehr als 2018. Im Assessmentjahr sind seit diesem Herbst nur noch acht statt zwölf Minuspunkte erlaubt, ab Herbst 2027 gelten für mehrere Masterprogramme Auswahlverfahren, und die Studiengebühren stiegen um rund 7 Prozent. Die Zahl 9500 ist ein Richtwert für den Staatsbeitrag: Die HSG kann mehr Studierende aufnehmen, erhält dann aber weniger Geld pro Kopf.",
+      "sources": [
+        {
+          "name": "NZZ: Die HSG verschärft die Regeln für das Studium (Bezahlschranke möglich)",
+          "url": "https://www.nzz.ch/schweiz/schon-jetzt-zu-viele-studierende-die-hsg-verschaerft-die-regeln-fuer-das-studium-ld.10094376",
+          "published_at": "2026-12-21T17:00:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-21-evening/gesellschaft-hsg-zulassung-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: ein voller Hörsaal mit leeren Sitzreihen, im Vordergrund ein Drehkreuz, Bücher und ein Absolventenhut",
+        "caption": "Symbolbild zu den Zulassungsregeln an der Universität",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "gesellschaft-soeldner-haft",
+      "section": "Gesellschaft",
+      "headline": "Ukraine-Kämpfer aus Zürich in Untersuchungshaft",
+      "summary": "Der Zürcher Jona Neidhart, der von 2022 bis 2025 rund zweieinhalb Jahre für die ukrainische Armee gekämpft hat, sitzt in Bern in Untersuchungshaft. Er hatte trotz einer von der Militärjustiz verhängten Ausreisesperre versucht, erneut in die Ukraine zu reisen, und war an der polnisch-ukrainischen Grenze von polnischen Grenzwächtern angehalten worden. Nach seiner freiwilligen Rückkehr wurde er von der Militärjustiz befragt; als Haftgrund nennen «Blick» und «20 Minuten» Fluchtgefahr. Fremder Militärdienst ist Schweizern ohne Bewilligung des Bundesrates verboten, ein Prozesstermin steht noch nicht fest.",
+      "sources": [
+        {
+          "name": "Blick: Schweizer Ukraine-Söldner sitzt in Bern in Haft",
+          "url": "https://www.blick.ch/schweiz/bern/jetzt-sitzt-schweizer-ukraine-soeldner-in-bern-hinter-gittern/36p9gcs",
+          "published_at": "2026-12-21T16:23:19+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "20 Minuten: Ukraine-Söldner Jona Neidhart in U-Haft",
+          "url": "https://www.20min.ch/story/bern-schweizer-ukraine-soeldner-jona-neidhart-in-u-haft-103689514",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-21-evening/gesellschaft-soeldner-haft-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: ein geschlossener Pass auf einem Tisch vor einem vergitterten Fenster, dahinter die Silhouette eines Grenzzauns",
+        "caption": "Symbolbild zur Untersuchungshaft",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "verkehr-tesla-fahrassistent",
+      "section": "Verkehr & Wetter",
+      "headline": "Astra bewilligt Teslas Fahrassistenzsystem für die Schweiz",
+      "summary": "Das Bundesamt für Strassen (Astra) hat das Fahrassistenzsystem «Tesla Assisted Driving» für die Schweiz bewilligt. Es soll unter anderem im Stadtverkehr, an Kreuzungen und bei Spurwechseln unterstützen und bald für 99 Franken pro Monat freigeschaltet werden. Tesla und das Astra betonen, dass die Person am Steuer das System aktiv überwachen muss und verantwortlich bleibt; ein autonomer Betrieb ist nicht möglich. Das Gesuch war laut Astra Ende November eingegangen und wurde vor allem auf Verkehrssicherheit und das korrekte Erkennen von Schweizer Strassensignalen geprüft.",
+      "sources": [
+        {
+          "name": "swissinfo.ch/Keystone-SDA: Tesla erhält Schweizer Zulassung für Fahrassistenten",
+          "url": "https://www.swissinfo.ch/ger/tesla-erh%c3%a4lt-schweizer-zulassung-f%c3%bcr-fahrassistenten/92578316",
+          "published_at": "2026-12-21T14:16:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "SRF: Tesla bringt neuen Fahrassistenten in die Schweiz",
+          "url": "https://www.srf.ch/news/schweiz/assisted-driving-tesla-bringt-neuen-fahrassistenten-in-die-schweiz",
+          "published_at": "2026-12-21T15:35:33+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-21-evening/verkehr-tesla-fahrassistent-1024-r01.jpg",
+        "alt": "KI-generiertes symbolisches Bild im Fotostil: Blick vom Fahrersitz eines Autos auf eine verschneite Landstrasse, zwei Hände am Lenkrad",
+        "caption": "Symbolbild zum Fahrassistenzsystem",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-curling-schwaller",
+      "section": "Sport",
+      "headline": "Curling: Team Xenia Schwaller gewinnt erstmals ein Grand-Slam-Turnier",
+      "summary": "Das Schweizer Frauenteam um Skip Xenia Schwaller hat erstmals ein Turnier der Grand-Slam-Serie gewonnen. Schwaller, Selina Rychiger, Fabienne Rieder und Selina Gafner besiegten im Final in Kingston (Ontario) das schwedische Team von Isabella Wrana mit 7:6. Nach einer durchzogenen Gruppenphase mit drei Siegen aus fünf Spielen gewann das Quartett alle drei K.o.-Partien; im März war es in Kanada Weltmeister geworden. Bei den Männern verlor das Team von Yannick Schwaller den Final knapp.",
+      "sources": [
+        {
+          "name": "SRF Sport: Premiere für Xenia Schwaller und Co. am Grand Slam",
+          "url": "https://www.srf.ch/sport/mehr-sport/curling/curling-grand-slam-in-ontario-premiere-fuer-xenia-schwaller-und-co-maenner-verlieren-im-final",
+          "published_at": "2026-12-21T07:45:16+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Grand Slam of Curling: Xenia Schwaller wins first Grand Slam title (Englisch)",
+          "url": "https://www.thegrandslamofcurling.com/news/xenia-schwaller-wins-first-grand-slam-title-at-kioti-players-cup",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-21-evening/sport-curling-schwaller-1024-r01.jpg",
+        "alt": "KI-generiertes symbolisches Bild im Fotostil: Curlingsteine mit roten und gelben Griffen auf dem Eis vor dem Zielkreis, daneben ein Besen",
+        "caption": "Symbolbild zum Curling-Erfolg",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    }
+  ],
+  "handoff": {
+    "edition_id": "2026-12-21-evening",
+    "revision": 1,
+    "research_completed_at": "2026-12-21T17:50:39+01:00",
+    "ready_at": "2026-12-21T17:53:51+01:00",
+    "content_hash": "sha256:cacaa9111abdbdd39498b392bb7fe2a25ffbe60311a5be771927d9fcc06ac3a8",
+    "image_rights": {
+      "wirtschaft-migros-ceo": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-just-eat-sozialplan": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-winterthur-kita": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-langmatt-einbruch": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-lausanne-demo": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-blatten-seilbahn": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-kriens-tiefgarage": {
+        "rights": "ai_generated_own"
+      },
+      "gesellschaft-hug-it-panne": {
+        "rights": "ai_generated_own"
+      },
+      "gesellschaft-hsg-zulassung": {
+        "rights": "ai_generated_own"
+      },
+      "gesellschaft-soeldner-haft": {
+        "rights": "ai_generated_own"
+      },
+      "verkehr-tesla-fahrassistent": {
+        "rights": "ai_generated_own"
+      },
+      "sport-curling-schwaller": {
+        "rights": "ai_generated_own"
+      }
+    },
+    "media": {
+      "wirtschaft-migros-ceo": {
+        "path": "media/wirtschaft-migros-ceo-1024-r01.jpg",
+        "sha256": "5a7adc677e8b6b971a5f032ca002b1dc29863ad4a0781e1d2338fb0d1a546b88",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-21T17:53:51+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-21T17:51:16+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/ad6186633987e4c7897a8ef23da106e282cd84773413cd289b06270d136896e1.jpg",
+        "original_sha256": "ad6186633987e4c7897a8ef23da106e282cd84773413cd289b06270d136896e1",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A stylised supermarket shopping cart next to an empty executive chair and a large orange-free neutral relay baton being passed between two abstract hands without faces, calendar page in the background, teal, beige and grey tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-just-eat-sozialplan": {
+        "path": "media/wirtschaft-just-eat-sozialplan-1024-r01.jpg",
+        "sha256": "d19e77523d23a400702cfb3ca62632b5458ff83a39b1ae3dcfa6106b02aa12b4",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-21T17:53:51+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-21T17:51:31+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/24ccaf8c5843e2b078f72d91fdac29a63005e7e6a91a2a13a3779b84273a0167.jpg",
+        "original_sha256": "24ccaf8c5843e2b078f72d91fdac29a63005e7e6a91a2a13a3779b84273a0167",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A food delivery bicycle with an insulated delivery backpack parked next to a stack of documents and a handshake symbol made of abstract shapes, city street background, green, orange and beige tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-winterthur-kita": {
+        "path": "media/regionen-winterthur-kita-1024-r01.jpg",
+        "sha256": "3938b6f673324ec56be7a94aa10ffa42cf0e9e6ae708ac448c85b8d15a5c48ff",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-21T17:53:51+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-21T17:51:17+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/8b51d2e4036467ffe3611802644f4a1aa42f70e60eee83686ebc4fee804457bb.jpg",
+        "original_sha256": "8b51d2e4036467ffe3611802644f4a1aa42f70e60eee83686ebc4fee804457bb",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A closed daycare room with small empty chairs, stacked toy blocks and a closed door, a folder and a judge's gavel on a side table, soft muted pastel tones with grey. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-langmatt-einbruch": {
+        "path": "media/regionen-langmatt-einbruch-1024-r01.jpg",
+        "sha256": "3119f25efb4bd29672bfc13e90c39accb9e0ae4d2bea6511017ce46b2f86d94c",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-21T17:53:51+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-21T17:51:16+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/0d5c91fd01f6c36555a2e30535b04699a793875c4bc7ca38fda0d8eb730037e8.jpg",
+        "original_sha256": "0d5c91fd01f6c36555a2e30535b04699a793875c4bc7ca38fda0d8eb730037e8",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A quiet museum room at night with ornate empty gold picture frames on the wall, a flashing alarm light and beams of blue light through a window, dark navy, gold and blue tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-lausanne-demo": {
+        "path": "media/regionen-lausanne-demo-1024-r01.jpg",
+        "sha256": "247cfafab29284a870fa8cd701d8094aa884b78c5ce7306f44b75b15c4bbaff4",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-21T17:53:51+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-21T17:52:06+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/a4f7fe5009b61a2d5cc5afa41e6e9a443206e856fef79590736fc62bc4ae6f3b.jpg",
+        "original_sha256": "a4f7fe5009b61a2d5cc5afa41e6e9a443206e856fef79590736fc62bc4ae6f3b",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. Very simple geometric flat vector shapes: an empty old-town street with a cracked shop window drawn as simple lines, a few paper flyers on the ground and festive string lights, minimal detail, no shading, muted purple, grey and amber tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-blatten-seilbahn": {
+        "path": "media/regionen-blatten-seilbahn-1024-r01.jpg",
+        "sha256": "d71ce9eace9e3bfc94b7a3339408b67280cc34cc4a9482ce6e7593df1efd5bb2",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-21T17:53:51+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-21T17:51:16+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/d00467a4df24d5ce1c148840ec46c885bb00f136191029b8378f87eaaf8e5761.jpg",
+        "original_sha256": "d00467a4df24d5ce1c148840ec46c885bb00f136191029b8378f87eaaf8e5761",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A small red aerial cable car cabin gliding over a snowy alpine valley with a few wooden chalets and steep mountain slopes, clear winter sky, white, red and deep blue tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-kriens-tiefgarage": {
+        "path": "media/regionen-kriens-tiefgarage-1024-r01.jpg",
+        "sha256": "aff2fb24d08b47a91068a1cdc35b95d97470a6a7b646121f5df2e26344e998de",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-21T17:53:51+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-21T17:52:06+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/d58ef9489315052b95d5e8088df5e41b9275c816ca939b7a4a92482243a0cb1c.jpg",
+        "original_sha256": "d58ef9489315052b95d5e8088df5e41b9275c816ca939b7a4a92482243a0cb1c",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. Very simple geometric flat vector shapes: a parking garage cross-section with simple rounded car icons, grey smoke clouds drawn as soft shapes near the ceiling and a fire hose, minimal detail, no shading, charcoal, orange and light grey tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "gesellschaft-hug-it-panne": {
+        "path": "media/gesellschaft-hug-it-panne-1024-r01.jpg",
+        "sha256": "696281237bb0bd6ed63b5ef77caac7bb4569e1031169c7a86c88885c76f723b5",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-21T17:53:51+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-21T17:51:16+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/fe4e2853006dc2380e935e04ea45fcb71dffb83ccf8b89efe9c09acc628f7be1.jpg",
+        "original_sha256": "fe4e2853006dc2380e935e04ea45fcb71dffb83ccf8b89efe9c09acc628f7be1",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. An abstract hospital corridor with a computer monitor showing a broken network symbol, a paper folder and a pneumatic tube capsule on a desk, a stethoscope beside it, soft blue, white and red-orange tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "gesellschaft-hsg-zulassung": {
+        "path": "media/gesellschaft-hsg-zulassung-1024-r01.jpg",
+        "sha256": "4a5536859daa844c1d05b4819f147f6277fea2218712cfc89004a23c23e46926",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-21T17:53:51+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-21T17:51:32+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/5828e6ef0942358ba3a391b81ea606146a35ab38c392dab61978c43b962ea062.jpg",
+        "original_sha256": "5828e6ef0942358ba3a391b81ea606146a35ab38c392dab61978c43b962ea062",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A university lecture hall with crowded rows of empty seats, a narrow doorway with a turnstile in the foreground, a stack of books and a graduation cap, green, white and grey tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "gesellschaft-soeldner-haft": {
+        "path": "media/gesellschaft-soeldner-haft-1024-r01.jpg",
+        "sha256": "b378fd19cd2e1072dfb4f50ebfe7d9b67b70abf0f2a4f9f60f3dbcfa370cd7b0",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-21T17:53:51+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-21T17:51:32+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/a6f20224ff48990f5259f416d47f740a3d03cb1ad7edb69aa98912d2aa635c2f.jpg",
+        "original_sha256": "a6f20224ff48990f5259f416d47f740a3d03cb1ad7edb69aa98912d2aa635c2f",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A closed passport lying on a table next to a barred window, a border fence silhouette visible through the window, muted olive, grey and dark blue tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "verkehr-tesla-fahrassistent": {
+        "path": "media/verkehr-tesla-fahrassistent-1024-r01.jpg",
+        "sha256": "9336061cfd234bccedf88970b1e93bc00015c0991ce39cacd1cb004d44d1a7e5",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-21T17:53:51+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-21T17:51:32+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/ee66ecf589aa9e0dd71283b302c91d0c24fe22194fea20ded251064600c41da4.jpg",
+        "original_sha256": "ee66ecf589aa9e0dd71283b302c91d0c24fe22194fea20ded251064600c41da4",
+        "reused": false,
+        "style": "photo-like realistic",
+        "prompt": "Photorealistic, natural light, shallow depth of field, generic symbolic stock-style scene. Interior view from the driver's seat of a generic modern electric car on a Swiss-style country road in winter, a driver's hands resting lightly on the steering wheel, blurred snowy fields and road ahead, plain dashboard screen with abstract lane graphics. Only hands visible, no faces, no brand logos, no readable text, no license plates.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-curling-schwaller": {
+        "path": "media/sport-curling-schwaller-1024-r01.jpg",
+        "sha256": "81c18cbf30a2e69842ec51f86e8120cb326aaca0d082f3b81ce90beaf6c78b5e",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-21T17:53:51+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-21T17:51:32+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/6453490416a8070497b6e30750142e84508ad87a4286430068504f4b891e0d59.jpg",
+        "original_sha256": "6453490416a8070497b6e30750142e84508ad87a4286430068504f4b891e0d59",
+        "reused": false,
+        "style": "photo-like realistic",
+        "prompt": "Photorealistic, natural light, shallow depth of field, generic symbolic stock-style scene. Close-up of several granite curling stones with red and yellow handles resting on pebbled ice near the house rings in an indoor curling arena, a curling broom lying on the ice, cool blue light. No people, no faces, no logos, no readable text, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      }
+    }
+  }
+}
