@@ -1,0 +1,597 @@
+{
+  "schema_version": "1.0",
+  "edition": "morning",
+  "published_at": "2026-12-21T06:59:09+01:00",
+  "language": "de-CH",
+  "publish": true,
+  "items": [
+    {
+      "id": "politik-pamini-staenderat",
+      "section": "Politik",
+      "headline": "Tessin: Paolo Pamini kandidiert für Chiesas Ständeratssitz",
+      "summary": "Der Tessiner SVP-Nationalrat Paolo Pamini will den Ständeratssitz übernehmen, der durch die Wahl von Marco Chiesa in den Bundesrat frei wird. Die Tessiner SVP unterstützt die Kandidatur; laut SVP steht auch die Lega dei Ticinesi hinter ihm. Lega-Staatsrat Norman Gobbi verzichtet auf eine eigene Kandidatur und bezeichnete Pamini im «Mattino della Domenica» als «optimale Lösung». Kandidaturen können bis zum 25. Januar eingereicht werden, die Ersatzwahl findet am 11. April 2027 zusammen mit den Tessiner Regierungs- und Grossratswahlen statt.",
+      "sources": [
+        {
+          "name": "SRF: SVP-Nationalrat Paolo Pamini will Chiesas Ständeratssitz",
+          "url": "https://www.srf.ch/news/schweiz/ersatzwahl-im-tessin-svp-nationalrat-paolo-pamini-will-chiesas-staenderatssitz",
+          "published_at": "2026-12-20T11:54:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "watson/Keystone-SDA: Pamini soll Chiesa im Ständerat ersetzen",
+          "url": "https://www.watson.ch/schweiz/gesellschaft-politik/465765807-paolo-pamini-soll-fuer-tessiner-svp-chiesa-im-staenderat-ersetzen",
+          "published_at": "2026-12-20T14:14:00+01:00",
+          "updated_at": "2026-12-20T14:18:00+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-21-morning/politik-pamini-staenderat-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: leere Sitzreihen in einem Parlamentssaal, ein Wahlcouvert und ein Kalenderblatt, im Hintergrund Berge und ein See",
+        "caption": "Symbolbild zur Ständerats-Ersatzwahl im Tessin",
+        "credit": "Front News",
+        "status": "ready"
+      },
+      "lead": true
+    },
+    {
+      "id": "politik-gemeinden-snb",
+      "section": "Politik",
+      "headline": "Solothurner Gemeinden wollen Anteil an Nationalbank-Ausschüttungen",
+      "summary": "Im Kanton Solothurn haben 67 Gemeinden im November die Initiative «Faire Verteilung der Nationalbankgelder» eingereicht. Sie verlangt, dass künftig die Hälfte der SNB-Ausschüttungen an den Kanton an die Einwohnergemeinden weitergeleitet wird; 2026 flossen in Solothurn rund 85 Millionen Franken vollständig in die Kantonskasse. Die Gemeinden begründen dies mit wachsenden Aufgaben in Alter, Pflege, Sozialem und Bildung. Ähnliche Vorstösse scheiterten bisher, etwa 2022 im Walliser Grossen Rat; die SNB gibt ihr provisorisches Jahresergebnis Anfang 2027 bekannt.",
+      "sources": [
+        {
+          "name": "NZZ: Die Gemeinden wollen an die Gewinne der Nationalbank (Bezahlschranke möglich)",
+          "url": "https://www.nzz.ch/schweiz/die-gemeinden-wollen-an-die-gewinne-der-nationalbank-ld.10091766",
+          "published_at": "2026-12-21T05:30:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-21-morning/politik-gemeinden-snb-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: eine geöffnete Tresortür, aus der Münzen zu einem grossen Amtsgebäude und zu kleinen Dorfhäusern fliessen",
+        "caption": "Symbolbild zur Verteilung der Nationalbankgelder",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wirtschaft-roche-penzberg",
+      "section": "Wirtschaft",
+      "headline": "Roche beendet Investitionsstopp in Deutschland",
+      "summary": "Der Basler Pharmakonzern Roche will 200 Millionen Euro in sein Werk im bayerischen Penzberg investieren. Das kündigte der Chef der Roche Deutschland Holding, Hagen Pfundner, gegenüber der Funke-Mediengruppe an; das Geld ist für die Infrastruktur der biotechnologischen Herstellung vorgesehen. Roche und andere Pharmafirmen hatten im Sommer Investitionen in Deutschland gestoppt, nachdem die Bundesregierung höhere Preisabschläge für patentgeschützte Medikamente beschlossen hatte. Diesen ab 2027 geplanten Abschlag nahm die Koalition laut Bericht vergangene Woche für Firmen zurück, die in Deutschland forschen, produzieren und tarifgebunden sind.",
+      "sources": [
+        {
+          "name": "swissinfo.ch/Keystone-SDA: Roche investiert wieder in bayerisches Werk",
+          "url": "https://www.swissinfo.ch/ger/roche-investiert-wieder-in-bayerisches-werk/92575734",
+          "published_at": "2026-12-21T06:20:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Süddeutsche Zeitung/dpa: Roche investiert wieder in bayerisches Werk",
+          "url": "https://www.sueddeutsche.de/bayern/pharmaindustrie-roche-investiert-wieder-in-bayerisches-werk-dpa.urn-newsml-dpa-com-20090101-261221-930-180604",
+          "published_at": "2026-12-21T06:01:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-21-morning/wirtschaft-roche-penzberg-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: eine moderne Biotech-Produktionsanlage mit Stahltanks und einem Baukran vor einer Hügellandschaft",
+        "caption": "Symbolbild zur Investition in die Biotech-Produktion",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "gesellschaft-crans-montana-runder-tisch",
+      "section": "Gesellschaft",
+      "headline": "Crans-Montana: Runder Tisch hofft 2027 auf Grundsätze für Entschädigungen",
+      "summary": "Laurent Kurth, Präsident des Runden Tisches zur Brandkatastrophe von Crans-Montana, hofft, dass sich Betroffene und mögliche Geldgeber 2027 auf Grundprinzipien einigen und diese 2028 umsetzen. Das sagte der frühere Neuenburger Regierungsrat im Interview mit SRF; er bezeichnete dies ausdrücklich nicht als Zusicherung. Für den Gerichtsweg rechnen Prognosen laut Kurth mit zehn bis 15 Jahren; konkrete Beträge nannte er nicht. Am Ende soll eine Vereinbarung den Verzicht auf gerichtliche Schritte vorsehen, bis dahin können alle Parteien den Rechtsweg weiterverfolgen.",
+      "sources": [
+        {
+          "name": "SRF: So lange müssen die Opfer von Crans-Montana auf ihr Geld warten",
+          "url": "https://www.srf.ch/news/schweiz/runder-tisch-zur-katastrophe-so-lange-muessen-die-opfer-von-crans-montana-auf-ihr-geld-warten",
+          "published_at": "2026-12-20T01:59:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-21-morning/gesellschaft-crans-montana-runder-tisch-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: ein runder Holztisch mit leeren Stühlen, Akten und einer brennenden Kerze in der Mitte",
+        "caption": "Symbolbild zum Runden Tisch nach der Brandkatastrophe",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "gesellschaft-grippe-covid",
+      "section": "Gesellschaft",
+      "headline": "Grippe und Covid nehmen zu: Heime rufen vor Festtagen zur Vorsicht auf",
+      "summary": "Vom 7. bis 13. Dezember wurden dem Bundesamt für Gesundheit 1310 Corona-Fälle gemeldet, doppelt so viele wie in derselben Woche des Vorjahres. Bei der Grippe meldeten die Labore 642 Fälle, 63 Prozent mehr als in der Vorwoche; das BAG sieht keine Hinweise auf einen Höhepunkt, plant aber keine zusätzlichen Massnahmen. Alters- und Pflegeheime bitten Besuchende über die Festtage um Abstand, Maske und Händedesinfektion, wie eine Verantwortliche aus dem Raum Lugano gegenüber RSI sagte. In Genf gilt in den Pflegebereichen der Universitätsspitäler wieder eine Maskenpflicht.",
+      "sources": [
+        {
+          "name": "SRF/RSI: Grippe und Covid – so lassen sich ältere Menschen schützen",
+          "url": "https://www.srf.ch/news/dialog/erhoehte-ansteckungsgefahr-grippe-und-covid-so-lassen-sich-aeltere-menschen-schuetzen",
+          "published_at": "2026-12-21T00:03:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "20 Minuten: Corona-Fälle verdoppelt, Grippewelle rollt an",
+          "url": "https://www.20min.ch/story/bag-zahlen-corona-faelle-verdoppelt-und-jetzt-kommt-die-grippewelle-dazu-103688130",
+          "published_at": "2026-12-19T09:25:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-21-morning/gesellschaft-grippe-covid-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: eine Sitzecke in einem Heim mit Sessel, Weihnachtsbaum, Schutzmasken, Desinfektionsmittel und Thermometer",
+        "caption": "Symbolbild zu Grippe und Covid über die Festtage",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "gesellschaft-kulturhauptstadt",
+      "section": "Gesellschaft",
+      "headline": "La Chaux-de-Fonds startet in zehn Tagen als erste Kulturhauptstadt",
+      "summary": "La Chaux-de-Fonds wird in zehn Tagen für ein Jahr die erste Kulturhauptstadt der Schweiz. Geschäftsleiter Olivier Schinz sagte der Nachrichtenagentur Keystone-SDA, viele Programmpunkte seien bewusst nicht an eine Sprache gebunden; Partnerschaften reichen vom Locarno Film Festival bis zum Paléo Festival Nyon. Erwartet wird rund eine Million Besuchende, als Erfolg gälte, wenn ein Viertel bis ein Drittel von ausserhalb des Kantons Neuenburg anreist. Die Anlässe am 31. Dezember sowie die Eröffnungsfeier vom 2. Januar sind weitgehend oder ganz ausverkauft.",
+      "sources": [
+        {
+          "name": "swissinfo.ch/Keystone-SDA: Schweizer Kulturhauptstadt will mit gutem Beispiel vorangehen",
+          "url": "https://www.swissinfo.ch/ger/schweizer-kulturhauptstadt-will-mit-gutem-beispiel-vorangehen/92575750",
+          "published_at": "2026-12-21T06:30:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Nau.ch/Keystone-SDA: Kulturhauptstadt will mit gutem Beispiel vorangehen",
+          "url": "https://www.nau.ch/news/schweiz/schweizer-kulturhauptstadt-will-mit-gutem-beispiel-vorangehen-67217914",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-21-morning/gesellschaft-kulturhauptstadt-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: eine festliche Bühne mit Scheinwerfern, Musiknoten und einem Zahnrad-Motiv vor einer Stadt am Hang",
+        "caption": "Symbolbild zur Kulturhauptstadt La Chaux-de-Fonds",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-wolf-baselbiet",
+      "section": "Zürich & Regionen",
+      "headline": "Wolf im Baselbiet: Kanton setzt auf Information und Herdenschutz",
+      "summary": "Seit 2021 gibt es im Kanton Basel-Landschaft jedes Jahr mindestens einen gesicherten Wolfsnachweis, wie das Amt für Wild beider Basel gegenüber SRF bestätigt. Weil Landwirtschaft, Jägerschaft und Bevölkerung verunsichert sind, hat der Kanton erstmals eine Informationsveranstaltung zum Thema durchgeführt. Die beiden Basel arbeiten an einer Wegleitung, die unter anderem festhält, welche Herdenschutzhunde anerkannt werden; Landwirte können finanzielle Unterstützung beantragen. Ein Schafhalter aus Bubendorf lässt seine rund 600 Schafe bereits von fünf Herdenschutzhunden bewachen.",
+      "sources": [
+        {
+          "name": "SRF: Wolf löst im Baselbiet Verunsicherung aus",
+          "url": "https://www.srf.ch/news/schweiz/wolf-im-baselbiet-nicht-nur-in-bergen-wolf-loest-im-baselbiet-verunsicherung-aus",
+          "published_at": "2026-12-20T13:16:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-21-morning/regionen-wolf-baselbiet-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: eine Schafherde mit einem weissen Herdenschutzhund auf einer Weide, am Waldrand die Silhouette eines Wolfs",
+        "caption": "Symbolbild zum Herdenschutz im Baselbiet",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-lauterbrunnen-segen",
+      "section": "Zürich & Regionen",
+      "headline": "Lauterbrunnen: Kirche begegnet Touristenandrang mit Segenskarten",
+      "summary": "Im Berner Oberländer Dorf Lauterbrunnen belastet der ganzjährige Andrang von Touristinnen und Touristen viele Einheimische. Die Sigristin der Kirche berichtet gegenüber SRF von Gästen, die Handys neben der Kanzel aufladen oder vorbereiteten Abendmahlssaft trinken; zahlreiche Schilder weisen inzwischen auf Verhaltensregeln hin. Seit rund zweieinhalb Jahren legen Freiwillige mit der Pfarrerin Segensgrüsse auf Deutsch und Englisch als Karten in der Kirche auf, die inzwischen gedruckt werden. Laut den Beteiligten sind die Karten sehr gefragt und sollen weitergeführt werden.",
+      "sources": [
+        {
+          "name": "SRF: Lauterbrunnen – Segen «to go» für Gäste aus aller Welt",
+          "url": "https://www.srf.ch/news/schweiz/umgang-mit-touristenflut-lauterbrunnen-segen-to-go-fuer-gaeste-aus-aller-welt",
+          "published_at": "2026-12-21T00:17:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-21-morning/regionen-lauterbrunnen-segen-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: ein Alpental mit Wasserfall und kleiner Kirche, darüber Smartphone-Symbole und eine Segenskarte mit Herz",
+        "caption": "Symbolbild zum Tourismus im Lauterbrunnental",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "verkehr-swiss-athen",
+      "section": "Verkehr & Wetter",
+      "headline": "Swiss-Flug nach Athen: Crew meldet «Pan Pan» wegen Geruch",
+      "summary": "Auf dem Swiss-Flug LX1838 von Zürich nach Athen ist am Samstag kurz vor der Landung im Bereich der vorderen Bordküche ein ungewöhnlicher Geruch aufgetreten. Swiss bestätigte gegenüber «Blick», dass Crewmitglieder vorsorglich Atemschutz anlegten; das Cockpit setzte die Dringlichkeitsmeldung «Pan Pan» ab, eine Stufe unter «Mayday». Der Airbus A321 mit 203 Passagieren landete ohne weitere Vorkommnisse, der Rückflug nach Zürich wurde gestrichen. Zu einer von Passagieren berichteten Warnung vor dem Fotografieren äusserte sich Swiss nicht konkret, die Crew könne Filmen aber untersagen.",
+      "sources": [
+        {
+          "name": "Blick: Geruch auf Swiss-Flug nach Athen – Piloten funken «Pan Pan»",
+          "url": "https://www.blick.ch/wirtschaft/geruch-auf-swiss-flug-nach-athen-piloten-funken-pan-pan/xztwq8p",
+          "published_at": "2026-12-19T23:47:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "20 Minuten: Swiss-Flug LX1838 – Piloten funken im Anflug auf Athen «Pan Pan»",
+          "url": "https://www.20min.ch/story/flug-nach-athen-ungewoehnlicher-geruch-an-bord-swiss-piloten-funken-pan-pan-103688606",
+          "published_at": "2026-12-20T09:51:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-21-morning/verkehr-swiss-athen-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: ein Passagierflugzeug ohne Beschriftung im Landeanflug über dem Meer, daneben Symbole für Bordküche und Sauerstoffmaske",
+        "caption": "Symbolbild zum Zwischenfall auf dem Flug nach Athen",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wetter-wintersonnenwende",
+      "section": "Verkehr & Wetter",
+      "headline": "Heute ist der kürzeste Tag: Wintersonnenwende um 21.50 Uhr",
+      "summary": "Am heutigen 21. Dezember beginnt auf der Nordhalbkugel der astronomische Winter, die Wintersonnenwende fällt auf 21.50 Uhr mitteleuropäischer Zeit. Der 21. Dezember 2026 ist damit der kürzeste Tag des Jahres. Zu diesem Zeitpunkt steht die Sonne senkrecht über dem südlichen Wendekreis, danach werden die Tage wieder länger. Meteorologisch hat der Winter bereits am 1. Dezember begonnen.",
+      "sources": [
+        {
+          "name": "timeanddate.de: Wann ist Winteranfang 2026?",
+          "url": "https://www.timeanddate.de/astronomie/winteranfang",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-21-morning/wetter-wintersonnenwende-1024-r01.jpg",
+        "alt": "KI-generiertes symbolisches Bild im Fotostil: tiefstehende Wintersonne über einer verschneiten Hochebene mit Tannen und langen blauen Schatten",
+        "caption": "Symbolbild zur Wintersonnenwende",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-skispringen-engelberg",
+      "section": "Sport",
+      "headline": "Engelberg: Deschwanden Neunter, Riesenslalom in St. Moritz abgesagt",
+      "summary": "Beim zweiten Skisprung-Weltcup in Engelberg gewann der Norweger Marius Lindvik wie schon am Samstag; Gregor Deschwanden war als Neunter bester von vier Schweizern in den Top 30. Bei den Frauen siegte die Japanerin Yuki Ito, Sina Arnet erreichte mit Rang 19 ihr bestes Saisonresultat. Im Ski-Weltcup der Frauen musste in St. Moritz am Sonntag auch der Riesenslalom wegen anhaltenden Schneefalls abgesagt werden, nachdem bereits der Super-G vom Samstag ausgefallen war. Engelberg war der letzte Test vor der Vierschanzentournee.",
+      "sources": [
+        {
+          "name": "SRF: Deschwanden erneut bester Schweizer – Lindvik doppelt nach",
+          "url": "https://www.srf.ch/sport/mehr-sport/skispringen/skispringer-in-engelberg-deschwanden-9-erneut-bester-schweizer-lindvik-doppelt-nach",
+          "published_at": "2026-12-20T12:12:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "SRF: Zu viel Neuschnee – auch der Riesenslalom in St. Moritz findet nicht statt",
+          "url": "https://www.srf.ch/sport/ski-alpin/weltcup-frauen/wetterkapriolen-in-st-moritz-zu-viel-neuschnee-auch-der-riesenslalom-findet-nicht-statt",
+          "published_at": "2026-12-20T01:54:00+01:00",
+          "updated_at": "2026-12-20T04:23:00+01:00"
+        },
+        {
+          "name": "NZZ: Auch der Riesenslalom der Frauen in St. Moritz ist abgesagt (Bezahlschranke möglich)",
+          "url": "https://www.nzz.ch/sport/ski/auch-der-riesenslalom-der-frauen-in-st-moritz-ist-abgesagt-ld.10097887",
+          "published_at": "2026-12-20T08:47:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-21-morning/sport-skispringen-engelberg-1024-r01.jpg",
+        "alt": "KI-generiertes symbolisches Bild im Fotostil: eine leere, verschneite Skisprungschanze in der Abenddämmerung unter Flutlicht",
+        "caption": "Symbolbild zum Skispringen und zum Ski-Weltcup",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-fcb-fcz-fortsetzung",
+      "section": "Sport",
+      "headline": "FCB gegen FCZ wird 2027 ab der Abbruchminute fortgesetzt",
+      "summary": "Der am Samstag wegen Starkregens abgebrochene Klassiker zwischen dem FC Basel und dem FC Zürich wird nicht neu gestartet. Gemäss der Swiss Football League wird die Partie im kommenden Jahr zum Zeitpunkt des Unterbruchs fortgesetzt, beim Stand von 1:0 für Basel nach 14 Spielminuten. Grundlage ist eine seit dieser Saison geltende Regel, wonach abgebrochene Spiele in der zuletzt gespielten Minute weitergehen. Das genaue Datum gibt die Liga später bekannt.",
+      "sources": [
+        {
+          "name": "Swiss Football League: Spiel Basel–Zürich abgebrochen",
+          "url": "https://sfl.ch/de/articles/spiel-baselzurich-abgebrochen",
+          "published_at": null,
+          "updated_at": null
+        },
+        {
+          "name": "watson: So geht es nach dem Spielabbruch weiter",
+          "url": "https://www.watson.ch/893898369-basel-gegen-zuerich-so-geht-es-nach-dem-spielabbruch-weiter",
+          "published_at": "2026-12-20T11:44:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-21-morning/sport-fcb-fcz-fortsetzung-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: ein leeres, überflutetes Fussballfeld im Regen mit einem Ball in einer Pfütze unter Flutlichtmasten",
+        "caption": "Symbolbild zum abgebrochenen Klassiker",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    }
+  ],
+  "handoff": {
+    "edition_id": "2026-12-21-morning",
+    "revision": 1,
+    "research_completed_at": "2026-12-21T06:56:56+01:00",
+    "ready_at": "2026-12-21T06:59:09+01:00",
+    "content_hash": "sha256:e8eb2fe4920a5142c1a0c10d849fe612097623b10333ce705a44c4e2a504814c",
+    "image_rights": {
+      "politik-pamini-staenderat": {
+        "rights": "ai_generated_own"
+      },
+      "politik-gemeinden-snb": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-roche-penzberg": {
+        "rights": "ai_generated_own"
+      },
+      "gesellschaft-crans-montana-runder-tisch": {
+        "rights": "ai_generated_own"
+      },
+      "gesellschaft-grippe-covid": {
+        "rights": "ai_generated_own"
+      },
+      "gesellschaft-kulturhauptstadt": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-wolf-baselbiet": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-lauterbrunnen-segen": {
+        "rights": "ai_generated_own"
+      },
+      "verkehr-swiss-athen": {
+        "rights": "ai_generated_own"
+      },
+      "wetter-wintersonnenwende": {
+        "rights": "ai_generated_own"
+      },
+      "sport-skispringen-engelberg": {
+        "rights": "ai_generated_own"
+      },
+      "sport-fcb-fcz-fortsetzung": {
+        "rights": "ai_generated_own"
+      }
+    },
+    "media": {
+      "politik-pamini-staenderat": {
+        "path": "media/politik-pamini-staenderat-1024-r01.jpg",
+        "sha256": "d8e378deb4fa4d36bf10ef17eca3b8832aedc38c80246b983ec8ef16a64b26c9",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-21T06:59:09+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-21T06:57:21+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/6440462291c23aa549d65e3fdbe2acd293a9854c5cfdd0a1d8a8b3efca941c36.jpg",
+        "original_sha256": "6440462291c23aa549d65e3fdbe2acd293a9854c5cfdd0a1d8a8b3efca941c36",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. An abstract parliament chamber with rows of empty seats, one seat highlighted, a ballot envelope and a calendar page in the foreground, soft mountain and lake silhouettes of southern Switzerland in the background, blue, ochre and grey tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-gemeinden-snb": {
+        "path": "media/politik-gemeinden-snb-1024-r01.jpg",
+        "sha256": "e10df2ee59d1643d8a9739862e43054fe293307c9887ad4a0a68bfc4bbe4bb51",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-21T06:59:09+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-21T06:57:21+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/f592ba032df8835815fcbddaa3e1efe29e8b74631133ccb740f88a1eb1c05bbb.jpg",
+        "original_sha256": "f592ba032df8835815fcbddaa3e1efe29e8b74631133ccb740f88a1eb1c05bbb",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A large stylised bank vault door slightly open with coins flowing out along two paths, one path to a large cantonal building icon and one to several small village house icons, beige, green and dark blue tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-roche-penzberg": {
+        "path": "media/wirtschaft-roche-penzberg-1024-r01.jpg",
+        "sha256": "7ac7db2e59a9051a50c99f24ef4df79f3b9e55440b12cf774bc9fcfacbb764fe",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-21T06:59:09+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-21T06:57:21+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/80ca915825e7e2c523f9046f1bf66ebb3181ef7e32d2eb344142711e4bd02a80.jpg",
+        "original_sha256": "80ca915825e7e2c523f9046f1bf66ebb3181ef7e32d2eb344142711e4bd02a80",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A modern biotech production plant with steel bioreactor tanks and pipes, a small construction crane adding a new module, Bavarian rolling hills in the background, teal, white and grey tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "gesellschaft-crans-montana-runder-tisch": {
+        "path": "media/gesellschaft-crans-montana-runder-tisch-1024-r01.jpg",
+        "sha256": "e957e74dd7ff1dafc110dcf1f226a5003374d6680f5cc4fa3811eed50724fcdb",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-21T06:59:09+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-21T06:57:21+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/f3f757d65752f21f011316cb736faeba20d77354afbb683caa704c6078b81d13.jpg",
+        "original_sha256": "f3f757d65752f21f011316cb736faeba20d77354afbb683caa704c6078b81d13",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A round wooden table seen from above with empty chairs around it, folders and documents on the table, a single lit candle in the centre, muted dark blue, warm gold and grey tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "gesellschaft-grippe-covid": {
+        "path": "media/gesellschaft-grippe-covid-1024-r01.jpg",
+        "sha256": "8566cc63ff657015af3a9e8b918519321c7b07980862a6947b56595a4f024ddc",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-21T06:59:09+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-21T06:57:21+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/305d94badc569b7bb754b4841f18ca29584c01d8d6505d7dbeb0fd4fee2aeb96.jpg",
+        "original_sha256": "305d94badc569b7bb754b4841f18ca29584c01d8d6505d7dbeb0fd4fee2aeb96",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A cozy care home lounge corner with an armchair, a small Christmas tree, a box of face masks, a hand sanitiser bottle and a thermometer on a side table, soft red, cream and light blue tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "gesellschaft-kulturhauptstadt": {
+        "path": "media/gesellschaft-kulturhauptstadt-1024-r01.jpg",
+        "sha256": "d55df299202ca844aa808cf63a61cbb9b28ce84671808b4dba1d306ad44ee0a0",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-21T06:59:09+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-21T06:57:21+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/9d365826fbe6c6b22e2cf7a0c381a06b96ae6243df9948bc76eb77f88b245db2.jpg",
+        "original_sha256": "9d365826fbe6c6b22e2cf7a0c381a06b96ae6243df9948bc76eb77f88b245db2",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A festive night stage with spotlights, abstract musical notes, a stylised clock gear motif and a grid of generic town buildings on a hillside in the background, confetti, purple, orange and deep blue tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-wolf-baselbiet": {
+        "path": "media/regionen-wolf-baselbiet-1024-r01.jpg",
+        "sha256": "5f8f286bdd5a0c259c2bd19e6cd78e7506dc59a1ddf304738b5a1c9e09f8662f",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-21T06:59:09+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-21T06:57:36+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/15cca234ced6a0b99b84e4fea5e6957c8832022f1c6f8f91e3d5a539633a4f7c.jpg",
+        "original_sha256": "15cca234ced6a0b99b84e4fea5e6957c8832022f1c6f8f91e3d5a539633a4f7c",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A rolling Jura landscape with a fenced pasture, a flock of sheep guarded by a large white livestock guardian dog, and a grey wolf silhouette watching from the edge of a forest, green, grey and earthy tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-lauterbrunnen-segen": {
+        "path": "media/regionen-lauterbrunnen-segen-1024-r01.jpg",
+        "sha256": "7ff907fcad33307e743ea00d5d5f76a84ad2fbf15bbb13b32e1e0394f9cb806c",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-21T06:59:09+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-21T06:57:36+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/5ca192573e8046f771c0362714ac3faf963a368d4985199b946ffeacdcb5d342.jpg",
+        "original_sha256": "5ca192573e8046f771c0362714ac3faf963a368d4985199b946ffeacdcb5d342",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A generic alpine valley with steep cliffs and a tall waterfall, a small white village church, several smartphones on selfie sticks floating as icons, a small blessing card with a heart symbol, misty blue, white and soft green tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "verkehr-swiss-athen": {
+        "path": "media/verkehr-swiss-athen-1024-r01.jpg",
+        "sha256": "4ad26f7f23648e7c9df71b84dd939a20def55c973cca824eb88def25e827c64b",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-21T06:59:09+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-21T06:57:36+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/45c368fa07e413dda867324c46dab28d3b80f2ec652e8d49f61f1b3a7b763636.jpg",
+        "original_sha256": "45c368fa07e413dda867324c46dab28d3b80f2ec652e8d49f61f1b3a7b763636",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A generic white passenger jet on final approach over a blue sea and hills, a small icon of an aircraft galley with a wisp of smoke, an oxygen mask icon, light blue, white and red-orange tones, no airline markings. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wetter-wintersonnenwende": {
+        "path": "media/wetter-wintersonnenwende-1024-r01.jpg",
+        "sha256": "ea30a60248f7e5599c6bf5ba358eb1bde004128494d191ed6308ee9d189051d6",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-21T06:59:09+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-21T06:57:36+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/631e00f42f40108537e0af3699cc3b1c4c4d01427efd4bfa05fee18290856cc4.jpg",
+        "original_sha256": "631e00f42f40108537e0af3699cc3b1c4c4d01427efd4bfa05fee18290856cc4",
+        "reused": false,
+        "style": "photorealistic",
+        "prompt": "Realistic photo-like image, natural light, shallow depth of field, generic scene. A low winter sun setting very early over a snow-covered Swiss-style alpine plateau with fir trees, long blue shadows on the snow, pastel orange and violet sky, no buildings, no people, no animals, no text, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-skispringen-engelberg": {
+        "path": "media/sport-skispringen-engelberg-1024-r01.jpg",
+        "sha256": "d610555e7ce3b413c2129e0b623c84c706327305e6f715103f74adad2dbd9986",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-21T06:59:09+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-21T06:57:36+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/1755e1d282fb1b653b387171b8ce0dc3ce8880220522b9c5374eade64999d012.jpg",
+        "original_sha256": "1755e1d282fb1b653b387171b8ce0dc3ce8880220522b9c5374eade64999d012",
+        "reused": false,
+        "style": "photorealistic",
+        "prompt": "Realistic photo-like image, natural light, shallow depth of field, generic scene. An empty ski jumping hill seen from the side at dusk, the inrun ramp and landing slope covered in fresh groomed snow under floodlights, snowy fir forest and mountains behind, no athletes, no spectators, no people, no banners, no text, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-fcb-fcz-fortsetzung": {
+        "path": "media/sport-fcb-fcz-fortsetzung-1024-r01.jpg",
+        "sha256": "04a199978ec0aa65c5f17ff76842e38788021076bd0bc1ff17c6e05c654186f5",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-21T06:59:09+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-21T06:57:36+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/362f358c1c6bbe297cd75b4ac7820d82f8e57bfd7f23aebf5f0fd4b6b9ef0375.jpg",
+        "original_sha256": "362f358c1c6bbe297cd75b4ac7820d82f8e57bfd7f23aebf5f0fd4b6b9ef0375",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. An empty football stadium pitch flooded with puddles under heavy rain, a football resting in a puddle near the centre circle, a pause symbol shape formed by two floodlight towers, dark green, grey and blue tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      }
+    }
+  }
+}
