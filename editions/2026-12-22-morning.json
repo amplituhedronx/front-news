@@ -1,0 +1,585 @@
+{
+  "schema_version": "1.0",
+  "edition": "morning",
+  "published_at": "2026-12-22T06:59:14+01:00",
+  "language": "de-CH",
+  "publish": true,
+  "items": [
+    {
+      "id": "politik-akw-kostenstudie",
+      "section": "Politik",
+      "headline": "AKW-Neubau: Studie warnt vor starken Kostenüberschreitungen",
+      "summary": "Eine von Kernenergiegegnern in Auftrag gegebene Studie von Oxford Global Projects hat 193 westliche AKW-Neubauprojekte untersucht und kommt zum Schluss, dass sie im Durchschnitt 153 Prozent teurer wurden als budgetiert. Für ein mögliches neues Schweizer Kernkraftwerk reichen die Schätzungen laut SRF von 8 bis 43 Milliarden Franken, wobei Studienautor Giuseppe Sassano die Kostensteigerungen unter anderem mit verlorenem Erfahrungswissen erklärt. Die ETH-Nuklearprofessorin Annalisa Manera hält entgegen, dass Serienbauten wie früher in Frankreich Folgewerke um bis zu 30 Prozent günstiger machen könnten. Am 28. Februar stimmt die Schweizer Bevölkerung über die Aufhebung des Neubauverbots ab; Mitte Januar wird zudem ein Bericht aus dem Departement von Energieminister Albert Rösti zur Finanzierung erwartet.",
+      "sources": [
+        {
+          "name": "SRF: AKW-Neubau – Studie warnt vor Kostenexplosionen",
+          "url": "https://www.srf.ch/news/schweiz/debatte-um-kernenergie-akw-neubau-studie-warnt-vor-kostenexplosionen",
+          "published_at": "2026-12-22T05:52:09+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-22-morning/politik-akw-kostenstudie-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: ein stilisierter Kühlturm neben einem Bauplan, steigenden Münzsäulen und einer neutralen Wahlurne",
+        "caption": "Symbolbild zur Debatte über Kosten neuer Kernkraftwerke",
+        "credit": "Front News",
+        "status": "ready"
+      },
+      "lead": true
+    },
+    {
+      "id": "politik-fluggastrechte-2027",
+      "section": "Politik",
+      "headline": "Neue EU-Fluggastrechte ab Oktober 2027: Schweiz plant Übernahme",
+      "summary": "Ab dem 23. Oktober 2027 gelten in der EU revidierte Fluggastrechte, und laut dem Bundesamt für Zivilluftfahrt (Bazl) soll die Schweiz sie im Rahmen des bilateralen Luftverkehrsabkommens zeitgleich übernehmen. Fluggesellschaften müssen Passagiere künftig innert 96 Stunden über Entschädigungsansprüche informieren, Kinder ohne Aufpreis neben einer Begleitperson platzieren und Tippfehler im Namen auf dem Ticket einmal gratis korrigieren. Zudem darf der Rückflug auch bei verpasstem Hinflug ohne Zusatzgebühr angetreten werden, und ein Zwang zu App oder Kundenkonto entfällt. Die Entschädigungen von 250 bis 600 Euro ab drei beziehungsweise vier Stunden Verspätung bleiben bestehen, während die Anmeldefrist einheitlich auf neun Monate verkürzt wird.",
+      "sources": [
+        {
+          "name": "Blick: Fluggäste bekommen 2027 mehr Rechte",
+          "url": "https://www.blick.ch/auto/fluggaeste-bekommen-2027-mehr-rechte/ds9wqmj",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-22-morning/politik-fluggastrechte-2027-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: ein Flugzeugflügel über Wolken neben einer leeren Bordkarte und einer stilisierten Waage",
+        "caption": "Symbolbild zu den neuen Fluggastrechten",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wirtschaft-gruyere-produktion",
+      "section": "Wirtschaft",
+      "headline": "Gruyère AOP: Branche drosselt Produktion um zehn Prozent",
+      "summary": "Die Sortenorganisation Gruyère hat beschlossen, im kommenden Jahr insgesamt zehn Prozent weniger Gruyère AOP zu produzieren, nachdem die Menge für 2026 bereits schrittweise um fünf Prozent gekürzt worden war. Laut Direktor Olivier Isler verfehlte die Branche das Exportziel 2026 insbesondere in den USA, dem zweitwichtigsten Auslandsmarkt nach Deutschland: Trotz gesunkener US-Zölle von 39 auf 12,5 Prozent bremst die schwache Konsumstimmung bei Preisen von rund 60 Franken pro Kilogramm den Absatz. Auch im Inland verliert der Käse in Industrie, Hotellerie und Gastronomie Marktanteile, während ein Milchüberschuss den Markt zusätzlich belastet. Beim Emmentaler zeigt sich ein gegenläufiger Trend: Die Sortenorganisation Emmentaler Switzerland erlaubt im Januar und Februar eine leicht höhere Produktion.",
+      "sources": [
+        {
+          "name": "SRF: Weniger Gruyère AOP – Branche muss Produktion drosseln",
+          "url": "https://www.srf.ch/news/schweiz/gruyere-unter-druck-weniger-gruyere-aop-branche-muss-produktion-drosseln",
+          "published_at": "2026-12-22T05:52:25+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "RTS: Baisse des ventes – le Gruyère AOP réduit sa production",
+          "url": "https://www.rts.ch/info/economie/2026/article/baisse-des-ventes-le-gruyere-aop-reduit-sa-production-29454343.html",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-22-morning/wirtschaft-gruyere-produktion-1024-r01.jpg",
+        "alt": "KI-generiertes Symbolbild in Fotooptik: gereifte Alpkäse-Laibe auf hölzernen Regalen in einem dunklen Reifekeller",
+        "caption": "Symbolbild zur Produktionskürzung bei Schweizer Hartkäse",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wirtschaft-tcs-datenklau",
+      "section": "Wirtschaft",
+      "headline": "Erneuter Datenklau bei TCS-Camping-Dienstleister betrifft 14'000 Kundinnen und Kunden",
+      "summary": "Nach einem erneuten Cyberangriff auf einen Lieferanten des Reservationsdienstleisters Camping.Care sind Daten von rund 14'000 Kundinnen und Kunden von TCS Camping abgeflossen. Wie TCS-Sprecher Marco Wölfli am Montag bestätigte, wurde die Sicherheitslücke inzwischen geschlossen und die Betroffenen wurden informiert; sensible Angaben wie Kreditkartennummern seien nicht entwendet worden. Bereits im Oktober war Camping.Care Ziel eines Angriffs gewesen, nun erhielten Kundinnen und Kunden erneut betrügerische Whatsapp-Nachrichten mit Buchungsnummern. Der TCS betont auf einer eingerichteten Hinweisseite, dass er keine automatisierten Buchungsdetails oder Zahlungsaufforderungen per Whatsapp versendet.",
+      "sources": [
+        {
+          "name": "Blick: TCS Camping – Neuer Datenklau betrifft 14'000 Kunden",
+          "url": "https://www.blick.ch/schweiz/tcs-camping-neuer-datenklau-betrifft-14000-kunden/3lm7n8c",
+          "published_at": "2026-12-21T17:01:44+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-22-morning/wirtschaft-tcs-datenklau-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: ein Campingzelt vor Tannen neben einem digitalen Schutzschild mit Riss und einem Smartphone-Umriss",
+        "caption": "Symbolbild zum Datenvorfall bei Buchungen von Campingplätzen",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-wallis-sac-huette",
+      "section": "Zürich & Regionen",
+      "headline": "Kanton Wallis schliesst frisch sanierte SAC-Hütte per sofort",
+      "summary": "Die Walliser Behörden haben über die SAC-Hütte Cabane de l'A Neuve auf 2735 Metern Höhe im Mont-Blanc-Massiv per sofort und bis auf Weiteres ein Betriebsverbot verhängt. Grund für den Entscheid der kantonalen Baukommission sind Bauarbeiten ohne Bewilligung sowie Mängel beim Brandschutz, obwohl die Hütte erst 2025 für Hunderttausende Franken im Hinblick auf ihr 100-Jahr-Jubiläum 2027 saniert worden war. Das Online-Reservationssystem für die Sommersaison 2027 wurde deaktiviert, zudem steht derzeit kein Notraum zur Verfügung. Laut der zuständigen SAC-Sektion Les Diablerets dürften auch die geplanten Jubiläumsfeierlichkeiten betroffen sein; wann die Hütte wieder öffnen kann, ist offen.",
+      "sources": [
+        {
+          "name": "Blick: Kanton Wallis schliesst frisch sanierte SAC-Hütte per sofort",
+          "url": "https://www.blick.ch/schweiz/westschweiz/wallis/kanton-schliesst-frisch-sanierte-sac-huette-per-sofort/86cj5jb",
+          "published_at": "2026-12-21T19:39:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "20 Minuten: Cabane de l’A Neuve im Wallis wegen Mängeln geschlossen",
+          "url": "https://www.20min.ch/story/wallis-schock-fuer-betreiber-kanton-schliesst-berghuette-per-sofort-103689737",
+          "published_at": "2026-12-21T21:19:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-22-morning/regionen-wallis-sac-huette-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: eine kleine generische Berghütte im Winter mit geschlossenen Holzläden und einem Vorhängeschloss im Vordergrund",
+        "caption": "Symbolbild zur Schliessung einer Walliser Berghütte",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-bern-baeder-leitfaden",
+      "section": "Zürich & Regionen",
+      "headline": "Stadt Bern erarbeitet neuen Leitfaden für Frauenbereiche in Bädern",
+      "summary": "Die Stadt Bern erarbeitet nach dem Vorfall um eine trans Frau im Frauen-FKK-Bereich des Freibads Marzili vom Juni einen neuen Handlungsleitfaden für geschlechtsspezifische Bereiche in städtischen Bädern. Wie der Gemeinderat am Montag in Antworten auf fünf Stadtratsvorstösse mitteilte, entsteht der Leitfaden unter Einbezug von Fachorganisationen und soll bis zur kommenden Badesaison verständliche und einfach umsetzbare Zugangsregeln schaffen. Parallel dazu wertet die Stadt eine im Sommer durchgeführte Umfrage zu einer möglichen Neuaufteilung des Frauenruheplatzes im Marzilibad aus. Im Rahmen der Sanierung des Lorrainebads wird zudem die künftige Organisation des dortigen FKK-Bereichs geprüft.",
+      "sources": [
+        {
+          "name": "SWI swissinfo.ch / Keystone-SDA: Stadt Bern erarbeitet neuen Leitfaden für Frauenbereiche in Bädern",
+          "url": "https://www.swissinfo.ch/ger/stadt-bern-erarbeitet-neuen-leitfaden-f%C3%BCr-frauenbereiche-in-b%C3%A4dern/92578590",
+          "published_at": "2026-12-21T14:06:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "watson: Stadt Bern erarbeitet neuen Leitfaden für Frauenbereiche in Bädern",
+          "url": "https://www.watson.ch/schweiz/gesellschaft-politik/350450435-stadt-bern-erarbeitet-neuen-leitfaden-fuer-frauenbereiche-in-baedern",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-22-morning/regionen-bern-baeder-leitfaden-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: ein hölzerner Badesteg an ruhigem türkisfarbenem Flusswasser neben einem stilisierten Dokument-Symbol",
+        "caption": "Symbolbild zu den künftigen Regeln in Berner Freibädern",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-zuercherin-ice-haft",
+      "section": "Zürich & Regionen",
+      "headline": "23-jährige Zürcherin nach wochenlanger US-Abschiebehaft zurück in der Schweiz",
+      "summary": "Eine 23-jährige Zürcherin, die Anfang November am Flughafen in Dallas von der US-Einwanderungsbehörde ICE festgenommen worden war, ist in die Schweiz zurückgekehrt. Nachdem ihr Anwalt die prekären Haftbedingungen gemeldet hatte, setzte sich der Schweizer Botschafter persönlich bei den US-Behörden für sie ein, sodass sie das Land innerhalb der gesetzten Frist verlassen konnte. Gegenüber dem «Tages-Anzeiger» schilderte die Frau Kälte, unhygienische Zustände mit zwei Duschen für 70 Frauen, verdorbenes Essen und Beschimpfungen durch das Wachpersonal. Gegen die 23-Jährige gilt nun ein zehnjähriges Einreiseverbot in die USA; das Erlebte verarbeitet sie derzeit therapeutisch.",
+      "sources": [
+        {
+          "name": "Tages-Anzeiger: 23-jährige Zürcherin nach wochenlanger ICE-Haft zurück in der Schweiz (Bezahlschranke möglich)",
+          "url": "https://www.tagesanzeiger.ch/ice-zuercherin-schildert-haft-im-abschiebezentrum-dallas-296511913799",
+          "published_at": "2026-12-21T14:36:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-22-morning/regionen-zuercherin-ice-haft-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: ein einzelner Rollkoffer und ein neutrales Reiseheft auf dem ruhigen Boden einer Flughafenhalle im Morgenlicht",
+        "caption": "Symbolbild zur Rückkehr nach einer Festnahme bei der Einreise",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "gesellschaft-ubi-rts-lnm",
+      "section": "Gesellschaft",
+      "headline": "UBI heisst zwei Beschwerden gegen RTS-Berichterstattung über Schifffahrtsgesellschaft gut",
+      "summary": "Die Unabhängige Beschwerdeinstanz für Radio und Fernsehen (UBI) hat zwei von drei Beschwerden des Direktors der Schifffahrtsgesellschaft auf dem Neuenburger- und Murtensee (LNM) gegen die RTS gutgeheissen. In Beiträgen vom 27. Oktober 2025 im «19h30» (7:2 Stimmen) und auf RTSinfo (6:3 Stimmen) verletzte der Westschweizer Sender laut UBI das Sachgerechtigkeitsgebot, weil die Argumente des Direktors zu anonymen Vorwürfen über seine frühere Tätigkeit bei der Genfersee-Schifffahrtsgesellschaft CGN nicht angemessen wiedergegeben wurden. Eine dritte Beschwerde gegen die Radiosendung «Forum» wies die Instanz hingegen einstimmig ab, da dort seine Stellungnahme korrekt dargestellt worden sei. Gegen die Entscheide der UBI kann Beschwerde beim Bundesgericht erhoben werden.",
+      "sources": [
+        {
+          "name": "RTS: Deux plaintes contre la RTS concernant la LNM admises par l'AIEP",
+          "url": "https://www.rts.ch/info/suisse/2026/article/reportages-sur-la-lnm-l-aiep-admet-deux-plaintes-contre-la-rts-29455954.html",
+          "published_at": "2026-12-21T18:35:00+01:00",
+          "updated_at": "2026-12-21T22:51:00+01:00"
+        },
+        {
+          "name": "blue News / Keystone-SDA: Emissions de la RTS sur la LNM – deux plaintes admises",
+          "url": "https://www.bluewin.ch/fr/infos/suisse/emissions-de-la-rts-sur-la-lnm-deux-plaintes-admises-li.3722402",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-22-morning/gesellschaft-ubi-rts-lnm-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: ein Studiomikrofon neben einer stilisierten Waage und der Silhouette eines weissen Kursschiffs auf blauem Wasser",
+        "caption": "Symbolbild zum UBI-Entscheid über Rundfunkberichte",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "gesellschaft-schweizer-erfindungen-2026",
+      "section": "Gesellschaft",
+      "headline": "Spitzenforschung 2026: Acht Schweizer Innovationen von Mikrofliegern bis Medizinrobotern",
+      "summary": "Die Schweiz wurde 2026 von der Weltorganisation für geistiges Eigentum (WIPO) zum 16. Mal in Folge als innovativstes Land der Welt eingestuft und investiert rund 26 Milliarden Franken oder 3,2 Prozent des Bruttoinlandprodukts in Forschung und Entwicklung. In einem Jahresrückblick hebt SWI swissinfo.ch acht Forschungsdurchbrüche aus Schweizer Hochschulen hervor, darunter im 3D-Nanodruck gefertigte Mikroflieger und Miniaturboote der EPFL, die ohne Motor allein durch Schallwellen angetrieben und gesteuert werden. An der ETH Zürich entwickelten Forschende zudem magnetisch steuerbare «Mikrobots» aus biokompatiblem Gel, die kleiner als ein Hundertstel Millimeter sind und Medikamente gezielt zu Blutgerinnseln in Arterien transportieren sollen. Weitere Projekte reichen von Kohlenstoff bindenden Kügelchen aus Lebensmittelabfällen bis zu neuen Sensor- und Robotiklösungen.",
+      "sources": [
+        {
+          "name": "SWI swissinfo.ch: Acht Schweizer Erfindungen und Durchbrüche, die 2026 herausragten",
+          "url": "https://www.swissinfo.ch/ger/spitzenforschung/acht-schweizer-erfindungen-und-durchbr%C3%BCche-die-2026-herausragten/92547533",
+          "published_at": "2026-12-22T06:00:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-22-morning/gesellschaft-schweizer-erfindungen-2026-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: abstrakte leuchtende Mikrokugeln, konzentrische Schallwellen unter einem winzigen geometrischen Fluggerät und schlichte Laborgläser",
+        "caption": "Symbolbild zu Schweizer Forschungsdurchbrüchen im Jahr 2026",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-meillard-alta-badia",
+      "section": "Sport",
+      "headline": "Ski Alpin: Loïc Meillard gewinnt den Nachtslalom in Alta Badia",
+      "summary": "Loïc Meillard hat am Montagabend den Weltcup-Nachtslalom in Alta Badia überlegen gewonnen und den Franzosen Clément Noël um 0,48 Sekunden distanziert; Dritter wurde der Finne Eduard Hallberg (+0,56). Für den 30-jährigen Walliser ist es nach den Rängen 2 und 3 in den beiden Vorjahren der erste Sieg in diesem Winter und der zehnte Weltcuperfolg seiner Karriere. Insgesamt klassierten sich vier Schweizer in den Top 12: Ramon Zenhäusern wurde Achter (+1,53), Tanguy Nef Zehnter (+1,60) und Daniel Yule Zwölfter (+1,97). Der nach dem ersten Lauf zweitplatzierte Brasilianer Lucas Pinheiro Braathen fiel nach einem Fehler im unteren Streckenteil auf Rang 7 zurück.",
+      "sources": [
+        {
+          "name": "SRF: Meillard gewinnt Nachtslalom in Alta Badia – Zenhäusern Achter",
+          "url": "https://www.srf.ch/sport/ski-alpin/weltcup-maenner/4-schweizer-in-den-top-12-meillard-gewinnt-nachtslalom-in-alta-badia-zenhaeusern-achter",
+          "published_at": "2026-12-21T22:23:47+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "ORF Sport: Meillard gewinnt Slalom in Alta Badia",
+          "url": "https://sport.orf.at/stories/3166559",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-22-morning/sport-meillard-alta-badia-1024-r01.jpg",
+        "alt": "KI-generiertes Symbolbild in Fotooptik: ein Paar Rennskier und Skistöcke im frisch präparierten Schnee neben einer roten Slalomstange unter Flutlicht in der Abenddämmerung",
+        "caption": "Symbolbild zum Nachtslalom im Ski-Weltcup",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-vierschanzentournee-aufgebot",
+      "section": "Sport",
+      "headline": "Vierschanzentournee ohne Simon Ammann – Goms erhält Biathlon-Junioren-WM 2029",
+      "summary": "Swiss-Ski hat für die 75. Vierschanzentournee über den Jahreswechsel ein Quintett aus Gregor Deschwanden, Sandro Hauswirth, Remo Imhof, Juri Kesseli und Killian Peier aufgeboten. Simon Ammann fehlt im Aufgebot; für den 45-jährigen Toggenburger ist es erst das dritte Mal seit seinem Debüt 1997, dass er den Traditionsanlass verpasst. Bei der erstmaligen Austragung der Vierschanzentournee der Frauen vertritt Sina Arnet die Schweiz. Zudem wurde bekannt, dass das Goms im Kanton Wallis vom 19. bis 25. Februar 2029 die Junioren-Weltmeisterschaften im Biathlon im Nordischen Zentrum in Geschinen austragen wird.",
+      "sources": [
+        {
+          "name": "SRF: Ohne Ammann – Tournee-Aufgebot für Schweizer Quintett",
+          "url": "https://www.srf.ch/sport/mehr-sport/allgemein/news-aus-dem-wintersport-ohne-ammann-tournee-aufgebot-fuer-schweizer-quintett",
+          "published_at": "2026-12-21T20:05:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "blue News: Schweizer Skispringer erkämpfen sich fünf Tournee-Startplätze",
+          "url": "https://www.bluewin.ch/de/sport/schweizer-skispringer-erkaempfen-sich-fuenf-tournee-startplaetze-li.3724554",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-22-morning/sport-vierschanzentournee-aufgebot-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: die geschwungene Silhouette einer Skisprungschanze vor einem winterlichen Abendhimmel mit fünf geometrischen Schneeflocken",
+        "caption": "Symbolbild zum Schweizer Aufgebot für die Vierschanzentournee",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-nl-gotteron-langnau",
+      "section": "Sport",
+      "headline": "National League: Fribourg-Gottéron bezwingt die SCL Tigers mit 3:1",
+      "summary": "Der Schweizer Meister Fribourg-Gottéron hat am Montagabend in der National League zu Hause gegen die SCL Tigers mit 3:1 gewonnen und ist damit auf Tabellenplatz 9 vorgerückt. Christoph Bertschy erzielte das 1:0 mit seinem bereits vierten Unterzahltreffer der Saison, ehe Michael Kapla und Jan Dorthe zwei Powerplays zur 3:0-Führung nach zwei Dritteln nutzten. Den Emmentalern, die auf dem fünften Rang verbleiben, gelang erst 15 Sekunden vor Schluss durch Julian Schmutz der Ehrentreffer. Mit zwölf Punkten aus den letzten fünf Partien setzt Gottéron nach dem Tief Ende November seinen Aufwärtstrend zum Jahresende fort.",
+      "sources": [
+        {
+          "name": "SRF: Gottéron schlägt Langnau auch dank Unterzahl-Spezialist Bertschy",
+          "url": "https://www.srf.ch/sport/eishockey/national-league/national-league-am-montag-gotteron-schlaegt-langnau-auch-dank-unterzahl-spezialist-bertschy",
+          "published_at": "2026-12-21T22:30:51+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-22-morning/sport-nl-gotteron-langnau-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: ein schwarzer Eishockeypuck auf weissem Eis mit roten und blauen Linien sowie zwei gekreuzten Holzschlägern",
+        "caption": "Symbolbild zur Partie in der National League",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    }
+  ],
+  "handoff": {
+    "edition_id": "2026-12-22-morning",
+    "revision": 1,
+    "research_completed_at": "2026-12-22T06:57:30+01:00",
+    "ready_at": "2026-12-22T06:59:14+01:00",
+    "content_hash": "sha256:45f39ce3e0d46289498b7230e910399aa78145d3abb50abf783ab539864ae002",
+    "image_rights": {
+      "politik-akw-kostenstudie": {
+        "rights": "ai_generated_own"
+      },
+      "politik-fluggastrechte-2027": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-gruyere-produktion": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-tcs-datenklau": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-wallis-sac-huette": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-bern-baeder-leitfaden": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-zuercherin-ice-haft": {
+        "rights": "ai_generated_own"
+      },
+      "gesellschaft-ubi-rts-lnm": {
+        "rights": "ai_generated_own"
+      },
+      "gesellschaft-schweizer-erfindungen-2026": {
+        "rights": "ai_generated_own"
+      },
+      "sport-meillard-alta-badia": {
+        "rights": "ai_generated_own"
+      },
+      "sport-vierschanzentournee-aufgebot": {
+        "rights": "ai_generated_own"
+      },
+      "sport-nl-gotteron-langnau": {
+        "rights": "ai_generated_own"
+      }
+    },
+    "media": {
+      "politik-akw-kostenstudie": {
+        "path": "media/politik-akw-kostenstudie-1024-r01.jpg",
+        "sha256": "e8dde9e5f4b5fe107324afff5469c2ff041dcdc4b9d474b57126e36c6c377fa0",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-22T06:59:13+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-22T06:57:24+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/4cff5a006ea2fd564ab09d269f076a4face17d197abfa805bbf464f5897e871e.jpg",
+        "original_sha256": "4cff5a006ea2fd564ab09d269f076a4face17d197abfa805bbf464f5897e871e",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A stylised grey cooling tower silhouette beside an architectural blueprint, stacked gold coin columns rising steeply, and a simple neutral ballot box, muted slate blue, warm beige and charcoal tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-fluggastrechte-2027": {
+        "path": "media/politik-fluggastrechte-2027-1024-r01.jpg",
+        "sha256": "45993f873c9a56a0ed92c1905d366144aebf2ff123dff999fe5511985e5e250d",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-22T06:59:14+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-22T06:57:27+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/3db8cff656ff3c956cf51cde97852db7e059e0116b65c48997d742b78925398f.jpg",
+        "original_sha256": "3db8cff656ff3c956cf51cde97852db7e059e0116b65c48997d742b78925398f",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A stylised commercial airplane wing flying above soft clouds beside an abstract blank boarding pass and a simple balance scale symbol, calm sky blue, cream and terracotta tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-gruyere-produktion": {
+        "path": "media/wirtschaft-gruyere-produktion-1024-r01.jpg",
+        "sha256": "e7b8e6070b4cd3f57731932502c5b3a6cf7e47896656bc3d9365aac12d24a4a4",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-22T06:59:14+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-22T06:57:24+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/145a556c049fa8caf5e068bca031f3cade5d9e909e38a7977ba874ffa60f94d3.jpg",
+        "original_sha256": "145a556c049fa8caf5e068bca031f3cade5d9e909e38a7977ba874ffa60f94d3",
+        "reused": false,
+        "style": "photo-like AI image",
+        "prompt": "Realistic editorial photograph style, warm natural cellar lighting, shallow depth of field. Several large aged golden-rind alpine cheese wheels neatly arranged on weathered spruce wooden shelves in a traditional dim ripening cellar, rustic wood grain and subtle dust motes in soft light. No people, no text, no labels, no stamps, no logos, no identifiable real location.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-tcs-datenklau": {
+        "path": "media/wirtschaft-tcs-datenklau-1024-r01.jpg",
+        "sha256": "9e67400a54631a664d70d62379e662696ec67c6d83e897c537f60c508d160d28",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-22T06:59:14+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-22T06:57:24+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/edd6cbb96814347183fbfd32e2331722ef01e7010f2a6d174617e52ea7fdff14.jpg",
+        "original_sha256": "edd6cbb96814347183fbfd32e2331722ef01e7010f2a6d174617e52ea7fdff14",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A stylised pitched camping tent under pine silhouettes next to a large digital shield with a subtle crack and a blank smartphone outline, sage green, slate blue and muted ochre tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-wallis-sac-huette": {
+        "path": "media/regionen-wallis-sac-huette-1024-r01.jpg",
+        "sha256": "bd6291f3807aaf207796a5cd168660a0a8425b514459c8d25922c23b9f23f6e0",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-22T06:59:14+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-22T06:57:26+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/1376a1f2f78532f51b85fb0d73fcac876b3e327098fbbe73a073fbab39fdfebc.jpg",
+        "original_sha256": "1376a1f2f78532f51b85fb0d73fcac876b3e327098fbbe73a073fbab39fdfebc",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A generic small alpine stone and timber mountain hut on a snowy ridge with closed wooden shutters and a symbolic padlock in the foreground, cool winter blue, snow white and warm wood brown tones. No real people, no identifiable real building, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-bern-baeder-leitfaden": {
+        "path": "media/regionen-bern-baeder-leitfaden-1024-r01.jpg",
+        "sha256": "b17c6a66bd56bd70b27596ca31815bee73b45935f10c40ac528223c80b102725",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-22T06:59:14+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-22T06:57:25+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/bae58483a048a3408e59e9800e57d918281ffe98b9fe02e45dfbdcd500b0a9ff.jpg",
+        "original_sha256": "bae58483a048a3408e59e9800e57d918281ffe98b9fe02e45dfbdcd500b0a9ff",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A serene stylised riverside wooden bathing deck along calm turquoise water with geometric wave lines and a neutral abstract clipboard document icon in the foreground, teal, sand and soft grey tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-zuercherin-ice-haft": {
+        "path": "media/regionen-zuercherin-ice-haft-1024-r01.jpg",
+        "sha256": "55f99b1a7b069115b32f032485cf55caf5404157975a4ab1ae04c3e0d2aff2ef",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-22T06:59:14+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-22T06:57:52+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/4a5dfc2590324beb13d37d151ce32c0d959612ca382fe385afa8bbae3082b332.jpg",
+        "original_sha256": "4a5dfc2590324beb13d37d151ce32c0d959612ca382fe385afa8bbae3082b332",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A single neutral rolling suitcase and an abstract blank travel booklet resting on a quiet geometric airport terminal floor with long calm morning light beams, muted navy, sand and soft grey tones. No real people, no faces, no prison scenes, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "gesellschaft-ubi-rts-lnm": {
+        "path": "media/gesellschaft-ubi-rts-lnm-1024-r01.jpg",
+        "sha256": "d5e97970640ea5b86f2c58dddb3c5e0a295977da88c9d8f46a5ebe2c6ff5b898",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-22T06:59:14+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-22T06:57:54+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/47e880a055a10ab069390907c51a4c993a4b231852a76b56461897cf765e85d3.jpg",
+        "original_sha256": "47e880a055a10ab069390907c51a4c993a4b231852a76b56461897cf765e85d3",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A classic broadcast studio microphone beside a minimalist justice balance scale and a small stylised white lake passenger boat silhouette on calm blue water, muted teal, cream and slate tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "gesellschaft-schweizer-erfindungen-2026": {
+        "path": "media/gesellschaft-schweizer-erfindungen-2026-1024-r01.jpg",
+        "sha256": "b4c637c928ad982c978c8da398be1f3f1a4d636959c1c9c0c77970a3a74543cc",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-22T06:59:14+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-22T06:57:54+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/256a4f0c6351325b5bfdd83e1821aa5b40fe865ec6689d0d24c49e75c657a87b.jpg",
+        "original_sha256": "256a4f0c6351325b5bfdd83e1821aa5b40fe865ec6689d0d24c49e75c657a87b",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. Clean minimalist science lab motif showing abstract glowing micro-spheres, gentle concentric soundwave rings lifting a tiny geometric origami-like micro-flyer, and simple laboratory glassware, muted indigo, mint and warm cream tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-meillard-alta-badia": {
+        "path": "media/sport-meillard-alta-badia-1024-r01.jpg",
+        "sha256": "9dd3f9032a62b12e9d76a03e16a2b34fd3148233d453efe3adeca24a0d98cf84",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-22T06:59:14+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-22T06:57:52+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/0ca6c508f9ac548ab6bed36c89d5d57f3ed3440351829debd4e007e50b7db84e.jpg",
+        "original_sha256": "0ca6c508f9ac548ab6bed36c89d5d57f3ed3440351829debd4e007e50b7db84e",
+        "reused": false,
+        "style": "photo-like AI image",
+        "prompt": "Realistic editorial photograph style, crisp winter evening sports atmosphere, shallow depth of field. A pair of modern alpine racing skis and ski poles standing upright in freshly groomed powdery snow next to a single red slalom gate pole on a slope illuminated by distant warm stadium floodlights against a deep twilight blue sky, soft snow spray. No people, no faces, no brand logos, no readable text, no numbers, no identifiable venue.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-vierschanzentournee-aufgebot": {
+        "path": "media/sport-vierschanzentournee-aufgebot-1024-r01.jpg",
+        "sha256": "929bc58815ca62cd13b06de0ab60295918c80a1866240f91e2529108a54e2736",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-22T06:59:14+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-22T06:57:50+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/7f222e5b42aaec1fb819940f10648587f3b8f899d7406022acbd340dbe82ffc2.jpg",
+        "original_sha256": "7f222e5b42aaec1fb819940f10648587f3b8f899d7406022acbd340dbe82ffc2",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A sweeping minimalist silhouette of a winter ski-jumping hill and inrun ramp curving against a pale twilight alpine sky with five crisp geometric snowflakes floating above, ice blue, charcoal and warm cream tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-nl-gotteron-langnau": {
+        "path": "media/sport-nl-gotteron-langnau-1024-r01.jpg",
+        "sha256": "2eaf474ef641b614bf2f12e63b52e5d1b80ca5bbdf3b6d0c2912efc11d2eef64",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-22T06:59:14+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-22T06:57:51+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/efb992d943be2c279179ec6ab9cf17fefb1107bac7b0e6c391fd97730e6d1893.jpg",
+        "original_sha256": "efb992d943be2c279179ec6ab9cf17fefb1107bac7b0e6c391fd97730e6d1893",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A close-up flat editorial graphic of a black ice hockey puck resting on crisp white ice with subtle red and blue rink lines and two crossed minimalist wooden hockey sticks, muted slate, crimson and ice grey tones. No real people, no faces, no team emblems, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      }
+    }
+  }
+}
