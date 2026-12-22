@@ -1,0 +1,573 @@
+{
+  "schema_version": "1.0",
+  "edition": "evening",
+  "published_at": "2026-12-22T17:53:33+01:00",
+  "language": "de-CH",
+  "publish": true,
+  "items": [
+    {
+      "id": "politik-parmelin-chiesa-uebergabe",
+      "section": "Politik",
+      "headline": "Symbolische Schlüsselübergabe im Bundeshaus: Parmelin übergibt an Chiesa",
+      "summary": "Der scheidende Bundespräsident Guy Parmelin (SVP) hat am Dienstag im Bundeshaus den Schlüssel zum Eidgenössischen Departement für Wirtschaft, Bildung und Forschung (WBF) symbolisch an seinen Nachfolger und Parteikollegen Marco Chiesa übergeben. Parmelin überreichte ihm einen Schlüssel aus dem 3D-Drucker sowie einen Experimentierkasten zum Brückenbau, da sich Chiesa im Wahlkampf wiederholt als «Brückenbauer» bezeichnet hatte. Der 67-jährige Waadtländer bleibt noch bis zum 31. Dezember im Amt und tritt nach elf Jahren im Bundesrat und seinem zweiten Präsidialjahr zurück. Chiesa übernimmt die formelle Leitung des WBF am 1. Januar 2027.",
+      "sources": [
+        {
+          "name": "SRF: Symbolische Schlüsselübergabe zwischen Parmelin und Chiesa",
+          "url": "https://www.srf.ch/news/schweiz/nach-der-bundesratswahl-symbolische-schluesseluebergabe-zwischen-parmelin-und-chiesa",
+          "published_at": "2026-12-22T17:38:18+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-22-evening/politik-parmelin-chiesa-uebergabe-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: ein grosser stilisierter Messingschlüssel neben einem hölzernen Brückenbau-Set auf einem Schreibtisch vor einer grünen Kuppel-Silhouette",
+        "caption": "Symbolbild zur symbolischen Departementsübergabe im WBF",
+        "credit": "Front News",
+        "status": "ready"
+      },
+      "lead": true
+    },
+    {
+      "id": "politik-armee-skyranger-35",
+      "section": "Politik",
+      "headline": "Schweizer Armee kauft 32 Flugabwehrkanonen Skyranger 35",
+      "summary": "Das Bundesamt für Rüstung (Armasuisse) hat mit der Rheinmetall Air Defence AG einen Vertrag über die Beschaffung von acht Feuereinheiten des Flugabwehrsystems Skyranger 35 abgeschlossen. Jede Einheit besteht aus vier auf Lastwagen montierten 35-Millimeter-Geschützen und einem Kommandoposten, sodass die Armee insgesamt 32 Geschütze samt Munition und Logistikpaket erhält; der Auftragswert liegt im mittleren dreistelligen Millionen-Franken-Bereich. Das System soll kritische zivile und militärische Infrastrukturen wie Kraftwerke, Flugplätze und Logistikzentren gegen Drohnen, Marschflugkörper und Helikopter schützen. Zur Sicherung von Produktionskapazitäten stehen 250 Millionen Franken für Anzahlungen bereit; die ersten Komponenten sollen Ende 2028 eintreffen, die vollständige Auslieferung ist bis Ende März 2030 geplant.",
+      "sources": [
+        {
+          "name": "20 Minuten: Schweizer Armee kauft 32 neue Flugabwehrkanonen",
+          "url": "https://www.20min.ch/story/skyranger-35-fuer-hunderte-millionen-bund-kauft-32-flugabwehrkanonen-103690044",
+          "published_at": "2026-12-22T10:52:34+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "RTS: L'armée suisse achète un système de défense sol-air pour un demi-milliard",
+          "url": "https://www.rts.ch/info/suisse/2026/article/armee-suisse-500-millions-pour-un-systeme-de-defense-sol-air-29456562.html",
+          "published_at": "2026-12-22T12:30:00+01:00",
+          "updated_at": "2026-12-22T13:23:00+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-22-evening/politik-armee-skyranger-35-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: abstrakte Radarbögen und schützende geometrische Linien über stilisierten Berggipfeln, einer Staumauer und kleinen Drohnensilhouetten",
+        "caption": "Symbolbild zur neuen bodengestützten Luftverteidigung der Armee",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "politik-parlament-vorstoesse",
+      "section": "Politik",
+      "headline": "Parlament verzeichnet 2026 neuen Rekord bei Vorstössen",
+      "summary": "Im National- und Ständerat wurden im laufenden Jahr 3606 parlamentarische Vorstösse eingereicht und damit so viele wie noch nie zuvor. Darunter befinden sich laut Zahlen von parlament.ch unter anderem 1100 Interpellationen, 819 Motionen und 240 Postulate; am stärksten gefordert waren das Umwelt- und Verkehrsdepartement (772 Vorstösse), das Innendepartement (577) sowie das Justiz- und Polizeidepartement (563). Sowohl Ständeratspräsident Werner Salzmann als auch Nationalratspräsidentin Katja Christ führen den Anstieg nicht primär auf künstliche Intelligenz zurück, sondern auf umstrittene Dossiers wie die EU-Verträge und US-Zölle sowie die nahenden Wahlen. KI komme im Parlamentsbetrieb laut beiden Präsidien allenfalls unterstützend bei Recherchen oder Formulierungen zum Einsatz.",
+      "sources": [
+        {
+          "name": "SRF: Vorstossflut – Parlament übertrifft sich selbst",
+          "url": "https://www.srf.ch/news/schweiz/neuer-rekord-vorstossflut-parlament-uebertrifft-sich-selbst",
+          "published_at": "2026-12-22T14:07:38+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-22-evening/politik-parlament-vorstoesse-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: aufsteigende Stapel von Papierdossiers wie ein Balkendiagramm in einer stilisierten halbkreisförmigen Parlamentshalle",
+        "caption": "Symbolbild zum Rekordstand parlamentarischer Vorstösse",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "politik-bodenkartierung-blockade",
+      "section": "Politik",
+      "headline": "Schweizweite Bodenkartierung stockt – Kritik am Bund",
+      "summary": "Die geplante einheitliche Erfassung der Schweizer Böden kommt laut einer Recherche von SRF Investigativ deutlich langsamer voran als vorgesehen. Nach Schätzungen von Fachleuten existieren derzeit nur für rund 13 Prozent der Landesfläche qualitativ gute Bodeninformationen, obwohl solche Daten für Raumplanung, Landwirtschaft und Klimaanpassung zentral sind. Ein wichtiges Pilotprojekt in den Kantonen Aargau und Luzern hätte bereits vor knapp einem Jahr starten sollen, verzögerte sich aber wegen anhaltender Methodendiskussionen im Bundesamt für Umwelt (Bafu). Vertreter der Kantone halten die vom Kompetenzzentrum Boden (Kobo) entwickelte Methodik hingegen für einsatzbereit und fordern raschere Fortschritte vor dem für 2029 geplanten nationalen Start.",
+      "sources": [
+        {
+          "name": "SRF: Streit um Schweizer Böden – Bund bremst beim Bodenschutz",
+          "url": "https://www.srf.ch/news/schweiz/bodenkartierung-streit-um-schweizer-boeden-bund-bremst-beim-bodenschutz",
+          "published_at": "2026-12-22T15:58:30+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-22-evening/politik-bodenkartierung-blockade-1024-r01.jpg",
+        "alt": "KI-generiertes symbolisches Bild im Fotostil: frisch gepflügte dunkle Ackerfurchen neben einer grünen Wiese und sanften nebligen Hügeln",
+        "caption": "Symbolbild zur Debatte über die schweizweite Bodenkartierung",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wirtschaft-ikea-datenleck-schweiz",
+      "section": "Wirtschaft",
+      "headline": "Datenleck bei Ikea betrifft 723'000 Kundinnen und Kunden in der Schweiz",
+      "summary": "Bei einem Hackerangriff auf den externen Dienstleister Yotpo, der die Produktbewertungen auf Website und App von Ikea verwaltet, wurden auch in der Schweiz rund 723'000 Kundendatensätze entwendet. Betroffen sind Personen, die bis Ende August 2024 Produktrezensionen abgegeben hatten; abgeflossen sind laut Ikea Schweiz Vornamen oder Spitznamen, E-Mail-Adressen sowie Angaben zu Bestellungen. Nachnamen, Wohnadressen sowie Finanz- und Zahlungsdaten seien nach Angaben des Unternehmens nicht betroffen. Ikea hat die zuständigen Behörden informiert, benachrichtigt die betroffenen Kundinnen und Kunden per E-Mail und warnt vor möglichen Phishing-Nachrichten mit Bezug zu Bestellungen.",
+      "sources": [
+        {
+          "name": "SWI swissinfo.ch: Datenleck bei Ikea betrifft 723'000 Kunden in der Schweiz",
+          "url": "https://www.swissinfo.ch/ger/datenleck-bei-ikea-betrifft-723%27000-kunden-in-der-schweiz/92584729",
+          "published_at": "2026-12-22T15:41:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-22-evening/wirtschaft-ikea-datenleck-schweiz-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: ein stilisierter Holzkarton und Bewertungssymbole neben einem offenen Vorhängeschloss und abstrakten Briefumschlägen",
+        "caption": "Symbolbild zum Kundendaten-Abfluss bei einem Ikea-Dienstleister",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wirtschaft-forschung-investitionen-bfs",
+      "section": "Wirtschaft",
+      "headline": "Schweizer Firmen investieren über 19 Milliarden in Forschung – Pharma bremst",
+      "summary": "Privatunternehmen in der Schweiz haben 2025 erstmals mehr als 19 Milliarden Franken für eigene Forschung und Entwicklung aufgewendet, wie neue Zahlen des Bundesamts für Statistik (BFS) zeigen. Das entspricht einem Plus von 1,1 Milliarden Franken gegenüber der letzten Erhebung 2023, wobei vor allem Software, Informations- und Kommunikationstechnologie sowie Anwendungen künstlicher Intelligenz stark zulegten. Gleichzeitig verlangsamte sich das Gesamtwachstum spürbar, da die Pharmaindustrie ihre Forschungsausgaben innert vier Jahren um 1,4 Milliarden Franken reduzierte. Mit knapp 4,8 Milliarden Franken bleibt die Pharmabranche laut BFS jedoch weiterhin die grösste einzelne Forschungsakteurin im Land.",
+      "sources": [
+        {
+          "name": "SRF: Barometer der Investitionen – Alle investieren mehr, bloss die Pharma nicht",
+          "url": "https://www.srf.ch/news/wirtschaft/barometer-der-investitionen-alle-investieren-mehr-bloss-die-pharma-nicht",
+          "published_at": "2026-12-22T15:38:18+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-22-evening/wirtschaft-forschung-investitionen-bfs-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: leuchtende abstrakte Mikrochip-Leiterbahnen und steigende Balken im Kontrast zu einem leicht geneigten Laborkolben auf einer Waage",
+        "caption": "Symbolbild zu den Forschungsausgaben der Schweizer Privatwirtschaft",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-basel-masern-quarantaene",
+      "section": "Zürich & Regionen",
+      "headline": "Masernausbruch in Basel: 73 Kontaktpersonen in Quarantäne",
+      "summary": "Nach drei bestätigten Masernfällen in Basel-Stadt und Baselland befinden sich derzeit 73 Kontaktpersonen zu Hause in Quarantäne, darunter neun Säuglinge unter sechs Monaten. Die Gesundheitsbehörden beider Basel identifizierten bisher rund 350 Kontaktpersonen – davon 301 in den beiden Basel sowie weitere in anderen Kantonen, Deutschland und Frankreich – und haben rund 20 Personen noch nicht erreichen können. Eine Woche nach der ersten Mitteilung sind bislang keine weiteren Erkrankungen bekannt geworden. Da die Inkubationszeit 21 Tage beträgt, rechnet die stellvertretende baselstädtische Kantonsärztin Eva Würfel damit, dass Folgeerkrankungen nach Silvester ausgeschlossen werden können.",
+      "sources": [
+        {
+          "name": "SRF: Nach Masernausbruch in Basel – 73 Personen in Quarantäne",
+          "url": "https://www.srf.ch/news/schweiz/hochansteckende-krankheit-nach-masernausbruch-in-basel-73-personen-in-quarantaene",
+          "published_at": "2026-12-22T10:16:12+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "SRF: «Nach Silvester können wir Folgeerkrankungen ausschliessen»",
+          "url": "https://www.srf.ch/news/schweiz/nach-masernausbruch-in-basel-nach-silvester-koennen-wir-folgeerkrankungen-ausschliessen",
+          "published_at": "2026-12-22T16:59:56+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-22-evening/regionen-basel-masern-quarantaene-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: ein minimalistischer medizinischer Schutzschild über einer stilisierten Häuserzeile mit kreisförmigen Kontaktlinien",
+        "caption": "Symbolbild zur Quarantäne nach dem Masernausbruch in der Region Basel",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-crans-montana-ermittlungsakten",
+      "section": "Zürich & Regionen",
+      "headline": "Crans-Montana: Ermittlungsakten zählen über 10'500 Seiten, Betreibergesellschaft in Konkurs",
+      "summary": "Knapp ein Jahr nach der Brandkatastrophe in der Bar «Le Constellation» in Crans-Montana mit 41 Todesopfern und 115 Verletzten hat die Walliser Staatsanwaltschaft Zwischenbilanz gezogen. Die Ermittlungsakte umfasst inzwischen 10'572 Seiten plus fast 30'000 Seiten Anhänge; zudem wurden 77 Einvernahmen durchgeführt und 40 Terabyte digitale Daten bei der Gemeinde sichergestellt. Gegen 17 beschuldigte Personen – darunter das Betreiberpaar sowie aktive und ehemalige Gemeindevertreter und -angestellte – wird wegen fahrlässiger Brandstiftung, fahrlässiger Tötung und fahrlässiger Körperverletzung ermittelt, während das Bezirksgericht Siders über die Betreibergesellschaft «Le Constel Sàrl» den Konkurs eröffnete. Das zentrale Brandgutachten wird im ersten Halbjahr 2027 erwartet.",
+      "sources": [
+        {
+          "name": "SRF: Katastrophe von Crans-Montana – Ermittlungsakten umfassen über 10'000 Seiten",
+          "url": "https://www.srf.ch/news/schweiz/katastrophe-von-crans-montana-ermittlungsakten-umfassen-ueber-10-000-seiten",
+          "published_at": "2026-12-22T14:20:04+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Blick: Betreibergesellschaft von Inferno-Bar ist in Konkurs",
+          "url": "https://www.blick.ch/schweiz/westschweiz/wallis/crans-montana-betreibergesellschaft-von-inferno-bar-ist-konkurs/wx3qd7d",
+          "published_at": "2026-12-22T15:51:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-22-evening/regionen-crans-montana-ermittlungsakten-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: hohe Stapel gebundener Justizakten und eine stilisierte Waage der Justiz neben einem abstrakten Datenspeicher",
+        "caption": "Symbolbild zu den umfangreichen Ermittlungen nach der Brandkatastrophe",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-bancomat-anklage-ostschweiz",
+      "section": "Zürich & Regionen",
+      "headline": "Bancomaten-Sprengungen: Bundesanwaltschaft klagt drei Männer an",
+      "summary": "Die Bundesanwaltschaft hat beim Bundesstrafgericht in Bellinzona Anklage gegen drei Männer im Alter zwischen 20 und 35 Jahren wegen dreier Bancomaten-Sprengungen in der Ostschweiz erhoben. Den zwei Moldawiern und einem Rumänen wird vorgeworfen, zwischen Dezember 2024 und April 2025 in Zizers GR, Sevelen/Buchs SG und Landquart GR Geldautomaten gesprengt und dabei gut 70'000 Euro sowie 26'000 Franken erbeutet zu haben. Laut Anklage reisten die Beschuldigten jeweils von Italien über Chiasso ein und nutzten in der Schweiz gestohlene Fluchtfahrzeuge. Zwei Männer wurden nach der Tat in Landquart bei Bad Ragaz festgenommen, der dritte im Januar 2026 in Italien verhaftet und ausgeliefert; es gilt die Unschuldsvermutung.",
+      "sources": [
+        {
+          "name": "20 Minuten: Bancomaten-Sprengungen – Bundesanwaltschaft klagt 3 Männer an",
+          "url": "https://www.20min.ch/story/schweiz-bancomaten-sprengungen-bundesanwaltschaft-klagt-3-maenner-an-103690049",
+          "published_at": "2026-12-22T10:32:28+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Blick: Drei Männer wegen Geldautomatensprengungen in Ostschweiz angeklagt",
+          "url": "https://www.blick.ch/schweiz/ostschweiz/drei-maenner-wegen-geldautomatensprengungen-in-ostschweiz-angeklagt/eex1sq1",
+          "published_at": "2026-12-22T10:45:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-22-evening/regionen-bancomat-anklage-ostschweiz-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: ein hölzerner Richterhammer neben einer stilisierten Gerichtssäule und einem abstrakten Bankkarten-Symbol",
+        "caption": "Symbolbild zur Anklage der Bundesanwaltschaft am Bundesstrafgericht",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "gesellschaft-doppelbuerger-bfs",
+      "section": "Gesellschaft",
+      "headline": "Anteil der Doppelbürger in der Schweiz steigt auf 22 Prozent",
+      "summary": "In der Schweiz besitzt inzwischen mehr als jede fünfte Person der ständigen Wohnbevölkerung neben dem Schweizer Pass mindestens eine weitere Staatsbürgerschaft. Laut neuen Zahlen des Bundesamts für Statistik (BFS) für das Jahr 2025 waren es rund 1,2 Millionen Menschen oder 22 Prozent – gegenüber 14 Prozent im Jahr 2010. Fast die Hälfte der Doppelbürgerinnen und Doppelbürger besitzt zusätzlich die Staatsangehörigkeit eines Nachbarlandes (Italien, Deutschland, Frankreich oder Österreich). Regional sind die Unterschiede gross: Am höchsten liegt der Anteil im Kanton Genf mit 51,4 Prozent, am tiefsten in Uri, Appenzell Innerrhoden und Obwalden mit jeweils rund 7,5 bis 7,8 Prozent.",
+      "sources": [
+        {
+          "name": "SRF: Anteil der Doppelbürger in der Schweiz steigt auf 22 Prozent",
+          "url": "https://www.srf.ch/news/schweiz/1-2-millionen-menschen-anteil-der-doppelbuerger-in-der-schweiz-steigt-auf-22-prozent",
+          "published_at": "2026-12-22T10:42:48+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-22-evening/gesellschaft-doppelbuerger-bfs-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: zwei überlappende minimalistische Pass-Silhouetten in gedecktem Weinrot und Schieferblau über abstrakten Bevölkerungskurven",
+        "caption": "Symbolbild zum steigenden Anteil an Doppelbürgerinnen und Doppelbürgern",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "gesellschaft-konfessionslose-bfs",
+      "section": "Gesellschaft",
+      "headline": "Konfessionslose bauen Vorsprung in der Schweiz weiter aus",
+      "summary": "Der Anteil der Menschen ohne Religionszugehörigkeit wächst in der Schweiz weiter an und erreichte 2025 gemäss dem Bundesamt für Statistik (BFS) 38 Prozent der ständigen Wohnbevölkerung ab 15 Jahren. Damit bilden Konfessionslose mit wachsendem Abstand die grösste Bevölkerungsgruppe, nachdem sie die römisch-katholische Kirche bereits 2022 überholt hatten. Innert zehn Jahren nahm der Anteil der Konfessionslosen von 24 auf 38 Prozent zu, was einem Zuwachs von fast 60 Prozent entspricht. Im selben Zeitraum zwischen 2015 und 2025 schrumpfte die römisch-katholische Gemeinschaft um 21 Prozent und die evangelisch-reformierte Kirche um 27 Prozent.",
+      "sources": [
+        {
+          "name": "SRF: Religionszugehörigkeit – Konfessionslos zu sein, bleibt im Trend",
+          "url": "https://www.srf.ch/news/schweiz/religionszugehoerigkeit-konfessionslos-zu-sein-bleibt-in-der-schweiz-im-trend",
+          "published_at": "2026-12-22T16:24:50+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-22-evening/gesellschaft-konfessionslose-bfs-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: abstrakte geometrische Formen mit einer stilisierten Kirchturm-Silhouette neben weiten farbigen Bevölkerungsbändern",
+        "caption": "Symbolbild zum Wandel der Religionslandschaft in der Schweiz",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "verkehr-fatbikes-sicherheit",
+      "section": "Verkehr & Wetter",
+      "headline": "Frisierte Fatbikes werden zum Problem für die Verkehrssicherheit",
+      "summary": "Elektrische Fatbikes mit überbreiten Reifen bereiten Schweizer Polizeikorps zunehmend Sorgen, weil sich viele Modelle innert Sekunden per Smartphone-App entdrosseln lassen. Laut Recherchen von RTS erreichen manipulierte Fahrzeuge auf Schweizer Strassen Geschwindigkeiten von bis zu 63 km/h und damit fast das Dreifache der für langsame E-Bikes erlaubten 25 km/h, oft mit unzureichenden Bremsen. Bei einer einstündigen Polizeikontrolle in Genf wurden neun Fatbikes überprüft und zwei sofort beschlagnahmt; insgesamt hat sich die Zahl der Verunfallten auf E-Bikes in der Schweiz innert zehn Jahren verdreifacht, mit 24 Todesopfern im vergangenen Jahr. Anders als etwa Amsterdam hat die Schweiz bislang keine nationalen Sondermassnahmen beschlossen, beobachtet die Entwicklung aber weiter.",
+      "sources": [
+        {
+          "name": "RTS: Les fatbikes débridés deviennent un casse-tête pour la sécurité routière en Suisse",
+          "url": "https://www.rts.ch/info/suisse/2026/article/fatbikes-debrides-le-casse-tete-de-la-securite-en-suisse-29456874.html",
+          "published_at": "2026-12-22T17:39:00+01:00",
+          "updated_at": "2026-12-22T17:44:00+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-22-evening/verkehr-fatbikes-sicherheit-1024-r01.jpg",
+        "alt": "KI-generiertes symbolisches Bild im Fotostil: ein mattschwarzes elektrisches Fatbike mit extra breiten Profilreifen auf einem grauen Kopfsteinpflasterweg",
+        "caption": "Symbolbild zur Sicherheitsdebatte rund um elektrische Fatbikes",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    }
+  ],
+  "handoff": {
+    "edition_id": "2026-12-22-evening",
+    "revision": 1,
+    "research_completed_at": "2026-12-22T17:51:18+01:00",
+    "ready_at": "2026-12-22T17:53:33+01:00",
+    "content_hash": "sha256:443b7b57752d84633394278766b72e7ea84891a485eb104e44f7c19c3c6dc63f",
+    "image_rights": {
+      "politik-parmelin-chiesa-uebergabe": {
+        "rights": "ai_generated_own"
+      },
+      "politik-armee-skyranger-35": {
+        "rights": "ai_generated_own"
+      },
+      "politik-parlament-vorstoesse": {
+        "rights": "ai_generated_own"
+      },
+      "politik-bodenkartierung-blockade": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-ikea-datenleck-schweiz": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-forschung-investitionen-bfs": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-basel-masern-quarantaene": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-crans-montana-ermittlungsakten": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-bancomat-anklage-ostschweiz": {
+        "rights": "ai_generated_own"
+      },
+      "gesellschaft-doppelbuerger-bfs": {
+        "rights": "ai_generated_own"
+      },
+      "gesellschaft-konfessionslose-bfs": {
+        "rights": "ai_generated_own"
+      },
+      "verkehr-fatbikes-sicherheit": {
+        "rights": "ai_generated_own"
+      }
+    },
+    "media": {
+      "politik-parmelin-chiesa-uebergabe": {
+        "path": "media/politik-parmelin-chiesa-uebergabe-1024-r01.jpg",
+        "sha256": "55dc0973f5c12096dea9ed4dd73348db27c93994a6c660f6d5f64e46550c95ef",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-22T17:53:32+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-22T17:51:30+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/db9fc2dd92bac8ffcd0b46186a317a00206de41fdb80f226473b3444817a8779.jpg",
+        "original_sha256": "db9fc2dd92bac8ffcd0b46186a317a00206de41fdb80f226473b3444817a8779",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A large stylized brass key resting beside a neat wooden toy bridge-building set on a minimalist desk in front of a subtle green copper dome silhouette, muted slate blue, warm ochre and sage tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-armee-skyranger-35": {
+        "path": "media/politik-armee-skyranger-35-1024-r01.jpg",
+        "sha256": "105462adea55758b8feb4b37f1425002111e602f3320a11feea1ec00b220c297",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-22T17:53:32+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-22T17:51:31+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/c81a28549be37b5cdd1a2e6af3377be70ce1c4c10fa39e3678c5c9c48957b3e3.jpg",
+        "original_sha256": "c81a28549be37b5cdd1a2e6af3377be70ce1c4c10fa39e3678c5c9c48957b3e3",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. Abstract radar sweep arcs and protective geometric shield curves rising above stylized mountain peaks, a hydroelectric dam silhouette, and tiny abstract drone shapes in a calm twilight sky, muted navy, steel grey and amber tones. No real people, no faces, no weapons close-up, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-parlament-vorstoesse": {
+        "path": "media/politik-parlament-vorstoesse-1024-r01.jpg",
+        "sha256": "6828743117c9978094f1fcf63ca6fe8af146c6e3ccac2db8dbe01f2b3968b9a0",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-22T17:53:32+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-22T17:51:29+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/03dac1ad518bd419c4fee92351c8ad926837be3f861e024b660e67d64c62e607.jpg",
+        "original_sha256": "03dac1ad518bd419c4fee92351c8ad926837be3f861e024b660e67d64c62e607",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. Tall neatly stacked piles of cream paper dossiers rising in ascending steps like a bar chart inside a minimalist semicircular parliamentary chamber silhouette, muted terracotta, slate blue and warm grey tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-bodenkartierung-blockade": {
+        "path": "media/politik-bodenkartierung-blockade-1024-r01.jpg",
+        "sha256": "766bd3184a5321b95d88cf6d1bd5e6f34e3e20c628274ccdb3e69e1daf5dd49a",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-22T17:53:32+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-22T17:51:28+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/deac49fe761be73068ab055c97b430dcecaf404d941d4dedf81a60b703e764a1.jpg",
+        "original_sha256": "deac49fe761be73068ab055c97b430dcecaf404d941d4dedf81a60b703e764a1",
+        "reused": false,
+        "style": "photo-style illustration",
+        "prompt": "Realistic editorial photograph-style AI image, natural soft morning daylight, shallow depth of field. Freshly ploughed rich dark brown fertile agricultural soil furrows bordered by a lush green meadow and gentle rolling hills in soft mist, clean unbranded natural landscape. No people, no faces, no buildings, no vehicles, no text, no letters, no numbers, no logos, no watermarks.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-ikea-datenleck-schweiz": {
+        "path": "media/wirtschaft-ikea-datenleck-schweiz-1024-r01.jpg",
+        "sha256": "0fd1b23e3d9a91b4fa4400ce67fcab5439bb405da9704b1da1c033624428ef00",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-22T17:53:32+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-22T17:51:30+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/54d857ee6a589d3e75086439f3a08bb3f2ea64c81108043a59d1a000dfb04974.jpg",
+        "original_sha256": "54d857ee6a589d3e75086439f3a08bb3f2ea64c81108043a59d1a000dfb04974",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A stylized minimalist wooden flat-pack box and five-star review icons floating beside an open padlock and scattered abstract envelope cards representing digital data, muted teal, warm yellow and charcoal tones. No real people, no faces, no text, no letters, no numbers, no logos, no brand names.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-forschung-investitionen-bfs": {
+        "path": "media/wirtschaft-forschung-investitionen-bfs-1024-r01.jpg",
+        "sha256": "8f88898d91284a74d6986de3cf46db74ae2c29a7051d7163d7aa2c51a721ef99",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-22T17:53:33+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-22T17:51:33+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/15983172d7df5b1eb8b94a3da83635e61edc1a15bc5e96c7007016c85669d60a.jpg",
+        "original_sha256": "15983172d7df5b1eb8b94a3da83635e61edc1a15bc5e96c7007016c85669d60a",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. Glowing abstract microchip circuits and rising geometric growth bars contrasted against a slightly tilted laboratory flask on a clean balance scale, muted indigo, emerald and warm sand tones. No real people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-basel-masern-quarantaene": {
+        "path": "media/regionen-basel-masern-quarantaene-1024-r01.jpg",
+        "sha256": "a3189f1b89f71df04d571231e99af64aa1966a37d5d7fa2625c8f0253316b3e8",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-22T17:53:33+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-22T17:51:59+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/e39b2daa33d6aea1b545aac8a513c37b9a1f5ac396f38c4e8f1f16676c42f108.jpg",
+        "original_sha256": "e39b2daa33d6aea1b545aac8a513c37b9a1f5ac396f38c4e8f1f16676c42f108",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A minimalist medical shield protecting a calm stylized row of pastel town houses with soft circular contact-tracing lines connecting nodes, muted sage green, soft coral and warm beige tones. No real people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-crans-montana-ermittlungsakten": {
+        "path": "media/regionen-crans-montana-ermittlungsakten-1024-r01.jpg",
+        "sha256": "21e9cc9be3dd675d97921c31fcb27c87fd857eefd696fbdf979ab5146cfe509e",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-22T17:53:33+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-22T17:51:59+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/54c70c5812590a2ccdf2ec64d4a15c6189431ee1167c3e78bf2aa16e958f77a3.jpg",
+        "original_sha256": "54c70c5812590a2ccdf2ec64d4a15c6189431ee1167c3e78bf2aa16e958f77a3",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. Tall archive stacks of neatly bound legal folders and a stylized brass justice scale resting beside an abstract glowing hard drive block, muted slate grey, deep navy and warm ochre tones. No real people, no faces, no fire, no disaster scene, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-bancomat-anklage-ostschweiz": {
+        "path": "media/regionen-bancomat-anklage-ostschweiz-1024-r01.jpg",
+        "sha256": "0f30e8579aa0d73208abaf6ca477d2385e9b9e822ddaebe91dd3f2cc89a3be2f",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-22T17:53:33+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-22T17:51:59+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/0529bdb66ff84601aae211e67e52e386069f724be5ca93218239432d4d06b711.jpg",
+        "original_sha256": "0529bdb66ff84601aae211e67e52e386069f724be5ca93218239432d4d06b711",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A minimalist wooden courtroom gavel resting beside a stylized courthouse column silhouette and an abstract bank card icon on a clean geometric desk, muted charcoal, steel blue and warm taupe tones. No real people, no faces, no explosions, no crime scene, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "gesellschaft-doppelbuerger-bfs": {
+        "path": "media/gesellschaft-doppelbuerger-bfs-1024-r01.jpg",
+        "sha256": "fffa8dc97c7741a4a7804e950e60398c4d6e94a2df122da46d3ea9073507fef2",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-22T17:53:33+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-22T17:51:56+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/f2ae1667d899d679b54d08697b91179a8511e99e0df07544b8c7c6679a5a197b.jpg",
+        "original_sha256": "f2ae1667d899d679b54d08697b91179a8511e99e0df07544b8c7c6679a5a197b",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. Two overlapping minimalist blank passport book silhouettes in muted burgundy and slate blue rising above gentle abstract demographic curves and geometric dots, soft cream background. No real people, no faces, no text, no letters, no numbers, no logos, no emblems, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "gesellschaft-konfessionslose-bfs": {
+        "path": "media/gesellschaft-konfessionslose-bfs-1024-r01.jpg",
+        "sha256": "1bddaf32878854f87e476f9d1793f726bba0382bca0dde605d256c7728ad64fb",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-22T17:53:33+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-22T17:51:58+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/7bf97f72a99b44b508cb771373e8e296bd20f36c6fc67d9a33b0b247b713b7d1.jpg",
+        "original_sha256": "7bf97f72a99b44b508cb771373e8e296bd20f36c6fc67d9a33b0b247b713b7d1",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. Minimalist abstract geometric shapes showing an open circular sun rising beside a simple stylized steeple silhouette and clean overlapping demographic bands in muted teal, warm sand and soft terracotta. No real people, no faces, no text, no letters, no numbers, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "verkehr-fatbikes-sicherheit": {
+        "path": "media/verkehr-fatbikes-sicherheit-1024-r01.jpg",
+        "sha256": "526b2367d4349cf9eac8f345bfab5a269d0c9b7415fd8a04bd96ff22af7baabb",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-22T17:53:33+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-22T17:51:59+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/9a23eb1d23a9b985316b056da146bf8a45b3875b6b7f8622fe4fd335aca14b99.jpg",
+        "original_sha256": "9a23eb1d23a9b985316b056da146bf8a45b3875b6b7f8622fe4fd335aca14b99",
+        "reused": false,
+        "style": "photo-style illustration",
+        "prompt": "Realistic editorial photograph-style AI image, natural overcast daylight, shallow depth of field. A sleek matte-black electric fatbike bicycle with extra-wide knobby tires parked on a neutral grey cobblestone park path with softly blurred green winter hedges in the background, clean unbranded equipment scene. No people, no faces, no brand logos, no text, no letters, no numbers, no license plates, no watermarks.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      }
+    }
+  }
+}
