@@ -1,0 +1,585 @@
+{
+  "schema_version": "1.0",
+  "edition": "evening",
+  "language": "de-CH",
+  "published_at": "2026-12-23T18:01:56+01:00",
+  "publish": true,
+  "items": [
+    {
+      "id": "politik-nato-luftlagedaten-raketenwarnung",
+      "section": "Politik",
+      "lead": true,
+      "headline": "Bundesrat plant Austausch von Luftlagedaten mit der Nato zur Raketen-Frühwarnung",
+      "summary": "Der Bundesrat will im kommenden Jahr mit der Nato, den USA sowie den Nachbarstaaten Abkommen über den Austausch militärischer Luftlagedaten abschliessen. Damit soll die Schweizer Armee anfliegende Raketen oder andere Bedrohungen aus der Luft früher erkennen, die Bevölkerung rascher warnen und schneller Abwehrmassnahmen einleiten können. Da ein solcher Datenaustausch im Konfliktfall neutralitätsrechtliche Fragen aufwirft, sieht der Bund eine Suspendierungsklausel vor, um die Zusammenarbeit bei einem Krieg aussetzen zu können. Sicherheitspolitikerinnen wie SP-Nationalrätin Priska Seiler Graf fordern derweil, noch weiter zu gehen und gemeinsam mit den Nachbarstaaten eine integrierte Luftverteidigung aufzubauen.",
+      "sources": [
+        {
+          "name": "SRF News: Bundesrat will vor anfliegenden Raketen warnen können",
+          "url": "https://www.srf.ch/news/schweiz/austausch-mit-der-nato-bundesrat-will-vor-anfliegenden-raketen-warnen-koennen",
+          "published_at": "2026-12-23T16:55:02+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-23-evening/politik-nato-luftlagedaten-raketenwarnung-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: konzentrische türkisfarbene Radarwellen und ein geometrischer Schutzschild über einer stilisierten Alpen-Silhouette bei Nacht",
+        "caption": "Symbolbild zum geplanten Luftlagedaten-Austausch mit der Nato",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "politik-bundesanwaltschaft-anklage-betrug",
+      "section": "Politik",
+      "headline": "Bundesanwaltschaft klagt Geschäftsmann wegen 50-Millionen-Dollar-Betrugs an",
+      "summary": "Die Bundesanwaltschaft (BA) hat beim Bundesstrafgericht Anklage gegen einen Geschäftsmann wegen gewerbsmässigen Betrugs und Urkundenfälschung erhoben. Dem ehemaligen Mehrheitsbesitzer und CEO einer internationalen Gesellschaftsgruppe wird vorgeworfen, einer Schweizer Gesellschaft im Dezember 2017 für 50 Millionen US-Dollar Aktien einer Gesellschaft auf den Cayman Islands verkauft zu haben, die faktisch wertlos waren. Laut Anklage täuschte der Beschuldigte die Käuferin arglistig mit falschen Angaben zur finanziellen Lage und einem angeblich bevorstehenden Börsengang, sodass das Geld auf ein Konto in den Vereinigten Arabischen Emiraten überwiesen wurde. Bis zu einem rechtskräftigen Urteil der Strafkammer des Bundesstrafgerichts gilt die Unschuldsvermutung.",
+      "sources": [
+        {
+          "name": "Bundesanwaltschaft (admin.ch): Anklage wegen gewerbsmässigen Betrugs im Umfang von USD 50 Millionen",
+          "url": "https://www.admin.ch/de/newnsb/xSacZvOIVr4L",
+          "published_at": null,
+          "updated_at": null
+        },
+        {
+          "name": "SWI swissinfo.ch (Keystone-SDA): Bundesanwaltschaft klagt Geschäftsmann wegen Millionen-Betrugs an",
+          "url": "https://www.swissinfo.ch/ger/bundesanwaltschaft-klagt-gesch%c3%a4ftsmann-wegen-millionen-betrugs-an/92589312",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-23-evening/politik-bundesanwaltschaft-anklage-betrug-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: ein Richterhammer neben einem zerrissenen geometrischen Wertpapier und einer aus dem Gleichgewicht geratenen Messingwaage auf einem Schreibtisch",
+        "caption": "Symbolbild zur Anklage der Bundesanwaltschaft wegen Aktienbetrugs",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wirtschaft-dksh-verkauft-maurice-lacroix",
+      "section": "Wirtschaft",
+      "headline": "DKSH verkauft Jurasser Uhrenmarke Maurice Lacroix für 17 Millionen Franken",
+      "summary": "Der Schweizer Dienstleistungskonzern DKSH verkauft die 1975 gegründete Uhrenmarke Maurice Lacroix mit Sitz im jurassischen Saignelégier an den türkischen Uhrenhändler Saat&Saat. Der Kaufpreis beträgt 17 Millionen Franken, wobei die gesamte Organisation von Maurice Lacroix an den langjährigen türkischen Vertriebspartner übergeht. DKSH hatte den Hersteller im mittleren Preissegment 2011 übernommen und begründet den Verkauf mit einer stärkeren Fokussierung auf sein Kerngeschäft in der Gesundheits- und Konsumgüterbranche. Der Abschluss der Transaktion wird unter Vorbehalt üblicher Vollzugsbedingungen gegen Ende des ersten Quartals 2027 erwartet.",
+      "sources": [
+        {
+          "name": "SRF News: DKSH verkauft Uhrenmarke Maurice Lacroix in die Türkei",
+          "url": "https://www.srf.ch/news/wirtschaft/uhrenindustrie-dksh-verkauft-uhrenmarke-maurice-lacroix-in-die-tuerkei",
+          "published_at": "2026-12-23T15:10:56+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "SWI swissinfo.ch (Keystone-SDA): DKSH verkauft Uhrenmarke Maurice Lacroix an türkische Saat&Saat",
+          "url": "https://www.swissinfo.ch/ger/dksh-verkauft-uhrenmarke-maurice-lacroix-an-t%c3%bcrkische-saat%26saat/92587290",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-23-evening/wirtschaft-dksh-verkauft-maurice-lacroix-1024-r01.jpg",
+        "alt": "KI-generiertes symbolisches Bild im Fotostil: mechanische Zahnräder, Federn und eine feine Uhrmacherpinzette auf einer hölzernen Werkbank bei sanftem Tageslicht",
+        "caption": "Symbolbild zum Verkauf der Uhrenmarke Maurice Lacroix",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wirtschaft-ubs-cfa-konjunkturerwartungen",
+      "section": "Wirtschaft",
+      "headline": "UBS-CFA-Indikator: Konjunkturerwartungen für die Schweiz hellen sich weiter auf",
+      "summary": "Finanzanalystinnen und Ökonomen blicken zum Jahresende wieder deutlich zuversichtlicher auf die Schweizer Wirtschaft. Der am Mittwoch veröffentlichte UBS-CFA-Indikator stieg im Dezember gegenüber dem Vormonat von 2,3 auf 9,8 Punkte und legte damit zum zweiten Mal in Folge zu, nachdem er im Oktober noch bei minus 15,3 Punkten gelegen hatte. Mittlerweile rechnen 29,4 Prozent der Befragten innert sechs Monaten mit einer besseren Konjunktur und ein Drittel stuft die aktuelle Wirtschaftslage als gut ein – der höchste Wert seit Anfang 2022. Parallel dazu senkten die Fachleute ihre Inflationserwartungen für die Schweiz, die Eurozone und die USA, während sie bei den kurzfristigen Zinsen mehrheitlich mit einem Anstieg rechnen.",
+      "sources": [
+        {
+          "name": "SWI swissinfo.ch (Keystone-SDA): Konjunkturerwartungen für die Schweiz hellen sich weiter auf",
+          "url": "https://www.swissinfo.ch/ger/konjunkturerwartungen-f%C3%BCr-die-schweiz-hellen-sich-weiter-auf/92587933",
+          "published_at": "2026-12-23T10:43:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-23-evening/wirtschaft-ubs-cfa-konjunkturerwartungen-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: eine nach oben gerichtete geometrische Kompassnadel neben ansteigenden architektonischen Blöcken vor stilisierten Alpenkonturen",
+        "caption": "Symbolbild zu den verbesserten Schweizer Konjunkturerwartungen",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wirtschaft-cyberangriffe-zermatt-fischerei",
+      "section": "Wirtschaft",
+      "headline": "Neue Cyberangriffe treffen Zermatt Bergbahnen, Visilab und kantonale Fischereipatente",
+      "summary": "Die Serie von Cyberangriffen in der Schweiz zieht kurz vor den Festtagen weitere Kreise in Tourismus, Handel und Verwaltung. Am Mittwoch wurde bekannt, dass Hacker das Buchungssystem der Zermatt Bergbahnen angegriffen haben, wobei persönliche Daten von Reisenden gestohlen worden sein könnten; auch beim Optiker Visilab könnten neben Kontakt- und Geburtsdaten Gesundheitsdaten abgeflossen sein. Zudem schränkte der Kanton Solothurn vorsorglich den Zugang zu elf Online-Diensten ein, und ein Sicherheitsvorfall bei einer Jagd- und Fischereiverwaltungssoftware blockiert in sechs Kantonen die Ausgabe von Fischereipatenten – was bei Fachgeschäften zu spürbaren Umsatzeinbussen führt. Die Untersuchungen zum möglichen Datenabfluss laufen noch, während mehrere Unternehmen und Behörden ihre Systeme über die Feiertage vorsorglich vom Netz nehmen.",
+      "sources": [
+        {
+          "name": "SRF News: Hacker greifen Buchungssystem der Zermatt Bergbahnen an",
+          "url": "https://www.srf.ch/news/wirtschaft/cyberangriffe-und-datenlecks-hacker-greifen-buchungssystem-der-zermatt-bergbahnen-an",
+          "published_at": "2026-12-23T15:24:51+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "SRF News: Umsatzeinbussen – Keine Fischereipatente wegen Hackerangriff",
+          "url": "https://www.srf.ch/news/schweiz/auswirkung-hackerangriff-umsatzeinbussen-keine-fischereipatente-wegen-hackerangriff",
+          "published_at": "2026-12-23T17:17:11+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "20 Minuten: Angriff auf Zermatt Bergbahnen – Kundendaten-Diebstahl befürchtet",
+          "url": "https://www.20min.ch/story/cyberangriffe-weltweit-schweiz-unternehmen-datenklau-liveticker-103663215",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-23-evening/wirtschaft-cyberangriffe-zermatt-fischerei-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: ein rissiges digitales Vorhängeschloss über stilisierten Bergbahngondeln, Schaltkreislinien und einer blauen Welle",
+        "caption": "Symbolbild zu den neuen Cyberangriffen auf Bergbahnen und Behörden",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-corvatsch-lawinenunglueck",
+      "section": "Zürich & Regionen",
+      "headline": "Lawinenunglück am Corvatsch: 29-jähriger Skifahrer stirbt im Spital",
+      "summary": "Bei einem Lawinenniedergang am Corvatsch in Silvaplana (GR) ist ein 29-jähriger Skifahrer aus Italien tödlich verunglückt. Eine Gruppe von drei Männern war am Dienstagabend kurz nach 17 Uhr ausserhalb der markierten Pisten zwischen der Bergstation Corvatsch und der Mittelstation Murtèl unterwegs, als sich eine Lawine löste. Ein Vorausfahrender konnte einen teilverschütteten, verletzten Begleiter befreien und die Rettung alarmieren, worauf die Rega beide ins Spital nach Samedan flog. Lawinensuchhunde des SAC Bernina orteten den vermissten 29-Jährigen kurz vor 21 Uhr; er wurde mit der Rega ins Spital nach Lugano gebracht, wo er später verstarb, während die Kantonspolizei Graubünden den genauen Unfallhergang abklärt.",
+      "sources": [
+        {
+          "name": "SRF News: Am Corvatsch in Silvaplana – Skifahrer stirbt nach Lawinenunglück",
+          "url": "https://www.srf.ch/news/schweiz/am-corvatsch-in-silvaplana-skifahrer-stirbt-nach-lawinenunglueck",
+          "published_at": "2026-12-23T16:18:11+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-23-evening/regionen-corvatsch-lawinenunglueck-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: steile verschneite Alpenhänge in der Abenddämmerung mit geschwungenen Schneeflächen und einem kleinen Rettungskreuz in der Ferne",
+        "caption": "Symbolbild zum tödlichen Lawinenunglück im Oberengadin",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-zuerich-velovorzugsrouten-stillstand",
+      "section": "Zürich & Regionen",
+      "headline": "Stadt Zürich: 2027 wird wohl kein einziger Kilometer Velovorzugsroute gebaut",
+      "summary": "Der Ausbau der geplanten Velovorzugsrouten in der Stadt Zürich gerät wegen zahlreicher Rechtsstreitigkeiten vorerst vollständig ins Stocken. Obwohl das Stadtzürcher Stimmvolk 2020 mit über 70 Prozent Ja ein 130 Kilometer langes Netz beschlossen hatte – davon 50 Kilometer innert fünf Jahren –, sind bislang erst sieben Kilometer auf drei Abschnitten realisiert, und laut SRF-Recherchen dürfte 2027 kein einziger weiterer Kilometer hinzukommen. Befürworter wie Pro Velo betonen, dass fast fünf Meter breite Streifen für die Sicherheit der Velofahrenden nötig seien, während Anwohnende und Gegner vor allem gegen den Wegfall von Parkplätzen der Blauen Zone – allein bis zu 220 in Zürich-Wipkingen – Einsprache erhoben haben. Nun muss die Stadt Zürich die ausstehenden Gerichtsentscheide abwarten, bevor die Bauarbeiten wieder aufgenommen werden können.",
+      "sources": [
+        {
+          "name": "SRF News: Veloverkehr – Warum Zürichs Veloträume im Rechtsstreit versinken",
+          "url": "https://www.srf.ch/news/schweiz/veloverkehr-warum-zuerichs-velotraeume-im-rechtsstreit-versinken",
+          "published_at": "2026-12-23T15:07:42+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-23-evening/regionen-zuerich-velovorzugsrouten-stillstand-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: ein stilisiertes Velorad vor Absperrkegeln auf einem geometrischen städtischen Strassennetz mit grünen Radstreifen",
+        "caption": "Symbolbild zum Baustopp bei den Stadtzürcher Velovorzugsrouten",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-kantonsspital-baden-kein-denkmalschutz",
+      "section": "Zürich & Regionen",
+      "headline": "Kanton Aargau lehnt Denkmalschutz für Altbau des Kantonsspitals Baden ab",
+      "summary": "Der leerstehende Beton-Altbau des Kantonsspitals Baden (KSB) aus dem Jahr 1978 wird nicht unter kantonalen Denkmalschutz gestellt. Die Abteilung Kultur des Aargauer Departements Bildung, Kultur und Sport (BKS) hat ein entsprechendes Gesuch des Aargauer Heimatschutzes abgelehnt und begründet dies damit, dass der Innenbereich bei einer Schadstoffsanierung weitgehend ausgeräumt worden sei und die ursprüngliche Parkanlage nicht mehr erlebbar sei. Während das Spital – das 2025 den angrenzenden Neubau «Agnes» bezog – über die Entscheidung erleichtert ist und den Altbau abreissen möchte, zeigt sich der Aargauer Heimatschutz enttäuscht. Der Heimatschutz will die schriftliche Begründung nun genau prüfen, bevor über mögliche weitere Schritte entschieden wird.",
+      "sources": [
+        {
+          "name": "SRF News: Entscheid Kantonsdepartement – Kein Denkmalschutz für Altbau des Kantonsspitals Baden",
+          "url": "https://www.srf.ch/news/schweiz/entscheid-kantonsdepartement-kein-denkmalschutz-fuer-altbau-des-kantonsspitals-baden",
+          "published_at": "2026-12-23T13:29:21+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-23-evening/regionen-kantonsspital-baden-kein-denkmalschutz-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: eine geometrische Betonfassade im Stil der 1970er-Jahre neben einem modernen Glasbau, getrennt durch feine Architektur-Planlinien",
+        "caption": "Symbolbild zum Entscheid über den Altbau des Kantonsspitals Baden",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-blatten-barocke-figuren-fund",
+      "section": "Zürich & Regionen",
+      "headline": "Zufallsfund in Blatten: Drei barocke Heiligenfiguren unter Kirchentrümmern geborgen",
+      "summary": "Bei den Vorbereitungen für die Erschliessung des künftigen Baugeländes nach dem Bergsturz im Walliser Dorf Blatten sind unter rund zehn Metern Schutt drei historische Holzstatuen entdeckt worden. Die Darstellungen des heiligen Antonius, des heiligen Mauritius und des heiligen Josef stammen vermutlich aus dem frühen 18. Jahrhundert vom Seitenaltar der Wallfahrtskapelle Kühmatt und blieben trotz vollständiger Zerstörung der Kirche in einem kleinen Hohlraum erhalten. Wie Kirchenratspräsident Hans-Anton Ebener gegenüber Keystone-SDA erklärte, war der gute Zustand der bereits Ende November geborgenen Kulturgüter eine grosse Überraschung. Da die Figuren lange im Wasser lagen, werden sie derzeit in einer spezialisierten Werkstatt in Brig getrocknet und für eine mögliche Restaurierung untersucht.",
+      "sources": [
+        {
+          "name": "SRF News: Wiederaufbau nach Bergsturz – Zufallsfund in zerstörter Kirche von Blatten",
+          "url": "https://www.srf.ch/news/schweiz/wiederaufbau-nach-bergsturz-weihnachtswunder-zufallsfund-in-zerstoerter-kirche-von-blatten",
+          "published_at": "2026-12-23T14:23:03+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-23-evening/regionen-blatten-barocke-figuren-fund-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: drei stilisierte hölzerne Skulpturen-Silhouetten in einem geschützten Felshohlraum unter geometrischen Gesteinsschichten im warmen Lichtstrahl",
+        "caption": "Symbolbild zum Fund der historischen Holzfiguren in Blatten",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "gesellschaft-corona-grippewelle-mehrjahreshoch",
+      "section": "Gesellschaft",
+      "headline": "Corona- und Grippewelle: Covid-Fallzahlen kurz vor Weihnachten auf Mehrjahreshoch",
+      "summary": "Die Atemwegswelle in der Schweiz hat unmittelbar vor den Festtagen weiter an Dynamik gewonnen und bringt einzelne Spitäler lokal an ihre Belastungsgrenzen. Laut den am Mittwoch veröffentlichten Zahlen des Bundesamts für Gesundheit (BAG) wurden in der vergangenen Woche 1517 Covid-19-Fälle gemeldet – rund vier Prozent mehr als in der Vorwoche und der höchste Wert seit der Altjahreswoche 2023. Vorherrschend ist die neue Variante PJ.2.1, deren zusätzliches Risiko die WHO vorläufig als gering einstuft, während laut BAG noch keine Anzeichen für ein Überschreiten des Höhepunkts bestehen. Zugleich sprangen die gemeldeten Grippefälle um fast 70 Prozent auf 1226 Meldungen an, und im Abwasser nimmt auch die Aktivität des Respiratorischen Synzytial-Virus (RSV) zu.",
+      "sources": [
+        {
+          "name": "SRF News: Spitäler teils am Limit – Corona vor Weihnachten auf Mehrjahreshoch",
+          "url": "https://www.srf.ch/news/schweiz/spitaeler-teils-am-limit-corona-vor-weihnachten-auf-mehrjahreshoch",
+          "published_at": "2026-12-23T16:49:03+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "LFM (Keystone-ATS): La vague de Covid-19 atteint son plus haut niveau",
+          "url": "https://www.lfm.ch/actualite/suisse/la-vague-de-covid-19-atteint-son-plus-haut-niveau/",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-23-evening/gesellschaft-corona-grippewelle-mehrjahreshoch-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: ein minimalistisches Thermometer und winterliche Schneeflocken neben einer stilisierten Spitalsilhouette mit beleuchteten Fenstern",
+        "caption": "Symbolbild zur ansteigenden Corona- und Grippewelle vor den Festtagen",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "verkehr-bergwetter-weihnachten-sturm-mild",
+      "section": "Verkehr & Wetter",
+      "headline": "Bergwetter über Weihnachten: Erst Orkanböen auf den Gipfeln, am Stephanstag bis 10 Grad",
+      "summary": "Wintersportlerinnen und Wintersportler müssen über die Weihnachtstage in den Schweizer Bergen mit rasch wechselnden Bedingungen rechnen. Am Heiligabend und am Weihnachtstag bläst in der Höhe ein kräftiger Nordwind mit stürmischen bis orkanartigen Böen von 90 bis 120 km/h, weshalb einzelne Bergbahnen und Gondeln vorübergehend stillstehen dürften; in der Weihnachtsnacht fällt zudem Neuschnee bei einer Schneefallgrenze zwischen 1200 und 1700 Metern. Ab Freitagnachmittag trocknet es von Westen her ab, bevor am Stephanstag über dem Hochnebel viel Sonnenschein und eine milde Temperatur von bis zu 10 Grad auf rund 2000 Metern Höhe einsetzen. Das Institut für Schnee- und Lawinenforschung (SLF) stuft die Lawinengefahr derzeit in weiten Teilen der Schweiz als mässig sowie auf der Alpensüdseite und in Teilen Graubündens als erheblich ein.",
+      "sources": [
+        {
+          "name": "SRF Meteo: Ab auf die Ski? Erst stürmische Gipfel, dann frühlingshafter Pistenplausch",
+          "url": "https://www.srf.ch/meteo/meteo-stories/ab-auf-die-ski-erst-stuermische-gipfel-dann-fruehlingshafter-pistenplausch",
+          "published_at": "2026-12-23T17:47:30+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-23-evening/verkehr-bergwetter-weihnachten-sturm-mild-1024-r01.jpg",
+        "alt": "KI-generiertes symbolisches Bild im Fotostil: ein verschneiter alpiner Bergrücken und eine präparierte Piste mit Schneeverwehungen unter aufreissenden Winterwolken im Sonnenlicht",
+        "caption": "Symbolbild zu den wechselhaften Wetterbedingungen in den Schweizer Bergen",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-national-league-nussbaumer-genf",
+      "section": "Sport",
+      "headline": "National League: Valentin Nussbaumer wechselt per sofort von Davos zu Genf-Servette",
+      "summary": "In der National League vollzieht der 26-jährige Stürmer Valentin Nussbaumer seinen ursprünglich erst für die kommende Saison geplanten Wechsel vom HC Davos zu Genf-Servette vorzeitig per sofort. Nach Brendan Lemieux verlässt damit auch der zweite in Davos ausgemusterte Spieler die Bündner; Nussbaumer unterschrieb bei den Genfern einen Vertrag bis 2031 und ist bereits am Mittwochabend im Heimspiel gegen Kloten spielberechtigt. In der laufenden Saison verbuchte er in 27 Partien neun Skorerpunkte, darunter fünf Tore. In einem weiteren Entscheid der Liga wies das Verbandssportgericht die Berufung des HC Ambri-Piotta definitiv ab, womit gegen Freiburgs Andrea Glauser nach dem Check gegen Roby Järventie vom 6. Dezember kein Verfahren eröffnet wird.",
+      "sources": [
+        {
+          "name": "SRF Sport: News aus der National League – Nussbaumer per sofort nach Genf, Ambri-Berufung abgewiesen",
+          "url": "https://www.srf.ch/sport/eishockey/eishockey-allgemein/news-aus-der-national-league-nussbaumer-per-sofort-nach-genf-ambri-berufung-abgewiesen",
+          "published_at": null,
+          "updated_at": null
+        },
+        {
+          "name": "RTS Sport: GE-Servette – Valentin Nussbaumer arrive avec effet immédiat",
+          "url": "https://www.rts.ch/sport/hockey/2026/article/ge-servette-valentin-nussbaumer-arrive-avec-effet-immediat-29457714.html",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-23-evening/sport-national-league-nussbaumer-genf-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: zwei gekreuzte Eishockeystöcke und ein Puck auf geometrischen Linien einer Eisfläche unter Arena-Scheinwerfern",
+        "caption": "Symbolbild zu den aktuellen Entscheiden in der National League",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    }
+  ],
+  "handoff": {
+    "edition_id": "2026-12-23-evening",
+    "revision": 1,
+    "research_completed_at": "2026-12-23T17:59:34+01:00",
+    "ready_at": "2026-12-23T18:01:56+01:00",
+    "content_hash": "sha256:7c0d475270ddd580662867ff900e0a438238ede1df9ef43bea85f84196556cc8",
+    "image_rights": {
+      "politik-nato-luftlagedaten-raketenwarnung": {
+        "rights": "ai_generated_own"
+      },
+      "politik-bundesanwaltschaft-anklage-betrug": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-dksh-verkauft-maurice-lacroix": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-ubs-cfa-konjunkturerwartungen": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-cyberangriffe-zermatt-fischerei": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-corvatsch-lawinenunglueck": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-zuerich-velovorzugsrouten-stillstand": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-kantonsspital-baden-kein-denkmalschutz": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-blatten-barocke-figuren-fund": {
+        "rights": "ai_generated_own"
+      },
+      "gesellschaft-corona-grippewelle-mehrjahreshoch": {
+        "rights": "ai_generated_own"
+      },
+      "verkehr-bergwetter-weihnachten-sturm-mild": {
+        "rights": "ai_generated_own"
+      },
+      "sport-national-league-nussbaumer-genf": {
+        "rights": "ai_generated_own"
+      }
+    },
+    "media": {
+      "politik-nato-luftlagedaten-raketenwarnung": {
+        "path": "media/politik-nato-luftlagedaten-raketenwarnung-1024-r01.jpg",
+        "sha256": "88fb3880e5fc7061f1d0d09b02f24925d98a05d907ad680c0a744a4772e90bc2",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-23T18:00:25+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-23T17:59:46+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/ff012bfe03ac22c8441e3c7c01b18bae1cffb0b202fa7d4dff858bc91f1ca89d.jpg",
+        "original_sha256": "ff012bfe03ac22c8441e3c7c01b18bae1cffb0b202fa7d4dff858bc91f1ca89d",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. Concentric glowing teal radar rings sweeping across a stylized dark slate-blue alpine night sky, with a minimalist geometric shield silhouette and soft signal arcs connecting distant horizon stations. Muted slate blue, teal, warm cream and soft amber tones. No real people, no faces, no weapons, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-bundesanwaltschaft-anklage-betrug": {
+        "path": "media/politik-bundesanwaltschaft-anklage-betrug-1024-r01.jpg",
+        "sha256": "1b6d6e0fc7e74db8b86b0ff074d91c589773c9d56db5f14c09fe9131aa027e1a",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-23T18:00:25+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-23T17:59:46+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/2f4d2ae65fbe6cdb1002454cc0ecafbf2617153c1e202ad9b9473a5e920e8d98.jpg",
+        "original_sha256": "2f4d2ae65fbe6cdb1002454cc0ecafbf2617153c1e202ad9b9473a5e920e8d98",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A minimalist brass judicial gavel resting beside a cracked geometric share certificate paper and an overturned brass balance scale on a warm walnut desk against a muted slate-blue architectural column backdrop. Muted terracotta, slate blue, warm cream and ochre tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-dksh-verkauft-maurice-lacroix": {
+        "path": "media/wirtschaft-dksh-verkauft-maurice-lacroix-1024-r01.jpg",
+        "sha256": "dd78f6cd74330ea06ac95f74e52976c1e6cfa80267b64bee5a0c26846f65302b",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-23T18:00:26+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-23T17:59:43+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/902886e33c6588b33e0497c6b043e8740320169d1d2c123eee3d12e163d0172a.jpg",
+        "original_sha256": "902886e33c6588b33e0497c6b043e8740320169d1d2c123eee3d12e163d0172a",
+        "reused": false,
+        "style": "photo-style illustration",
+        "prompt": "Realistic macro editorial photograph with shallow depth of field. Intricate exposed brass and steel mechanical watchmaking gears, tiny balance springs, jewel bearings and precision stainless-steel tweezers resting on a clean warm wooden watchmaker workbench under soft natural side window light. No watch brand, no watch dial, no readable text, no letters, no numbers, no logos, no people, no hands.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-ubs-cfa-konjunkturerwartungen": {
+        "path": "media/wirtschaft-ubs-cfa-konjunkturerwartungen-1024-r01.jpg",
+        "sha256": "9d9d39a8740e9cd1cd101c935f3aa374d990cd616c2860d0ddc38d57c991c43d",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-23T18:00:26+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-23T17:59:47+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/b54063a0b4376ce5791271de4aabb2b2b70b90143e10e7a14e815252655c5e2d.jpg",
+        "original_sha256": "b54063a0b4376ce5791271de4aabb2b2b70b90143e10e7a14e815252655c5e2d",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A stylized geometric compass needle pointing upward alongside rising stepped terracotta and sage-green architectural blocks against a pale cream morning horizon with subtle abstract mountain curves. Muted sage green, slate blue, warm terracotta and cream tones. No real people, no faces, no charts with numbers, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-cyberangriffe-zermatt-fischerei": {
+        "path": "media/wirtschaft-cyberangriffe-zermatt-fischerei-1024-r01.jpg",
+        "sha256": "ec5fd5ec6885ea17f365ad985792c2e28187226fe446d169b4cbd866048d071b",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-23T18:00:26+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-23T17:59:48+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/72ba2b33857906831a27a8ec703eb43e9cd025591783dbd1ce07304a88ac06d4.jpg",
+        "original_sha256": "72ba2b33857906831a27a8ec703eb43e9cd025591783dbd1ce07304a88ac06d4",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A stylized cracked digital padlock floating over geometric mountain cable-car silhouettes and abstract circuit lines beside a minimalist water wave motif. Muted indigo, slate blue, coral red and warm cream tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-corvatsch-lawinenunglueck": {
+        "path": "media/regionen-corvatsch-lawinenunglueck-1024-r01.jpg",
+        "sha256": "0a49b62ad2b4363b19908c02f37cbbe6ce50ef81b47ba8f90d15cf075b82986e",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-23T18:00:26+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-23T17:59:44+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/1603d3ee2346dbb16d1836df36760c5cf30eb21ff882d1780c9c8f2a4b23129b.jpg",
+        "original_sha256": "1603d3ee2346dbb16d1836df36760c5cf30eb21ff882d1780c9c8f2a4b23129b",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. Steep geometric snow-covered alpine slopes at dusk with sweeping white and pale-blue snow-drift curves and a subtle minimalist rescue cross silhouette in the distance under a muted twilight sky. Pale ice blue, deep slate blue, muted grey and soft cream tones. No real people, no faces, no victims, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-zuerich-velovorzugsrouten-stillstand": {
+        "path": "media/regionen-zuerich-velovorzugsrouten-stillstand-1024-r01.jpg",
+        "sha256": "371a8d6bd630d76d6cbd7d72325546a70f913313c6a9f658311eb4e1e0445a01",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-23T18:00:26+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-23T18:00:04+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/ee3e6e759eddc7a125f7507f999738257ae646c55c3e7029d2e566fec9467fae.jpg",
+        "original_sha256": "ee3e6e759eddc7a125f7507f999738257ae646c55c3e7029d2e566fec9467fae",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A minimalist geometric bicycle wheel silhouette paused in front of striped traffic barrier cones and abstract green lane markings on a stylized urban street grid. Muted sage green, slate grey, warm ochre and cream tones. No real people, no faces, no recognisable buildings, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-kantonsspital-baden-kein-denkmalschutz": {
+        "path": "media/regionen-kantonsspital-baden-kein-denkmalschutz-1024-r01.jpg",
+        "sha256": "38e2b81a2f0f0bb0cb31d09527e8753aa2da380893fa34f8bca522e37f4a159f",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-23T18:00:26+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-23T18:00:05+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/e38f7969f85eb85c769a80343c5c19022b56b45fa29df3074bb1cc6f219b8b7b.jpg",
+        "original_sha256": "e38f7969f85eb85c769a80343c5c19022b56b45fa29df3074bb1cc6f219b8b7b",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A modernist 1970s geometric concrete facade grid rendered in muted warm grey beside a clean glass-and-sage contemporary architectural wing, separated by a subtle architectural blueprint line. Warm concrete grey, sage green, slate blue and cream tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-blatten-barocke-figuren-fund": {
+        "path": "media/regionen-blatten-barocke-figuren-fund-1024-r01.jpg",
+        "sha256": "b62f55e0aae8b31b15205371a6146040b101258b0ca82945b1810461abb2b02e",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-23T18:00:26+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-23T18:00:04+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/02834adee27e657f5aecb2725ca52083d0c8cb1c13a72d1b7ba5f050e110bf17.jpg",
+        "original_sha256": "02834adee27e657f5aecb2725ca52083d0c8cb1c13a72d1b7ba5f050e110bf17",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. Three minimalist stylized wooden sculpture silhouettes glowing softly inside a sheltered stone hollow beneath layered geometric alpine rock strata, with a warm golden ray of light entering from above. Warm ochre, terracotta, muted stone grey and soft cream tones. No real people, no realistic faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "gesellschaft-corona-grippewelle-mehrjahreshoch": {
+        "path": "media/gesellschaft-corona-grippewelle-mehrjahreshoch-1024-r01.jpg",
+        "sha256": "336e64e8be17608735e524c831b8a384efec04d3e49e20737bd58514baf1b415",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-23T18:00:26+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-23T18:00:02+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/c3f4d3a0b715cd703dd1eeaa25573c6d641764e2b412f1328a5da663d3dd56e8.jpg",
+        "original_sha256": "c3f4d3a0b715cd703dd1eeaa25573c6d641764e2b412f1328a5da663d3dd56e8",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A minimalist medical thermometer and abstract stylized winter snowflakes beside a calm geometric hospital building silhouette with softly lit windows against a deep winter-blue sky. Muted teal, slate blue, soft coral and warm cream tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "verkehr-bergwetter-weihnachten-sturm-mild": {
+        "path": "media/verkehr-bergwetter-weihnachten-sturm-mild-1024-r01.jpg",
+        "sha256": "81a98301140797f145f8aa1b51aff4fc064288b3a27aa6525068b89c0dedc20a",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-23T18:00:26+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-23T18:00:02+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/a8a2b4bd4f63bcc5cd1fc2a0e7d2a82880897d2bbe444adeae04035a95bfd2e6.jpg",
+        "original_sha256": "a8a2b4bd4f63bcc5cd1fc2a0e7d2a82880897d2bbe444adeae04035a95bfd2e6",
+        "reused": false,
+        "style": "photo-style illustration",
+        "prompt": "Realistic winter alpine landscape photograph. A wind-swept high snow-covered mountain ridge and pristine groomed ski piste with fine spindrift snow blowing in the air, dramatic silver-grey winter storm clouds parting to reveal bright golden-blue sunlight over distant anonymous snowy peaks. Generic alpine scene, no people, no skiers, no ski lifts, no recognisable specific mountain or village, no text, no logos.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-national-league-nussbaumer-genf": {
+        "path": "media/sport-national-league-nussbaumer-genf-1024-r01.jpg",
+        "sha256": "c15e997cacd5c253c3c0126fcdf4226c512af1bddbde912f3c2dda0a3f9cc8cf",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-23T18:00:26+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-23T18:00:04+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/6e9102c334e4c433abdb4ec3baad78ec4f9da268ee75a264e0bb09e51661b216.jpg",
+        "original_sha256": "6e9102c334e4c433abdb4ec3baad78ec4f9da268ee75a264e0bb09e51661b216",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. Two minimalist crossed ice hockey sticks and a black puck resting on clean geometric red and blue rink markings under soft arena spotlight beams. Deep maroon, slate blue, ice white and warm cream tones. No real people, no faces, no jerseys, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      }
+    }
+  }
+}
