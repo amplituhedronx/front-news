@@ -1,0 +1,585 @@
+{
+  "schema_version": "1.0",
+  "edition": "morning",
+  "published_at": "2026-12-23T06:56:08+01:00",
+  "language": "de-CH",
+  "publish": true,
+  "items": [
+    {
+      "id": "politik-waadt-kein-budget-2027",
+      "section": "Politik",
+      "lead": true,
+      "headline": "Kanton Waadt startet erstmals ohne Budget ins Jahr 2027",
+      "summary": "Der Waadtländer Grosse Rat hat das Kantonsbudget 2027 nach sieben Sitzungen und mehr als 47 Stunden Debatte abgelehnt. Mit 74 Ja- zu 72 Nein-Stimmen verfehlte der Entwurf mit einem Defizit von rund 354 Millionen Franken die erforderliche absolute Mehrheit von 76 Stimmen; die Linke stimmte geschlossen dagegen, während FDP und SVP ohne die Grünliberalen keine Mehrheit erreichten. Es ist das erste Mal, dass der Kanton Waadt ein Jahr ohne verabschiedetes Betriebsbudget beginnt, weshalb vorerst das Budget 2026 als Grundlage gilt. Laufende gesetzliche und vertragliche Verpflichtungen sowie die Lohnindexierung bleiben gesichert, geplante Mehrausgaben werden hingegen eingefroren oder müssen kompensiert werden; das Investitionsbudget wurde bereits genehmigt.",
+      "sources": [
+        {
+          "name": "SWI swissinfo.ch (Keystone-SDA): Der Kanton Waadt ohne Budget für das Jahr 2027",
+          "url": "https://www.swissinfo.ch/ger/der-kanton-waadt-steht-f%C3%BCr-das-jahr-2027-ohne-budget-da/92585853",
+          "published_at": "2026-12-22T19:50:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Le Temps: Waadtländer Grosser Rat lehnt Budget 2027 ab",
+          "url": "https://www.letemps.ch/de/schweiz/waadt/waadtlander-grosser-rat-lehnt-budget-2027-mit-zwei-stimmen-zu-wenig-ab-ein-historisches-novum",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-23-morning/politik-waadt-kein-budget-2027-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: eine leicht geneigte Messingwaage neben einem geschlossenen Haushaltsbuch mit rotem Lesezeichen in einem stilisierten Parlamentssaal",
+        "caption": "Symbolbild zur Ablehnung des Waadtländer Kantonsbudgets 2027",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "politik-rieder-ruecktritt-staenderat",
+      "section": "Politik",
+      "headline": "Walliser Mitte-Ständerat Beat Rieder kandidiert 2027 nicht mehr",
+      "summary": "Der Walliser Mitte-Ständerat Beat Rieder hat am Dienstagabend in Raron bekannt gegeben, bei den eidgenössischen Wahlen im Herbst 2027 nicht mehr anzutreten. Da bereits seine Parteikollegin Marianne Maret im Oktober ihren Verzicht erklärt hatte, werden im kommenden Herbst beide Walliser Ständeratssitze neu besetzt. Der 63-jährige Jurist sitzt seit 2015 in der kleinen Kammer, wo er unter anderem Vizepräsident der Finanzkommission ist und der Aussenpolitischen Kommission angehört; insgesamt beendet er eine fast 35-jährige politische Laufbahn. Im Unterwallis bestimmt Die Mitte ihre Kandidatur am 24. März zwischen Staatsrat Christophe Darbellay und Grossrätin Caroline Melly-Basili, während die SVP bereits Grossrat Mathias Delaloye nominiert hat.",
+      "sources": [
+        {
+          "name": "SWI swissinfo.ch (Keystone-SDA): Walliser Mitte-Ständerat Beat Rieder kandidiert nicht mehr",
+          "url": "https://www.swissinfo.ch/ger/walliser-mitte-st%c3%a4nderat-beat-rieder-kandidiert-nicht-mehr/92585975",
+          "published_at": "2026-12-22T21:04:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Blick: Beat Rieder tritt 2027 nicht mehr für Ständerat an",
+          "url": "https://www.blick.ch/schweiz/westschweiz/wallis/beat-rieder-tritt-2027-nicht-mehr-fuer-staenderat-an/3x15qys",
+          "published_at": "2026-12-22T20:32:24+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-23-morning/politik-rieder-ruecktritt-staenderat-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: zwei leere Holzstühle vor einem Bogenfenster mit Blick auf stilisierte Alpengipfel im Abendlicht",
+        "caption": "Symbolbild zur Neubesetzung beider Walliser Ständeratssitze 2027",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wirtschaft-migros-einkaufsallianz-everest",
+      "section": "Wirtschaft",
+      "headline": "Migros tritt europäischer Einkaufsallianz Everest bei",
+      "summary": "Die Migros schliesst sich auf das neue Jahr hin der europäischen Einkaufsallianz Everest an, um internationale Markenprodukte künftig günstiger zu beschaffen. Wie aus einer internen Mitteilung hervorgeht und von der Migros gegenüber der NZZ bestätigt wurde, bündelt der Detailhändler den Einkauf damit künftig mit Partnern wie der deutschen Edeka, der französischen Aura Retail (Intermarché, Auchan, Casino) und dem niederländischen Lieferdienst Picnic. Die Allianz verhandelt gemeinsam mit rund 60 grossen europäischen Konsumgüterherstellern über etwa 7500 Artikel, wobei die Migros-Töchter wie Denner, Migros Supermarkt AG und Migros Online weiterhin für Sortiment und Verkaufspreise zuständig bleiben. Als Miteigentümerin muss die Migros jedoch auch Massnahmen wie allfällige Bestellstopps im Streit mit Markenherstellern mittragen, und Parallelimporte werden nur noch in Abstimmung mit Everest möglich sein.",
+      "sources": [
+        {
+          "name": "NZZ: Drohen wieder leere Regale? Die Migros erhöht den Druck auf Markenhersteller",
+          "url": "https://www.nzz.ch/wirtschaft/drohen-wieder-leere-regale-die-migros-erhoeht-den-druck-auf-markenhersteller-ld.10099425",
+          "published_at": "2026-12-22T18:17:11+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-23-morning/wirtschaft-migros-einkaufsallianz-everest-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: ineinandergreifende geometrische Transportkisten und stilisierte Ladenregale über einem abstrakten europäischen Umriss",
+        "caption": "Symbolbild zum Beitritt der Migros zur Einkaufsallianz Everest",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wirtschaft-cyberangriffe-vaudoise-interhome",
+      "section": "Wirtschaft",
+      "headline": "Cyberangriffswelle trifft weitere Schweizer Firmen: Vaudoise, Interhome und Linsenmax betroffen",
+      "summary": "Die laufende Serie von Cyberangriffen auf Unternehmen in der Schweiz hat sich am Dienstag weiter ausgeweitet. Der Versicherer Vaudoise meldete einen Diebstahl von Kundendaten, darunter Namen, Adressen, Telefonnummern, Geburtsdaten sowie vereinzelt Angaben aus Schadenmeldungen; Passwörter seien nicht betroffen, und Betroffene sollen per Brief informiert werden. Auch der Ferienwohnungsanbieter Interhome (Betreibergesellschaft HHD) informierte seine Kundschaft über einen Angriff vom 20. Dezember mit kompromittierten Buchungs- und Rechnungsdaten, und der Schweizer Kontaktlinsen-Onlineshop Linsenmax meldete ebenfalls einen unbefugten Datenzugriff. Fachleute sowie das Bundesamt für Cybersicherheit (BACS) verweisen auf eine Zunahme automatisierter Angriffe mittels künstlicher Intelligenz sowie auf dünner besetzte IT-Teams während der Festtage.",
+      "sources": [
+        {
+          "name": "RTS: Ikea, Vaudoise et Interhome sont à leur tour victimes de cyberattaques en Suisse",
+          "url": "https://www.rts.ch/info/suisse/2026/article/cyberattaques-en-suisse-ikea-vaudoise-et-interhome-vises-29457067.html",
+          "published_at": "2026-12-22T19:14:34+01:00",
+          "updated_at": "2026-12-22T19:33:00+01:00"
+        },
+        {
+          "name": "20 Minuten: Cyberangriffe – Hacking-Welle geht weiter (Liveticker)",
+          "url": "https://www.20min.ch/story/cyberangriffe-weltweit-schweiz-unternehmen-datenklau-liveticker-103663215",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-23-morning/wirtschaft-cyberangriffe-vaudoise-interhome-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: ein stilisiertes durchscheinendes Vorhängeschloss-Schild umgeben von leuchtenden Schaltkreislinien und schwebenden Datenkarten",
+        "caption": "Symbolbild zur Serie von Cyberangriffen auf Schweizer Unternehmen",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-oberhuenigen-explosion",
+      "section": "Zürich & Regionen",
+      "headline": "Zwei Schwerverletzte nach Explosion in Bauernhaus in Oberhünigen BE",
+      "summary": "In Oberhünigen im Kanton Bern hat sich am Dienstagabend eine heftige Explosion in einem Bauernhaus ereignet, bei der Teile der Aussenmauer herausgerissen wurden. Zwei Personen wurden laut Kantonspolizei Bern schwer verletzt und mit zwei Rega-Helikoptern ins Universitätsspital Zürich geflogen. Die Einsatzkräfte waren kurz nach 19 Uhr zu einem Grosseinsatz ausgerückt; für die umliegende Bevölkerung bestand nach Angaben der Polizei keine Gefahr. Die Ursache der Explosion ist derzeit noch ungeklärt und Gegenstand laufender Abklärungen.",
+      "sources": [
+        {
+          "name": "SWI swissinfo.ch (Keystone-SDA): Zwei schwer Verletzte nach Explosion in Oberhünigen BE",
+          "url": "https://www.swissinfo.ch/ger/zwei-schwer-verletzte-nach-explosion-in-oberh%c3%bcnigen-be/92586206",
+          "published_at": "2026-12-22T22:42:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Blick: Explosion reisst Mauerteile aus Bauernhof in Oberhünigen BE",
+          "url": "https://www.blick.ch/schweiz/bern/explosion-in-liegenschaft-in-oberhuenigen-be/yr35c0z",
+          "published_at": "2026-12-22T20:54:00+01:00",
+          "updated_at": "2026-12-22T22:13:00+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-23-morning/regionen-oberhuenigen-explosion-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: abstrakte konzentrische Warnringe und ein Rettungskreuz über stilisierten Hügeln mit der Silhouette eines Rettungshelikopters am Abendhimmel",
+        "caption": "Symbolbild zum Grosseinsatz der Rettungskräfte in Oberhünigen BE",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-hohenrain-blei-trinkwasser",
+      "section": "Zürich & Regionen",
+      "headline": "Blei im Trinkwasser in Hohenrain LU: Eltern fordern Konsequenzen",
+      "summary": "Nach der Bleibelastung des Trinkwassers am Heilpädagogischen Zentrum Hohenrain (HPZH) im Kanton Luzern wächst der Unmut unter den Eltern der rund 200 Schülerinnen und Schüler. Nachdem der Kanton bestätigt hatte, dass der Bundesgrenzwert von fünf Mikrogramm pro Liter in einem Extremfall um das 70-Fache überschritten worden war, fordern mehrere Eltern in einem öffentlichen Schreiben den Rücktritt von Verantwortlichen sowie eine unabhängige strafrechtliche Untersuchung. Kritik richtet sich insbesondere gegen die Kommunikation der Behörden und gegen die erst für Mitte Januar angesetzten Bluttests, da Blei im Blut eine Halbwertszeit von rund 30 Tagen aufweist. Laut Kanton haben rund 200 zusätzliche Proben seit November gezeigt, dass die Werte an allen offenen Armaturen inzwischen wieder unter dem Grenzwert liegen; die Arbeiten an der Gebäudetechnik laufen während der Schulferien weiter.",
+      "sources": [
+        {
+          "name": "Blick: Eltern fordern Konsequenzen wegen Blei im Trinkwasser",
+          "url": "https://www.blick.ch/schweiz/zentralschweiz/luzern/hohenrain-blei-im-trinkwasser-eltern-fordern-ruecktritte/0qjk6vp",
+          "published_at": "2026-12-22T20:01:45+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "zentralplus: Bis zu 70-mal zu viel Blei im Schulwasser",
+          "url": "https://www.zentralplus.ch/news/bis-zu-70-mal-zu-viel-blei-im-hohenrainer-schulwasser-2919724/",
+          "published_at": "2026-12-19T11:15:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-23-morning/regionen-hohenrain-blei-trinkwasser-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: ein Glas klares Wasser neben einem stilisierten Labor-Reagenzglas und einem Messing-Wasserhahn über konzentrischen Wasserwellen",
+        "caption": "Symbolbild zu den Trinkwasseruntersuchungen in Hohenrain LU",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "gesellschaft-gewalt-gegen-sanitaet",
+      "section": "Gesellschaft",
+      "headline": "Gewalt gegen Rettungssanitäter im Einsatz nimmt zu",
+      "summary": "Rettungssanitäterinnen und -sanitäter in der Schweiz werden bei Einsätzen zunehmend beschimpft, bedroht oder körperlich angegriffen. Da es bislang keine schweizweite Statistik gibt, erfassen erste Kantone und Rettungsdienste wie Basel-Stadt, Luzern und das Tessin die Vorfälle nun systematisch; in Basel-Stadt kam es Anfang 2026 laut jüngsten Zahlen bei jedem 60. Einsatz zu Beleidigungen oder gravierender Aggression. Der nationale Verband Swiss Paramedic Association spricht von einem landesweiten Problem in Stadt und Land, bei dem häufig Alkohol, Drogen oder psychische Ausnahmezustände eine Rolle spielen. Verbandspräsident Michael Schumann fordert eine nationale Erhebung der Vorfälle als Grundlage für wirksamere Schutzmassnahmen.",
+      "sources": [
+        {
+          "name": "SRF: Beschimpft, bedroht, geschlagen – Sanität erlebt Gewalt im Einsatz",
+          "url": "https://www.srf.ch/news/schweiz/gewalt-gegen-sanitaet-beschimpft-bedroht-geschlagen-sanitaet-erlebt-gewalt-im-einsatz",
+          "published_at": "2026-12-23T06:04:41+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-23-morning/gesellschaft-gewalt-gegen-sanitaet-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: ein stilisiertes Rettungslicht und ein geometrischer Schutzschild über einem medizinischen Kreuz vor abstrakten Stadtlinien",
+        "caption": "Symbolbild zum Schutz von Rettungssanitäterinnen und -sanitätern",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "gesellschaft-arztzeugnisse-gegen-bargeld",
+      "section": "Gesellschaft",
+      "headline": "Kassensturz-Recherche: Vorwürfe wegen Arztzeugnissen gegen Bargeld",
+      "summary": "Eine Recherche der SRF-Sendung «Kassensturz» erhebt schwere Vorwürfe gegen eine Hausärztin, die bereits im Zusammenhang mit einem mutmasslich gefälschten Covid-Zertifikat für Fussball-Nationalspieler Granit Xhaka in ein noch hängiges Verfahren verwickelt ist. Gemäss Aussagen von Patienten sowie eines Geschäftsführers einer Paketzustellfirma im Raum Zürich soll die Ärztin Arbeitsunfähigkeitszeugnisse ohne vorgängige medizinische Untersuchung gegen hohe Barzahlungen von 500 bis 700 Franken ausgestellt haben. Die Ärztin und ihr Anwalt weisen sämtliche Vorwürfe vollumfänglich zurück und betonen, dass Zeugnisse ausschliesslich nach Anamnese und Untersuchung ausgestellt und nur tarifmässige Leistungen abgerechnet würden. Für die Ärztin gilt in beiden Angelegenheiten die Unschuldsvermutung.",
+      "sources": [
+        {
+          "name": "SRF Kassensturz: Xhaka-Ärztin soll Arztzeugnisse gegen Bargeld ausgestellt haben",
+          "url": "https://www.srf.ch/sendungen/kassensturz-espresso/kassensturz/arztzeugnisse-xhaka-aerztin-soll-arztzeugnisse-gegen-bargeld-ausgestellt-haben",
+          "published_at": "2026-12-23T05:59:09+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-23-morning/gesellschaft-arztzeugnisse-gegen-bargeld-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: ein minimalistisches Stethoskop neben einem leeren Papierformular, einem Füllfederhalter und einer stilisierten Banknote auf einem Schreibtisch",
+        "caption": "Symbolbild zu den Vorwürfen rund um mutmasslich verkaufte Arztzeugnisse",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "verkehr-weihnachtswetter-flachland-regen",
+      "section": "Verkehr & Wetter",
+      "headline": "Trübe Weihnachtstage im Flachland – Sonne erst am Stephanstag",
+      "summary": "Bis Heiligabend prägen Nebel, dichte Wolken und zeitweiliger Regen das Wetter in weiten Teilen der Schweiz. Im Flachland fällt am 24. Dezember laut MeteoSchweiz Regen statt Schnee, womit weisse Weihnachten in den tiefen Lagen ausbleiben, während in höheren Bergregionen winterliche Bedingungen herrschen. Erst auf den Stephanstag am 26. Dezember hin kündigt sich vielerorts eine deutliche Wetterbesserung mit sonnigen Abschnitten an. Die Temperaturen bewegen sich am Stephanstag im Flachland voraussichtlich zwischen fünf und zehn Grad.",
+      "sources": [
+        {
+          "name": "20 Minuten: Wetter in der Schweiz über die Weihnachtstage – Nebel, Wolken und Regen",
+          "url": "https://www.20min.ch/story/schweiz-wetter-weihnachten-feiertage-103689953",
+          "published_at": "2026-12-22T09:34:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-23-morning/verkehr-weihnachtswetter-flachland-regen-1024-r01.jpg",
+        "alt": "KI-generiertes symbolisches Bild im Fotostil: tiefe graue Winterwolken und Nebelschwaden über grünbraunen Hügeln und regenfeuchten Tannennadeln im Vordergrund",
+        "caption": "Symbolbild zum nebligen und regnerischen Weihnachtswetter im Flachland",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-ski-courchevel-rast-zweite",
+      "section": "Sport",
+      "headline": "Ski Alpin: Camille Rast fährt im Nachtslalom von Courchevel auf Rang zwei",
+      "summary": "Die Walliserin Camille Rast hat beim Weltcup-Nachtslalom im französischen Courchevel den zweiten Platz belegt und damit ihren zweiten Slalom-Podestplatz des Winters geholt. Sie musste sich einzig der für Albanien startenden Lara Colturi um 1,07 Sekunden geschlagen geben; Dritte wurde die Österreicherin Katharina Truppe (+1,15). Mit ihrem zehnten Weltcup-Podest im Slalom reiht sich Rast als erst fünfte Schweizerin hinter Vreni Schneider, Erika Hess, Wendy Holdener und Lise-Marie Morerod in diesen Kreis ein. Für ein weiteres Schweizer Ausrufezeichen sorgte die Bündnerin Selina Egloff, die sich im zweiten Durchgang mit Laufbestzeit um 17 Positionen verbesserte und als Zwölfte ihr bestes Weltcup-Ergebnis erreichte.",
+      "sources": [
+        {
+          "name": "SRF Sport: Frauen-Slalom in Courchevel – Rast bei Colturis Gala-Auftritt Zweite",
+          "url": "https://www.srf.ch/sport/ski-alpin/weltcup-frauen/frauen-slalom-in-courchevel-rast-bei-colturis-gala-auftritt-zweite-bestresultat-fuer-egloff",
+          "published_at": "2026-12-22T22:04:17+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-23-morning/sport-ski-courchevel-rast-zweite-1024-r01.jpg",
+        "alt": "KI-generiertes symbolisches Bild im Fotostil: eine rote und eine blaue Slalomstange auf einer frisch präparierten Schneepiste im Flutlicht bei Nacht",
+        "caption": "Symbolbild zum Weltcup-Nachtslalom der Frauen",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-swiss-olympic-walter-reusser",
+      "section": "Sport",
+      "headline": "Walter Reusser im zweiten Anlauf in Exekutivrat von Swiss Olympic gewählt",
+      "summary": "Der Co-Geschäftsführer von Swiss-Ski, Walter Reusser, ist am Dienstag im zweiten Anlauf in den Exekutivrat des Sport-Dachverbands Swiss Olympic gewählt worden. An einer ausserordentlichen Versammlung des Schweizer Sportparlaments setzte sich der 51-jährige Berner im ersten Wahlgang klar mit 305 zu 124 Stimmen gegen Rolf Enz (Swiss Moto) durch. Die Wiederholung der Ersatzwahl für die altershalber zurücktretende Ruth Wipfli Steinegger war nötig geworden, nachdem bei der ursprünglichen Abstimmung am 20. November ein technisches Problem bei der Stimmenauswertung aufgetreten war und der damals gewählte Fabio Corti seine Kandidatur zurückgezogen hatte. Reusser tritt sein Amt im strategischen Führungsorgan von Swiss Olympic per 1. Januar 2027 an.",
+      "sources": [
+        {
+          "name": "SRF Sport: Im zweiten Anlauf – Reusser in Exekutivrat von Swiss Olympic gewählt",
+          "url": "https://www.srf.ch/sport/mehr-sport/allgemein/im-zweiten-anlauf-reusser-in-exekutivrat-von-swiss-olympic-gewaehlt",
+          "published_at": "2026-12-22T19:34:38+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Swiss Olympic: Walter Reusser in den Exekutivrat von Swiss Olympic gewählt",
+          "url": "https://www.swissolympic.ch/news/news-details-sow?entryId=597553&pageId=d60b0cb8-e9bf-44fe-9d6e-e423ddfced54",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-23-morning/sport-swiss-olympic-walter-reusser-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: abstrakte geometrische Ringe und eine stilisierte Podest-Silhouette in einem kreisförmigen Versammlungssaal",
+        "caption": "Symbolbild zur Ersatzwahl im Exekutivrat von Swiss Olympic",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-national-league-dienstag",
+      "section": "Sport",
+      "headline": "National League: Zug beendet Berns Siegesserie, ZSC Lions siegen im Derby",
+      "summary": "In der National League hat der EV Zug am Dienstag den SC Bern deutlich mit 5:1 bezwungen und damit die Serie der Berner von sechs Siegen in Folge gestoppt. Zug überholte den SCB in der Tabelle und ist neu erster Verfolger der ZSC Lions, die ihrerseits im Zürcher Derby gegen den EHC Kloten mit 4:1 ihren ersten Sieg im Dezember nach zuvor fünf Niederlagen feierten. Im Kellerduell setzte sich der HC Davos nach Rückstand mit 4:2 gegen Schlusslicht EHC Biel durch, das bereits die achte Niederlage in Serie kassierte. Im Tessiner Derby gewann der HC Ambrì-Piotta gegen den HC Lugano mit 4:3 nach Penaltyschiessen und feierte seinen vierten Derbysieg in Folge, während Ajoie gegen Rapperswil-Jona ebenfalls im Penaltyschiessen mit 5:4 gewann.",
+      "sources": [
+        {
+          "name": "SRF Sport: National League am Dienstag – Zug beendet Berns Lauf, ZSC seine negative Dezember-Serie",
+          "url": "https://www.srf.ch/sport/eishockey/national-league/national-league-am-dienstag-zug-beendet-berns-lauf-zsc-seine-negative-dezember-serie",
+          "published_at": "2026-12-22T22:16:59+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-23-morning/sport-national-league-dienstag-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: zwei gekreuzte Eishockeystöcke und ein Puck auf geometrischen Linien einer Eisfläche unter Arena-Scheinwerfern",
+        "caption": "Symbolbild zur Dienstagsrunde in der National League",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    }
+  ],
+  "handoff": {
+    "edition_id": "2026-12-23-morning",
+    "revision": 1,
+    "research_completed_at": "2026-12-23T06:54:05+01:00",
+    "ready_at": "2026-12-23T06:56:08+01:00",
+    "content_hash": "sha256:df78d949faed4e6633c73eb8d538dbc35280f7d9fdd7b356426b9c93c7c211de",
+    "image_rights": {
+      "politik-waadt-kein-budget-2027": {
+        "rights": "ai_generated_own"
+      },
+      "politik-rieder-ruecktritt-staenderat": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-migros-einkaufsallianz-everest": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-cyberangriffe-vaudoise-interhome": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-oberhuenigen-explosion": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-hohenrain-blei-trinkwasser": {
+        "rights": "ai_generated_own"
+      },
+      "gesellschaft-gewalt-gegen-sanitaet": {
+        "rights": "ai_generated_own"
+      },
+      "gesellschaft-arztzeugnisse-gegen-bargeld": {
+        "rights": "ai_generated_own"
+      },
+      "verkehr-weihnachtswetter-flachland-regen": {
+        "rights": "ai_generated_own"
+      },
+      "sport-ski-courchevel-rast-zweite": {
+        "rights": "ai_generated_own"
+      },
+      "sport-swiss-olympic-walter-reusser": {
+        "rights": "ai_generated_own"
+      },
+      "sport-national-league-dienstag": {
+        "rights": "ai_generated_own"
+      }
+    },
+    "media": {
+      "politik-waadt-kein-budget-2027": {
+        "path": "media/politik-waadt-kein-budget-2027-1024-r01.jpg",
+        "sha256": "ef68867ac2fa95fb34e69426efe81f06bb26f3cda1e12797f6b2941d3b07c5b7",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-23T06:55:04+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-23T06:54:20+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/5d6db73886f707992e6695368d9f2886f2f56679d829ef73d29f4200d1debd34.jpg",
+        "original_sha256": "5d6db73886f707992e6695368d9f2886f2f56679d829ef73d29f4200d1debd34",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A minimalist brass balance scale tipped slightly out of equilibrium beside a closed cream ledger book with a red bookmark ribbon on a slate-blue desk inside an abstract semicircular parliament chamber silhouette. Muted sage green, slate blue, warm terracotta and cream tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-rieder-ruecktritt-staenderat": {
+        "path": "media/politik-rieder-ruecktritt-staenderat-1024-r01.jpg",
+        "sha256": "acde3f06a317032ead71b6d42a9c6d5b4c6d8cc90d3f70a0b4be1b9883334ea7",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-23T06:55:05+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-23T06:54:17+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/3be98b6f1237d334bdff952f4ae3e1ed6255b93b273d1896293c2e6e3b717574.jpg",
+        "original_sha256": "3be98b6f1237d334bdff952f4ae3e1ed6255b93b273d1896293c2e6e3b717574",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. Two empty minimalist wooden parliamentary seats facing stylized alpine mountain peaks bathed in warm autumn-gold light through a tall arched window. Muted burgundy, slate grey, warm ochre and cream tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-migros-einkaufsallianz-everest": {
+        "path": "media/wirtschaft-migros-einkaufsallianz-everest-1024-r01.jpg",
+        "sha256": "aecda8ea31cea0aef91ef3c19e16ccd19635ae60d7a694b511191011073b8a3f",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-23T06:55:05+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-23T06:54:21+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/0bf6b4b22aa91cc8f1c2bc2ee12acbd6781e4c6d0215f6f10e0172a3e2ba4e23.jpg",
+        "original_sha256": "0bf6b4b22aa91cc8f1c2bc2ee12acbd6781e4c6d0215f6f10e0172a3e2ba4e23",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. Interlocking geometric shipping crates and minimalist grocery shelf silhouettes forming a stylized bridge across an abstract European map contour, muted orange, deep teal, warm beige and charcoal tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-cyberangriffe-vaudoise-interhome": {
+        "path": "media/wirtschaft-cyberangriffe-vaudoise-interhome-1024-r01.jpg",
+        "sha256": "3dd9fe49b358eafd83d348c500c8d9e496932bebdcbb8307730e7603b7f2477f",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-23T06:55:05+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-23T06:54:20+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/8d3d2677f051fcfade68d9b9c1430851744dcc2f286ec5f699d9d95de3b75fae.jpg",
+        "original_sha256": "8d3d2677f051fcfade68d9b9c1430851744dcc2f286ec5f699d9d95de3b75fae",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A stylized translucent padlock shield surrounded by glowing geometric circuit lines and scattered abstract data cards drifting in a calm dark slate-blue space, muted cyan, amber and navy tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-oberhuenigen-explosion": {
+        "path": "media/regionen-oberhuenigen-explosion-1024-r01.jpg",
+        "sha256": "d564d3f029a720ddced752639f1c92317f48ca6ad82bc212350b91abca2fdebf",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-23T06:55:05+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-23T06:54:16+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/bbcb9ad59d27e5a77d9caea91f4fe18f5df7e94780e2a283649eac022c65cb78.jpg",
+        "original_sha256": "bbcb9ad59d27e5a77d9caea91f4fe18f5df7e94780e2a283649eac022c65cb78",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. Abstract concentric warning rings and a minimalist medical cross beacon glowing softly over stylized rural hills and a distant silhouette of a rescue helicopter in twilight blue sky. Muted navy, coral red, slate grey and cream tones. No real people, no faces, no fire or graphic damage, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-hohenrain-blei-trinkwasser": {
+        "path": "media/regionen-hohenrain-blei-trinkwasser-1024-r01.jpg",
+        "sha256": "cda52b7d24a156ab0e25c81228c382222bf41c517b692f7a98f0945b7073da96",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-23T06:55:05+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-23T06:54:17+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/df7c6c83d82b7389e68aaaffc56aa9b4b5c1a71e799d47133400eff8392807dc.jpg",
+        "original_sha256": "df7c6c83d82b7389e68aaaffc56aa9b4b5c1a71e799d47133400eff8392807dc",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A minimalist glass of clear water next to a stylized laboratory test tube and a brass water tap silhouette with concentric ripple rings below, muted teal, steel grey, warm amber and cream tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "gesellschaft-gewalt-gegen-sanitaet": {
+        "path": "media/gesellschaft-gewalt-gegen-sanitaet-1024-r01.jpg",
+        "sha256": "0c339652700aa4a820e173623a2079848a9e362844d8bc4c34b26477273a54d6",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-23T06:55:05+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-23T06:54:44+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/8d822a37c319fddced06f3223339a0001c8c6ae8934569354d3a05272df24aee.jpg",
+        "original_sha256": "8d822a37c319fddced06f3223339a0001c8c6ae8934569354d3a05272df24aee",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A minimalist stylized ambulance beacon light and a protective geometric shield overlapping a clean medical cross over abstract city street lines at dusk. Muted slate blue, soft amber, crimson and off-white tones. No real people, no faces, no violence, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "gesellschaft-arztzeugnisse-gegen-bargeld": {
+        "path": "media/gesellschaft-arztzeugnisse-gegen-bargeld-1024-r01.jpg",
+        "sha256": "15f0a7e38a5bdb8bfa277c96c12cd8b7386561fbd14291aefefa5f5687082962",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-23T06:55:05+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-23T06:54:45+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/0bdb705382c9a24a87fd2972066a909b6e783e47dd832e4a7f00ef80f33f2f58.jpg",
+        "original_sha256": "0bdb705382c9a24a87fd2972066a909b6e783e47dd832e4a7f00ef80f33f2f58",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. A minimalist stethoscope resting beside a blank cream paper form, a fountain pen and an abstract geometric banknote silhouette on a slate-grey desk. Muted teal, warm beige, olive and charcoal tones. No real people, no faces, no text, no letters, no numbers, no logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "verkehr-weihnachtswetter-flachland-regen": {
+        "path": "media/verkehr-weihnachtswetter-flachland-regen-1024-r01.jpg",
+        "sha256": "c597ecca086e4b21fa952df7dd37a154c2f859901fefaa47b5f713412774d6e3",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-23T06:55:05+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-23T06:54:41+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/e642e1a154301f8fc491f3d5408b5b68d85d0d80b8252310ea8a8c72f17ae0a8.jpg",
+        "original_sha256": "e642e1a154301f8fc491f3d5408b5b68d85d0d80b8252310ea8a8c72f17ae0a8",
+        "reused": false,
+        "style": "photo-style illustration",
+        "prompt": "Realistic photo-style editorial symbolic image, natural winter photography look. Low grey winter clouds and drifting mist over gentle green-brown rolling hills and evergreen trees in a generic misty European valley with light rain droplets on pine needles in the foreground, soft overcast winter daylight. Generic landscape scene, no real identifiable people, no faces, no recognisable specific buildings or landmarks, no logos, no readable text, no letters, no numbers.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-ski-courchevel-rast-zweite": {
+        "path": "media/sport-ski-courchevel-rast-zweite-1024-r01.jpg",
+        "sha256": "b560d38de1f6270f88e71d8f932313bea8b9b89e765bd7501fed9a39d99ac9fd",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-23T06:55:05+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-23T06:54:44+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/6eeea80adbbad1695c006bc6185ff101ba659bf5fcc1f8739cda3274975fa5ad.jpg",
+        "original_sha256": "6eeea80adbbad1695c006bc6185ff101ba659bf5fcc1f8739cda3274975fa5ad",
+        "reused": false,
+        "style": "photo-style illustration",
+        "prompt": "Realistic photo-style editorial symbolic image, natural winter sports photography look. A close-up view of red and blue alpine slalom ski gates standing on a freshly groomed white snow slope under glowing stadium floodlights at night, fine snow crystals catching the cold blue-white light, shallow depth of field. Generic ski slope equipment scene, no athletes, no people, no faces, no spectators, no recognisable buildings, no logos, no readable text, no letters, no numbers.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-swiss-olympic-walter-reusser": {
+        "path": "media/sport-swiss-olympic-walter-reusser-1024-r01.jpg",
+        "sha256": "d00ea391cdcd7a03f0c7d11e32711bf6cbee85adfbf529c7450d152994ff0d8c",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-23T06:55:05+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-23T06:54:43+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/d147bf5553a6818ceadea2b260c6354fdc2975585c9debcf2411e743ca583c59.jpg",
+        "original_sha256": "d147bf5553a6818ceadea2b260c6354fdc2975585c9debcf2411e743ca583c59",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. Abstract intersecting geometric rings and a minimalist podium silhouette inside a calm circular assembly hall motif with warm spotlight rays, muted crimson, slate blue, warm gold and cream tones. No real people, no faces, no text, no letters, no numbers, no official Olympic logo, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-national-league-dienstag": {
+        "path": "media/sport-national-league-dienstag-1024-r01.jpg",
+        "sha256": "905a60924ae6ecdfa95d630c2743806cb688503ec4ea366b6aea089b7c087c5c",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party material",
+        "created_at": "2026-12-23T06:55:05+01:00",
+        "created_at_meaning": "save/encode time of this derivative file in media/ (Pillow resize to 1024 px, burned-in 'KI-Illustration' label, JPEG q85); NOT the AI generation time",
+        "original_generated_at": "2026-12-23T06:54:42+01:00",
+        "original_generated_at_note": "time the GenerateImage call returned in this run (Europe/Zurich); the tool returns no generation timestamp of its own",
+        "original_path": "/cursor/stores/user/grok-bot/agents/bc11b26f-a1d2-46a0-bf96-7df698c6c0ee/assets/c25a4b3138d3503d31a38bc5f23ab6a3564fee71fbae2e779f81e9a9844e5862.jpg",
+        "original_sha256": "c25a4b3138d3503d31a38bc5f23ab6a3564fee71fbae2e779f81e9a9844e5862",
+        "reused": false,
+        "style": "flat illustration",
+        "prompt": "Symbolic editorial illustration, flat muted colors, clean modern vector style. Two crossed minimalist wooden ice hockey sticks and a black puck resting on clean geometric ice rink face-off lines under abstract arena spotlights, muted ice blue, navy, crimson and warm cream tones. No real people, no faces, no text, no letters, no numbers, no team logos, no flags.",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      }
+    }
+  }
+}
