@@ -1,0 +1,483 @@
+{
+  "schema_version": "1.0",
+  "edition": "morning",
+  "language": "de-CH",
+  "published_at": "2026-12-24T07:02:34+01:00",
+  "publish": true,
+  "items": [
+    {
+      "id": "politik-basel-kantone-server-offline-cyber",
+      "section": "Politik",
+      "headline": "Kantone Basel-Landschaft und Basel-Stadt schränken Online-Dienste über die Festtage wegen KI-Cyberangriffen ein",
+      "summary": "Aus Angst vor automatisierten, KI-getriebenen Cyberangriffen zwischen Weihnachten und Neujahr nehmen mehrere Kantone und Schweizer Unternehmen besonders exponierte Server präventiv vom Netz. Der Kanton Basel-Landschaft schaltet nicht zwingend benötigte Online-Dienste bis zum 4. Januar 2027 ab und nutzt zudem wie Basel-Stadt ein Geoblocking, sodass Dienste nur noch aus der Schweiz erreichbar sind. Auch der Kanton Solothurn beschränkte am Mittwoch seine Online-Dienste, weil über die Festtage bei einem schnellen Angriff kaum rechtzeitig reagiert werden könnte. IT-Sicherheitsfirmen wie Oneconsult berichten, dass auch mehrere Privatunternehmen diesem Rat folgen und ihre Systeme über die Feiertage herunterfahren.",
+      "sources": [
+        {
+          "name": "NZZ: Firmen und Behörden hängen über die Festtage ihre Server vom Internet ab (Paywall möglich)",
+          "url": "https://www.nzz.ch/schweiz/firmen-und-behoerden-haengen-ueber-die-festtage-ihre-server-vom-internet-ab-aus-angst-vor-ki-getriebenen-cyberangriffen-ld.10098550",
+          "published_at": "2026-12-23T17:57:50+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-24-morning/politik-basel-kantone-server-offline-cyber-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: ein ausgestecktes Netzwerkkabel vor einem stilisierten Server-Rack mit geometrischem Schutzschild",
+        "caption": "Symbolbild zu präventiven IT-Schutzmassnahmen von Behörden und Firmen über die Festtage",
+        "credit": "Front News",
+        "status": "ready"
+      },
+      "lead": true
+    },
+    {
+      "id": "politik-mario-fehr-immunitaet-abunimah",
+      "section": "Politik",
+      "headline": "Kein Strafverfahren gegen Zürcher Regierungsrat Mario Fehr im Fall Ali Abunimah",
+      "summary": "Die Strafanzeige des palästinensischen Aktivisten Ali Abunimah wegen übler Nachrede und Amtsmissbrauchs gegen den Zürcher Sicherheitsdirektor Mario Fehr bleibt ohne Folgen. Wie aus einem der NZZ vorliegenden Schreiben der Staatsanwaltschaft hervorgeht, wird Fehrs politische Immunität nicht aufgehoben, da bereits ein Anfangsverdacht auf strafbares Verhalten fehlt. Auslöser des Streits waren ein im Januar 2025 von der Kantonspolizei beim Fedpol erwirktes Einreiseverbot gegen Abunimah sowie ein Zeitungszitat Fehrs, in dem er den Aktivisten als «islamistischen Judenhasser» bezeichnet hatte. Damit ist eines der letzten juristischen Verfahren Abunimahs rund um seine damalige Festnahme in Zürich abgeschlossen.",
+      "sources": [
+        {
+          "name": "NZZ: Ali Abunimah gegen Mario Fehr – warum es nicht zu einem Strafverfahren kommt (Paywall möglich)",
+          "url": "https://www.nzz.ch/zuerich/mario-fehr-sprach-von-einem-islamistischen-judenhasser-aber-er-hatte-seine-gruende-darum-kommt-es-nicht-zu-einem-strafverfahren-gegen-ihn-ld.10100336",
+          "published_at": "2026-12-23T17:57:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-24-morning/politik-mario-fehr-immunitaet-abunimah-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: eine stilisierte Justizwaage und Gerichtssäule neben einem geschlossenen Aktendossier",
+        "caption": "Symbolbild zum Entscheid über die Immunität im Fall Mario Fehr",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wirtschaft-klingelnberg-uebernahme-spuhler-matter",
+      "section": "Wirtschaft",
+      "headline": "Bieterkonsortium mit Peter Spuhler und Thomas Matter will Klingelnberg von der Börse nehmen",
+      "summary": "Der Zürcher Maschinenbauer Klingelnberg soll vollständig übernommen und von der Schweizer Börse SIX dekotiert werden. Ein Bieterkonsortium rund um die bisherigen Ankeraktionäre sowie die neu einsteigenden Investoren Peter Spuhler (PCS Holding), Thomas Matter (Matter Group) und die Zuger Familie Buhofer (Buru Holding) bietet über die Harborium AG 12,50 Franken in bar je Aktie. Das Angebot liegt 22 Prozent über dem Schlusskurs vom Dienstag und bewertet die noch im Publikum befindlichen Anteile mit rund 36 Millionen Franken; das Konsortium kontrolliert bereits 67,29 Prozent des Kapitals. Der unabhängige Verwaltungsratsausschuss beurteilt den Preis vorläufig als angemessen und legt seine definitive Empfehlung mit dem Angebotsprospekt vor.",
+      "sources": [
+        {
+          "name": "Finanz und Wirtschaft (AWP): Klingelnberg soll übernommen und von der Börse genommen werden",
+          "url": "https://www.fuw.ch/boerse/newsticker/202612230306/klingelnberg-soll-uebernommen-und-von-der-boerse-genommen-werden",
+          "published_at": "2026-12-23T06:50:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "NZZ: Peter Spuhler und Thomas Matter investieren in Klingelnberg (Paywall möglich)",
+          "url": "https://www.nzz.ch/wirtschaft/peter-spuhler-steigt-bei-einem-kriselndem-maschinenbauer-ein-gemeinsam-mit-svp-parteikollege-thomas-matter-ld.10100355",
+          "published_at": "2026-12-23T15:39:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-24-morning/wirtschaft-klingelnberg-uebernahme-spuhler-matter-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: stilisierte metallische Zahnräder neben einer abfallenden Börsenlinie und einem Tresor-Symbol",
+        "caption": "Symbolbild zum öffentlichen Kaufangebot für den Maschinenbauer Klingelnberg",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wirtschaft-spielwaren-weihnachtsgeschaeft-kidults",
+      "section": "Wirtschaft",
+      "headline": "Erwachsene stützen das Schweizer Spielwarengeschäft trotz kleinerer Weihnachtsbudgets",
+      "summary": "Erwachsene, die für sich selbst Spielzeug kaufen – in der Branche als «Kidults» bezeichnet –, werden für den Schweizer Spielwarenhandel zunehmend wichtiger. Laut einer Umfrage der Nachrichtenagentur AWP sind anspruchsvolle Klemmbaustein-Sets und Sammelartikel besonders gefragt, womit Bausätze über alle Kategorien hinweg die umsatzstärkste Sparte bilden. Zwar rechnet der Spielwarenverband Schweiz (SVS) laut Umfragewerten für Weihnachten mit durchschnittlichen Geschenkeausgaben von 357 Franken und damit 16 Prozent weniger als im Vorjahr. Bis September lagen die gesamten Spielwarenumsätze im laufenden Jahr dennoch sechs Prozent über dem Vorjahresniveau; die endgültige Jahresbilanz folgt nach den Festtagen.",
+      "sources": [
+        {
+          "name": "SRF News: Erwachsene treiben die Nachfrage nach Spielwaren",
+          "url": "https://www.srf.ch/news/wirtschaft/weihnachtsgeschaeft-erwachsene-treiben-die-nachfrage-nach-spielwaren",
+          "published_at": "2026-12-23T20:09:11+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-24-morning/wirtschaft-spielwaren-weihnachtsgeschaeft-kidults-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: bunte modulare Klemmbausteine als Miniaturturm auf einem Schreibtisch im warmen Abendlicht",
+        "caption": "Symbolbild zur starken Nachfrage Erwachsener nach Bausätzen und Spielwaren",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-zuerich-kreis-7-wohnungsbrand",
+      "section": "Zürich & Regionen",
+      "headline": "Wohnungsbrand im Zürcher Kreis 7: Feuerwehr rettet mehrere Personen, zwei im Spital",
+      "summary": "In der Nacht auf Donnerstag ist in einer Wohnung eines Mehrfamilienhauses im Zürcher Kreis 7 ein Brand ausgebrochen. Die Feuerwehr von Schutz & Rettung Zürich rettete mehrere Bewohnerinnen und Bewohner aus dem Gebäude, teilweise mithilfe einer Autodrehleiter. Der Rettungsdienst untersuchte insgesamt zehn Personen vor Ort; zwei von ihnen wurden mit Verdacht auf eine Rauchgasvergiftung zur weiteren Abklärung ins Spital gebracht. Die Einsatzkräfte konnten das Feuer rasch unter Kontrolle bringen und eine Ausbreitung verhindern; die Brandursache und die Schadenshöhe sind noch offen.",
+      "sources": [
+        {
+          "name": "Tages-Anzeiger: Wohnungsbrand im Kreis 7 – Feuerwehr rettet mehrere Personen",
+          "url": "https://www.tagesanzeiger.ch/wohnungsbrand-im-kreis-7-feuerwehr-rettet-mehrere-personen-998420914532",
+          "published_at": "2026-12-24T03:02:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Blick: Mehrere Menschen bei Wohnungsbrand im Zürcher Kreis 7 gerettet",
+          "url": "https://www.blick.ch/schweiz/zuerich/wohnungsbrand-in-zuerich-zwei-personen-hospitalisiert/65zdfk3",
+          "published_at": "2026-12-24T03:22:44+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-24-morning/regionen-zuerich-kreis-7-wohnungsbrand-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: eine nächtliche Wohnhausfassade mit orangefarbenem Lichtschein in einem oberen Fenster und einer stilisierten Feuerwehrleiter",
+        "caption": "Symbolbild zum nächtlichen Feuerwehreinsatz im Zürcher Kreis 7",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-cudrefin-vd-wohnungsbrand-todesopfer",
+      "section": "Zürich & Regionen",
+      "headline": "Eine Person stirbt bei Hausbrand in Cudrefin im Kanton Waadt",
+      "summary": "Bei einem Brand in einem Wohnhaus in Cudrefin am Neuenburgersee ist am frühen Mittwochmorgen eine Person ums Leben gekommen. Das Feuer wurde gegen 01.30 Uhr gemeldet und konnte von den Feuerwehren eingedämmt werden, bevor es auf benachbarte Gebäude übergriff. Die Einsatzkräfte fanden im Inneren der Wohnung eine leblose Person, deren formelle Identifizierung laut den Waadtländer Behörden noch aussteht. Die Staatsanwaltschaft hat eine Strafuntersuchung eröffnet und die Kriminalpolizei mit der Klärung der Brandursache und der genauen Todesumstände beauftragt.",
+      "sources": [
+        {
+          "name": "Blick: Tote Person nach Wohnungsbrand in Cudrefin VD gefunden",
+          "url": "https://www.blick.ch/schweiz/westschweiz/waadt/cudrefin-vd-person-stirbt-bei-wohnungsbrand/z39d3g1",
+          "published_at": "2026-12-23T18:03:20+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "État de Vaud: Une personne décède dans un incendie à Cudrefin",
+          "url": "https://www.vd.ch/actualites/actualite/news/26957-une-personne-decede-dans-un-incendie-a-cudrefin",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-24-morning/regionen-cudrefin-vd-wohnungsbrand-todesopfer-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: eine ruhige winterliche Haussilhouette an einem See in der Dämmerung mit dezentem Blaulichtschein in der Ferne",
+        "caption": "Symbolbild zum tödlichen Hausbrand in Cudrefin VD",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-mendrisiotto-mercante-in-fiera-polizei",
+      "section": "Zürich & Regionen",
+      "headline": "Tessiner Weihnachtsbrauch «Mercante in fiera» gerät wegen Geldspielgesetz unter Druck",
+      "summary": "Im Tessiner Bezirk Mendrisiotto müssen mehrere Gastronomiebetriebe kurz vor Weihnachten ihre traditionellen Spielabende mit dem Kartenspiel «Mercante in fiera» absagen oder anpassen. Grund sind behördliche Hinweise und Interventionen der Polizei, wonach die seit Jahrzehnten gepflegte Tradition mit Einsätzen von meist fünf bis zehn Franken ohne entsprechende Bewilligung gegen das Geldspielgesetz verstösst. Über 20 Mitglieder lokaler Gemeindeparlamente haben daraufhin in einem Schreiben an die Tessiner Kantonsregierung ein Eingreifen zur Rettung des Brauchs gefordert. Einzelne Lokale wie in Balerna prüfen kurzfristig gesetzeskonforme Alternativen, während andere Betriebe aus Angst vor Sanktionen ganz auf die Durchführung verzichten.",
+      "sources": [
+        {
+          "name": "SRF News / RSI: Tessiner Weihnachtsbrauch sorgt für Ärger mit der Polizei",
+          "url": "https://www.srf.ch/news/dialog/tradition-trifft-auf-gesetz-tessiner-weihnachtsbrauch-sorgt-fuer-aerger-mit-der-polizei",
+          "published_at": "2026-12-23T19:32:15+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-24-morning/regionen-mendrisiotto-mercante-in-fiera-polizei-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: aufgefächerte historische Spielkarten auf einem Holztisch neben Tannenzweigen und einem stilisierten Richterhammer",
+        "caption": "Symbolbild zum Konflikt rund um das Weihnachtskartenspiel im Mendrisiotto",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "gesellschaft-ki-plueschtier-elo-yeno-datenschutz",
+      "section": "Gesellschaft",
+      "headline": "Erstes KI-Plüschtier in Westschweizer Laden sorgt für Kritik von Kinderschützern",
+      "summary": "In der Lausanner Filiale der Ladenkette King Jouet wird mit «Elo Yeno» erstmals ein Plüschtier mit integrierter künstlicher Intelligenz verkauft, das Kindern ab vier Jahren Geschichten vorliest und Fragen beantwortet. Die Gespräche werden über eine App aufgezeichnet, sechs Monate lang in Textform gespeichert und können von den Eltern nachgelesen werden; bei heiklen Themen schlägt das System Alarm. Die Informationsplattform Ciao sowie der Westschweizer Konsumentenschutz kritisieren das Gerät scharf und warnen vor einer Verletzung von Kinderrechten, mangelnder Datensicherheit und einer Verschiebung von elterlicher Teilhabe hin zu Kontrolle. Der französische Hersteller Lexibook verweist auf der Verpackung auf die Einhaltung geltender Datenschutzgesetze; laut Ladenleitung wurden in der Westschweiz bisher erst wenige Exemplare verkauft.",
+      "sources": [
+        {
+          "name": "SRF News: Elo Yeno – das KI-Plüschtier hört zu und die Eltern lesen mit",
+          "url": "https://www.srf.ch/news/schweiz/ki-im-kinderzimmer-elo-yeno-das-ki-plueschtier-hoert-zu-und-die-eltern-lesen-mit",
+          "published_at": "2026-12-24T05:54:20+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-24-morning/gesellschaft-ki-plueschtier-elo-yeno-datenschutz-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: ein Plüschbär auf einem Kinderzimmerregal mit blauen digitalen Schallwellen in Richtung eines Smartphones",
+        "caption": "Symbolbild zur Debatte über KI-Spielzeug und Datenschutz im Kinderzimmer",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "gesellschaft-supermond-heiligabend-2026",
+      "section": "Gesellschaft",
+      "headline": "Seltener Supermond erhellt die Schweiz an Heiligabend",
+      "summary": "An Heiligabend steht in der Schweiz erstmals seit dem Jahr 2007 wieder ein Vollmond am Himmel – und zugleich der erdnächste Supermond des gesamten Jahres 2026. Der Mond erreichte seine volle Phase am 24. Dezember um 02.28 Uhr MEZ in einer Distanz von rund 356'740 Kilometern und nähert sich der Erde wenige Stunden später sogar bis auf etwa 356'650 Kilometer. Da er sich nahe dem erdnächsten Punkt seiner Umlaufbahn befindet, wirkt der auch als «Kalter Mond» oder «Julmond» bezeichnete Vollmond bis zu 14 Prozent grösser und 30 Prozent heller als ein besonders erdferner Vollmond. Der nächste Vollmond an Heiligabend wird erst wieder im Jahr 2045 zu sehen sein.",
+      "sources": [
+        {
+          "name": "Watson: Vollmond am 24. Dezember 2026 – seltener Supermond an Heiligabend",
+          "url": "https://www.watson.ch/wissen/astronomie/103664683-vollmond-am-24-dezember-2026-seltener-supermond-an-heiligabend",
+          "published_at": "2026-12-23T09:32:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Tages-Anzeiger: An Heiligabend leuchtet ein Supermond am Himmel",
+          "url": "https://www.tagesanzeiger.ch/vollmond-dezember-2026-julmond-heiligabend-591895609048",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-24-morning/gesellschaft-supermond-heiligabend-2026-1024-r01.jpg",
+        "alt": "KI-generiertes symbolisches Bild im Fotostil: ein grosser, heller Vollmond über verschneiten Tannen und abstrakten Bergsilhouetten in einer klaren Winternacht",
+        "caption": "Symbolbild zum seltenen Supermond an Heiligabend",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-madonna-slalom-tanguy-nef-podest",
+      "section": "Sport",
+      "headline": "Ski Alpin: Tanguy Nef fährt im Nachtslalom von Madonna di Campiglio auf Platz drei",
+      "summary": "Der Westschweizer Skirennfahrer Tanguy Nef hat am Mittwochabend im Weltcup-Nachtslalom von Madonna di Campiglio den dritten Platz belegt. Nach dem sechsten Rang im ersten Durchgang zeigte der Genfer im Finale eine angriffige Fahrt, machte drei Positionen gut und erreichte mit 1,05 Sekunden Rückstand sein zweites Weltcup-Podest nach dem dritten Platz in Gurgl im November. Der Sieg ging an den Franzosen Paco Rassat (1:40,47 Minuten), der erstmals als Halbzeitführender triumphierte und seinen dritten Weltcupsieg feierte; Zweiter wurde Lucas Pinheiro Braathen aus Brasilien (+0,43 Sekunden). Für das Schweizer Männer-Slalomteam bildet Nefs Podestplatz einen versöhnlichen Abschluss vor der kurzen Weihnachtspause.",
+      "sources": [
+        {
+          "name": "SRF Sport: Slalom in Madonna di Campiglio – Nef beim Sieg von Rassat auf dem Podest",
+          "url": "https://www.srf.ch/sport/ski-alpin/weltcup-maenner/slalom-in-madonna-di-campiglio-nef-beim-sieg-von-rassat-auf-dem-podest",
+          "published_at": "2026-12-23T22:12:42+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-24-morning/sport-madonna-slalom-tanguy-nef-podest-1024-r01.jpg",
+        "alt": "KI-generiertes symbolisches Bild im Fotostil: rote und blaue Slalomstangen auf einer frisch präparierten Skipiste unter Flutlicht bei Nacht",
+        "caption": "Symbolbild zum Weltcup-Nachtslalom von Madonna di Campiglio",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-fc-basel-trennt-sich-von-jokanovic",
+      "section": "Sport",
+      "headline": "FC Basel trennt sich ohne einzigen Ligasieg von Trainer Slavisa Jokanovic",
+      "summary": "Der FC Basel hat sich am Mittwoch mit sofortiger Wirkung von Cheftrainer Slavisa Jokanovic und seinen mitgebrachten Assistenztrainern getrennt. Der 58-jährige Serbe hatte die Mannschaft erst Ende September übernommen, blieb jedoch in acht abgeschlossenen Super-League-Partien ohne Sieg und holte dabei mit drei Unentschieden und fünf Niederlagen lediglich drei Punkte. Seinen einzigen Pflichtspielsieg feierte Jokanovic mit dem 3:0 im Schweizer Cup gegen Stade Nyonnais, bevor der FCB im Achtelfinal mit 0:4 bei den Young Boys ausschied; zudem musste das Spiel gegen den FC Zürich am Samstag wegen Dauerregens abgebrochen werden. Mit dem Wechsel will der Club vor der Wiederaufnahme des Trainingsbetriebs im Januar einen neuen sportlichen Impuls setzen; eine Nachfolgelösung wurde noch nicht kommuniziert.",
+      "sources": [
+        {
+          "name": "SRF Sport: Ohne Super-League-Erfolg – Basel trennt sich von Jokanovic",
+          "url": "https://www.srf.ch/sport/fussball/super-league/ohne-super-league-erfolg-basel-trennt-sich-von-jokanovic",
+          "published_at": "2026-12-23T18:11:32+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "FC Basel 1893: Der FCB trennt sich von Slavisa Jokanovic",
+          "url": "https://fcb.ch/pages/news/der-fcb-trennt-sich-von-slavisa-jokanovic",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-24-morning/sport-fc-basel-trennt-sich-von-jokanovic-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: eine leere Trainerbank neben einem Fussballfeld mit Taktikbrett und Ball unter Stadionflutlicht",
+        "caption": "Symbolbild zur Trennung des FC Basel von Trainer Slavisa Jokanovic",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-national-league-bern-derby-biel-jokinen",
+      "section": "Sport",
+      "headline": "National League: SC Bern gewinnt Zähringer Derby, erster Sieg für Olli Jokinen mit Biel",
+      "summary": "Am letzten Spieltag vor der Weihnachtspause hat der SC Bern am Mittwochabend das Zähringer Derby gegen Fribourg-Gottéron mit 2:0 für sich entschieden. Marco Müller und Louis Füllemann trafen gegen Ende des zweiten Drittels innert gut zwei Minuten, während Torhüter Christof von Burg ohne Gegentor blieb. Für eine Überraschung sorgte der Tabellenletzte EHC Biel, der beim Leader ZSC Lions nach acht Niederlagen in Serie mit 4:3 nach Verlängerung gewann: Toni Rajala sicherte Coach Olli Jokinen per Shorthander den ersten Sieg an der Bieler Bande. Zudem siegte Zug in Rapperswil-Jona mit 9:4 (Hattrick von Dominik Kubalik), Ambri-Piotta bezwang den HCD mit 5:1, Ajoie gewann 5:0 in Lausanne, Genf-Servette setzte sich gegen Kloten im Penaltyschiessen durch (2:1) und die SCL Tigers schlugen Lugano 4:3 nach Verlängerung.",
+      "sources": [
+        {
+          "name": "SRF Sport: 7 NL-Spiele vor Weihnachten – Bern gewinnt Zähringer Derby, erster Sieg für Jokinen mit Biel",
+          "url": "https://www.srf.ch/sport/eishockey/national-league/7-nl-spiele-vor-weihnachten-bern-gewinnt-zaehringer-derby-erster-sieg-fuer-jokinen-mit-biel",
+          "published_at": "2026-12-23T22:20:13+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-24-morning/sport-national-league-bern-derby-biel-jokinen-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: zwei gekreuzte Eishockeyschläger und ein Puck auf spiegelndem Eis vor einem stilisierten Tornetz",
+        "caption": "Symbolbild zum letzten National-League-Spieltag vor Weihnachten",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    }
+  ],
+  "handoff": {
+    "edition_id": "2026-12-24-morning",
+    "revision": 1,
+    "research_completed_at": "2026-12-24T07:00:28+01:00",
+    "ready_at": "2026-12-24T07:02:34+01:00",
+    "content_hash": "sha256:aa778fe25c5e270e0e57e4eec520e826d04b3e7c29c954a09ab8c9166c214f43",
+    "image_rights": {
+      "politik-basel-kantone-server-offline-cyber": {
+        "rights": "ai_generated_own"
+      },
+      "politik-mario-fehr-immunitaet-abunimah": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-klingelnberg-uebernahme-spuhler-matter": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-spielwaren-weihnachtsgeschaeft-kidults": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-zuerich-kreis-7-wohnungsbrand": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-cudrefin-vd-wohnungsbrand-todesopfer": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-mendrisiotto-mercante-in-fiera-polizei": {
+        "rights": "ai_generated_own"
+      },
+      "gesellschaft-ki-plueschtier-elo-yeno-datenschutz": {
+        "rights": "ai_generated_own"
+      },
+      "gesellschaft-supermond-heiligabend-2026": {
+        "rights": "ai_generated_own"
+      },
+      "sport-madonna-slalom-tanguy-nef-podest": {
+        "rights": "ai_generated_own"
+      },
+      "sport-fc-basel-trennt-sich-von-jokanovic": {
+        "rights": "ai_generated_own"
+      },
+      "sport-national-league-bern-derby-biel-jokinen": {
+        "rights": "ai_generated_own"
+      }
+    },
+    "media": {
+      "politik-basel-kantone-server-offline-cyber": {
+        "path": "media/politik-basel-kantone-server-offline-cyber-1024-r01.jpg",
+        "sha256": "2e02a61bc707aff38133289756a270086a24cbb37d637b8ce59dd3f1297a5782",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-24T07:02:26+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-mario-fehr-immunitaet-abunimah": {
+        "path": "media/politik-mario-fehr-immunitaet-abunimah-1024-r01.jpg",
+        "sha256": "474e93046fedd7a5e3a610307c811bc679f9a9886ef490d4cf9eeff94755d726",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-24T07:02:26+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-klingelnberg-uebernahme-spuhler-matter": {
+        "path": "media/wirtschaft-klingelnberg-uebernahme-spuhler-matter-1024-r01.jpg",
+        "sha256": "3ef7af1f3ebd337636a2784afe8f5a0f828fec9e04ffc25a063e1541028000c7",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-24T07:02:26+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-spielwaren-weihnachtsgeschaeft-kidults": {
+        "path": "media/wirtschaft-spielwaren-weihnachtsgeschaeft-kidults-1024-r01.jpg",
+        "sha256": "1c3a46f311b03af0aa251d969071fd53f0c59b0d3a3c3eccd190fbe22b4ba3b5",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-24T07:02:26+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-zuerich-kreis-7-wohnungsbrand": {
+        "path": "media/regionen-zuerich-kreis-7-wohnungsbrand-1024-r01.jpg",
+        "sha256": "ef8ff3b545ecfbf41c64d7fe28df458bb55b7c01580d0b1c32e329675c11f95a",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-24T07:02:26+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-cudrefin-vd-wohnungsbrand-todesopfer": {
+        "path": "media/regionen-cudrefin-vd-wohnungsbrand-todesopfer-1024-r01.jpg",
+        "sha256": "ba836b0bdcfc166167ca07d26181333d553b106ce6aa783536405380350251d6",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-24T07:02:26+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-mendrisiotto-mercante-in-fiera-polizei": {
+        "path": "media/regionen-mendrisiotto-mercante-in-fiera-polizei-1024-r01.jpg",
+        "sha256": "c4d6882daf0ae5842c9dd1e2f72086d04564a8c52575049887b7fd771edbdb3b",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-24T07:02:26+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "gesellschaft-ki-plueschtier-elo-yeno-datenschutz": {
+        "path": "media/gesellschaft-ki-plueschtier-elo-yeno-datenschutz-1024-r01.jpg",
+        "sha256": "e3fcd0d2d8a8a7a9e8cfdf19fc09c9c1a0a39e0bed83bf90c9944908132b2c71",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-24T07:02:26+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "gesellschaft-supermond-heiligabend-2026": {
+        "path": "media/gesellschaft-supermond-heiligabend-2026-1024-r01.jpg",
+        "sha256": "10a5b2520f64b7c950db416b5591a24b71b4357bf2c4768cfa4bc2a873a69de0",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-24T07:02:26+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-madonna-slalom-tanguy-nef-podest": {
+        "path": "media/sport-madonna-slalom-tanguy-nef-podest-1024-r01.jpg",
+        "sha256": "696ea12371ad0231f041af6ef3b2facd85a75ab7e93ce10c77a58854ca81cad6",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-24T07:02:26+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-fc-basel-trennt-sich-von-jokanovic": {
+        "path": "media/sport-fc-basel-trennt-sich-von-jokanovic-1024-r01.jpg",
+        "sha256": "533ff0c91253f9b617f3f3570e94ba1dc125aeb149acbcc82a0e9529ef35785f",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-24T07:02:26+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-national-league-bern-derby-biel-jokinen": {
+        "path": "media/sport-national-league-bern-derby-biel-jokinen-1024-r01.jpg",
+        "sha256": "627850b67b19784839ddc986a6c25efcd73347c259c3c9721dfe3bfb58645057",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-24T07:02:26+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      }
+    }
+  }
+}
