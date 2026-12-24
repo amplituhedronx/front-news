@@ -1,0 +1,519 @@
+{
+  "schema_version": "1.0",
+  "edition": "evening",
+  "language": "de-CH",
+  "published_at": "2026-12-24T17:53:11+01:00",
+  "publish": true,
+  "items": [
+    {
+      "id": "politik-zuerich-ki-eingaben-behoerden",
+      "section": "Politik",
+      "headline": "Zürcher Regierung prüft Massnahmen gegen weitschweifige KI-Eingaben",
+      "summary": "Der Zürcher Regierungsrat prüft rechtliche Schritte gegen die stark zunehmende Zahl KI-generierter Beschwerden und Eingaben bei Behörden und Gerichten. In seiner Antwort auf eine FDP-Anfrage aus dem Kantonsrat nennt er die Ausweitung der Rückweisungspflicht für übermässig weitschweifige Eingaben sowie Kostenvorschüsse oder eine vollständige Kostenabwälzung bei besonders aufwändigen Verfahren. Laut Regierung stammen die oft ausufernden und am konkreten Fall vorbeiformulierten Texte meist von juristischen Laien, während Anwältinnen und Anwälte KI eher im Hintergrund nutzen. Gleichzeitig räumt der Regierungsrat ein, dass strengere Hürden auch Bürgerinnen und Bürger davon abhalten könnten, ihre Rechte wahrzunehmen.",
+      "sources": [
+        {
+          "name": "SWI swissinfo.ch (Keystone-SDA): Zürcher Regierung will sich gegen weitschweifige KI-Eingaben wehren",
+          "url": "https://www.swissinfo.ch/ger/z%c3%bcrcher-regierung-will-sich-gegen-weitschweifige-ki-eingaben-wehren/92592217",
+          "published_at": "2026-12-24T09:22:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Nau.ch: Zürcher Regierung will sich gegen weitschweifige KI-Eingaben wehren",
+          "url": "https://www.nau.ch/politik/regional/zurcher-regierung-will-sich-gegen-weitschweifige-ki-eingaben-wehren-67219139",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-24-evening/politik-zuerich-ki-eingaben-behoerden-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: ein überfüllter Behördenschreibtisch mit einem Stapel digitaler Eingaben aus einem stilisierten Schaltkreis-Symbol neben einem Richterhammer",
+        "caption": "Symbolbild zur wachsenden Flut KI-generierter Eingaben bei Zürcher Behörden",
+        "credit": "Front News",
+        "status": "ready"
+      },
+      "lead": true
+    },
+    {
+      "id": "politik-wallis-wolf-monte-teggiolo-regulierung",
+      "section": "Politik",
+      "headline": "Wallis beantragt Abschuss von Jungwölfen des Monte-Teggiolo-Rudels",
+      "summary": "Der Kanton Wallis hat beim Bundesamt für Umwelt (Bafu) die Teilentnahme des Monte-Teggiolo-Rudels beantragt. Das am 23. Dezember eingereichte Gesuch zielt im Rahmen einer präventiven Basisregulierung auf den Abschuss von bis zu zwei Dritteln der diesjährigen Jungtiere ab, um Nutztierrisse in Konfliktgebieten zu verringern. Es handelt sich bereits um das achte Walliser Regulierungsgesuch für die Periode 2026/27; abgesehen vom noch hängigen Antrag für das Simplon-Rudel hat der Bund bisher sämtliche Gesuche bewilligt. Insgesamt erlegten die Walliser Jagdorgane in der laufenden Periode bisher 31 Wölfe, davon neun im Rahmen von Basisregulierungen.",
+      "sources": [
+        {
+          "name": "SWI swissinfo.ch (Keystone-SDA): Wallis beantragt Abschuss von Wölfen des Teggiolo-Rudels",
+          "url": "https://www.swissinfo.ch/ger/wallis-beantragt-abschuss-von-w%c3%b6lfen-des-teggiolo-rudels/92592677",
+          "published_at": "2026-12-24T10:43:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Kanton Wallis (Medienmitteilung, Französisch): Demande de régulation partielle de la meute de Monte Teggiolo",
+          "url": "https://www.vs.ch/web/communication/w/r%C3%A9gulation-proactive-du-loup-2026-2027-demande-de-r%C3%A9gulation-partielle-de-la-meute-de-monte-teggiolo",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-24-evening/politik-wallis-wolf-monte-teggiolo-regulierung-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: die stilisierte Silhouette eines Wolfs auf einem felsigen Alpengrat in der Abenddämmerung über einem Tal",
+        "caption": "Symbolbild zum Walliser Gesuch um Teilregulierung des Monte-Teggiolo-Rudels",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wirtschaft-railaway-datenleck-sbb",
+      "section": "Wirtschaft",
+      "headline": "Datenleck bei SBB-Tochter RailAway betrifft rund 31'000 Kundinnen und Kunden",
+      "summary": "Über eine Sicherheitslücke bei einem Technologiepartner haben sich Unbekannte Zugriff auf persönliche Daten von rund 31'000 Kundinnen und Kunden der SBB-Tochter RailAway verschafft. Nach Angaben der SBB vom Donnerstag wurden Adress- und Geburtsdaten heruntergeladen, während Passwörter und Zahlungsinformationen geschützt blieben. Betroffen war ausschliesslich der Webshop von RailAway; zu Käufen über SBB Mobile oder den regulären SBB-Ticketshop bestand laut Unternehmen kein Zusammenhang. Die Schwachstelle wurde umgehend geschlossen, die Betroffenen direkt informiert und die zuständigen Behörden eingeschaltet.",
+      "sources": [
+        {
+          "name": "SWI swissinfo.ch (Keystone-SDA): Datenleck bei RailAway trifft rund 31'000 Kunden",
+          "url": "https://www.swissinfo.ch/ger/datenleck-bei-railaway-trifft-rund-31%27000-kunden/92593997",
+          "published_at": "2026-12-24T15:51:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Nau.ch: Datenleck bei RailAway trifft rund 31'000 Kunden",
+          "url": "https://www.nau.ch/news/schweiz/datenleck-bei-railaway-trifft-rund-31000-kunden-67219219",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-24-evening/wirtschaft-railaway-datenleck-sbb-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: ein stilisiertes Bahnticket neben einem digitalen Vorhängeschloss mit kleinem Riss und schwebenden Datenkarten",
+        "caption": "Symbolbild zum Datenabfluss im Webshop der SBB-Tochter RailAway",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wirtschaft-interdiscount-cyberattacke-kundendaten",
+      "section": "Wirtschaft",
+      "headline": "Auch Interdiscount wird Opfer einer Cyberattacke mit Datenabfluss",
+      "summary": "Der zur Coop-Gruppe gehörende Elektronikhändler Interdiscount hat am Donnerstag bestätigt, dass sich unbefugte Dritte Zugriff auf Kundendaten im Zusammenhang mit Bestellungen verschafft haben. Betroffen sind Angaben aus Lieferscheinen und Garantiedokumenten wie Namen, Lieferadressen, Telefonnummern, E-Mail-Adressen sowie bestellte Artikel und die gewählte Zahlungsart. Kreditkarten- oder Bankkontonummern sowie Zugangsdaten zum Kundenkonto wurden laut Unternehmen nicht abgegriffen, weshalb kein Passwortwechsel erforderlich sei. Schäden an den IT-Systemen wurden bisher nicht festgestellt, und kurzzeitige Einschränkungen im Onlineshop sind wieder behoben; externe Sicherheitsfachleute klären die Hintergründe ab.",
+      "sources": [
+        {
+          "name": "SWI swissinfo.ch (Keystone-SDA): Interdiscount ist Opfer einer Cyberattacke",
+          "url": "https://www.swissinfo.ch/ger/interdiscount-ist-opfer-einer-cyberattacke/92591928",
+          "published_at": "2026-12-24T08:31:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "SRF News: Interdiscount ist Opfer einer Cyberattacke",
+          "url": "https://www.srf.ch/news/wirtschaft/cyberangriffe-und-datenlecks-interdiscount-ist-opfer-einer-cyberattacke",
+          "published_at": "2026-12-24T10:03:46+01:00",
+          "updated_at": "2026-12-24T10:20:00+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-24-evening/wirtschaft-interdiscount-cyberattacke-kundendaten-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: ein stilisiertes Versandpaket und ein Garantiebeleg neben einem digitalen Schutzschild mit Warnsignal",
+        "caption": "Symbolbild zum Cyberangriff auf Bestell- und Lieferdaten bei Interdiscount",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wirtschaft-branchenvereinbarung-private-medien-2027",
+      "section": "Wirtschaft",
+      "headline": "Branchenvereinbarung für private Medien tritt im April 2027 in Kraft",
+      "summary": "Nach dem Verlegerverband Schweizer Medien und der Gewerkschaft Syndicom hat nun auch der Berufsverband Impressum die neue Branchenvereinbarung für private Medienhäuser in der Deutschschweiz und im Tessin unterzeichnet. Das Abkommen tritt am 1. April 2027 in Kraft und gilt bis Ende 2029, nachdem Arbeitgebende mit rund 77 Prozent des registerberechtigten Personals zugestimmt haben – erforderlich waren mindestens drei Viertel. Für festangestellte Redaktionsmitarbeitende und technisches Personal sieht die Vereinbarung unter anderem einen monatlichen Einstiegslohn von 5300 Franken (5800 Franken in Grossbetrieben), einen 13. Monatslohn sowie mindestens fünf Wochen Ferien vor. Zudem sind Mindestgehälter für Volontärinnen und Stagiaires zwischen 3000 und 3500 Franken sowie Regeln zu Nacht- und Sonntagsarbeit, Elternurlaub und Rechtsschutz festgehalten.",
+      "sources": [
+        {
+          "name": "SWI swissinfo.ch (Keystone-SDA): Branchenvereinbarung für private Medien tritt 2027 in Kraft",
+          "url": "https://www.swissinfo.ch/ger/branchenvereinbarung-f%c3%bcr-private-medien-tritt-2027-in-kraft/92593297",
+          "published_at": "2026-12-24T13:06:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Verlegerverband Schweizer Medien: Mindeststandards für private Schweizer Medien ab 2027",
+          "url": "https://www.schweizermedien.ch/aktuelles/medienmitteilungen/2026/2026-12-16-branchenvereinbarung-kommt-zustande-mindeststandards-fuer-private-schweizer-medien-ab-2027/",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-24-evening/wirtschaft-branchenvereinbarung-private-medien-2027-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: eine gefaltete Zeitung, ein Füllfederhalter und ein unterzeichnetes Vertragsdokument mit geometrischem Siegel",
+        "caption": "Symbolbild zur neuen Branchenvereinbarung für private Schweizer Medienhäuser",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-ittigen-notbudget-skilager-abgesagt",
+      "section": "Zürich & Regionen",
+      "headline": "Gemeinde Ittigen BE sagt wegen Notbudget Skilager und Neujahrsapéro ab",
+      "summary": "Wegen des budgetlosen Zustands hat die Berner Gemeinde Ittigen mehrere Veranstaltungen gestrichen, darunter die Schneesportlager der Oberstufenklassen, den Neujahrsapéro und das Seniorentheater. Hintergrund ist die Rückweisung des Budgets 2027 durch die Gemeindeversammlung am 9. Dezember. Ab dem 1. Januar 2027 gilt deshalb ein Notbudget, unter dem die Verwaltung gemäss kantonalen Vorgaben nur noch unumgängliche, gebundene Verpflichtungen eingehen darf. Der Gemeinderat hat dazu Prüfkriterien verabschiedet und will den Stimmberechtigten spätestens im Juni 2027 eine überarbeitete Budgetvorlage unterbreiten.",
+      "sources": [
+        {
+          "name": "SWI swissinfo.ch (Keystone-SDA): Ittigen sagt wegen Notbudget Skilager und Neujahrsapéro ab",
+          "url": "https://www.swissinfo.ch/ger/ittigen-sagt-wegen-notbudget-skilager-und-neujahrsap%c3%a9ro-ab/92592896",
+          "published_at": "2026-12-24T11:37:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Der Bund: Ittigen streicht Skilager und Landschulwochen für 2027 (Paywall möglich)",
+          "url": "https://www.derbund.ch/ittigen-streicht-skilager-und-landschulwochen-fuer-2027-410355570496",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-24-evening/regionen-ittigen-notbudget-skilager-abgesagt-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: ein kommunales Haushaltsbuch mit einem roten Stift, der stilisierte Skier und ein Festglas durchstreicht",
+        "caption": "Symbolbild zu den Ausgabenkürzungen unter dem Notbudget der Gemeinde Ittigen",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-zuerich-gymi-linux-gerichtsurteil",
+      "section": "Zürich & Regionen",
+      "headline": "Zürcher Eltern scheitern vor Verwaltungsgericht mit Linux-Forderung für Gymi-Laptop",
+      "summary": "Die Eltern einer Zürcher Kantonsschülerin sind vor dem Verwaltungsgericht mit ihrem Begehren gescheitert, dass ihre Tochter im Rahmen des «Bring your own Device»-Reglements einen Laptop mit dem Betriebssystem Linux im Unterricht nutzen darf. Die Mittelschule schreibt für eigene Geräte mindestens Windows 10 oder iPadOS vor und schliesst Linux sowie Android ausdrücklich aus, weil dafür kein IT-Support geleistet werden könne. Nachdem bereits Schulleitung und Bildungsdirektion die Forderung abgelehnt hatten, wies nun auch das Gericht die Beschwerde ab und auferlegte den Eltern Verfahrenskosten von 600 Franken. Das Urteil ist noch nicht rechtskräftig und kann ans Bundesgericht weitergezogen werden.",
+      "sources": [
+        {
+          "name": "SWI swissinfo.ch (Keystone-SDA): Zürcher Eltern ziehen wegen Linux-Betriebssystem vor Gericht",
+          "url": "https://www.swissinfo.ch/ger/z%C3%BCrcher-eltern-ziehen-wegen-linux-betriebssystem-vor-gericht/92592878",
+          "published_at": "2026-12-24T11:21:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "20 Minuten: Linux-Verbot an Zürcher Gymi – Eltern ziehen vor Gericht",
+          "url": "https://www.20min.ch/story/zuerich-eltern-ziehen-schule-fuer-linux-geraet-ihrer-tochter-vor-gericht-103691487",
+          "published_at": "2026-12-24T14:32:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-24-evening/regionen-zuerich-gymi-linux-gerichtsurteil-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: ein geöffneter Laptop mit geometrischer Pinguin-Silhouette auf einem Schultisch neben einer Justizwaage",
+        "caption": "Symbolbild zum Zürcher Gerichtsurteil über Betriebssystem-Vorgaben an Mittelschulen",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "gesellschaft-vogelgrippe-schaffhausen-kontrollgebiet",
+      "section": "Gesellschaft",
+      "headline": "Vogelgrippe in Schaffhausen: Stockente gestorben, Bund verordnet Kontrollgebiet",
+      "summary": "Im Kanton Schaffhausen ist eine Stockente an der Vogelgrippe gestorben – es ist der zweite nachgewiesene Fall dieser Saison in der Schweiz nach einem Fund vor zehn Tagen am Bodensee im Kanton Thurgau. Der Bund verordnet deshalb innerhalb des bestehenden Beobachtungsgebiets ein ein Kilometer breites Kontrollgebiet entlang des Rheins. Dort muss Hausgeflügel, auch bei kleinen Beständen, im Stall oder in einem gegen Wildvögel abgeschirmten Aussenbereich mit Netzen gehalten werden. Im umliegenden, drei Kilometer breiten Beobachtungsgebiet entlang mehrerer Gewässer der Nord- und Zentralschweiz bleiben die Schutzmassnahmen dringend empfohlen.",
+      "sources": [
+        {
+          "name": "SRF News: Stockente in Schaffhausen stirbt an Vogelgrippe",
+          "url": "https://www.srf.ch/news/schweiz/zweiter-fall-der-saison-stockente-in-schaffhausen-stirbt-an-vogelgrippe",
+          "published_at": "2026-12-24T11:46:41+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "SWI swissinfo.ch (Keystone-SDA): Erster Fall von Vogelgrippe im Kanton Schaffhausen",
+          "url": "https://www.swissinfo.ch/ger/erster-fall-von-vogelgrippe-im-kanton-schaffhausen/92592558",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-24-evening/gesellschaft-vogelgrippe-schaffhausen-kontrollgebiet-1024-r01.jpg",
+        "alt": "KI-generiertes symbolisches Bild im Fotostil: eine einzelne Stockente an einem frostigen, nebligen Flussufer im gedämpften Winterlicht",
+        "caption": "Symbolbild zum Vogelgrippe-Kontrollgebiet entlang des Rheins",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "verkehr-derendingen-a1-toedlicher-unfall",
+      "section": "Verkehr & Wetter",
+      "headline": "Tödlicher Unfall auf der A1 bei Derendingen SO – Autobahn vier Stunden gesperrt",
+      "summary": "Auf der Autobahn A1 bei Derendingen im Kanton Solothurn ist am Mittwochabend kurz vor 21 Uhr eine Person tödlich verunglückt. Wie die Kantonspolizei Solothurn am Donnerstag mitteilte, begab sich die Person aus noch ungeklärten Gründen auf den Normalstreifen in Fahrtrichtung Bern, wo sie zuerst von einem Sattelschlepper erfasst und überrollt und danach von einem zweiten Sattelschlepper überrollt wurde. Das Opfer verstarb noch auf der Unfallstelle; zur Identität und den Hintergründen machte die Polizei zunächst keine Angaben. Wegen der Unfallaufnahme und Bergungsarbeiten blieb die A1 Richtung Bern rund vier Stunden vollständig gesperrt; Polizei und Staatsanwaltschaft haben Ermittlungen aufgenommen.",
+      "sources": [
+        {
+          "name": "SWI swissinfo.ch (Keystone-SDA): Person auf der A1 bei Derendingen SO von Sattelschlepper erfasst",
+          "url": "https://www.swissinfo.ch/ger/person-auf-der-a1-bei-derendingen-so-von-sattelschlepper-erfasst/92593633",
+          "published_at": "2026-12-24T14:23:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Blick: Zwei Sattelschlepper überrollen Person auf Autobahn A1 bei Derendingen",
+          "url": "https://www.blick.ch/schweiz/mittelland/solothurn/lkws-ueberrollen-person-auf-autobahn-a1-bei-derendingen/86qwetc",
+          "published_at": "2026-12-24T14:12:25+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-24-evening/verkehr-derendingen-a1-toedlicher-unfall-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: eine ruhige nächtliche Autobahnfahrbahn mit einem stilisierten gelben Warndreieck und Leitpfosten",
+        "caption": "Symbolbild zur nächtlichen Autobahnsperrung auf der A1 bei Derendingen",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "verkehr-swiss-airbus-a340-verkehrshaus-vierwaldstaettersee",
+      "section": "Verkehr & Wetter",
+      "headline": "Projekt «LX 2028»: Letzter Swiss-Airbus A340 soll über den Vierwaldstättersee schwimmen",
+      "summary": "Ein seit dem 23. Dezember bei der Stadt Luzern öffentlich aufliegendes Baugesuch zeigt, wie der letzte Airbus A340 der Swiss im Jahr 2028 ins Verkehrshaus der Schweiz gelangen soll. Laut den Unterlagen zum Projekt «LX 2028» ist geplant, den rund 125 Tonnen schweren Langstreckenjet nach der Demontage von Triebwerken und der Entfernung von Kerosin auf einer schwimmenden Plattform über den Vierwaldstättersee zu transportieren und per Grosskran ans Ufer zu heben. Im Innenhof des Museums soll das Flugzeug auf Stützen aufgestellt werden; die Baukosten sind mit 750'000 Franken veranschlagt. Der Jet fliegt noch bis zur geplanten Ausmusterung im Februar 2028 regulär bei der Swiss, und der definitive Entscheid über die Machbarkeit fällt im ersten oder zweiten Quartal 2027.",
+      "sources": [
+        {
+          "name": "20 Minuten: Airbus A340 – 125-Tonnen-Jet soll über den Vierwaldstättersee schwimmen",
+          "url": "https://www.20min.ch/story/airbus-a340-125-tonnen-jet-soll-ueber-den-vierwaldstaettersee-schwimmen-103691402",
+          "published_at": "2026-12-24T13:53:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "zentralplus: Riesenflugzeug der Swiss soll ins Verkehrshaus schwimmen",
+          "url": "https://www.zentralplus.ch/news/riesenflugzeug-der-swiss-soll-ins-verkehrshaus-schwimmen-2920891/",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-24-evening/verkehr-swiss-airbus-a340-verkehrshaus-vierwaldstaettersee-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: ein grosser weisser Langstreckenjet ohne Beschriftung auf einer schwimmenden Plattform auf einem blauen Alpensee vor Bergsilhouetten",
+        "caption": "Symbolbild zum geplanten Wassertransport eines Airbus A340 ins Verkehrshaus",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-swiss-ski-grossaufgebot-bormio-gosau",
+      "section": "Sport",
+      "headline": "Swiss-Ski reist mit 30-köpfigem Grossaufgebot zu den Jahresend-Rennen",
+      "summary": "Nach der kurzen Weihnachtspause setzt der Alpine Ski-Weltcup am 28. und 29. Dezember mit je zwei Rennen der Männer in Bormio und der Frauen im österreichischen Gosau fort. Swiss-Ski schickt dafür insgesamt 30 Athletinnen und Athleten ins Rennen: 13 Speedfahrer rund um Marco Odermatt, Franjo von Allmen und Justin Murisier reisen nach Norditalien, darunter erstmals im Weltcup der 22-jährige Schwyzer Philipp Kälin. Bei den Frauen tritt der Verband bei der Weltcup-Premiere in Gosau, das Lienz im Kalender ersetzt, mit 17 Technikerinnen um Camille Rast und Wendy Holdener an. Gleich drei Newcomerinnen – Minna Bont, Anna Flatscher und Juliette Fournier – erhalten im Slalom ihren ersten Weltcup-Einsatz.",
+      "sources": [
+        {
+          "name": "SRF Sport: Grossaufgebot von Swiss-Ski – 13 Speedfahrer nach Bormio, 17 Technikerinnen bei der Premiere",
+          "url": "https://www.srf.ch/sport/ski-alpin/grossaufgebot-von-swiss-ski-13-speedfahrer-nach-bormio-17-technikerinnen-bei-der-premiere",
+          "published_at": "2026-12-24T06:58:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-24-evening/sport-swiss-ski-grossaufgebot-bormio-gosau-1024-r01.jpg",
+        "alt": "KI-generiertes symbolisches Bild im Fotostil: ein Paar alpine Rennskier und Skistöcke im frisch präparierten Schnee einer Bergpiste vor unscharfen Slalomtoren im Morgenlicht",
+        "caption": "Symbolbild zu den Weltcup-Rennen von Swiss-Ski zum Jahresende",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-giorgio-contini-neuer-trainer-fc-aarau",
+      "section": "Sport",
+      "headline": "Giorgio Contini übernimmt per sofort als Cheftrainer beim FC Aarau",
+      "summary": "Der 52-jährige Winterthurer Giorgio Contini ist neuer Cheftrainer des Challenge-League-Klubs FC Aarau. Wie der Tabellenachte am Donnerstag mitteilte, tritt der frühere Trainer von YB, GC, Lausanne-Sport und St. Gallen sowie ehemalige Assistenztrainer der Schweizer Nationalmannschaft per sofort an und hat einen Vertrag bis Sommer 2028 unterschrieben. Für Contini ist es nach rund einem Jahr ohne Anstellung seit seiner Entlassung bei den Young Boys die Rückkehr an die Seitenlinie. Das erste Mannschaftstraining unter seiner Leitung im Brügglifeld beginnt am 2. Januar 2027.",
+      "sources": [
+        {
+          "name": "SRF Sport: Zurück im Trainerbusiness – Contini übernimmt den FC Aarau",
+          "url": "https://www.srf.ch/sport/fussball/challenge-league/1-station-nach-yb-entlassung-zurueck-im-trainerbusiness-contini-uebernimmt-den-fc-aarau",
+          "published_at": "2026-12-24T10:41:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Tages-Anzeiger: FC Aarau – Giorgio Contini ist neuer Trainer bis 2028 (Paywall möglich)",
+          "url": "https://www.tagesanzeiger.ch/fc-aarau-giorgio-contini-ist-neuer-trainer-bis-2028-601357972287",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-24-evening/sport-giorgio-contini-neuer-trainer-fc-aarau-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: ein taktisches Trainer-Klemmbrett neben einem klassischen Fussball und einer Trillerpfeife auf einer Rasenlinie",
+        "caption": "Symbolbild zum Trainerwechsel beim Challenge-League-Klub FC Aarau",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    }
+  ],
+  "handoff": {
+    "edition_id": "2026-12-24-evening",
+    "revision": 1,
+    "research_completed_at": "2026-12-24T17:51:00+01:00",
+    "ready_at": "2026-12-24T17:53:11+01:00",
+    "content_hash": "sha256:b91e5f9e61f4a84fcbd80948821395f4daf049517c05f166d762da64b5a248ad",
+    "image_rights": {
+      "politik-zuerich-ki-eingaben-behoerden": {
+        "rights": "ai_generated_own"
+      },
+      "politik-wallis-wolf-monte-teggiolo-regulierung": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-railaway-datenleck-sbb": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-interdiscount-cyberattacke-kundendaten": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-branchenvereinbarung-private-medien-2027": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-ittigen-notbudget-skilager-abgesagt": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-zuerich-gymi-linux-gerichtsurteil": {
+        "rights": "ai_generated_own"
+      },
+      "gesellschaft-vogelgrippe-schaffhausen-kontrollgebiet": {
+        "rights": "ai_generated_own"
+      },
+      "verkehr-derendingen-a1-toedlicher-unfall": {
+        "rights": "ai_generated_own"
+      },
+      "verkehr-swiss-airbus-a340-verkehrshaus-vierwaldstaettersee": {
+        "rights": "ai_generated_own"
+      },
+      "sport-swiss-ski-grossaufgebot-bormio-gosau": {
+        "rights": "ai_generated_own"
+      },
+      "sport-giorgio-contini-neuer-trainer-fc-aarau": {
+        "rights": "ai_generated_own"
+      }
+    },
+    "media": {
+      "politik-zuerich-ki-eingaben-behoerden": {
+        "path": "media/politik-zuerich-ki-eingaben-behoerden-1024-r01.jpg",
+        "sha256": "29c9b44626d98c4d38c39a7311ea9d926f2989ce34376bcf7efbc6e1f22a8bb7",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-24T17:53:11+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-wallis-wolf-monte-teggiolo-regulierung": {
+        "path": "media/politik-wallis-wolf-monte-teggiolo-regulierung-1024-r01.jpg",
+        "sha256": "5510895810ba5779a09e05b20de122bfe115f864cbf605f4a1b6965e180ce353",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-24T17:53:11+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-railaway-datenleck-sbb": {
+        "path": "media/wirtschaft-railaway-datenleck-sbb-1024-r01.jpg",
+        "sha256": "7f4b4ee2496b833148fb91116350830ac2b673bb18304a0c49b06c39cafdde8e",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-24T17:53:11+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-interdiscount-cyberattacke-kundendaten": {
+        "path": "media/wirtschaft-interdiscount-cyberattacke-kundendaten-1024-r01.jpg",
+        "sha256": "ff9a3852e71da8a346741ec13802563e8ceee1c09b60a0a5a484caf45ef8af6c",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-24T17:53:11+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-branchenvereinbarung-private-medien-2027": {
+        "path": "media/wirtschaft-branchenvereinbarung-private-medien-2027-1024-r01.jpg",
+        "sha256": "c79e44ce977c58185b19537cfbc5bc669707ed832de41ebd89375e90a6e9f518",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-24T17:53:11+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-ittigen-notbudget-skilager-abgesagt": {
+        "path": "media/regionen-ittigen-notbudget-skilager-abgesagt-1024-r01.jpg",
+        "sha256": "32fdfee310fc49fb2449a13c27e86dea55a3313953e5fc0875d6127a35599e44",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-24T17:53:11+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-zuerich-gymi-linux-gerichtsurteil": {
+        "path": "media/regionen-zuerich-gymi-linux-gerichtsurteil-1024-r01.jpg",
+        "sha256": "b70d56a0f967fda9b1fa910620c1fece5b621b7baaa02d7c83909e037d117e9b",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-24T17:53:11+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "gesellschaft-vogelgrippe-schaffhausen-kontrollgebiet": {
+        "path": "media/gesellschaft-vogelgrippe-schaffhausen-kontrollgebiet-1024-r01.jpg",
+        "sha256": "bc6d1d55fd67fdab42b0b66ac4b1394bb15c17a9674683863eee5554852d5a15",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-24T17:53:11+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "verkehr-derendingen-a1-toedlicher-unfall": {
+        "path": "media/verkehr-derendingen-a1-toedlicher-unfall-1024-r01.jpg",
+        "sha256": "0edbbd9de3b155aef3523a9424d1dc43e953db3cd2bc9cd9e6c8c07ca9d1a95b",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-24T17:53:11+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "verkehr-swiss-airbus-a340-verkehrshaus-vierwaldstaettersee": {
+        "path": "media/verkehr-swiss-airbus-a340-verkehrshaus-vierwaldstaettersee-1024-r01.jpg",
+        "sha256": "2ac4e600ee4fbe92bfc5f6eb9d917e879768da2bf4bc2de82cfe4747085bde01",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-24T17:53:11+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-swiss-ski-grossaufgebot-bormio-gosau": {
+        "path": "media/sport-swiss-ski-grossaufgebot-bormio-gosau-1024-r01.jpg",
+        "sha256": "11c17fb62d778be17394665b6787254b7d7aa855ed8bd7c401230fe188d68b7b",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-24T17:53:11+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-giorgio-contini-neuer-trainer-fc-aarau": {
+        "path": "media/sport-giorgio-contini-neuer-trainer-fc-aarau-1024-r01.jpg",
+        "sha256": "9373129aa49863a11c15597a62a6e75d83b4d2873fe84ea5f3b94158e32f94f4",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-24T17:53:11+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      }
+    }
+  }
+}
