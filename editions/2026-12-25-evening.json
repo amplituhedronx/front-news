@@ -1,0 +1,495 @@
+{
+  "schema_version": "1.0",
+  "edition": "evening",
+  "language": "de-CH",
+  "published_at": "2026-12-25T17:56:26+01:00",
+  "publish": true,
+  "items": [
+    {
+      "id": "wirtschaft-treibstoffversorgung-pflichtlager-rhein-entspannung",
+      "section": "Wirtschaft",
+      "lead": true,
+      "headline": "Treibstoffversorgung entspannt sich – Bund stoppt Freigabe der Diesel-Pflichtlager",
+      "summary": "Die Versorgungslage bei Benzin und Diesel in der Schweiz hat sich nach monatelangen Engpässen wieder normalisiert. Seit diesem Montag sind keine neuen Bezüge aus den Diesel-Pflichtlagern des Bundes mehr möglich, nachdem seit September insgesamt rund 80'000 Kubikmeter Reserve angezapft worden waren. Laut Roland Pfister, Delegierter für wirtschaftliche Landesversorgung, sorgen Regenfälle und steigende Rheinpegel dafür, dass wieder grössere Mengen Mineralöl per Schiff in die Schweiz transportiert werden können. Da die günstigeren Rheintransporte die Versorgung stabilisieren, sinken auch die Preise an den Zapfsäulen wieder.",
+      "sources": [
+        {
+          "name": "SRF News: Treibstoffversorgung – Lage in der Schweiz entspannt sich",
+          "url": "https://www.srf.ch/news/schweiz/preise-an-zapfsaeulen-sinken-treibstoffversorgung-lage-in-der-schweiz-entspannt-sich",
+          "published_at": "2026-12-25T08:17:15+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-25-evening/wirtschaft-treibstoffversorgung-pflichtlager-rhein-entspannung-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: ein Binnenschiff auf dem Rhein neben zylindrischen Treibstofftanks und einer Zapfsäule mit sinkendem Preispfeil",
+        "caption": "Symbolbild zur entspannten Treibstoffversorgung über den Rhein",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "politik-appenzell-ausserrhoden-schulnoten-lerndialog-jsvp",
+      "section": "Politik",
+      "headline": "Appenzell Ausserrhoden plant Abschaffung der Schulnoten – Junge SVP prüft Initiative",
+      "summary": "Das Departement Bildung und Kultur von Appenzell Ausserrhoden will im Rahmen des Projekts «Kube» die Ziffernnoten von 1 bis 6 an der Volksschule ab dem Schuljahr 2028/29 ablösen. Während des Schuljahres sollen stattdessen Lerndialoge, Kompetenzraster und Standortberichte gelten, während die Zeugnisse nach der 6. Klasse und der Oberstufe eine Skala von A bis D vorsehen. Das Departement begründet den Schritt damit, dass Ziffernnoten die Vielfalt schulischer Leistungen nur bedingt abbilden könnten. Die Junge SVP Säntis kritisiert die Pläne als Abkehr vom Volksentscheid von 2009 und hat angekündigt, eine Volksinitiative zu prüfen, falls der Kanton an der Abschaffung festhält.",
+      "sources": [
+        {
+          "name": "20 Minuten: Appenzell Ausserrhoden – Kanton will Schulnoten durch Standortberichte ersetzen",
+          "url": "https://www.20min.ch/story/appenzell-ausserrhoden-a-bis-d-statt-schulnoten-1-bis-6-jsvp-prueft-volksinitiative-103691660",
+          "published_at": "2026-12-25T10:56:06+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "appenzell24.ch: Junge SVP will Schulnoten behalten und droht mit Initiative",
+          "url": "https://appenzell24.ch/news/junge-svp-will-schulnoten-behalten-und-droht-mit-initiative/",
+          "published_at": "2026-12-18T13:47:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-25-evening/politik-appenzell-ausserrhoden-schulnoten-lerndialog-jsvp-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: ein Schulpult mit Heften, grafischen Kompetenzbalken, einem Füller und stilisierten Sprechblasen",
+        "caption": "Symbolbild zur Debatte über Schulnoten und Lerndialoge in Appenzell Ausserrhoden",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "politik-nationalrat-motion-berufslehre-bonus-steuerabzug",
+      "section": "Politik",
+      "headline": "Nationalrats-Motion fordert 600 Franken Bonus und Steuerabzug für mehr Lehrstellen",
+      "summary": "SVP-Nationalrat Jacques Nicolet hat mit der Unterstützung von 34 weiteren Parlamentsmitgliedern eine Motion eingereicht, um die Berufslehre in der Schweiz finanziell attraktiver zu machen. Der Vorstoss verlangt für Lehrbetriebe einen Steuerabzug von 10'000 Franken pro besetzter Lehrstelle, sofern die Lernenden im Gegenzug eine jährliche Zusatzpauschale von 600 Franken erhalten. Hintergrund ist der Mangel an Lernenden in Branchen wie dem Baugewerbe, wo im Sommer 2026 fast ein Viertel der Stellen unbesetzt blieb. Der Bundesrat hatte ähnliche Vorschläge zuvor mit dem Hinweis abgelehnt, sie verletzten die Steuerneutralität und Ausbildungskosten seien bereits heute abzugsfähig.",
+      "sources": [
+        {
+          "name": "20 Minuten: Berufslehre – SVP-Nationalrat Nicolet will 600-CHF-Bonus und Steuerabzug",
+          "url": "https://www.20min.ch/story/motion-lanciert-600-chf-bonus-und-steuerabzug-fuer-eine-attraktivere-berufslehre-103691413",
+          "published_at": "2026-12-25T12:41:47+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-25-evening/politik-nationalrat-motion-berufslehre-bonus-steuerabzug-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: Handwerkerwerkzeuge neben Münzstapeln und einer stilisierten Parlamentsmappe",
+        "caption": "Symbolbild zur parlamentarischen Initiative für einen Berufslehre-Bonus",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-st-moritzersee-eis-eingebrochen-polizei-warnung",
+      "section": "Zürich & Regionen",
+      "headline": "Mehrere Personen brechen auf dem St. Moritzersee ins Eis ein – Polizei warnt vor Seen",
+      "summary": "Am Freitagnachmittag kurz vor 13.50 Uhr sind auf dem St. Moritzersee mehrere Mitglieder einer rund zehnköpfigen Gruppe aus Italien im Eis eingebrochen. Feuerwehr, Rega, Polizei und Rettung Oberengadin rückten aus; alle Betroffenen konnten an Land gebracht und betreut werden. Einige Personen wurden mit leichten Verletzungen zur Kontrolle ins Spital nach Samedan transportiert. Die Kantonspolizei Graubünden warnt eindringlich vor trügerischer Sicherheit, da die Eisflächen auf den Oberengadiner Seen derzeit noch sehr dünn oder gar nicht tragfähig seien.",
+      "sources": [
+        {
+          "name": "Kantonspolizei Graubünden: St. Moritz – Mehrere Personen im Eis eingebrochen",
+          "url": "https://www.gr.ch/DE/institutionen/verwaltung/djsg/kapo/aktuelles/medien/2026/Seiten/202612251.aspx",
+          "published_at": null,
+          "updated_at": null
+        },
+        {
+          "name": "Blick: Mehrere Personen brechen auf dem St. Moritzersee ein",
+          "url": "https://www.blick.ch/schweiz/graubuenden/nach-eisunfall-in-st-moritz-polizei-mit-eindeutigem-appell/n8vdhpn",
+          "published_at": "2026-12-25T16:01:24+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-25-evening/regionen-st-moritzersee-eis-eingebrochen-polizei-warnung-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: ein teilweise zugefrorener Bergsee mit Rissen in einer dünnen Eisdecke und einem gelben Warndreieck",
+        "caption": "Symbolbild zur Warnung vor dünnen Eisflächen auf Oberengadiner Seen",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-walchwil-zg-stichwaffe-angriff-festnahme",
+      "section": "Zürich & Regionen",
+      "headline": "Gewaltdelikt in Walchwil ZG: Mann in eigenem Haus mit Stichwaffe lebensbedrohlich verletzt",
+      "summary": "An Heiligabend kurz vor 17.45 Uhr ist ein Mann in seinem Wohnhaus in Walchwil im Kanton Zug mit einer Stichwaffe angegriffen und lebensbedrohlich verletzt worden. Nach der Erstversorgung durch den Rettungsdienst Zug flog ein Rettungshelikopter von Alpine Air Ambulance das Opfer in ein ausserkantonales Spital. Die mutmassliche Täterschaft flüchtete zunächst, doch die Zuger Polizei konnte im Zuge der sofort eingeleiteten Fahndung einen 31-jährigen ukrainischen Tatverdächtigen anhalten und vorläufig festnehmen. Die genauen Hintergründe und der Tathergang sind Gegenstand laufender Ermittlungen.",
+      "sources": [
+        {
+          "name": "Zuger Polizei: Walchwil – Mann mit Stichwaffe angegriffen und lebensbedrohlich verletzt",
+          "url": "https://zg.ch/de/zuger-polizei-news/2026/December/walchwil-mann-mit-stichwaffe-angegriffen-und-lebensbedrohlich-verletzt",
+          "published_at": null,
+          "updated_at": null
+        },
+        {
+          "name": "Blick: Walchwil ZG – Mann in eigenem Haus mit Stichwaffe schwer verletzt",
+          "url": "https://www.blick.ch/schweiz/zentralschweiz/zug/mann-mit-stichwaffe-schwer-verletzt-verdaechtiger-festgenommen/w9mrch4",
+          "published_at": "2026-12-25T08:26:31+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-25-evening/regionen-walchwil-zg-stichwaffe-angriff-festnahme-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: nächtliche Silhouetten von Wohnhäusern an einem Hang mit dezentem blauem Einsatzlicht am Winterhimmel",
+        "caption": "Symbolbild zum Polizeieinsatz nach dem Gewaltdelikt in Walchwil ZG",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-wettswil-zh-toedlicher-ebike-unfall-holzsteg",
+      "section": "Zürich & Regionen",
+      "headline": "Tödlicher E-Bike-Selbstunfall in Wettswil ZH: 67-Jähriger auf Holzsteg verunglückt",
+      "summary": "Bei einem Selbstunfall mit einem E-Bike hat sich am Donnerstagabend nach 21 Uhr in Wettswil im Kanton Zürich ein 67-jähriger Mann tödliche Verletzungen zugezogen. Gemäss der Kantonspolizei Zürich fuhr er auf einem Feldweg entlang der Bahngleise in Richtung Birmensdorf und stürzte aus bislang ungeklärten Gründen beim Überqueren eines kleinen Holzstegs über einen Wassergraben. Erst am Freitagvormittag entdeckte ein Zugführer die leblose Person beim Bahnhof Bonstetten-Wettswil und alarmierte die Einsatzkräfte. Ein Rettungsteam und eine Notärztin konnten vor Ort nur noch den Tod des Mannes feststellen; die Unfallursache wird untersucht.",
+      "sources": [
+        {
+          "name": "Kantonspolizei Zürich: Wettswil – Mann mit E-Bike tödlich verunfallt",
+          "url": "https://www.zh.ch/de/news-uebersicht/medienmitteilungen/2026/12/261225x_wettswil_selbstunfall_ebike.html",
+          "published_at": null,
+          "updated_at": null
+        },
+        {
+          "name": "Blick: E-Biker (†67) verunglückt in Wettswil ZH auf Holzsteg tödlich",
+          "url": "https://www.blick.ch/schweiz/zuerich/toedlicher-e-bike-unfall-in-wettswil-zh/e6jq67q",
+          "published_at": "2026-12-25T16:36:04+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-25-evening/regionen-wettswil-zh-toedlicher-ebike-unfall-holzsteg-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: ein kleiner Holzsteg über einen Wassergraben neben einem Bahntrasse in ruhiger Winterdämmerung mit der Silhouette eines E-Bikes",
+        "caption": "Symbolbild zum tödlichen E-Bike-Unfall in Wettswil ZH",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "verkehr-matterhorn-loewengrat-orkanboeen-bergsteiger",
+      "section": "Verkehr & Wetter",
+      "headline": "Orkanböen bis 160 km/h am Matterhorn: Bergsteiger sitzt auf 3700 Metern fest",
+      "summary": "Ein polnischer Bergsteiger sitzt seit Heiligabend um 22 Uhr auf 3700 Metern Höhe am Löwengrat des Matterhorns fest. Wegen extremer Windböen von bis zu 160 km/h scheiterten am Freitagmorgen zwei Rettungsversuche mit einem italienischen und einem Schweizer Helikopter. Schliesslich gelang es einem Schweizer Helikopter, vier Einsatzkräfte der Bergrettung in der Nähe des Löwenpasses abzusetzen, von wo aus sie zu Fuss zum Alpinisten vordringen wollen. Gemäss Berichten der Zeitung «La Stampa» meldete der Bergsteiger, er komme nicht weiter, sei aber bei guter Gesundheit.",
+      "sources": [
+        {
+          "name": "20 Minuten: Matterhorn – Polnischer Bergsteiger sitzt bei Böen bis 160 km/h fest",
+          "url": "https://www.20min.ch/story/zermatt-vs-boeen-bis-160-kmh-pole-sitzt-auf-loewengrat-am-matterhorn-fest-103691773",
+          "published_at": "2026-12-25T17:00:53+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Blick: Matterhorn – Bergsteiger sitzt auf Liongrat fest",
+          "url": "https://www.blick.ch/ausland/matterhorn-bergsteiger-sitzt-auf-loewengrat-fest/k0yj0bq",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-25-evening/verkehr-matterhorn-loewengrat-orkanboeen-bergsteiger-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: ein steiler verschneiter Hochgebirgsgrat im Sturm mit stilisierten Windböen und einem kleinen roten Rettungssignal",
+        "caption": "Symbolbild zur erschwerten Bergrettung bei Orkanböen im Hochgebirge",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "verkehr-genf-route-dhermance-toedlicher-motorradunfall",
+      "section": "Verkehr & Wetter",
+      "headline": "Tödlicher Motorradunfall am Weihnachtstag auf der Route d'Hermance im Kanton Genf",
+      "summary": "Bei einem Verkehrsunfall auf der Route d'Hermance im Kanton Genf ist am Freitagnachmittag kurz nach 13.30 Uhr ein 19-jähriger Motorradfahrer ums Leben gekommen. Nach Angaben der Kantonspolizei Genf setzte der junge Mann zum Überholen eines Fahrzeugs an und kollidierte dabei aus ungeklärten Gründen mit der linken Seite eines weiteren Autos, das gerade nach links abbog. Trotz längerer Reanimationsversuche verstarb der Lenker noch auf der Unfallstelle; seine 18-jährige Mitfahrerin wurde verletzt, aber ausser Lebensgefahr, ins Genfer Universitätsspital gebracht. Die Staatsanwaltschaft hat Ermittlungen eröffnet und bittet Zeugen um Hinweise; es ist das zehnte Todesopfer im Genfer Strassenverkehr 2026.",
+      "sources": [
+        {
+          "name": "20 Minuten: Genf – Töfffahrer (19) stirbt bei Unfall auf der Route d'Hermance",
+          "url": "https://www.20min.ch/story/genf-toefffahrer-19-stirbt-bei-unfall-am-weihnachtstag-103691781",
+          "published_at": "2026-12-25T17:32:18+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Le Matin: Accident mortel à Genève – Un jeune motard décède lors d'un dépassement",
+          "url": "https://www.lematin.ch/story/canton-de-geneve-un-jeune-motard-perd-la-vie-lors-d-un-depassement-103691780",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-25-evening/verkehr-genf-route-dhermance-toedlicher-motorradunfall-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: eine ruhige Strassenkreuzung in der Dämmerung mit einem orangefarbenen Verkehrskegel und dezentem blauem Lichtschein auf nassem Asphalt",
+        "caption": "Symbolbild zum tödlichen Verkehrsunfall im Kanton Genf",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "verkehr-fatbikes-entdrosselt-polizeikontrollen-schweiz",
+      "section": "Verkehr & Wetter",
+      "headline": "Illegal entdrosselte Fatbikes aus dem Internet beschäftigen die Schweizer Polizei",
+      "summary": "Elektrovelos mit überbreiten Reifen – sogenannte Fatbikes – stellen die Polizei in der Schweiz zunehmend vor Sicherheitsprobleme. Bei einer von RTS begleiteten Kontrolle der Genfer Kantonspolizei wurden innerhalb einer Stunde neun Fahrzeuge geprüft und zwei sofort beschlagnahmt, weil ihre gesetzliche 25-km/h-Drosselung umgangen worden war. Laut Polizei lassen sich viele günstig online bestellte Modelle mit wenigen Klicks per Handy-App oder Display entdrosseln und vor einer Kontrolle ebenso rasch wieder zurücksetzen. Neben überhöhten Geschwindigkeiten von teils über 60 km/h beanstanden Fachleute oft unzureichende Bremsen sowie Mängel an Lenkung und Beleuchtung.",
+      "sources": [
+        {
+          "name": "SRF News (RTS): Wildwest bei E-Bikes – Fatbikes aus dem Internet: zu schnell, zu gefährlich",
+          "url": "https://www.srf.ch/news/dialog/wildwest-bei-e-bikes-fatbikes-aus-dem-internet-zu-schnell-zu-gefaehrlich",
+          "published_at": "2026-12-25T15:04:06+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-25-evening/verkehr-fatbikes-entdrosselt-polizeikontrollen-schweiz-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: ein E-Bike mit breiten Reifen neben einem Smartphone mit rotem Tachometer-Ausschlag und einem Warndreieck",
+        "caption": "Symbolbild zu Polizeikontrollen bei entdrosselten Fatbikes",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "gesellschaft-schweizer-forschung-innovationen-2026",
+      "section": "Gesellschaft",
+      "headline": "Schweizer Forschungsdurchbrüche 2026: Von akustischen Mikrobots bis zu grünem Kerosin",
+      "summary": "Die Schweiz wurde 2026 zum 16. Mal in Folge als innovativstes Land der Welt eingestuft, wie ein Jahresüberblick von SWI swissinfo.ch und SRF zeigt. Zu den prägenden Entwicklungen zählen 3D-gedruckte Miniatur-Fluggeräte und -Boote der ETH Lausanne, die allein mithilfe von Schallwellen Schub erzeugen und gesteuert werden. An der ETH Zürich entwickelten Forschende zudem magnetisch lenkbare Mikrobots kleiner als ein Hundertstel Millimeter, die Medikamente gezielt zu Blutgerinnseln transportieren sollen. Im Kanton Aargau ging im August ausserdem die weltweit erste Demonstrationsanlage in Betrieb, die grünes Methanol in chemisch identisches synthetisches Kerosin umwandelt.",
+      "sources": [
+        {
+          "name": "SRF News (SWI swissinfo.ch): Schweizer Innovationen – Von Mikrobots bis Flugtreibstoff",
+          "url": "https://www.srf.ch/news/dialog/innovation-und-forschung-schweizer-innovationen-von-mikrobots-bis-flugtreibstoff",
+          "published_at": "2026-12-25T10:46:59+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-25-evening/gesellschaft-schweizer-forschung-innovationen-2026-1024-r01.jpg",
+        "alt": "KI-generiertes realistisches Symbolbild: winzige transparente 3D-gedruckte Mikropropeller-Prototypen neben Laborgläsern mit goldgelbem synthetischem Treibstoff auf einer Laborbank",
+        "caption": "Symbolbild zu Schweizer Forschungsdurchbrüchen in Robotik und synthetischem Treibstoff",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "gesellschaft-baselbieter-saenger-gianni-pontillo-nazareth",
+      "section": "Gesellschaft",
+      "headline": "Baselbieter Rocksänger Gianni Pontillo tourt als neuer Leadsänger mit Kultband «Nazareth»",
+      "summary": "Der 48-jährige Baselbieter Gianni Pontillo aus Reinach steht seit rund zehn Monaten als neuer Leadsänger der schottischen Hardrock-Band «Nazareth» weltweit auf der Bühne. Band-Mitgründer Pete Agnew war im Dezember 2025 über ein Video auf den Musiker aufmerksam geworden und holte ihn für eine Tournee mit rund 90 Konzerten, darunter Heimspiele in Basel und im Z7 in Pratteln BL. Nach 21 Jahren als Heizungsmonteur und Kundendiensttechniker beim selben Betrieb hat Pontillo seine Festanstellung inzwischen gekündigt, um sich ganz der Musik zu widmen. Zudem plant er demnächst mit seiner Frau und seinem Sohn den Umzug nach Costa Rica.",
+      "sources": [
+        {
+          "name": "SRF News: Plötzlich Rockstar – Britische Kultrocker «Nazareth» touren mit Baselbieter Leadsänger",
+          "url": "https://www.srf.ch/news/schweiz/ploetzlich-rockstar-britische-kultrocker-nazareth-touren-mit-baselbieter-leadsaenger",
+          "published_at": "2026-12-25T16:35:39+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-25-evening/gesellschaft-baselbieter-saenger-gianni-pontillo-nazareth-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: ein klassisches Bühnenmikrofon im warmen Konzertscheinwerferlicht mit Schallwellen und der Silhouette einer E-Gitarre",
+        "caption": "Symbolbild zur internationalen Tournee des Baselbieter Rocksängers Gianni Pontillo",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-manninen-verlaengert-geneve-servette-2029",
+      "section": "Sport",
+      "headline": "National League: Topskorer Sakari Manninen verlängert bei Genève-Servette bis 2029",
+      "summary": "Genève-Servette hat am ersten Weihnachtstag die vorzeitige Vertragsverlängerung mit seinem finnischen Center Sakari Manninen bekannt gegeben. Der 34-jährige Olympiasieger von 2022 und dreifache Weltmeister unterschrieb für zwei weitere Saisons bis 2029 bei den Genfern. Manninen spielt seit Sommer 2023 in der National League, führte Servette zum Triumph in der Champions Hockey League und verbuchte in 179 Ligapartien 163 Skorerpunkte. In der laufenden Meisterschaft steht er trotz einer sechswöchigen Verletzungspause bei 18 Punkten aus 22 Spielen.",
+      "sources": [
+        {
+          "name": "Blue News (Keystone-SDA): Sakari Manninen verlängert bei Servette",
+          "url": "https://www.bluewin.ch/de/sport/eishockey/finne-manninen-verlaengert-bei-servette-li.3728216",
+          "published_at": "2026-12-25T13:45:00+01:00",
+          "updated_at": "2026-12-25T14:50:00+01:00"
+        },
+        {
+          "name": "Blick: Servette beschenkt seine Fans mit Manninen-Verlängerung",
+          "url": "https://www.blick.ch/sport/eishockey/nl/servette-beschenkt-seine-fans-mit-manninen-verlaengerung/f1wmkhs",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-25-evening/sport-manninen-verlaengert-geneve-servette-2029-1024-r01.jpg",
+        "alt": "KI-generiertes realistisches Symbolbild: zwei gekreuzte Eishockeyschläger, ein schwarzer Puck und Eishockeyhandschuhe auf frischem Halleneis im Scheinwerferlicht",
+        "caption": "Symbolbild zur Vertragsverlängerung von Sakari Manninen bei Genève-Servette",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    }
+  ],
+  "handoff": {
+    "edition_id": "2026-12-25-evening",
+    "revision": 1,
+    "research_completed_at": "2026-12-25T17:53:29+01:00",
+    "ready_at": "2026-12-25T17:56:26+01:00",
+    "content_hash": "sha256:ada497b2061f45d837e3a408d9a151da997594e3510029e5925acd10c1bc365c",
+    "image_rights": {
+      "wirtschaft-treibstoffversorgung-pflichtlager-rhein-entspannung": {
+        "rights": "ai_generated_own"
+      },
+      "politik-appenzell-ausserrhoden-schulnoten-lerndialog-jsvp": {
+        "rights": "ai_generated_own"
+      },
+      "politik-nationalrat-motion-berufslehre-bonus-steuerabzug": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-st-moritzersee-eis-eingebrochen-polizei-warnung": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-walchwil-zg-stichwaffe-angriff-festnahme": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-wettswil-zh-toedlicher-ebike-unfall-holzsteg": {
+        "rights": "ai_generated_own"
+      },
+      "verkehr-matterhorn-loewengrat-orkanboeen-bergsteiger": {
+        "rights": "ai_generated_own"
+      },
+      "verkehr-genf-route-dhermance-toedlicher-motorradunfall": {
+        "rights": "ai_generated_own"
+      },
+      "verkehr-fatbikes-entdrosselt-polizeikontrollen-schweiz": {
+        "rights": "ai_generated_own"
+      },
+      "gesellschaft-schweizer-forschung-innovationen-2026": {
+        "rights": "ai_generated_own"
+      },
+      "gesellschaft-baselbieter-saenger-gianni-pontillo-nazareth": {
+        "rights": "ai_generated_own"
+      },
+      "sport-manninen-verlaengert-geneve-servette-2029": {
+        "rights": "ai_generated_own"
+      }
+    },
+    "media": {
+      "wirtschaft-treibstoffversorgung-pflichtlager-rhein-entspannung": {
+        "path": "media/wirtschaft-treibstoffversorgung-pflichtlager-rhein-entspannung-1024-r01.jpg",
+        "sha256": "48d8ad470bfdc1fae9d9da56278ee1692acfca44a1eeb9c0118c9739cf6e440a",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-25T17:54:55+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-appenzell-ausserrhoden-schulnoten-lerndialog-jsvp": {
+        "path": "media/politik-appenzell-ausserrhoden-schulnoten-lerndialog-jsvp-1024-r01.jpg",
+        "sha256": "1e8c09b7caf4e5d1b72fc0f4bb0df3a39978df9a7bd542f5f1400d13287e48ec",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-25T17:54:55+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-nationalrat-motion-berufslehre-bonus-steuerabzug": {
+        "path": "media/politik-nationalrat-motion-berufslehre-bonus-steuerabzug-1024-r01.jpg",
+        "sha256": "75ec6507a454c9d536f3f161d01fea6bfbcddb30abc7bc8bd3c2550dc54433c0",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-25T17:54:55+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-st-moritzersee-eis-eingebrochen-polizei-warnung": {
+        "path": "media/regionen-st-moritzersee-eis-eingebrochen-polizei-warnung-1024-r01.jpg",
+        "sha256": "753f2f951347925d6f811e1fdbabb4479128c783913d08ed0c33118f19ff13ad",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-25T17:54:55+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-walchwil-zg-stichwaffe-angriff-festnahme": {
+        "path": "media/regionen-walchwil-zg-stichwaffe-angriff-festnahme-1024-r01.jpg",
+        "sha256": "dfd295ffaf78ad49ac35e20901f06376b0e9d8cf6f8abfa379b288485013e93f",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-25T17:54:55+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-wettswil-zh-toedlicher-ebike-unfall-holzsteg": {
+        "path": "media/regionen-wettswil-zh-toedlicher-ebike-unfall-holzsteg-1024-r01.jpg",
+        "sha256": "bef3a6a0bc4f87f527182234ca4c523f38a81a90c0e9f37632cf0207ae05b023",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-25T17:54:55+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "verkehr-matterhorn-loewengrat-orkanboeen-bergsteiger": {
+        "path": "media/verkehr-matterhorn-loewengrat-orkanboeen-bergsteiger-1024-r01.jpg",
+        "sha256": "f83d6a4ef57df3ea6910b4fff73646951921f9f72b15590551aa1a6204c69188",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-25T17:54:55+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "verkehr-genf-route-dhermance-toedlicher-motorradunfall": {
+        "path": "media/verkehr-genf-route-dhermance-toedlicher-motorradunfall-1024-r01.jpg",
+        "sha256": "b84c0f703ff2a4933b4d1bd9f70091ab52fecfecce06bb1f3a00dd38b350bf00",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-25T17:54:55+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "verkehr-fatbikes-entdrosselt-polizeikontrollen-schweiz": {
+        "path": "media/verkehr-fatbikes-entdrosselt-polizeikontrollen-schweiz-1024-r01.jpg",
+        "sha256": "26e0a840c7470772915885ae24a3aa91e917af0bd80e11a7b16be58f8ec706a7",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-25T17:54:56+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "gesellschaft-schweizer-forschung-innovationen-2026": {
+        "path": "media/gesellschaft-schweizer-forschung-innovationen-2026-1024-r01.jpg",
+        "sha256": "374aaaa6d60acf17af006aa7a836dec3e84608f8b0aa4fefcdf8ec104255ddc5",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-25T17:54:56+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "gesellschaft-baselbieter-saenger-gianni-pontillo-nazareth": {
+        "path": "media/gesellschaft-baselbieter-saenger-gianni-pontillo-nazareth-1024-r01.jpg",
+        "sha256": "9275e18f7d171178158d691fa7fd0da9260fcee765cecf84d29039b9d42cf817",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-25T17:54:56+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-manninen-verlaengert-geneve-servette-2029": {
+        "path": "media/sport-manninen-verlaengert-geneve-servette-2029-1024-r01.jpg",
+        "sha256": "d91a7d0c0da406417902a13a3947608b09b76be2a41e6b94b62b94fb2e247826",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-25T17:54:56+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      }
+    }
+  }
+}
