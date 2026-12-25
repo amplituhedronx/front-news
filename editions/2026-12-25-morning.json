@@ -1,0 +1,495 @@
+{
+  "schema_version": "1.0",
+  "edition": "morning",
+  "language": "de-CH",
+  "published_at": "2026-12-25T06:56:30+01:00",
+  "publish": true,
+  "items": [
+    {
+      "id": "wirtschaft-mcdrogerie-benu-cyberattacke-datenabfluss",
+      "section": "Wirtschaft",
+      "lead": true,
+      "headline": "Online-Drogerien McDrogerie.ch und Benu.ch melden Datenabfluss nach Cyberattacke",
+      "summary": "Die beiden Schweizer Online-Drogerien McDrogerie.ch und Benu.ch sind Opfer einer Cyberattacke geworden. Wie die zur Phoenix-Pharma-Switzerland-Gruppe gehörende Betreiberin Health and Life AG am Donnerstagnachmittag in einer Kunden-E-Mail mitteilte, verschafften sich Unbekannte bereits am Dienstag unberechtigt Zugriff auf die Onlineshops und kopierten Namen, Adressen, E-Mail-Adressen, Telefonnummern sowie Bestellangaben. Kreditkartendaten seien nicht betroffen, da diese in den Shops nicht gespeichert würden. Die Sicherheitslücke wurde laut Unternehmen sofort geschlossen, zusätzliche Schutzmassnahmen wurden ergriffen und die zuständigen Behörden informiert.",
+      "sources": [
+        {
+          "name": "SWI swissinfo.ch (Keystone-SDA): Online-Shops McDrogerie und Benu.ch melden Datenabfluss",
+          "url": "https://www.swissinfo.ch/ger/online-shops-mcdrogerie-und-benu.ch-melden-datenabfluss/92594942",
+          "published_at": "2026-12-24T20:49:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Watson (Keystone-SDA): Online-Shops McDrogerie und Benu.ch melden Datenabfluss",
+          "url": "https://www.watson.ch/wirtschaft/schweiz/496618544-online-shops-mcdrogerie-und-benu-ch-melden-datenabfluss",
+          "published_at": "2026-12-24T23:08:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-25-morning/wirtschaft-mcdrogerie-benu-cyberattacke-datenabfluss-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: stilisierte Drogerieflaschen und ein Versandpaket neben einem aufgebrochenen digitalen Vorhängeschloss mit Warnsignal",
+        "caption": "Symbolbild zum Datenabfluss bei den Online-Drogerien McDrogerie.ch und Benu.ch",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "politik-zuerich-gruene-trinkbrunnen-300-meter",
+      "section": "Politik",
+      "headline": "Zürcher Grüne fordern Trinkbrunnen alle 300 Meter – Stadtrat lehnt starre Vorgabe ab",
+      "summary": "Obwohl in der Stadt Zürich bereits 1280 öffentliche Trinkbrunnen stehen, fordern die Grünen mit einem politischen Vorstoss einen weiteren Ausbau der städtischen Wasserinfrastruktur. Künftig sollen Einwohnerinnen und Einwohner höchstens 300 Meter bis zum nächsten kostenlosen Trinkbrunnen gehen müssen, als Massnahme gegen Hitzekrisen sowie zur Förderung der öffentlichen Gesundheit. Zudem verlangt die Partei Trinkmöglichkeiten für Tiere, Planschbereiche für Kinder sowie Ausstiegshilfen für Insekten und Vögel. Der Zürcher Stadtrat lehnt starre Distanzvorgaben jedoch ab.",
+      "sources": [
+        {
+          "name": "NZZ: Zürich ist eine Wasserstadt – trotzdem verlangen die Grünen alle 300 Meter einen Brunnen",
+          "url": "https://www.nzz.ch/zuerich/zuerich-gruene-wollen-alle-dreihundert-meter-einen-brunnen-in-der-stadt-ld.10099462",
+          "published_at": "2026-12-25T05:02:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-25-morning/politik-zuerich-gruene-trinkbrunnen-300-meter-1024-r01.jpg",
+        "alt": "KI-generiertes symbolisches Bild im Fotostil: klares Trinkwasser fliesst aus einem klassischen Bronzerohr in einen öffentlichen Steinbrunnen",
+        "caption": "Symbolbild zur Debatte über den Ausbau öffentlicher Trinkbrunnen in der Stadt Zürich",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wirtschaft-weihnachtsgeschaeft-2026-verhalten-last-minute",
+      "section": "Wirtschaft",
+      "headline": "Schweizer Weihnachtsgeschäft 2026 bleibt trotz Last-Minute-Endspurt verhalten",
+      "summary": "Das Weihnachtsgeschäft im Schweizer Detailhandel ist 2026 insgesamt verhalten verlaufen, auch wenn Einkäufe in letzter Minute am 24. Dezember nochmals für Betrieb in den Einkaufszentren sorgten. Im Zürcher Glattzentrum dürfte der Umsatz nach einem ruhigen Start bis Mitte Dezember ungefähr das Vorjahresniveau erreichen, wobei sich die Einkäufe zunehmend auf den gesamten Monat verteilen. Laut einer Studie des Beratungsunternehmens EY landeten häufiger Kleider und Kosmetika unter dem Baum, während Konsumentinnen und Konsumenten leicht weniger Budget einplanten als im Vorjahr. Handelsexperten führen die Zurückhaltung auf die weiter gestiegenen Lebenshaltungskosten zurück, weshalb vermehrt zu Aktionen und günstigeren Eigenmarken gegriffen wurde.",
+      "sources": [
+        {
+          "name": "SRF News: Verhaltenes Weihnachtsgeschäft trotz Last-Minute-Einkäufen",
+          "url": "https://www.srf.ch/news/schweiz/endspurt-an-heiligabend-verhaltenes-weihnachtsgeschaeft-trotz-last-minute-einkaeufen",
+          "published_at": "2026-12-24T20:19:56+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-25-morning/wirtschaft-weihnachtsgeschaeft-2026-verhalten-last-minute-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: stilisierte Geschenkpakete, Einkaufstaschen, Münzen und ein leeres Preisschild",
+        "caption": "Symbolbild zum verhaltenen Weihnachtsgeschäft im Schweizer Detailhandel",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-gstaad-spielplatz-unfall-frau-kleinkind",
+      "section": "Zürich & Regionen",
+      "headline": "Schwerer Unfall auf Spielplatz in Gstaad BE: Frau und Kleinkind mit Helikoptern ins Spital geflogen",
+      "summary": "Auf dem Eisbahnareal in Gstaad in der Gemeinde Saanen BE sind am Donnerstagnachmittag gegen 15.45 Uhr eine Frau und ein Kleinkind bei einem Verkehrsunfall schwer verletzt worden. Nach ersten Erkenntnissen der Kantonspolizei Bern hatte eine Autolenkerin auf dem Parkplatz angehalten, bevor das Fahrzeug aus noch ungeklärten Gründen auf den angrenzenden Spielplatz fuhr und die beiden erfasste. Drittpersonen, Verkehrskadetten und Polizisten befreiten die unter dem Auto eingeklemmte Frau, anschliessend flogen je ein Helikopter der Rega und von Air-Glaciers die beiden Schwerverletzten ins Spital. Die Autolenkerin blieb unverletzt; die Kantonspolizei Bern hat Ermittlungen zum genauen Unfallhergang aufgenommen.",
+      "sources": [
+        {
+          "name": "Kantonspolizei Bern: Gstaad – Frau und Kleinkind bei Verkehrsunfall schwer verletzt",
+          "url": "https://www.police.be.ch/de/start.html?newsID=c444edac-fe28-40d7-98e3-0f094d9d3df9",
+          "published_at": null,
+          "updated_at": null
+        },
+        {
+          "name": "SWI swissinfo.ch (Keystone-SDA): Autofahrerin verletzt Frau und Kleinkind in Gstaad BE schwer",
+          "url": "https://www.swissinfo.ch/ger/autofahrerin-verletzt-frau-und-kleinkind-in-gstaad-be-schwer/92595209",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-25-morning/regionen-gstaad-spielplatz-unfall-frau-kleinkind-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: ein stilisierter Rettungshelikopter über verschneiten Bergspitzen neben einem medizinischen Kreuzsymbol",
+        "caption": "Symbolbild zum Rettungseinsatz nach dem schweren Unfall in Gstaad",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-sihlbrugg-frontalkollision-drei-verletzte",
+      "section": "Zürich & Regionen",
+      "headline": "Frontalkollision in Sihlbrugg ZH fordert drei Verletzte und stundenlange Sperrung",
+      "summary": "Bei einer Frontalkollision zwischen zwei Personenwagen auf der Sihltalstrasse in Sihlbrugg (Gemeinde Hausen am Albis ZH) sind am Donnerstagnachmittag kurz nach 14 Uhr drei Personen verletzt worden. Gemäss Mitteilung der Kantonspolizei Zürich geriet ein 21-jähriger Autofahrer in einer leichten Rechtskurve aus bislang unbekannten Gründen auf die Gegenfahrbahn und prallte frontal in ein entgegenkommendes Fahrzeug. Der 72-jährige Lenker und seine 73-jährige Beifahrerin wurden mittelschwer, der 21-Jährige leicht verletzt; Rettungswagen brachten alle drei ins Spital. Die Sihltalstrasse blieb wegen der Unfallaufnahme mehrere Stunden gesperrt, während Polizei und Staatsanwaltschaft die Ursache abklären.",
+      "sources": [
+        {
+          "name": "Kantonspolizei Zürich: Sihlbrugg – Frontalkollision fordert drei Verletzte",
+          "url": "https://www.zh.ch/de/news-uebersicht/medienmitteilungen/2026/12/261224b_sihlbrugg_vukoe.html",
+          "published_at": null,
+          "updated_at": null
+        },
+        {
+          "name": "Blick: Drei Verletzte bei Frontalkollision im Sihltal",
+          "url": "https://www.blick.ch/schweiz/zuerich/drei-verletzte-bei-frontalkollision-bei-sihlbrugg-zh/y3kzf1n",
+          "published_at": "2026-12-24T18:24:59+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-25-morning/regionen-sihlbrugg-frontalkollision-drei-verletzte-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: eine kurvige Winterstrasse zwischen Hügeln mit Verkehrskegeln und einer Strassensperre",
+        "caption": "Symbolbild zur Sperrung der Sihltalstrasse nach dem Unfall bei Sihlbrugg",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-ostermundigen-kehrichtgebuehren-2027-erhoehung",
+      "section": "Zürich & Regionen",
+      "headline": "Ostermundigen BE erhöht Kehrichtgebühren ab 2027 um 50 Prozent – Säcke in Läden knapp",
+      "summary": "Die Berner Gemeinde Ostermundigen erhöht per 1. Januar 2027 ihre Abfallgebühren deutlich, was kurz vor den Festtagen zu Unmut und Hamsterkäufen bei Kehrichtsäcken geführt hat. Die jährliche Grundgebühr verdoppelt sich von 55 auf 110 Franken, und ein 35-Liter-Kehrichtsack kostet neu 2.10 statt 1.40 Franken, was einem Aufschlag von 50 Prozent entspricht. Laut Gemeinde sind die Reserven der Abfallkasse aufgebraucht, weshalb die Teilrevision der Abfallverordnung nötig sei, um die gesetzlich vorgeschriebene kostendeckende Finanzierung zu sichern. Das bisherige Entsorgungsangebot bleibt unverändert.",
+      "sources": [
+        {
+          "name": "Blick: Ostermundigen BE erhöht 2027 Kehrichtgebühren – um 50 Prozent",
+          "url": "https://www.blick.ch/schweiz/bern/kehrichtgebuehren-ostermundigen-be-aufschlag-sorgt-fuer-frust/wqq7czf",
+          "published_at": "2026-12-24T17:56:07+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Gemeinde Ostermundigen: Ostermundigen passt Abfallgebühren per 1. Januar 2027 an",
+          "url": "https://www.ostermundigen.ch/de/aktuelles-projekte/aktuelles/meldungen/Abfallverordnung-Teilrevision-per-1-Januar-2027.php",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-25-morning/regionen-ostermundigen-kehrichtgebuehren-2027-erhoehung-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: stilisierte Kehrichtsäcke neben Münzen und einem nach oben gerichteten roten Pfeil",
+        "caption": "Symbolbild zur Erhöhung der Kehrichtgebühren in Ostermundigen ab 2027",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-rheinfelden-einbruch-schmuckgeschaeft-grossfahndung",
+      "section": "Zürich & Regionen",
+      "headline": "Vermummte Einbrecher erbeuten Schmuck in Rheinfelden AG und flüchten trotz Grossfahndung",
+      "summary": "Mehrere vermummte und schwarz gekleidete Unbekannte sind am frühen Donnerstagmorgen gegen 4 Uhr in ein Uhren- und Schmuckgeschäft an der Marktgasse in der Rheinfelder Altstadt eingebrochen. Die Täterschaft hebelte die Eingangstüre mit einem elektrischen Spreizwerkzeug auf, entwendete Schmuckstücke aus dem Verkaufsraum und flüchtete in einem schwarzen Mercedes-SUV. Aufgeschreckte Anwohnerinnen und Anwohner alarmierten kurz darauf die Polizei. Trotz einer sofort ausgelösten Grossfahndung über die Kantons- und Landesgrenze hinaus blieben sowohl die Täter als auch das Fluchtfahrzeug vorerst verschwunden.",
+      "sources": [
+        {
+          "name": "SWI swissinfo.ch (Keystone-SDA): Einbrecher erbeuten Schmuck in Rheinfelden AG",
+          "url": "https://www.swissinfo.ch/ger/einbrecher-erbeuten-schmuck-in-rheinfelden-ag/92594121",
+          "published_at": "2026-12-24T16:26:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-25-morning/regionen-rheinfelden-einbruch-schmuckgeschaeft-grossfahndung-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: eine geöffnete Schmuckschatulle neben einer Lupe und einem blauen Polizeilicht",
+        "caption": "Symbolbild zu den Ermittlungen nach dem Schmuckeinbruch in Rheinfelden",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "gesellschaft-ubi-srf-antisemitische-kommentare-facebook",
+      "section": "Gesellschaft",
+      "headline": "Antisemitische Kommentare unter SRF-Video: UBI heisst Beschwerde einstimmig gut",
+      "summary": "Die Unabhängige Beschwerdeinstanz für Radio und Fernsehen (UBI) hat eine Beschwerde gegen SRF wegen antisemitischer Facebook-Kommentare einstimmig gutgeheissen. Unter einem im April 2026 veröffentlichten Filmbeitrag zum jüdischen Holocaust-Gedenktag «Jom haScho'a» hatten sich über Nacht Hunderte teils gewaltverherrlichende und menschenverachtende Kommentare gesammelt, bevor die Spalte nach rund zwölf Stunden geschlossen und über 200 Beiträge gelöscht wurden. Zwar beanstandete die UBI den Film selbst nicht, wertete aber die geöffnete Kommentarspalte als Einheit mit dem Beitrag und stellte eine Verletzung der Menschenwürde sowie Diskriminierung fest. Als Konsequenz will SRF heikle Themen in den sozialen Medien künftig nur noch während der Bürozeiten publizieren, um eine laufende Moderation sicherzustellen.",
+      "sources": [
+        {
+          "name": "20 Minuten: Antisemitische Kommentare – UBI heisst Beschwerde gegen SRF gut",
+          "url": "https://www.20min.ch/story/social-media-beitrag-antisemitische-kommentare-ubi-heisst-beschwerde-gegen-srf-gut-103691448",
+          "published_at": "2026-12-24T12:17:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "Blick: Enkel von Holocaust-Überlebenden löst Regeländerung beim SRF aus",
+          "url": "https://www.blick.ch/schweiz/enkel-von-holocaust-ueberlebenden-loest-regelaenderung-beim-srf-aus/ybfpzzk",
+          "published_at": "2026-12-24T09:39:00+01:00",
+          "updated_at": "2026-12-24T21:02:00+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-25-morning/gesellschaft-ubi-srf-antisemitische-kommentare-facebook-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: stilisierte Sprechblasen an einem Medienbildschirm neben einem Richterhammer und einem Schutzschild",
+        "caption": "Symbolbild zum UBI-Entscheid über die Moderationspflicht bei Online-Kommentaren",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "gesellschaft-graubuenden-kerzen-feuerwehreinsaetze-roveredo",
+      "section": "Gesellschaft",
+      "headline": "Unbeaufsichtigte Kerzen lösen mehrere Feuerwehreinsätze in Graubünden aus",
+      "summary": "Unbeaufsichtigte Kerzen und Adventsgestecke haben in Graubünden im Verlauf der Adventszeit mehrere Feuerwehreinsätze ausgelöst. In Roveredo geriet Mitte Dezember ein Adventskranz in einem dreistöckigen Wohnhaus im Dorfzentrum in Brand; die Feuerwehr Bassa Mesolcina löschte die Flammen, doch die Wohnung wurde unbewohnbar. Zuvor waren Einsatzkräfte bereits in Chur und St. Moritz wegen brennender Kerzen ausgerückt. Die Kantonspolizei Graubünden ruft über die Festtage zu erhöhter Vorsicht auf und mahnt, Kerzen niemals unbeaufsichtigt brennen zu lassen und genügend Abstand zu brennbarem Material zu halten.",
+      "sources": [
+        {
+          "name": "SWI swissinfo.ch (Keystone-SDA): Kerzen lösen mehrere Feuerwehreinsätze in Graubünden aus",
+          "url": "https://www.swissinfo.ch/ger/kerzen-l%c3%b6sen-mehrere-feuerwehreins%c3%a4tze-in-graub%c3%bcnden-aus/92593791",
+          "published_at": "2026-12-24T14:40:00+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-25-morning/gesellschaft-graubuenden-kerzen-feuerwehreinsaetze-roveredo-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: ein stilisierter Adventskranz mit brennenden Kerzen neben einem Brandschutzschild mit Wassertropfen",
+        "caption": "Symbolbild zur Warnung vor Brandgefahr durch unbeaufsichtigte Kerzen in Graubünden",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "verkehr-bazl-rekord-flugbeschwerden-2026",
+      "section": "Verkehr & Wetter",
+      "headline": "Rekord bei Flug-Beschwerden: Über 12'000 Anzeigen gegen Airlines beim BAZL im Jahr 2026",
+      "summary": "Beim Bundesamt für Zivilluftfahrt (BAZL) sind bis Ende November 2026 über 12'000 Anzeigen von Fluggästen gegen Fluggesellschaften eingegangen – ein neuer Höchststand seit Beginn der Erfassung 2009 und fast 50 Prozent mehr als im bisherigen Rekordjahr 2025 mit 8101 Fällen. Gut die Hälfte der Meldungen betrifft gestrichene Flüge, während Beschwerden wegen Verspätungen und Überbuchungen leicht zunahmen; das BAZL nennt neben der besseren Bekanntheit der Fluggastrechte auch den zunehmenden Einsatz von KI beim Verfassen von Anzeigen als Grund. Wegen der hohen Zahl dauert die Bearbeitung derzeit rund 20 Monate, weshalb für 2027 zwei zusätzliche Vollzeitstellen bewilligt wurden und Verfahren stärker automatisiert werden sollen. Bis Ende November sprach das BAZL 64 Bussen gegen Airlines aus; zudem dürfte die Schweiz demnächst revidierte EU-Fluggastrechte übernehmen.",
+      "sources": [
+        {
+          "name": "20 Minuten: Schweizer Rekord – 2026 gab es so viele Flug-Beschwerden wie noch nie",
+          "url": "https://www.20min.ch/story/schweizer-rekord-2026-gab-es-so-viele-flug-beschwerden-wie-noch-nie-103690237",
+          "published_at": "2026-12-25T04:27:00+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "BAZL: Statistik der Anzeigen zu Passagierrechten",
+          "url": "https://www.bazl.admin.ch/de/statistik-der-anzeigen",
+          "published_at": null,
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-25-morning/verkehr-bazl-rekord-flugbeschwerden-2026-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: ein stilisiertes Flugzeug über einem Stapel Bordkarten und Briefumschlägen neben einem steigenden Balkendiagramm",
+        "caption": "Symbolbild zum Rekordanstieg der Flug-Beschwerden beim BAZL",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-spengler-cup-2026-ohne-team-canada-scl-tigers",
+      "section": "Sport",
+      "headline": "98. Spengler Cup startet am Stephanstag erstmals seit 1984 ohne Team Canada",
+      "summary": "Am Samstag beginnt in Davos der 98. Spengler Cup, der erstmals seit 1984 ohne den 16-fachen Turniersieger Team Canada ausgetragen wird. Nach dem Auslaufen des bisherigen Langzeitvertrags konnten sich die Organisatoren und der kanadische Verband nicht rechtzeitig auf neue sportliche und wirtschaftliche Rahmenbedingungen einigen, eine Rückkehr in künftigen Jahren bleibt aber möglich. Neben Gastgeber und Titelverteidiger HC Davos feiern die SCL Tigers als zweiter Schweizer Vertreter ihre Premiere am Traditionsturnier und bestreiten am Stephanstag um 15.10 Uhr gegen die Adler Mannheim das Eröffnungsspiel. Komplettiert wird das Sechserfeld von Champions-Hockey-League-Sieger Frölunda, Ilves Tampere und den U.S. Collegiate Selects; der Final findet am 31. Dezember statt.",
+      "sources": [
+        {
+          "name": "SRF Sport: Vorhang auf zum 98. Spengler Cup – alle Infos",
+          "url": "https://www.srf.ch/sport/eishockey/spengler-cup/start-am-samstag-alle-infos-schweizer-dominanz-vorhang-auf-zum-98-spengler-cup",
+          "published_at": "2026-12-24T15:32:33+01:00",
+          "updated_at": null
+        },
+        {
+          "name": "SRF Sport: Darum fehlt das Team Canada dieses Jahr am Spengler Cup",
+          "url": "https://www.srf.ch/sport/eishockey/spengler-cup/seit-1984-ohne-unterbruch-gast-darum-fehlt-das-team-canada-dieses-jahr-am-spengler-cup",
+          "published_at": "2026-12-24T15:32:48+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-25-morning/sport-spengler-cup-2026-ohne-team-canada-scl-tigers-1024-r01.jpg",
+        "alt": "KI-generiertes symbolisches Bild im Fotostil: zwei gekreuzte Eishockeystöcke und ein schwarzer Puck auf einer frisch aufbereiteten Eisfläche",
+        "caption": "Symbolbild zum Start des 98. Spengler Cups in Davos",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-ehc-biel-verpflichtet-koivula-pettersson",
+      "section": "Sport",
+      "headline": "EHC Biel verpflichtet finnischen Stürmer Otto Koivula bis Saisonende – danach kommt Emil Pettersson",
+      "summary": "Der EHC Biel verstärkt seine Offensive in der National League per sofort mit dem 28-jährigen finnischen Stürmer Otto Koivula. Der frühere NHL-Spieler, der zuletzt nach einer Hüftverletzung bereits im Seeland mittrainiert hatte, unterschrieb einen Vertrag bis Ende der laufenden Saison mit Option auf eine Verlängerung und trifft in Biel auf seinen Landsmann und Cheftrainer Olli Jokinen. Mit seiner physischen Präsenz soll Koivula dem aktuellen Tabellenschlusslicht im Kampf um Punkte helfen. Gleichzeitig gab der Klub bekannt, dass auf die kommende Saison 2027/28 der schwedische Center Emil Pettersson von den SCL Tigers mit einem Zweijahresvertrag nach Biel wechselt.",
+      "sources": [
+        {
+          "name": "SRF Sport: Koivula stürmt bis Saisonende für Biel – danach kommt Pettersson",
+          "url": "https://www.srf.ch/sport/eishockey/national-league/news-aus-der-national-league-koivula-stuermt-bis-saisonende-fuer-biel-danach-kommt-pettersson",
+          "published_at": "2026-12-24T08:44:26+01:00",
+          "updated_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-25-morning/sport-ehc-biel-verpflichtet-koivula-pettersson-1024-r01.jpg",
+        "alt": "KI-generierte symbolische Illustration: ein stilisiertes Eishockey-Trikot neben einem Füllfederhalter und einem Vertragsdokument auf Eislinien",
+        "caption": "Symbolbild zu den Neuverpflichtungen beim EHC Biel",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    }
+  ],
+  "handoff": {
+    "edition_id": "2026-12-25-morning",
+    "revision": 1,
+    "research_completed_at": "2026-12-25T06:54:02+01:00",
+    "ready_at": "2026-12-25T06:56:30+01:00",
+    "content_hash": "sha256:f9457d413af48e1e1ef1b40895255aa5445f8a4791a582b7e20a8b5f21a49959",
+    "image_rights": {
+      "wirtschaft-mcdrogerie-benu-cyberattacke-datenabfluss": {
+        "rights": "ai_generated_own"
+      },
+      "politik-zuerich-gruene-trinkbrunnen-300-meter": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-weihnachtsgeschaeft-2026-verhalten-last-minute": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-gstaad-spielplatz-unfall-frau-kleinkind": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-sihlbrugg-frontalkollision-drei-verletzte": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-ostermundigen-kehrichtgebuehren-2027-erhoehung": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-rheinfelden-einbruch-schmuckgeschaeft-grossfahndung": {
+        "rights": "ai_generated_own"
+      },
+      "gesellschaft-ubi-srf-antisemitische-kommentare-facebook": {
+        "rights": "ai_generated_own"
+      },
+      "gesellschaft-graubuenden-kerzen-feuerwehreinsaetze-roveredo": {
+        "rights": "ai_generated_own"
+      },
+      "verkehr-bazl-rekord-flugbeschwerden-2026": {
+        "rights": "ai_generated_own"
+      },
+      "sport-spengler-cup-2026-ohne-team-canada-scl-tigers": {
+        "rights": "ai_generated_own"
+      },
+      "sport-ehc-biel-verpflichtet-koivula-pettersson": {
+        "rights": "ai_generated_own"
+      }
+    },
+    "media": {
+      "wirtschaft-mcdrogerie-benu-cyberattacke-datenabfluss": {
+        "path": "media/wirtschaft-mcdrogerie-benu-cyberattacke-datenabfluss-1024-r01.jpg",
+        "sha256": "acdca5a23fa7fde5ca845a53f13a9e8da1a2763177ab42d3828b500ea7996cb6",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-25T06:56:30+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-zuerich-gruene-trinkbrunnen-300-meter": {
+        "path": "media/politik-zuerich-gruene-trinkbrunnen-300-meter-1024-r01.jpg",
+        "sha256": "f1faa7ce46baee0c9d604db6f8e03982ba87d30f0f26b52c4a1bb222359e7c70",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-25T06:56:30+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-weihnachtsgeschaeft-2026-verhalten-last-minute": {
+        "path": "media/wirtschaft-weihnachtsgeschaeft-2026-verhalten-last-minute-1024-r01.jpg",
+        "sha256": "3a9097e761b5dd2630b9358cff3efa8d403717e7f6925a7a9a9364e04ec2a36f",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-25T06:56:30+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-gstaad-spielplatz-unfall-frau-kleinkind": {
+        "path": "media/regionen-gstaad-spielplatz-unfall-frau-kleinkind-1024-r01.jpg",
+        "sha256": "77b007b12fbdd3b3aff44434f75c9cc63fa9ac098785c66d223c62dbf79df171",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-25T06:56:30+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-sihlbrugg-frontalkollision-drei-verletzte": {
+        "path": "media/regionen-sihlbrugg-frontalkollision-drei-verletzte-1024-r01.jpg",
+        "sha256": "784c040f5c6cb8fabfe3fc6c53b02d61c1bea99b398822841c504da53016754e",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-25T06:56:30+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-ostermundigen-kehrichtgebuehren-2027-erhoehung": {
+        "path": "media/regionen-ostermundigen-kehrichtgebuehren-2027-erhoehung-1024-r01.jpg",
+        "sha256": "76a4e7166f8d2e318060b2b43ab15f984eab90f36378d55f0efba8c587d2ba77",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-25T06:56:30+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-rheinfelden-einbruch-schmuckgeschaeft-grossfahndung": {
+        "path": "media/regionen-rheinfelden-einbruch-schmuckgeschaeft-grossfahndung-1024-r01.jpg",
+        "sha256": "6b515f18be4aea0676d3d891d33cc6c7f236c6473990645f21fb261260427ac9",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-25T06:56:30+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "gesellschaft-ubi-srf-antisemitische-kommentare-facebook": {
+        "path": "media/gesellschaft-ubi-srf-antisemitische-kommentare-facebook-1024-r01.jpg",
+        "sha256": "e4173b682b6dfdeaf8ae72ff6557ab0c076e1978be358ca1a6d6958515184688",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-25T06:56:30+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "gesellschaft-graubuenden-kerzen-feuerwehreinsaetze-roveredo": {
+        "path": "media/gesellschaft-graubuenden-kerzen-feuerwehreinsaetze-roveredo-1024-r01.jpg",
+        "sha256": "c323f7d239671468c52387ef7d0dcbca1d410b3bc18bba7cf848d227830d63ab",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-25T06:56:30+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "verkehr-bazl-rekord-flugbeschwerden-2026": {
+        "path": "media/verkehr-bazl-rekord-flugbeschwerden-2026-1024-r01.jpg",
+        "sha256": "63d41fac0bdf3f1ccc00ee3088638f29893af05b5f24bac09715175dd0e13883",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-25T06:56:30+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-spengler-cup-2026-ohne-team-canada-scl-tigers": {
+        "path": "media/sport-spengler-cup-2026-ohne-team-canada-scl-tigers-1024-r01.jpg",
+        "sha256": "e012449ae0dce4cab4d290e08ef520c6ce2ee3506d0b7965377ced0b93cfa13c",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-25T06:56:30+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-ehc-biel-verpflichtet-koivula-pettersson": {
+        "path": "media/sport-ehc-biel-verpflichtet-koivula-pettersson-1024-r01.jpg",
+        "sha256": "b487c8753940fc2c5454bde2a1bf2b8601383d86e17cafe7a4714582d2839f98",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-25T06:56:30+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      }
+    }
+  }
+}
