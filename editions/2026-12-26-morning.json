@@ -1,0 +1,466 @@
+{
+  "schema_version": "1.0",
+  "edition": "morning",
+  "published_at": "2026-12-26T07:02:52+01:00",
+  "language": "de-CH",
+  "publish": true,
+  "items": [
+    {
+      "id": "politik-gesetzesaenderungen-2027-serafe-ahv-doppelnamen",
+      "section": "Politik",
+      "lead": true,
+      "headline": "Neue Gesetze ab 1. Januar 2027: Tiefere Serafe, höhere AHV und Rückkehr der Doppelnamen",
+      "summary": "Ab dem 1. Januar 2027 treten in der Schweiz zahlreiche neue Gesetze und Verordnungen in Kraft. Die Radio- und Fernsehabgabe (Serafe) sinkt für Privathaushalte auf 312 Franken pro Jahr, und Unternehmen zahlen sie erst ab 1,2 Millionen Franken Umsatz statt bisher 500'000 Franken. Zudem steigen die AHV- und IV-Renten um rund 1,59 Prozent (Minimalrente neu 1280 Franken, Maximalrente 2560 Franken), und der maximale Säule-3a-Abzug für Erwerbstätige mit Pensionskasse erhöht sich auf 7373 Franken. Ebenfalls neu sind die Rückkehr der Doppelnamen bei der Heirat sowie die Pflicht, den Verkehrskundeunterricht (VKU) künftig vor statt nach der Autotheorieprüfung zu absolvieren.",
+      "sources": [
+        {
+          "name": "Tages-Anzeiger: Gesetzesänderungen 2027 im Überblick",
+          "url": "https://www.tagesanzeiger.ch/doppelnamen-tiefere-serafe-hoehere-ahv-das-aendert-sich-2027-752242874886",
+          "updated_at": "2026-12-24T14:09:00+01:00"
+        },
+        {
+          "name": "Watson: Das ändert sich ab Januar 2027 in der Schweiz",
+          "url": "https://www.watson.ch/schweiz/armee/874139048-serafe-und-autopruefung-das-aendert-sich-ab-januar-2027-in-der-schweiz",
+          "published_at": "2026-12-14T13:27:00+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-26-morning/politik-gesetzesaenderungen-2027-serafe-ahv-doppelnamen-1024-r01.jpg",
+        "alt": "KI-generierte flache Illustration eines umblätternden Kalenders mit Symbolen für Schweizer Gesetze, Medienabgabe, AHV-Renten und Strassenverkehr.",
+        "caption": "Symbolbild zu den neuen Gesetzen ab 1. Januar 2027",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "politik-bern-gemeinderat-lehnt-beschattung-bundesplatz-ab",
+      "section": "Politik",
+      "headline": "Berner Stadtregierung lehnt Beschattung des Bundesplatzes ab",
+      "summary": "Der Gemeinderat der Stadt Bern spricht sich gegen temporäre oder permanente Beschattungsmassnahmen auf dem Bundesplatz aus. Ein Vorstoss von Mitgliedern von GB, JA, GFL, AL und SP hatte eine Prüfung verlangt, damit der Platz trotz Klimaerhitzung für Kundgebungen und die Ausübung demokratischer Rechte nutzbar bleibt. Die Stadtregierung begründete ihre Ablehnung mit hohen Kosten, langwierigen Planungsprozessen und strengen Auflagen im Unesco-Weltkulturerbe; auch die Eidgenössischen Parlamentsdienste und die Bundeskanzlei äusserten sicherheits- und betriebsbedingte Vorbehalte. Stattdessen will der Gemeinderat die Mittel auf kleinere, rascher umsetzbare Klimaanpassungsprojekte konzentrieren.",
+      "sources": [
+        {
+          "name": "SWI swissinfo.ch (Keystone-SDA): Berner Stadtregierung lehnt Beschattung ab",
+          "url": "https://www.swissinfo.ch/ger/berner-stadtregierung-lehnt-beschattung-des-bundesplatzes-ab/92595726",
+          "published_at": "2026-12-25T09:00:00+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-26-morning/politik-bern-gemeinderat-lehnt-beschattung-bundesplatz-ab-1024-r01.jpg",
+        "alt": "KI-generierte flache Illustration eines sonnenbeschienenen Steinplatzes vor einer klassischen Fassade mit Kuppel.",
+        "caption": "Symbolbild zur Debatte um Schatten auf dem Berner Bundesplatz",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wirtschaft-smart-glasses-datenschutz-edoeb-meta-urteil",
+      "section": "Wirtschaft",
+      "headline": "Smart Glasses unter Druck: Urteil gegen Meta in den Niederlanden – Edöb warnt in der Schweiz",
+      "summary": "Ein Gericht in Amsterdam hat Meta in einem Eilverfahren den Verkauf seiner Smart Glasses in den Niederlanden untersagt, nachdem Konsumentenschützer und Digitalrechtsorganisationen wegen heimlicher Filmaufnahmen im öffentlichen Raum geklagt hatten. In der Schweiz beobachtet der Eidgenössische Datenschutz- und Öffentlichkeitsbeauftragte (Edöb) die Verbreitung der Kamerabrillen ebenfalls kritisch. Edöb-Leiter Adrian Lobsiger betonte gegenüber SRF, weltweit seien Millionen solcher Brillen im Umlauf, und warnte davor, dass der öffentliche Raum faktisch totalüberwacht werden könnte. Da das geltende Schweizer Recht kein generelles Verbot erlaubt, ruft die Behörde zu einem transparenten und respektvollen Umgang auf.",
+      "sources": [
+        {
+          "name": "SRF News: Interview mit Datenschützer Adrian Lobsiger zu Smart Glasses",
+          "url": "https://www.srf.ch/news/schweiz/heimlich-filmende-brillen-mittlerweile-sind-millionen-smart-glasses-im-umlauf",
+          "published_at": "2026-12-25T20:07:11+01:00"
+        },
+        {
+          "name": "SRF Wirtschaft: Amsterdamer Gericht nimmt Meta in die Verantwortung",
+          "url": "https://www.srf.ch/news/wirtschaft/streit-um-smart-glasses-heimliches-filmen-gericht-nimmt-meta-in-die-verantwortung",
+          "updated_at": "2026-12-24T13:38:00+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-26-morning/wirtschaft-smart-glasses-datenschutz-edoeb-meta-urteil-1024-r01.jpg",
+        "alt": "KI-generierte flache Illustration einer dunklen Brille mit kleinem Kameralicht und einem abstrakten Datenschutz-Schild.",
+        "caption": "Symbolbild zu Kamerabrillen und Datenschutz",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-bosco-gurin-skilifte-geschlossen-pistenraupe",
+      "section": "Zürich & Regionen",
+      "headline": "Tessiner Skigebiet Bosco Gurin schliesst Lifte ab Stephanstag aus Sicherheitsgründen",
+      "summary": "Die Betriebsleitung des Tessiner Skigebiets Bosco Gurin hält die Skilifte ab Samstag, 26. Dezember, bis auf Weiteres geschlossen. Auslöser war eine betriebsfremde Pistenraupe, die am Nachmittag des Weihnachtstags ohne Genehmigung ins Skigebiet fuhr und bereits fertig präparierte Pisten beeinträchtigte. Nach Angaben der Betreiber kann die Sicherheit der Skifahrenden und des Personals unter diesen Umständen nicht mehr gewährleistet werden. Die Betriebsleitung forderte die Gemeinde und die Bürgergemeinde auf, die Genehmigungslage zu klären und weitere Fahrten zu unterbinden; ein Termin für die Wiedereröffnung ist offen.",
+      "sources": [
+        {
+          "name": "Watson (Keystone-SDA): Skigebiet Bosco Gurin schliesst aus Sicherheitsgründen",
+          "url": "https://www.watson.ch/schweiz/tessin/908788204-skigebiet-bosco-gurin-schliesst-aus-sicherheitsgruenden",
+          "published_at": "2026-12-26T06:26:00+01:00"
+        },
+        {
+          "name": "20 Minuten: Skilifte in Bosco Gurin bleiben nach Pistenraupen-Fahrt zu",
+          "url": "https://www.20min.ch/story/tessin-skilifte-in-bosco-gurin-bleiben-geschlossen-103691824",
+          "published_at": "2026-12-26T01:25:00+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-26-morning/regionen-bosco-gurin-skilifte-geschlossen-pistenraupe-1024-r01.jpg",
+        "alt": "KI-generierte flache Illustration eines stillstehenden Sessellifts über einer verschneiten Skipiste mit Pistenraupenspuren.",
+        "caption": "Symbolbild zur vorübergehenden Schliessung der Skilifte in Bosco Gurin",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-st-gallen-einbruchserie-waffengeschaeft-gossau",
+      "section": "Zürich & Regionen",
+      "headline": "Einbruchserie an Weihnachten im Kanton St. Gallen – Sportwaffen aus Geschäft in Gossau gestohlen",
+      "summary": "An Heiligabend und am frühen Weihnachtstag verzeichnete die Kantonspolizei St. Gallen eine Serie von Einbrüchen in Wohnungen, Einfamilienhäuser und Geschäfte, unter anderem in Uzwil, Gossau, Uznach, Goldach, St. Margrethen und Rorschach. Besonders schwer wog ein Einbruch um 02.30 Uhr in ein Waffengeschäft in Gossau, bei dem unbekannte Täter Sportwaffen und Luftgewehre im Wert von mehreren zehntausend Franken stahlen. Bei einer interkantonalen Fahndung wurde das mutmassliche Fluchtfahrzeug gesichtet, doch den Insassen gelang mit einer waghalsigen Fahrt die Flucht. Bei einem weiteren Einbruchsversuch in eine Wohnung in Uzwil nahm die Polizei hingegen zwei tatverdächtige Frauen im Alter von 25 und 27 Jahren beim Bahnhof fest.",
+      "sources": [
+        {
+          "name": "SWI swissinfo.ch (Keystone-SDA): Einbruchserie an den Weihnachtstagen im Kanton St. Gallen",
+          "url": "https://www.swissinfo.ch/ger/einbruchserie-an-den-weihnachtstagen-im-kanton-st.-gallen/92596463",
+          "published_at": "2026-12-25T13:22:00+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-26-morning/regionen-st-gallen-einbruchserie-waffengeschaeft-gossau-1024-r01.jpg",
+        "alt": "KI-generierte flache Illustration einer nächtlichen Schweizer Winterstrasse mit blauem Polizeilichtschimmer und einem Vorhängeschloss-Symbol.",
+        "caption": "Symbolbild zur polizeilichen Fahndung nach Einbrüchen im Kanton St. Gallen",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-zuerich-kreis-1-raubueberfall-usteribruecke",
+      "section": "Zürich & Regionen",
+      "headline": "Raubüberfall unter der Usteribrücke im Zürcher Kreis 1: 38-Jähriger am Hals verletzt",
+      "summary": "Im Zürcher Kreis 1 ist ein 38-jähriger Mann an Heiligabend kurz nach 18 Uhr unter der Usteribrücke an der Gessnerallee von einer Personengruppe überfallen worden. Wie die Stadtpolizei Zürich mitteilte, verletzte die unbekannte Täterschaft das Opfer mit einem Gegenstand am Hals, raubte ihm eine kleinere Menge Bargeld und flüchtete anschliessend. Schutz & Rettung brachte den Verletzten ins Spital. Staatsanwaltschaft und Stadtpolizei haben die Ermittlungen zu den Hintergründen und dem genauen Tathergang aufgenommen.",
+      "sources": [
+        {
+          "name": "Watson: Raubüberfall im Zürcher Kreis 1 – Mann am Hals verletzt",
+          "url": "https://www.watson.ch/schweiz/polizeirapport/537082499-raubueberfall-in-zuerich-mann-am-hals-verletzt",
+          "published_at": "2026-12-25T14:44:00+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-26-morning/regionen-zuerich-kreis-1-raubueberfall-usteribruecke-1024-r01.jpg",
+        "alt": "KI-generierte flache Illustration einer städtischen Steinbrücke über einem dunklen Fluss bei Nacht mit Laternenlicht.",
+        "caption": "Symbolbild zum polizeilichen Einsatz im Zürcher Stadtzentrum",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-montreux-weihnachtsmarkt-bilanz-besucher",
+      "section": "Zürich & Regionen",
+      "headline": "Weihnachtsmarkt in Montreux zieht positive Bilanz: 570'000 Gäste trotz Regentagen",
+      "summary": "Die Festlichkeiten von «Riviera Noël» haben im Jahr 2026 insgesamt 635'000 Besucherinnen und Besucher angezogen, davon allein 570'000 am Weihnachtsmarkt in Montreux VD. Laut der Schlussbilanz der Organisatoren blieb der Markt während seiner 35 Öffnungstage trotz einzelner Regentage stark frequentiert. Das Angebot umfasste 170 Aussteller und Kunsthandwerker und erstreckte sich bis in den Parc Vernex. Gleichzeitig nahm die Nutzung des öffentlichen Verkehrs rund um die Veranstaltung um sechs Prozent zu.",
+      "sources": [
+        {
+          "name": "Le Temps (Keystone-SDA): Riviera Noël zieht 635'000 Besucher an",
+          "url": "https://www.letemps.ch/de/schweiz/waadt/riviera-noel-zieht-635-000-besucher-an-davon-570-000-am-markt-in-montreux",
+          "updated_at": "2026-12-25T11:44:00+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-26-morning/regionen-montreux-weihnachtsmarkt-bilanz-besucher-1024-r01.jpg",
+        "alt": "KI-generierte flache Illustration festlich beleuchteter Holzchalets an einem Seeufer vor verschneiten Alpen.",
+        "caption": "Symbolbild zum Weihnachtsmarkt am Genfersee",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "gesellschaft-eth-zuerich-quantencomputer-genauer",
+      "section": "Gesellschaft",
+      "headline": "ETH Zürich macht Quantencomputer präziser – ohne zusätzliche Rechenschritte",
+      "summary": "Forschende der ETH Zürich haben eine Methode entwickelt, mit der Quantenalgorithmen deutlich präzisere Ergebnisse liefern, ohne dass zusätzliche Rechenschritte erforderlich sind. Durch eine gezielte Optimierung der Rechenabläufe auf einem herkömmlichen Computer werden Quantenberechnungen weniger anfällig für störende Umgebungseinflüsse, die Resultate sonst verzerren. Weil kürzere oder gleich lange Abläufe weniger Fehler ansammeln, steigt die Zuverlässigkeit heutiger Quantensysteme spürbar. Das Verfahren soll dazu beitragen, anspruchsvolle wissenschaftliche Berechnungen auf realer Quantenhardware früher praxistauglich zu machen.",
+      "sources": [
+        {
+          "name": "ETH Zürich News: Quantencomputer rechnen genauer ohne zusätzliche Rechenschritte",
+          "url": "https://ethz.ch/de/news-und-veranstaltungen/eth-news/news/2026/12/quantencomputer-rechnen-genauer-ohne-zusaetzliche-rechenschritte.html",
+          "published_at": "2026-12-08T00:00:00+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-26-morning/gesellschaft-eth-zuerich-quantencomputer-genauer-1024-r01.jpg",
+        "alt": "KI-generierte flache Illustration eines stilisierten Quantenprozessors umgeben von klaren geometrischen Wellenringen.",
+        "caption": "Symbolbild zur Quantenforschung an der ETH Zürich",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "verkehr-wetter-weihnachten-fruehlingstemperaturen-biasca",
+      "section": "Verkehr & Wetter",
+      "headline": "Bis 22,5 Grad am Weihnachtstag: Nordföhn bringt Frühlingswärme im Tessin und milde Berge",
+      "summary": "Während in Teilen des benachbarten Tirols über ein Meter Neuschnee zu Strassensperren und Lawinenwarnstufe 4 führte, erlebte die Schweiz am Weihnachtstag aussergewöhnlich milde Temperaturen. Laut Messungen von MeteoSchweiz kletterte das Thermometer dank Nordföhn am Freitagnachmittag in Biasca TI auf bis zu 22,5 Grad und in Locarno auf 20,8 Grad. Auch in höheren Lagen blieb es warm, mit 12,2 Grad in Simplon-Dorf auf 1467 Metern und 13 Grad in Interlaken. Für den Stephanstag erwarten die Wetterdienste über dem Nebel viel Sonne und milde Bergtemperaturen, während in Teilen der Schweizer Alpen weiterhin Lawinenwarnstufe 3 gilt.",
+      "sources": [
+        {
+          "name": "RTS Info: Bis 22,5 Grad am Weihnachtstag in der Schweiz",
+          "url": "https://www.rts.ch/info/suisse/2026/article/meteo-en-suisse-jusqu-a-22-c-mesures-le-jour-de-noel-29459127.html",
+          "published_at": "2026-12-25T16:54:00+01:00"
+        },
+        {
+          "name": "Blick: Schneechaos in Tirol, frühlingshafte Wärme in der Schweiz",
+          "url": "https://www.blick.ch/schweiz/ein-meter-neuschnee-schneechaos-und-lawinengefahr-in-tirol/c5cqyl0",
+          "published_at": "2026-12-25T17:24:56+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-26-morning/verkehr-wetter-weihnachten-fruehlingstemperaturen-biasca-1024-r01.jpg",
+        "alt": "KI-generiertes fotorealistisches Symbolbild eines sonnigen Alpentals im Süden mit Palmenblättern im Vordergrund und verschneiten Berggipfeln im Hintergrund.",
+        "caption": "Symbolbild zum frühlingshaften Nordföhnwetter im Tessin",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "verkehr-wetter-matterhorn-bergsteiger-gerettet",
+      "section": "Verkehr & Wetter",
+      "headline": "Update Matterhorn: Festgesessener Bergsteiger nach Windböen zu Fuss gerettet",
+      "summary": "Der polnische Bergsteiger, der an Heiligabend auf 3700 Metern Höhe am Liongrat des Matterhorns in Not geraten war, ist erfolgreich gerettet worden. Nachdem zwei Helikoptereinsätze wegen Orkanböen von bis zu 160 Kilometern pro Stunde abgebrochen werden mussten, stiegen vier italienische Bergretter zu Fuss zum Blockierten auf. Die Einsatzkräfte erreichten den Mann trotz der extremen Windverhältnisse und begleiteten ihn sicher zum Absetzort ins Tal. Damit endete die mehrstündige Rettungsaktion am Weihnachtstag glimpflich.",
+      "sources": [
+        {
+          "name": "20 Minuten: Polnischer Bergsteiger trotz Böen bis 160 km/h vom Matterhorn gerettet",
+          "url": "https://www.20min.ch/story/zermatt-vs-boeen-bis-160-km-h-pole-sitzt-auf-loewengrat-am-matterhorn-fest-103691773",
+          "published_at": "2026-12-25T17:00:00+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-26-morning/verkehr-wetter-matterhorn-bergsteiger-gerettet-1024-r01.jpg",
+        "alt": "KI-generierte flache Illustration eines steilen Alpengipfels mit wirbelnden Windböen und einem warmen Lichtpunkt auf dem Grat.",
+        "caption": "Symbolbild zur gelungenen Bergrettung am Matterhorn",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-eishockey-u20-wm-start-neuenschwander",
+      "section": "Sport",
+      "headline": "Eishockey-U20-WM startet am Stephanstag in Kanada: Schweiz setzt auf Top-Talent Neuenschwander",
+      "summary": "Am 26. Dezember beginnt in Kanada die Eishockey-U20-Weltmeisterschaft, an der die Schweizer Auswahl von Trainer Luca Cereda in Gruppe B in Edmonton auf Kanada, Tschechien, Lettland und Aufsteiger Norwegen trifft. Als Minimalziel strebt die Schweiz den Einzug in den Viertelfinal an, nachdem die letzten Testspiele unter anderem ein 6:0 gegen Deutschland sowie knappe Niederlagen gegen die Slowakei und Finnland brachten. Im Fokus zahlreicher NHL-Scouts steht besonders der erst 17-jährige Bieler Stürmer Jonah Neuenschwander, der bereits seine dritte U20-WM bestreitet und in Draft-Rankings weit vorne gehandelt wird. Das Turnier dient dem Schweizer Nachwuchs als wichtiges internationales Schaufenster.",
+      "sources": [
+        {
+          "name": "SRF Sport: U20-WM in Kanada als Schaufenster für Jonah Neuenschwander",
+          "url": "https://www.srf.ch/sport/eishockey/nationalmannschaft/schaufenster-fuer-nhl-draft-die-u20-wm-ist-fuer-neuenschwander-mehr-als-nur-ein-turnier",
+          "published_at": "2026-12-25T16:03:20+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-26-morning/sport-eishockey-u20-wm-start-neuenschwander-1024-r01.jpg",
+        "alt": "KI-generierte flache Illustration eines Eishockeypucks und gekreuzter Schläger auf einer Eisfläche mit roten und blauen Linien.",
+        "caption": "Symbolbild zum Start der Eishockey-U20-Weltmeisterschaft",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-skicross-alex-fiva-nach-op-karriere",
+      "section": "Sport",
+      "headline": "Skicross-Weltmeister Alex Fiva nach Kreuzband-OP zu Hause – 40-Jähriger will weitermachen",
+      "summary": "Nach seinem Kreuzbandriss im rechten Knie beim Weltcup in Val Thorens ist der Schweizer Skicross-Athlet Alex Fiva operiert worden und über die Festtage nach Einigen BE zurückgekehrt. Trotz der schweren Verletzung und des vorzeitigen Saisonendes denkt der 40-jährige Bündner laut eigener Aussage gegenüber «Blick» noch nicht an einen Rücktritt. Für Fiva ist es ein bitteres Déjà-vu, da er sich bereits vor vier Jahren am selben Ort das Kreuzband gerissen hatte. Die ersten Schritte der Rehabilitation absolviert er zu Hause mit Unterstützung seiner Ehefrau, die als Physiotherapeutin arbeitet.",
+      "sources": [
+        {
+          "name": "Blick Sport: Skicross-Star Alex Fiva nach Knie-OP zurück zu Hause",
+          "url": "https://www.blick.ch/sport/mehr_sport/skicross-alex-fiva-nach-op-daheim-so-geht-es-jetzt-weiter/g8hqljm",
+          "published_at": "2026-12-26T00:00:57+01:00"
+        },
+        {
+          "name": "SRF Sport: Kreuzbandriss beendet Saison von Skicrosser Alex Fiva",
+          "url": "https://www.srf.ch/sport/mehr-sport/ski-freestyle/nach-sturz-in-val-thorens-kreuzbandriss-saisonende-fuer-skicrosser-fiva",
+          "published_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-26-morning/sport-skicross-alex-fiva-nach-op-karriere-1024-r01.jpg",
+        "alt": "KI-generiertes fotorealistisches Symbolbild eines Paars moderner Rennski im frischen Pulverschnee neben einer Skipiste.",
+        "caption": "Symbolbild zur Rehabilitationspause im Skicross",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    }
+  ],
+  "handoff": {
+    "edition_id": "2026-12-26-morning",
+    "revision": 1,
+    "research_completed_at": "2026-12-26T07:00:24+01:00",
+    "ready_at": "2026-12-26T07:02:52+01:00",
+    "image_rights": {
+      "politik-gesetzesaenderungen-2027-serafe-ahv-doppelnamen": {
+        "rights": "ai_generated_own"
+      },
+      "politik-bern-gemeinderat-lehnt-beschattung-bundesplatz-ab": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-smart-glasses-datenschutz-edoeb-meta-urteil": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-bosco-gurin-skilifte-geschlossen-pistenraupe": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-st-gallen-einbruchserie-waffengeschaeft-gossau": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-zuerich-kreis-1-raubueberfall-usteribruecke": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-montreux-weihnachtsmarkt-bilanz-besucher": {
+        "rights": "ai_generated_own"
+      },
+      "gesellschaft-eth-zuerich-quantencomputer-genauer": {
+        "rights": "ai_generated_own"
+      },
+      "verkehr-wetter-weihnachten-fruehlingstemperaturen-biasca": {
+        "rights": "ai_generated_own"
+      },
+      "verkehr-wetter-matterhorn-bergsteiger-gerettet": {
+        "rights": "ai_generated_own"
+      },
+      "sport-eishockey-u20-wm-start-neuenschwander": {
+        "rights": "ai_generated_own"
+      },
+      "sport-skicross-alex-fiva-nach-op-karriere": {
+        "rights": "ai_generated_own"
+      }
+    },
+    "media": {
+      "politik-gesetzesaenderungen-2027-serafe-ahv-doppelnamen": {
+        "path": "media/politik-gesetzesaenderungen-2027-serafe-ahv-doppelnamen-1024-r01.jpg",
+        "sha256": "78c67c02b9632834890acc6cdc4700b9394f3a612eee3ee3008638a1c739b930",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-26T07:00:24+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-bern-gemeinderat-lehnt-beschattung-bundesplatz-ab": {
+        "path": "media/politik-bern-gemeinderat-lehnt-beschattung-bundesplatz-ab-1024-r01.jpg",
+        "sha256": "68e4bb51cef7625e0fc1fc6cea964de55a11284916ba7df222624444c7bf400b",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-26T07:00:24+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-smart-glasses-datenschutz-edoeb-meta-urteil": {
+        "path": "media/wirtschaft-smart-glasses-datenschutz-edoeb-meta-urteil-1024-r01.jpg",
+        "sha256": "9615670eb622d8d0df2db1360ac275a7cbb6261e7857c1092857d3239e6fd3bf",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-26T07:00:24+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-bosco-gurin-skilifte-geschlossen-pistenraupe": {
+        "path": "media/regionen-bosco-gurin-skilifte-geschlossen-pistenraupe-1024-r01.jpg",
+        "sha256": "e7bbb77f2a8f73bf9abfa4621d095e09c6957fcaa104b23109489261fb60e6a5",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-26T07:00:24+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-st-gallen-einbruchserie-waffengeschaeft-gossau": {
+        "path": "media/regionen-st-gallen-einbruchserie-waffengeschaeft-gossau-1024-r01.jpg",
+        "sha256": "5315f0c0cb6bc455d2e6ca19226976dcda3e39650ba579aa18047f58c444c647",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-26T07:00:24+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-zuerich-kreis-1-raubueberfall-usteribruecke": {
+        "path": "media/regionen-zuerich-kreis-1-raubueberfall-usteribruecke-1024-r01.jpg",
+        "sha256": "5ac88d3563daaca2c4afa4c97db75cacdac2c17ffdf46fcb751e36c852619578",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-26T07:00:24+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-montreux-weihnachtsmarkt-bilanz-besucher": {
+        "path": "media/regionen-montreux-weihnachtsmarkt-bilanz-besucher-1024-r01.jpg",
+        "sha256": "b6e4c37c3f64b82dc70923bc66030249bd47b0f1d851285cab8e373479b3741e",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-26T07:00:24+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "gesellschaft-eth-zuerich-quantencomputer-genauer": {
+        "path": "media/gesellschaft-eth-zuerich-quantencomputer-genauer-1024-r01.jpg",
+        "sha256": "cdd4598ca3147fc990ec071541ce3702e1a12a4b37da5cbabc8f04fe7bb7ebff",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-26T07:00:24+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "verkehr-wetter-weihnachten-fruehlingstemperaturen-biasca": {
+        "path": "media/verkehr-wetter-weihnachten-fruehlingstemperaturen-biasca-1024-r01.jpg",
+        "sha256": "52c9f6507d4bfbc258d3406fa48d47baa2e2731cc99c28e222ac9825ffb79b50",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-26T07:00:24+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "verkehr-wetter-matterhorn-bergsteiger-gerettet": {
+        "path": "media/verkehr-wetter-matterhorn-bergsteiger-gerettet-1024-r01.jpg",
+        "sha256": "22b410881ea831b04ac4abcc12a472e5ad031a7b68084fd6fe0b347d7a1ab11f",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-26T07:00:24+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-eishockey-u20-wm-start-neuenschwander": {
+        "path": "media/sport-eishockey-u20-wm-start-neuenschwander-1024-r01.jpg",
+        "sha256": "cd7fd4a4969da155506a7547f0d827ee89dca0385003bcebde0320bc903fabf4",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-26T07:00:24+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-skicross-alex-fiva-nach-op-karriere": {
+        "path": "media/sport-skicross-alex-fiva-nach-op-karriere-1024-r01.jpg",
+        "sha256": "6cd8ff8a7c3fd4de0d27553b5d590058d6ae2fe430de6844121a728f87bd185b",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-26T07:00:24+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      }
+    },
+    "content_hash": "sha256:6b8f70b4aa00be7dd7e2bbefd8e5bc2375834559ace786fa2df1b63b56e0c02d"
+  }
+}
