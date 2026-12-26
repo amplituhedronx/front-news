@@ -1,0 +1,476 @@
+{
+  "schema_version": "1.0",
+  "edition": "evening",
+  "published_at": "2026-12-26T18:01:54+01:00",
+  "language": "de-CH",
+  "publish": true,
+  "items": [
+    {
+      "id": "regionen-wallis-evionnaz-lawinenunglueck-skitourengaenger",
+      "section": "Zürich & Regionen",
+      "headline": "Lawinenunglück in Evionnaz VS: 33-jähriger Skitourengänger stirbt, Begleiter verletzt",
+      "summary": "Bei einem Lawinenniedergang im Gebiet Salanfe auf dem Gemeindegebiet von Evionnaz im Kanton Wallis ist ein 33-jähriger Schweizer Skitourengänger ums Leben gekommen. Wie die Walliser Kantonspolizei am Samstag mitteilte, waren der Mann und sein 18-jähriger Schweizer Begleiter am Freitagnachmittag kurz nach 15 Uhr auf 3076 Metern Höhe abgefahren, als sich im Ostcouloir von Creux Château eine Lawine löste und beide mitriss. Der teilweise verschüttete 18-Jährige konnte sich selbst befreien und die Rettungskräfte alarmieren, die ihn mit einem Helikopter ins Spital Sitten flogen; er befindet sich ausser Lebensgefahr. Für den 33-Jährigen kam jede Hilfe zu spät, und die Walliser Staatsanwaltschaft hat eine Untersuchung zum Unfallhergang eingeleitet.",
+      "sources": [
+        {
+          "name": "SWI swissinfo.ch (Keystone-SDA): Lawine tötet Skitourengeher in Evionnaz im Wallis",
+          "url": "https://www.swissinfo.ch/ger/lawine-t%C3%B6tet-skitourengeher-in-evionnaz-im-wallis/92599434",
+          "published_at": "2026-12-26T17:32:00+01:00"
+        },
+        {
+          "name": "20 Minuten: Lawine in Salanfe VS – Skitourengänger (33) stirbt, Begleiter (18) überlebt",
+          "url": "https://www.20min.ch/story/region-salanfe-vs-mann-33-stirbt-bei-lawinenunglueck-18-jaehriger-befreit-sich-103691983",
+          "published_at": "2026-12-26T17:27:00+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-26-evening/regionen-wallis-evionnaz-lawinenunglueck-skitourengaenger-1024-r01.jpg",
+        "alt": "KI-generierte flache Illustration steiler verschneiter Alpenhänge mit einer symbolischen Schneewelle und einem roten Rettungskreuz.",
+        "caption": "Symbolbild zum Lawinenunglück in den Walliser Alpen",
+        "credit": "Front News",
+        "status": "ready"
+      },
+      "lead": true
+    },
+    {
+      "id": "verkehr-jona-a15-frontalkollision-drei-verletzte",
+      "section": "Verkehr & Wetter",
+      "headline": "Frontalkollision auf der A15 bei Jona SG: Drei Personen erheblich verletzt",
+      "summary": "Auf der Autostrasse A15 kurz vor der Ausfahrt Jona im Kanton St. Gallen hat sich am Samstagmittag eine heftige Frontalkollision ereignet. Gemäss Mitteilung der Kantonspolizei St. Gallen prallte ein 38-jähriger Autofahrer auf der Fahrt von Reichenburg Richtung Rapperswil-Jona aus noch ungeklärten Gründen rechts in die Leitplanke, geriet auf die Gegenfahrbahn und stiess frontal mit dem entgegenkommenden Wagen eines 73-Jährigen zusammen. Sowohl die beiden Lenker als auch die 64-jährige Beifahrerin des 73-Jährigen erlitten erhebliche Verletzungen und wurden vom Rettungsdienst ins Spital gebracht. Für die Unfallaufnahme musste der Verkehr umgeleitet werden; die Kantonspolizei ermittelt zur genauen Ursache.",
+      "sources": [
+        {
+          "name": "Kantonspolizei St. Gallen (sg.ch): Jona – Unfall auf A15",
+          "url": "https://www.sg.ch/news/sgch_kantonspolizei/2026/12/jona--unfall-auf-a15-.html",
+          "published_at": "2026-12-26T14:26:00+01:00"
+        },
+        {
+          "name": "SWI swissinfo.ch (Keystone-SDA): Frontalkollision auf der A15 bei Jona fordert Verletzte",
+          "url": "https://www.swissinfo.ch/ger/frontalkollision-auf-der-a15-bei-jona-fordert-verletzte/92598968",
+          "published_at": "2026-12-26T14:50:00+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-26-evening/verkehr-jona-a15-frontalkollision-drei-verletzte-1024-r01.jpg",
+        "alt": "KI-generierte flache Illustration einer geschwungenen zweispurigen Autostrasse mit Leitplanke, Leitkegeln und symbolischen Blaulichtbögen.",
+        "caption": "Symbolbild zur Frontalkollision auf der Autostrasse A15",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "politik-zuerich-foerderprogramm-stadtgruen-10-millionen",
+      "section": "Politik",
+      "headline": "Stadt Zürich sichert Privaten bereits 10 Millionen Franken für Begrünungen zu",
+      "summary": "Über das 2024 gestartete Förderprogramm Stadtgrün hat die Stadt Zürich privaten Grundeigentümerinnen und Grundeigentümern bisher rund 10 Millionen Franken für Begrünungsmassnahmen zugesichert. Ausbezahlt wurden bislang 2,8 Millionen Franken; insgesamt hat die Stadt bis 2029 rund 28 Millionen Franken für private Projekte im Rahmen eines 130-Millionen-Rahmenkredits zur Hitzeminderung bewilligt. Grün Stadt Zürich weist den Eindruck eines langsamen Starts zurück und betont, dass Bekanntheit und Nachfrage kontinuierlich steigen. Private Begrünungen von Dächern, Fassaden und Innenhöfen sollen das Stadtklima nach heissen Sommern nachhaltig kühlen.",
+      "sources": [
+        {
+          "name": "SWI swissinfo.ch (Keystone-SDA): Stadt Zürich zahlt Privaten 10 Millionen Franken für Begrünung",
+          "url": "https://www.swissinfo.ch/ger/stadt-z%C3%BCrich-zahlt-privaten-10-millionen-franken-f%C3%BCr-begr%C3%BCnung/92598096",
+          "published_at": "2026-12-26T09:00:00+01:00"
+        },
+        {
+          "name": "Tages-Anzeiger (Abo): Stadt Zürich sichert Privaten 10 Millionen für Begrünung zu",
+          "url": "https://www.tagesanzeiger.ch/stadt-zuerich-sichert-privaten-10-millionen-fuer-begruenung-zu-380575811691",
+          "published_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-26-evening/politik-zuerich-foerderprogramm-stadtgruen-10-millionen-1024-r01.jpg",
+        "alt": "KI-generierte flache Illustration städtischer Wohnhäuser mit begrünten Dächern, Fassadenpflanzen und Bäumen im Innenhof.",
+        "caption": "Symbolbild zum Förderprogramm Stadtgrün in der Stadt Zürich",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "politik-bern-gemeinderat-waldbraende-gut-geruestet",
+      "section": "Politik",
+      "headline": "Berner Gemeinderat sieht die Stadt für Wald- und Vegetationsbrände gut gerüstet",
+      "summary": "Die Stadt Bern ist aus Sicht des Gemeinderats gut auf mögliche Wald- und Vegetationsbrände vorbereitet. In seiner Antwort auf eine Interpellation der SP hält die Stadtregierung fest, dass die Berufsfeuerwehr Bern und die regionalen Partnerfeuerwehren den Ersteinsatz jederzeit sicherstellen und bei längeren Einsätzen auf die Schnelleinsatzgruppe des Zivilschutzes Bern Plus zurückgreifen können. Besonders gefährdet seien die Übergänge zwischen Wald und Siedlungsraum, wo Feuern, Grillieren oder unsachgemäss entsorgte Raucherwaren das Brandrisiko erhöhen. Die grösste unmittelbare Gefahr für die Bevölkerung im städtischen Umfeld gehe in der Regel von Rauch und Rauchgasen aus.",
+      "sources": [
+        {
+          "name": "SWI swissinfo.ch (Keystone-SDA): Stadt Bern sieht sich für Waldbrände gut gerüstet",
+          "url": "https://www.swissinfo.ch/ger/stadt-bern-sieht-sich-f%C3%BCr-waldbr%C3%A4nde-gut-ger%C3%BCstet/92598068",
+          "published_at": "2026-12-26T09:00:00+01:00"
+        },
+        {
+          "name": "Berner Zeitung (Abo): Waldbrandgefahr in Bern – Gemeinderat sieht Stadt gut gerüstet",
+          "url": "https://www.bernerzeitung.ch/waldbrandgefahr-in-bern-gemeinderat-sieht-stadt-gut-geruestet-531844387790",
+          "published_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-26-evening/politik-bern-gemeinderat-waldbraende-gut-geruestet-1024-r01.jpg",
+        "alt": "KI-generierte flache Illustration eines Nadelwalds am Rand städtischer Dächer mit einem symbolischen Wassertropfen-Schutzschild.",
+        "caption": "Symbolbild zur Waldbrandvorsorge in der Stadt Bern",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wirtschaft-schweizer-eier-engpass-nachfrage-importe",
+      "section": "Wirtschaft",
+      "headline": "Schweizer Eier werden knapp: Hohe Nachfrage und lange Bewilligungsverfahren treiben Importe",
+      "summary": "Die inländische Eierproduktion hält mit dem steigenden Konsum in der Schweiz nicht mehr Schritt, sodass es rund um die Festtage in einzelnen Filialen zu Lieferengpässen bei Schweizer Freilandeiern gekommen ist. Wie die «Neue Zürcher Zeitung» und «20 Minuten» berichten, konsumierte die Bevölkerung 2025 durchschnittlich 209 Eier pro Kopf – elf mehr als im Vorjahr – und sowohl Migros als auch Coop verzeichnen 2026 eine weiter steigende Nachfrage. Laut Branchenverband Gallosuisse erschweren Platzmangel, strenge Vorschriften und Einsprachen den Bau neuer Hühnerställe, wobei Projekte teilweise bis zu zehn Jahre dauern. Um die Lücke zu schliessen, steigen die Eierimporte, und Engpässe werden auch für 2027 nicht ausgeschlossen.",
+      "sources": [
+        {
+          "name": "20 Minuten: Schweizer Eier werden knapp – Weshalb Bauern kaum neue Ställe bauen",
+          "url": "https://www.20min.ch/story/importe-steigen-schweizer-eier-werden-knapp-neue-huehnerstaelle-fehlen-103691894",
+          "published_at": "2026-12-26T12:45:00+01:00"
+        },
+        {
+          "name": "NZZ (Abo): Eierengpass in der Schweiz – Bürokratie und hohe Nachfrage treiben Importe in die Höhe",
+          "url": "https://www.nzz.ch/wirtschaft/eier-engpass-in-der-schweiz-buerokratie-und-hohe-nachfrage-treiben-importe-in-die-hoehe-ld.10100238",
+          "published_at": "2026-12-26T05:30:00+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-26-evening/wirtschaft-schweizer-eier-engpass-nachfrage-importe-1024-r01.jpg",
+        "alt": "KI-generiertes fotorealistisches Symbolbild von braunen und weissen Hühnereiern in einem neutralen Eierkarton auf einem Holztisch.",
+        "caption": "Symbolbild zur hohen Nachfrage nach Schweizer Eiern",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wirtschaft-migros-weihnachtsgeschaeft-online-plus-17-prozent",
+      "section": "Wirtschaft",
+      "headline": "Migros-Weihnachtsgeschäft: Festtagsfleisch, Weihnachtspullover und Pokémon gefragt – Online-Absatz legt um 17 Prozent zu",
+      "summary": "Bei den Weihnachtseinkäufen in der Migros griffen die Kundinnen und Kunden dieses Jahr erneut vor allem zu Festtagsklassikern wie Fleisch für Fondue Chinoise, Raclette- und Fondue-Käse, Panettone sowie alkoholfreien Schaumweinen. Im Non-Food-Bereich zählten gemäss einer Mitteilung vom Samstag Nordmanntannen, Weihnachtspullover sowie Pokémon-Sammelartikel zum 30-jährigen Jubiläum der Marke zu den beliebtesten Produkten. Während der Detailhändler keine absoluten Gesamtverkaufszahlen nannte, meldete Migros Online im Vergleich zum Vorjahr ein Absatzplus von 17 Prozent. Die Bilanz unterstreicht die wachsende Bedeutung des Online-Lebensmittelhandels im Schweizer Festtagsgeschäft.",
+      "sources": [
+        {
+          "name": "SWI swissinfo.ch (Keystone-SDA): Fleisch und Weihnachtspullover waren Weihnachtsrenner der Migros",
+          "url": "https://www.swissinfo.ch/ger/fleisch-und-weihnachtspullover-waren-weihnachtsrenner-der-migros/92598658",
+          "published_at": "2026-12-26T12:55:00+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-26-evening/wirtschaft-migros-weihnachtsgeschaeft-online-plus-17-prozent-1024-r01.jpg",
+        "alt": "KI-generierte flache Illustration von Geschenkpaketen, einem gestrickten Winterpullover-Muster, einer Tanne und einem Versandpaket.",
+        "caption": "Symbolbild zur Bilanz des Weihnachtsgeschäfts im Detailhandel",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-maur-binz-wohnungsbrand-evakuierung-schaden",
+      "section": "Zürich & Regionen",
+      "headline": "Wohnungsbrand in Binz (Maur ZH): 20 Bewohnende evakuiert, hunderttausende Franken Sachschaden",
+      "summary": "In Binz in der Zürcher Gemeinde Maur ist am Samstagvormittag gegen 10.15 Uhr im ersten Obergeschoss eines Mehrfamilienhauses ein Wohnungsbrand mit starker Rauchentwicklung ausgebrochen. Die rund 20 Bewohnerinnen und Bewohner konnten sich rechtzeitig in Sicherheit bringen, sodass niemand verletzt wurde, wie die Kantonspolizei Zürich mitteilte. Die Gemeinde Maur stellte den Evakuierten vorübergehend die Mehrzweckhalle Looren als Aufenthaltsort zur Verfügung, bevor ein Grossteil am Nachmittag in die Wohnungen zurückkehren konnte. Die betroffene Wohnung bleibt derzeit unbewohnbar; der Sachschaden wird auf mehrere hunderttausend Franken geschätzt und die Brandursache wird untersucht.",
+      "sources": [
+        {
+          "name": "Nau.ch / Kantonspolizei Zürich: Maur ZH – Wohnungsbrand verursacht Schaden in Hunderttausenderhöhe",
+          "url": "https://www.nau.ch/ort/maur/maur-zh-wohnungsbrand-schaden-in-hunderttausenderhohe-67219486",
+          "published_at": "2026-12-26T17:23:00+01:00"
+        },
+        {
+          "name": "Tages-Anzeiger (Abo): Brand in Binz ZH – 20 Bewohnende evakuiert, niemand verletzt",
+          "url": "https://www.tagesanzeiger.ch/brand-in-binz-zh-20-bewohnende-evakuiert-niemand-verletzt-914897473409",
+          "published_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-26-evening/regionen-maur-binz-wohnungsbrand-evakuierung-schaden-1024-r01.jpg",
+        "alt": "KI-generierte flache Illustration eines stilisierten Mehrfamilienhauses mit aufsteigendem Rauch und symbolischen Blaulichtstrahlen.",
+        "caption": "Symbolbild zum Wohnungsbrand in Binz in der Gemeinde Maur",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-zug-feldstrasse-wasserleitungsbruch-ueberflutung",
+      "section": "Zürich & Regionen",
+      "headline": "Wasserleitungsbruch in Zug überflutet Feldstrasse – Keller ausgepumpt und Haushalte ohne Wasser",
+      "summary": "Ein Wasserleitungsbruch hat am Samstagnachmittag weite Teile der Feldstrasse in der Stadt Zug überflutet und einen grösseren Einsatz von Feuerwehr, Polizei und Wasserwerk ausgelöst. Nach Angaben von Einsatzkräften und Anwohnenden drang Wasser in mehrere Liegenschaften, Keller und Garagen ein, zudem blieb ein Linienbus in der überfluteten Strasse stecken. Die Feuerwehr pumpte vollgelaufene Räume aus und traf Vorkehrungen, um eine Verschmutzung des Zugersees zu verhindern. Diverse Haushalte entlang der Feldstrasse waren vorübergehend ohne Wasserversorgung, während das Wasserwerk an der Behebung des Schadens arbeitete.",
+      "sources": [
+        {
+          "name": "20 Minuten: Zug – Feldstrasse überflutet, Feuerwehr und Polizei im Einsatz",
+          "url": "https://www.20min.ch/story/feuerwehr-im-einsatz-es-wird-einfach-immer-mehr-zuger-quartier-steht-unter-wasser-103691945",
+          "published_at": "2026-12-26T15:39:00+01:00"
+        },
+        {
+          "name": "Blick: Wasserleitungsbruch in Zug – Feldstrasse unter Wasser",
+          "url": "https://www.blick.ch/schweiz/zentralschweiz/zug/wasserleitungsbruch-in-zug-feldstrasse-unter-wasser/f8n16kn",
+          "published_at": "2026-12-26T16:04:00+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-26-evening/regionen-zug-feldstrasse-wasserleitungsbruch-ueberflutung-1024-r01.jpg",
+        "alt": "KI-generierte flache Illustration einer Quartierstrasse mit konzentrischen Wasserwellen und einem stilisierten Rohrbruch-Querschnitt.",
+        "caption": "Symbolbild zum Wasserleitungsbruch an der Feldstrasse in Zug",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "gesellschaft-robotik-schule-ph-luzern-automatisierung",
+      "section": "Gesellschaft",
+      "headline": "Robotik in der Schule: PH Luzern und Industrie bereiten Lehrpersonen auf Automatisierung vor",
+      "summary": "Angesichts der rasch wachsenden Bedeutung von Robotik und Automatisierung in Industrie und Alltag suchen Schweizer Bildungsinstitutionen nach Wegen, Schulkinder frühzeitig an die Technologie heranzuführen. Wie SRF berichtet, spannt die Pädagogische Hochschule Luzern dafür direkt mit Unternehmen zusammen, jüngst etwa mit dem Liftbauer Schindler in Ebikon LU, wo Lehrpersonen und Bildungsfachleute moderne Robotersysteme im praktischen Einsatz kennenlernten. Ziel ist es, Berührungsängste abzubauen und Technikkompetenzen breiter im Unterricht zu verankern. Dabei gilt der Abbau von Stereotypen als wichtige Hürde, um auch Mädchen stärker für Robotik und technische Berufe zu begeistern.",
+      "sources": [
+        {
+          "name": "SRF News: Roboter in der Industrie – Robotik boomt: Wie bringen wir das unseren Kindern bei?",
+          "url": "https://www.srf.ch/news/schweiz/roboter-in-der-industrie-robotik-boomt-wie-bringen-wir-das-unseren-kindern-bei",
+          "published_at": "2026-12-26T14:51:56+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-26-evening/gesellschaft-robotik-schule-ph-luzern-automatisierung-1024-r01.jpg",
+        "alt": "KI-generierte flache Illustration eines minimalistischen Roboterarms neben geometrischen Bausteinen und Zahnrädern auf einer Werkbank.",
+        "caption": "Symbolbild zur Vermittlung von Robotik und Technik an Schweizer Schulen",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wetter-kaltfront-sonntag-temperatursturz-schnee-berge",
+      "section": "Verkehr & Wetter",
+      "headline": "Wetterwechsel nach Frühlingswärme: Kaltfront bringt am Sonntag Abkühlung und Neuschnee in die Berge",
+      "summary": "Nach den aussergewöhnlich milden Weihnachtstagen mit bis zu 22,5 Grad in Biasca und einem neuen Dezemberrekord von 22,1 Grad in Grono erreicht am Sonntag eine Kaltfront die Schweiz. Wie Meteorologe Roger Perret gegenüber «Blick» erläutert, kühlt es vor allem in höheren Lagen spürbar ab, wobei in den Bergen ein deutlicher Temperaturrückgang und rund zehn Zentimeter Neuschnee erwartet werden. Während im benachbarten Österreich über die Feiertage teils mehr als ein Meter Neuschnee zu Strassensperrungen führte, bleiben die Mengen in der Schweiz deutlich moderater. In den Ostschweizer Bergen liegt bereits überdurchschnittlich viel Schnee, im Wallis entsprechen die Schneehöhen dem saisonalen Durchschnitt.",
+      "sources": [
+        {
+          "name": "Blick: Wetter Schweiz – Kaltfront bringt Kälte in die Berge",
+          "url": "https://www.blick.ch/schweiz/wetter-schweiz-kaltfront-bringt-kaelte-in-die-berge/g20kenw",
+          "published_at": "2026-12-26T13:20:00+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-26-evening/wetter-kaltfront-sonntag-temperatursturz-schnee-berge-1024-r01.jpg",
+        "alt": "KI-generiertes fotorealistisches Symbolbild eines verschneiten Alpengipfelgrats mit bereiften Nadelbäumen und aufziehenden Winterwolken.",
+        "caption": "Symbolbild zur erwarteten Abkühlung und Schneefall in den Bergen",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-spengler-cup-scl-tigers-auftaktsieg-adler-mannheim",
+      "section": "Sport",
+      "headline": "Spengler Cup: SCL Tigers feiern bei Turnierpremiere 4:2-Auftaktsieg gegen Adler Mannheim",
+      "summary": "Die SCL Tigers haben ihr allererstes Spiel am Spengler Cup in Davos erfolgreich bestritten und die Adler Mannheim am Stephanstag mit 4:2 besiegt. In einer umkämpften Auftaktpartie profitierten die Emmentaler unter anderem von folgenschweren Eigenfehlern des deutschen Gegners, darunter ein Puckverlust von Marc Michaelis vor dem Langnauer Führungstreffer zum 2:1 im Mitteldrittel. Mit dem Auftaktsieg verschaffen sich die Tigers eine gute Ausgangslage für den weiteren Turnierverlauf in der Gruppe Torriani. Im Abendspiel des Eröffnungstags treffen in der Gruppe Cattini Frölunda und die US Collegiate Selects aufeinander.",
+      "sources": [
+        {
+          "name": "SRF Sport: 4:2 gegen Adler Mannheim – SCL Tigers feiern Auftaktsieg am Spengler Cup",
+          "url": "https://www.srf.ch/sport/eishockey/spengler-cup/4-2-gegen-adler-mannheim-verspaetete-weihnachten-scl-tigers-feiern-auftaktsieg",
+          "published_at": "2026-12-26T17:54:18+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-26-evening/sport-spengler-cup-scl-tigers-auftaktsieg-adler-mannheim-1024-r01.jpg",
+        "alt": "KI-generierte flache Illustration eines Eishockeypucks vor einem roten Tor auf einer Eisfläche mit stilisierten Linien.",
+        "caption": "Symbolbild zum Auftaktsieg der SCL Tigers am Spengler Cup",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-ski-alpin-bormio-von-allmen-bestzeit-training",
+      "section": "Sport",
+      "headline": "Ski alpin in Bormio: Franjo von Allmen fährt im verkürzten ersten Abfahrtstraining Bestzeit",
+      "summary": "Bei der Rückkehr des Männer-Weltcups auf die «Pista Stelvio» in Bormio hat der Schweizer Speedspezialist Franjo von Allmen im ersten Abfahrtstraining am Stephanstag die Bestzeit aufgestellt. Der dreifache Olympiasieger von diesem Schauplatz verwies den Schweden Felix Monsen um neun Hundertstelsekunden auf Rang zwei, während die übrigen elf gestarteten Schweizer ausserhalb der Top Ten blieben. Die Aussagekraft der Einheit war allerdings begrenzt, da nicht die gesamte Strecke freigegeben wurde und die Fahrzeit mit 1:03,16 Minuten rund 50 Sekunden kürzer ausfiel als üblich. Die Weltcup-Abfahrt in Bormio steht am Montag auf dem Programm, gefolgt vom Super-G am Dienstag.",
+      "sources": [
+        {
+          "name": "SRF Sport: Nur verkürztes Training – Herausfordernder Auftakt zum Speed-Double in Bormio",
+          "url": "https://www.srf.ch/sport/ski-alpin/weltcup-maenner/nur-verkuerztes-training-herausfordernder-auftakt-zum-speed-double-in-bormio",
+          "published_at": "2026-12-26T13:45:02+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-26-evening/sport-ski-alpin-bormio-von-allmen-bestzeit-training-1024-r01.jpg",
+        "alt": "KI-generierte flache Illustration einer steilen verschneiten Abfahrtspiste mit roten und blauen Torflaggen und Skispuren.",
+        "caption": "Symbolbild zum Weltcup-Auftakt auf der Stelvio in Bormio",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    }
+  ],
+  "handoff": {
+    "edition_id": "2026-12-26-evening",
+    "revision": 1,
+    "research_completed_at": "2026-12-26T17:59:00+01:00",
+    "ready_at": "2026-12-26T18:01:54+01:00",
+    "content_hash": "sha256:23e2b49cc67b9b63f42b189e3d3004e4c0d7cdfcdf37c77279a7b790e56ead4e",
+    "image_rights": {
+      "regionen-wallis-evionnaz-lawinenunglueck-skitourengaenger": {
+        "rights": "ai_generated_own"
+      },
+      "verkehr-jona-a15-frontalkollision-drei-verletzte": {
+        "rights": "ai_generated_own"
+      },
+      "politik-zuerich-foerderprogramm-stadtgruen-10-millionen": {
+        "rights": "ai_generated_own"
+      },
+      "politik-bern-gemeinderat-waldbraende-gut-geruestet": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-schweizer-eier-engpass-nachfrage-importe": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-migros-weihnachtsgeschaeft-online-plus-17-prozent": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-maur-binz-wohnungsbrand-evakuierung-schaden": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-zug-feldstrasse-wasserleitungsbruch-ueberflutung": {
+        "rights": "ai_generated_own"
+      },
+      "gesellschaft-robotik-schule-ph-luzern-automatisierung": {
+        "rights": "ai_generated_own"
+      },
+      "wetter-kaltfront-sonntag-temperatursturz-schnee-berge": {
+        "rights": "ai_generated_own"
+      },
+      "sport-spengler-cup-scl-tigers-auftaktsieg-adler-mannheim": {
+        "rights": "ai_generated_own"
+      },
+      "sport-ski-alpin-bormio-von-allmen-bestzeit-training": {
+        "rights": "ai_generated_own"
+      }
+    },
+    "media": {
+      "regionen-wallis-evionnaz-lawinenunglueck-skitourengaenger": {
+        "path": "media/regionen-wallis-evionnaz-lawinenunglueck-skitourengaenger-1024-r01.jpg",
+        "sha256": "72048834d04c9e3afdbe98083251d70557ab1268f27952640a982e9443caeeb3",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-26T18:01:54+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "verkehr-jona-a15-frontalkollision-drei-verletzte": {
+        "path": "media/verkehr-jona-a15-frontalkollision-drei-verletzte-1024-r01.jpg",
+        "sha256": "a6b4fb0bb456f04ddeeee5dd6a31defb3a4bec3995618b17f987a7f695eec8be",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-26T18:01:54+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-zuerich-foerderprogramm-stadtgruen-10-millionen": {
+        "path": "media/politik-zuerich-foerderprogramm-stadtgruen-10-millionen-1024-r01.jpg",
+        "sha256": "f6b93ffcaecd5e6d0669c529155de901cca2115fa8b7b3f97d3c50340b16ae11",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-26T18:01:54+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-bern-gemeinderat-waldbraende-gut-geruestet": {
+        "path": "media/politik-bern-gemeinderat-waldbraende-gut-geruestet-1024-r01.jpg",
+        "sha256": "cc930dd27f8173f514373905c8e2afc695c2fb79f556798d405dcfa059dc60ce",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-26T18:01:54+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-schweizer-eier-engpass-nachfrage-importe": {
+        "path": "media/wirtschaft-schweizer-eier-engpass-nachfrage-importe-1024-r01.jpg",
+        "sha256": "33f85578da08052fb4c1f6853faabd6d6bc4ae13ac2db5646a6467882a7d68d7",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-26T18:01:54+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-migros-weihnachtsgeschaeft-online-plus-17-prozent": {
+        "path": "media/wirtschaft-migros-weihnachtsgeschaeft-online-plus-17-prozent-1024-r01.jpg",
+        "sha256": "e4ec083676903ff5a77de3c6b39fd00248e838e9b88a93757f57b7bd9f6499aa",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-26T18:01:54+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-maur-binz-wohnungsbrand-evakuierung-schaden": {
+        "path": "media/regionen-maur-binz-wohnungsbrand-evakuierung-schaden-1024-r01.jpg",
+        "sha256": "fbc0a2df5b9a6d3c258e7ff595e50c42600c6e22ee63e32af24b57b61d36b630",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-26T18:01:54+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-zug-feldstrasse-wasserleitungsbruch-ueberflutung": {
+        "path": "media/regionen-zug-feldstrasse-wasserleitungsbruch-ueberflutung-1024-r01.jpg",
+        "sha256": "601b4fcf248a334265781d83c370f5d455b177f6de4ceece65c87645bf7068a5",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-26T18:01:54+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "gesellschaft-robotik-schule-ph-luzern-automatisierung": {
+        "path": "media/gesellschaft-robotik-schule-ph-luzern-automatisierung-1024-r01.jpg",
+        "sha256": "2972c623ce1e4d78930a2b71bde3f0f4f42f7ad59d14acd25e7e99e0c6aaf47d",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-26T18:01:54+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wetter-kaltfront-sonntag-temperatursturz-schnee-berge": {
+        "path": "media/wetter-kaltfront-sonntag-temperatursturz-schnee-berge-1024-r01.jpg",
+        "sha256": "9c5da3e360be1255f3ad5047fef6a5596feb5e797672a51570866565794af024",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-26T18:01:54+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-spengler-cup-scl-tigers-auftaktsieg-adler-mannheim": {
+        "path": "media/sport-spengler-cup-scl-tigers-auftaktsieg-adler-mannheim-1024-r01.jpg",
+        "sha256": "67bace947e2047e0390447c7734aa13f4a70e1b5344a21031ca2c40acb1d0743",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-26T18:01:54+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-ski-alpin-bormio-von-allmen-bestzeit-training": {
+        "path": "media/sport-ski-alpin-bormio-von-allmen-bestzeit-training-1024-r01.jpg",
+        "sha256": "d6272918bb6beb1121dbbe0fab8cbe7bbeeeabf3769594ec8ef75318878cb979",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-26T18:01:54+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      }
+    }
+  }
+}
