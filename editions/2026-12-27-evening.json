@@ -1,0 +1,462 @@
+{
+  "schema_version": "1.0",
+  "edition": "evening",
+  "published_at": "2026-12-27T18:02:39+01:00",
+  "language": "de-CH",
+  "publish": true,
+  "items": [
+    {
+      "id": "wirtschaft-us-pharma-standort-schweiz",
+      "section": "Wirtschaft",
+      "lead": true,
+      "headline": "54 US-Pharmafirmen in der Schweiz: Standortvorteile geraten unter Druck",
+      "summary": "Insgesamt 54 Pharma-, Chemie- und Medizintechnikunternehmen aus den USA sind in der Schweiz tätig und erzeugen gemäss einer BAK-Studie im Auftrag der Schweizerisch-Amerikanischen Handelskammer eine jährliche Wertschöpfung von 23 Milliarden Franken, was 2,7 Prozent des Bruttoinlandprodukts entspricht. Neben Vertriebs- und Forschungsstandorten wie jenem von Eli Lilly in Vernier GE betreiben Konzerne wie Bristol Myers Squibb im Kanton Neuenburg oder Biogen in Solothurn auch Produktionsanlagen. Laut Studienleiter Michael Grass schrumpfen die Schweizer Standortvorteile jedoch wegen der OECD-Mindeststeuer, des ungeklärten EU-Marktzugangs sowie der Debatte über staatlich regulierte Medikamentenpreise, die durch US-Referenzpreispläne zusätzlichen Druck erhält. Eine vom Bundesrat eingesetzte Arbeitsgruppe hat Anfang Dezember Vorschläge vorgelegt, um die Attraktivität für die Branche zu sichern, ohne die Krankenkassenprämien weiter steigen zu lassen.",
+      "sources": [
+        {
+          "name": "SRF News: Industriestandort Schweiz – Darum lieben US-Pharmafirmen die Schweiz – noch",
+          "url": "https://www.srf.ch/news/wirtschaft/industriestandort-schweiz-darum-lieben-us-pharmafirmen-die-schweiz-noch",
+          "published_at": "2026-12-27T15:04:10+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-27-evening/wirtschaft-us-pharma-standort-schweiz-1024-r01.jpg",
+        "alt": "KI-generierte flache Illustration mit Laborgefässen, stilisierten Medikamentenkapseln und Alpengipfeln als Symbol für US-Pharmafirmen am Wirtschaftsstandort Schweiz.",
+        "caption": "Symbolbild zur Bedeutung von US-Pharmaunternehmen für den Standort Schweiz",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wirtschaft-schweizer-usa-reisen-tiefstand",
+      "section": "Wirtschaft",
+      "headline": "Schweizer USA-Reisen fallen auf tiefsten Stand seit fast 20 Jahren",
+      "summary": "Die Nachfrage nach Reisen aus der Schweiz in die Vereinigten Staaten bleibt stark rückläufig: Bis Ende 2026 dürften gemäss Daten der US-Behörde International Trade Administration gut 300'000 Schweizer Touristinnen und Touristen in die USA eingereist sein – so wenige wie zuletzt 2007 ausserhalb der Pandemiejahre. Im wichtigen Ferienmonat Juli halbierte sich die Zahl gegenüber dem Rekordjahr 2015 auf knapp 40'000 Einreisende, und auch der Reisekonzern Dertour mit den Marken Kuoni, Hotelplan und Helvetic Tours bestätigt deutlich weniger Buchungen für fast alle US-Ziele ausser Hawaii. Als Hauptursache gelten die inflationsbedingt stark gestiegenen Kosten für Hotels, Nationalparks und Mietwagen. Zusätzlich verweist die US Travel Association auf Unsicherheiten bei den Einreisebestimmungen sowie die Wahrnehmung der US-Politik.",
+      "sources": [
+        {
+          "name": "SRF News: Reisen in die USA – Schweizer Reisende bleiben USA weiter fern",
+          "url": "https://www.srf.ch/news/wirtschaft/reisen-in-die-usa-der-trump-effekt-schweizer-reisende-bleiben-usa-weiter-fern",
+          "published_at": "2026-12-27T08:27:07+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-27-evening/wirtschaft-schweizer-usa-reisen-tiefstand-1024-r01.jpg",
+        "alt": "KI-generierte flache Illustration eines Koffers und eines Flugzeugs über einer abfallenden Flugkurve als Symbol für rückläufige USA-Reisen aus der Schweiz.",
+        "caption": "Symbolbild zum Rückgang der Schweizer Reisen in die USA",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-wengen-wasserknappheit-lauberhorn",
+      "section": "Zürich & Regionen",
+      "headline": "Wasserknappheit im Berner Oberland: Wengen spart vor den Lauberhornrennen",
+      "summary": "Nach einem schneearmen Winter und einem sehr trockenen Sommer führen die Quellen in Wengen BE derzeit rund 60 Prozent weniger Wasser als in normalen Jahren. Die Gemeinde Lauterbrunnen hat Bevölkerung und Hotels mit Flyern zum Wassersparen aufgerufen, weil die Zahl der anwesenden Personen im Dorf über die Festtage von rund 1100 Einwohnenden auf bis zu 10'000 Gäste ansteigt. Auch die Organisatoren der Lauberhornrennen müssen sich einschränken und für die technische Beschneiung mit den vorhandenen Speicherseen auskommen, da die Trinkwasserversorgung der Bevölkerung Vorrang hat. Laut OK-Geschäftsführer Andreas Mühlheim besitzt die Abfahrtspiste oberste Priorität, während am Slalomhang möglicherweise nicht überall optimale Bedingungen erreicht werden können.",
+      "sources": [
+        {
+          "name": "SRF News: Wasserknappheit – Wengen muss vor Lauberhornrennen Wasser sparen",
+          "url": "https://www.srf.ch/news/schweiz/wasserknappheit-wengen-muss-vor-lauberhornrennen-wasser-sparen",
+          "published_at": "2026-12-27T16:52:13+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-27-evening/regionen-wengen-wasserknappheit-lauberhorn-1024-r01.jpg",
+        "alt": "KI-generiertes fotorealistisches Symbolbild eines schneearmen alpinen Tals mit weitgehend ausgetrocknetem Bergbach für die Wasserknappheit in den Alpen.",
+        "caption": "Symbolbild zur winterlichen Wasserknappheit im Alpenraum",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-muttenz-salzsaeure-austritt",
+      "section": "Zürich & Regionen",
+      "headline": "Salzsäure-Austritt auf Chemieareal in Muttenz BL endet ohne Verletzte",
+      "summary": "Auf dem Gelände eines Chemieunternehmens in Muttenz im Kanton Basel-Landschaft ist am Sonntagmorgen kurz nach 07.15 Uhr eine geringe Menge 32-prozentiger Salzsäure ausgetreten. Die rasch aufgebotene Betriebsfeuerwehr konnte die ausgetretene Flüssigkeit binden und den entstandenen Dampf niederschlagen, wie die Polizei Basel-Landschaft mitteilte. Verletzt wurde niemand, und anschliessende Messungen im Umfeld des Areals wiesen keine gefährlichen oder giftigen Substanzen nach. Während des Einsatzes blieb die Rheinfelderstrasse im Bereich Schweizerhalle vorsorglich für den Verkehr gesperrt.",
+      "sources": [
+        {
+          "name": "Kanton Basel-Landschaft (Polizei BL): Stoffaustritt bei Chemie-Unternehmen",
+          "url": "https://www.baselland.ch/politik-und-behorden/direktionen/sicherheitsdirektion/polizei/polizeimeldungen/stoffaustritt-bei-chemie-unternehmen",
+          "published_at": null
+        },
+        {
+          "name": "SWI swissinfo.ch (Keystone-SDA): Salzsäure-Austritt in Muttenz BL endet glimpflich",
+          "url": "https://www.swissinfo.ch/ger/salzs%c3%a4ure-austritt-in-muttenz-bl-endet-glimpflich/92601650",
+          "published_at": "2026-12-27T14:25:00+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-27-evening/regionen-muttenz-salzsaeure-austritt-1024-r01.jpg",
+        "alt": "KI-generierte flache Illustration von stilisierten Industrie-Silos mit niedergeschlagener Dampfwolke und Schutzsymbol für den glimpflichen Chemieeinsatz.",
+        "caption": "Symbolbild zum Chemie-Einsatz auf einem Industrieareal",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-bosco-gurin-teilweise-offen",
+      "section": "Zürich & Regionen",
+      "headline": "Update Bosco Gurin TI: Skigebiet öffnet erste Piste teilweise wieder",
+      "summary": "Nach der vollständigen Schliessung am Stephanstag ist im Tessiner Skigebiet Bosco Gurin am Sonntag wieder eine erste Piste für den Skibetrieb freigegeben worden. Die übrigen Pisten blieben nach Angaben der lokalen Bergbahnen zunächst wegen starken Windes geschlossen. Dieser Umstand stehe nicht mehr im Zusammenhang mit dem Vorfall vom Samstag, als eine betriebsfremde Pistenraupe die frisch präparierten Pisten beeinträchtigt hatte und die Betreiberin die Anlagen aus Sicherheitsgründen abstellte. Wann das gesamte Skigebiet wieder in Betrieb gehen kann, hängt nun von der weiteren Windlage ab.",
+      "sources": [
+        {
+          "name": "SRF News: Vorübergehende Schliessung – Skigebiet in Bosco Gurin wieder teilweise offen",
+          "url": "https://www.srf.ch/news/schweiz/voruebergehende-schliessung-skigebiet-in-bosco-gurin-wieder-teilweise-offen",
+          "published_at": "2026-12-27T12:17:50+01:00"
+        },
+        {
+          "name": "SWI swissinfo.ch (Keystone-SDA): Skigebiet in Bosco Gurin wieder teilweise offen",
+          "url": "https://www.swissinfo.ch/ger/skigebiet-in-bosco-gurin-wieder-teilweise-offen/92601286",
+          "published_at": "2026-12-27T11:58:00+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-27-evening/regionen-bosco-gurin-teilweise-offen-1024-r01.jpg",
+        "alt": "KI-generierte flache Illustration eines verschneiten Berghangs mit einer präparierten Skipiste, einem Sessellift und stilisierten Windlinien.",
+        "caption": "Symbolbild zur teilweisen Wiederöffnung im Skigebiet Bosco Gurin",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-zuerichsee-burgunderblutalgen",
+      "section": "Zürich & Regionen",
+      "headline": "Burgunderblutalgen färben Ufer des Zürichsees blutrot",
+      "summary": "Am Ufer des Zürichsees – unter anderem in Oberrieden ZH – haben sich über die Weihnachtstage auffällige Ansammlungen von Burgunderblutalgen gebildet und das Wasser stellenweise tiefrot verfärbt. Das winterliche Naturphänomen führte dazu, dass einzelne Winterschwimmerinnen und Winterschwimmer auf ihr traditionelles Weihnachtsbad verzichten mussten. Laut dem Kanton Zürich gehören Burgunderblutalgen zu den Blaualgen und können bei Hautkontakt oder Verschlucken Übelkeit sowie allergische Reaktionen auslösen. Besonders Hundehalterinnen und Hundehaltern wird geraten, ihre Tiere von stark betroffenen Uferstellen fernzuhalten.",
+      "sources": [
+        {
+          "name": "20 Minuten: Burgunderblutalgen – Über Nacht färbt sich das Wasser im Zürichsee blutrot",
+          "url": "https://www.20min.ch/story/winterphaenomen-giftige-algen-faerben-ufer-des-zuerichsees-blutrot-103692187",
+          "published_at": "2026-12-27T13:49:00+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-27-evening/regionen-zuerichsee-burgunderblutalgen-1024-r01.jpg",
+        "alt": "KI-generierte flache Illustration eines ruhigen Seeufers mit burgunderroten Algenbändern im Wasser und winterlichem Schilf.",
+        "caption": "Symbolbild zu den Burgunderblutalgen am Ufer des Zürichsees",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "gesellschaft-pomy-vd-jungsteinzeit-dorf",
+      "section": "Gesellschaft",
+      "headline": "Archäologen entdecken 6000 Jahre altes Dorf in Pomy VD",
+      "summary": "Bei archäologischen Ausgrabungen im Vorfeld einer neuen Wohnsiedlung haben Fachleute des Kantons Waadt in Pomy die Überreste eines jungsteinzeitlichen Dorfes aus dem 5. Jahrtausend vor Christus entdeckt. Freigelegt wurden Pfostenlöcher von Wohnbauten, Feuerstellen, Gruben und Gräben sowie Keramikscherben und Steinobjekte. Bereits bei Sondierungen im Jahr 2022 waren auf dem Gelände prähistorische Spuren zum Vorschein gekommen; der Kanton bezeichnet die Fundstelle als bislang einzigartige Gelegenheit, die Lebensweise der damaligen Bevölkerung in der Region zu erforschen. Die Grabungsarbeiten werden demnächst abgeschlossen, bevor die geplante Überbauung startet.",
+      "sources": [
+        {
+          "name": "20 Minuten: Pomy VD – Archäologen entdecken 6000 Jahre altes Dorf im Waadtland",
+          "url": "https://www.20min.ch/story/pomy-vd-archaeologen-entdecken-6000-jahre-altes-dorf-im-waadtland-103692153",
+          "published_at": "2026-12-27T09:53:00+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-27-evening/gesellschaft-pomy-vd-jungsteinzeit-dorf-1024-r01.jpg",
+        "alt": "KI-generierte flache Illustration von archäologischen Erdschichten mit Keramikscherben, Steinwerkzeugen und Grabungslinien.",
+        "caption": "Symbolbild zum jungsteinzeitlichen Siedlungsfund in Pomy VD",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "gesellschaft-hydrokohle-co2-stollen-flums",
+      "section": "Gesellschaft",
+      "headline": "Klimaziel Netto-Null: Schweizer Start-up lagert CO₂ als Hydrokohle im Berg ein",
+      "summary": "Das Zürcher Start-up Recoal erprobt im Versuchsstollen Hagerbach bei Flums SG ein Verfahren, um pflanzlich gebundenes Kohlenstoffdioxid dauerhaft im Untergrund zu speichern. Dafür werden Gärreste einer Biogasanlage im Baselbiet unter hohem Druck und grosser Hitze zu stabiler Hydrokohle verarbeitet, in hermetisch verschlossene Bigbags mit Aluminiumschutz verpackt und in Stollenkavernen eingelagert. Der vom Bund als Forschungsinfrastruktur von nationaler Bedeutung anerkannte Versuchsstollen beherbergt seit rund einem Monat die ersten Säcke des Projekts. Wissenschaftlich begleitet wird der Versuch von der Fachhochschule OST, die mit Druck-, Temperatur- und Wasser-Stresstests untersucht, wie stabil die Hydrokohle langfristig bleibt.",
+      "sources": [
+        {
+          "name": "SRF News: Klimaziel Netto-Null 2050 – Mit Hydrokohle CO₂ im Berg einlagern",
+          "url": "https://www.srf.ch/news/schweiz/klimaziel-netto-null-2050-mit-hydrokohle-co2-im-berg-einlagern-so-koennte-es-gehen",
+          "published_at": "2026-12-27T14:03:38+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-27-evening/gesellschaft-hydrokohle-co2-stollen-flums-1024-r01.jpg",
+        "alt": "KI-generierte flache Illustration eines Bergquerschnitts mit unterirdischem Forschungsstollen und weissen Lagersäcken als Symbol für die CO₂-Speicherung.",
+        "caption": "Symbolbild zur unterirdischen Einlagerung von Hydrokohle",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "verkehr-gotthard-stau-ferienverkehr",
+      "section": "Verkehr & Wetter",
+      "headline": "Zehn Kilometer Stau vor dem Gotthard-Nordportal im Ferienreiseverkehr",
+      "summary": "Der Ferienreiseverkehr nach Weihnachten hat am Sonntag auf der Autobahn A2 vor dem Gotthard-Strassentunnel in Richtung Süden zu erheblichen Wartezeiten geführt. Kurz nach dem Mittag stauten sich die Fahrzeuge zwischen Erstfeld und Göschenen im Kanton Uri auf einer Länge von zehn Kilometern. Reisende benötigten laut Angaben des Touring-Clubs Schweiz (TCS) für diesen Abschnitt bis zu eine Stunde und 40 Minuten mehr Zeit als bei normaler Verkehrslage. Als Ausweichroute in Richtung Tessin empfahl der TCS die Autobahn A13 über den San Bernardino.",
+      "sources": [
+        {
+          "name": "SWI swissinfo.ch (Keystone-SDA): Zehn Kilometer Stau vor dem Gotthard-Strassentunnel",
+          "url": "https://www.swissinfo.ch/ger/zehn-kilometer-stau-vor-dem-gotthard-strassentunnel/92601415",
+          "published_at": "2026-12-27T12:38:00+01:00"
+        },
+        {
+          "name": "Blick: Alle wollen in den Süden – 10 Kilometer Stau vor Gotthard",
+          "url": "https://www.blick.ch/schweiz/zentralschweiz/uri/alle-wollen-in-den-sueden-10-kilometer-stau-vor-gotthard/g97pesq",
+          "published_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-27-evening/verkehr-gotthard-stau-ferienverkehr-1024-r01.jpg",
+        "alt": "KI-generierte flache Illustration einer gewundenen Autobahn mit stehender Fahrzeugkolonne vor einem stilisierten Alpentunnel.",
+        "caption": "Symbolbild zum Ferienreiseverkehr vor dem Gotthard-Strassentunnel",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wetter-lawinengefahr-stufe-3-alpen",
+      "section": "Verkehr & Wetter",
+      "headline": "Erhebliche Lawinengefahr in Teilen der Schweizer Alpen bleibt auch am Montag",
+      "summary": "In Teilen der Schweizer Alpen – insbesondere in Gebieten Graubündens und der südlichen Zentralalpen – gilt derzeit die Lawinengefahrenstufe 3 von 5 (erheblich). Nach Schneefällen von 20 bis 40 Zentimetern über Weihnachten bleibt die Schneedecke besonders oberhalb von 2400 Metern störanfällig, sodass bereits einzelne Wintersportlerinnen und Wintersportler abseits gesicherter Pisten grosse Lawinen auslösen können. Auch für Montag schätzt das WSL-Institut für Schnee- und Lawinenforschung SLF die Lage weiterhin als heikel ein. Fachleute raten Tourengängerinnen und Freeridern zu grosser Zurückhaltung im freien Gelände und zum Meiden von Bereichen unterhalb von Gleitschneerissen.",
+      "sources": [
+        {
+          "name": "Blick: Lawinengefahr in Schweizer Alpen – Stufe 3 in Graubünden",
+          "url": "https://www.blick.ch/schweiz/lawinengefahr-in-schweizer-alpen-stufe-3-in-graubuenden/f99be5k",
+          "published_at": "2026-12-27T16:31:00+01:00",
+          "updated_at": "2026-12-27T16:48:00+01:00"
+        },
+        {
+          "name": "Watson: An diesen Orten in der Schweiz herrscht erhebliche Lawinengefahr",
+          "url": "https://www.watson.ch/schweiz/winter/177424350-an-diesen-orten-in-der-schweiz-herrscht-erhebliche-lawinengefahr",
+          "published_at": "2026-12-27T17:11:00+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-27-evening/wetter-lawinengefahr-stufe-3-alpen-1024-r01.jpg",
+        "alt": "KI-generiertes fotorealistisches Symbolbild eines steilen verschneiten Berggrats mit Schneeverwehungen unter Winterwolken für die Lawinengefahr in den Alpen.",
+        "caption": "Symbolbild zur erheblichen Lawinengefahr in den Schweizer Alpen",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-spengler-cup-tampere-mannheim",
+      "section": "Sport",
+      "headline": "Spengler Cup: Ilves Tampere schlägt Adler Mannheim 4:1 – Gruppenduell gegen SCL Tigers",
+      "summary": "Bei seiner ersten Teilnahme am Spengler Cup in Davos seit 1972 hat der finnische Klub Ilves Tampere sein Auftaktspiel gegen Adler Mannheim mit 4:1 gewonnen. Die Entscheidung in der Gruppe Torriani fiel im Schlussdrittel, in dem die Finnen drei Treffer erzielten – eingeleitet durch das 2:1 von Luke Henman in der 45. Minute nach einem Bandenabpraller. Durch den Erfolg kommt es am Montag zum direkten Duell zwischen Ilves Tampere und den SCL Tigers um den Gruppensieg, nachdem die Emmentaler am Stephanstag ebenfalls gegen Mannheim gewonnen hatten. Am Sonntagabend greift in der Gruppe Cattini zudem Gastgeber HC Davos gegen die US Collegiate Selects ins Turnier ein.",
+      "sources": [
+        {
+          "name": "SRF Sport: Spengler Cup – Rückkehr nach Mass: Tampere schlägt Mannheim",
+          "url": "https://www.srf.ch/sport/eishockey/spengler-cup/spengler-cup-gruppe-torriani-rueckkehr-nach-mass-tampere-schlaegt-mannheim",
+          "published_at": "2026-12-27T17:43:00+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-27-evening/sport-spengler-cup-tampere-mannheim-1024-r01.jpg",
+        "alt": "KI-generierte flache Illustration mit gekreuzten Eishockeystöcken, einem Puck auf hellem Eis und stilisierten Stadionbögen für den Spengler Cup.",
+        "caption": "Symbolbild zum Spengler Cup in Davos",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-ski-lauberhorn-zusatzrennen",
+      "section": "Sport",
+      "headline": "Ski alpin: Zusätzliches Speedrennen am Lauberhorn steht zur Debatte",
+      "summary": "Nach wetterbedingten Absagen von bislang zwei Abfahrten und einem Super-G im Männer-Weltcup wird über ein zusätzliches Speedrennen beim Lauberhorn-Wochenende in Wengen vom 15. bis 17. Januar diskutiert. Zuletzt hatte Wengen Anfang 2024 drei Speedrennen ausgetragen, woraufhin der Ski-Weltverband FIS nach schweren Stürzen – darunter jenem von Aleksander Kilde – ein derartiges Programm zum Schutz der Athleten eigentlich ausschloss. Laut SRF könnte sich das lokale Organisationskomitee dennoch vorstellen, als Nachholort einzuspringen, knüpft dies jedoch an eine schriftliche Absichtserklärung der Fahrer. Mehrere Athleten, darunter der Schweizer Abfahrer Franjo von Allmen, zeigten sich offen für ein Zusatzrennen; ein definitiver Entscheid steht noch aus.",
+      "sources": [
+        {
+          "name": "SRF Sport: Zusätzliches Speedrennen am Lauberhorn steht zur Debatte",
+          "url": "https://www.srf.ch/sport/ski-alpin/weltcup-maenner/athleten-setzen-sich-dafuer-ein-zusaetzliches-speedrennen-am-lauberhorn-steht-zur-debatte",
+          "published_at": "2026-12-27T14:01:46+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-27-evening/sport-ski-lauberhorn-zusatzrennen-1024-r01.jpg",
+        "alt": "KI-generierte flache Illustration von roten und blauen Skirenntoren auf einem steilen Schneehang mit stilisierten Skispuren und einer Stoppuhr.",
+        "caption": "Symbolbild zur Debatte über ein zusätzliches Speedrennen am Lauberhorn",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    }
+  ],
+  "handoff": {
+    "edition_id": "2026-12-27-evening",
+    "revision": 1,
+    "research_completed_at": "2026-12-27T18:00:31+01:00",
+    "ready_at": "2026-12-27T18:02:39+01:00",
+    "content_hash": "sha256:8b2abd62deae49cfd37c035e599a74022b4bd0398ac11288ed5128d46bf23900",
+    "image_rights": {
+      "wirtschaft-us-pharma-standort-schweiz": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-schweizer-usa-reisen-tiefstand": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-wengen-wasserknappheit-lauberhorn": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-muttenz-salzsaeure-austritt": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-bosco-gurin-teilweise-offen": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-zuerichsee-burgunderblutalgen": {
+        "rights": "ai_generated_own"
+      },
+      "gesellschaft-pomy-vd-jungsteinzeit-dorf": {
+        "rights": "ai_generated_own"
+      },
+      "gesellschaft-hydrokohle-co2-stollen-flums": {
+        "rights": "ai_generated_own"
+      },
+      "verkehr-gotthard-stau-ferienverkehr": {
+        "rights": "ai_generated_own"
+      },
+      "wetter-lawinengefahr-stufe-3-alpen": {
+        "rights": "ai_generated_own"
+      },
+      "sport-spengler-cup-tampere-mannheim": {
+        "rights": "ai_generated_own"
+      },
+      "sport-ski-lauberhorn-zusatzrennen": {
+        "rights": "ai_generated_own"
+      }
+    },
+    "media": {
+      "wirtschaft-us-pharma-standort-schweiz": {
+        "path": "media/wirtschaft-us-pharma-standort-schweiz-1024-r01.jpg",
+        "sha256": "d5dc86871dea30d38024d2ea181ec301733d19333625ef3aca351d8892b4ff35",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-27T18:00:48+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-schweizer-usa-reisen-tiefstand": {
+        "path": "media/wirtschaft-schweizer-usa-reisen-tiefstand-1024-r01.jpg",
+        "sha256": "0638055a8543e2ad54c1ff8c872dc21c62f84087e55982b62020a5e7075297c2",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-27T18:00:44+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-wengen-wasserknappheit-lauberhorn": {
+        "path": "media/regionen-wengen-wasserknappheit-lauberhorn-1024-r01.jpg",
+        "sha256": "7383b0355f8477c9c6f2bb45a2d50dcbc3a96fb65fef0e3d01f716a41b52cef3",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-27T18:00:43+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-muttenz-salzsaeure-austritt": {
+        "path": "media/regionen-muttenz-salzsaeure-austritt-1024-r01.jpg",
+        "sha256": "a421779aa000ec0d14413ce9edfc76b0d575fa7f8b8bcc2c66a8c8bf26b2a021",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-27T18:00:45+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-bosco-gurin-teilweise-offen": {
+        "path": "media/regionen-bosco-gurin-teilweise-offen-1024-r01.jpg",
+        "sha256": "48769e0fd3d9ecf8a8a586b8dab5ba454fe25586ae4c64a6702abd8ba987839a",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-27T18:00:44+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-zuerichsee-burgunderblutalgen": {
+        "path": "media/regionen-zuerichsee-burgunderblutalgen-1024-r01.jpg",
+        "sha256": "99ec8bd9856e73433de094974d561e26c9fe4d837e9ce41c971ca3231d5416ff",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-27T18:00:44+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "gesellschaft-pomy-vd-jungsteinzeit-dorf": {
+        "path": "media/gesellschaft-pomy-vd-jungsteinzeit-dorf-1024-r01.jpg",
+        "sha256": "c8421c02c65b7d92c15f616b36c186af5953c086e26f03ffa3f99679c114af93",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-27T18:01:15+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "gesellschaft-hydrokohle-co2-stollen-flums": {
+        "path": "media/gesellschaft-hydrokohle-co2-stollen-flums-1024-r01.jpg",
+        "sha256": "94f50aec8f90f4399bdbbd7e9c7d8c3ad3c694cd300a28ef8408a8cd5ffdb5e1",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-27T18:01:14+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "verkehr-gotthard-stau-ferienverkehr": {
+        "path": "media/verkehr-gotthard-stau-ferienverkehr-1024-r01.jpg",
+        "sha256": "5f6f51fa4994ed64068633bcfc5e9b1de94fa73d13b6297b60061a7d73788fe4",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-27T18:01:13+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wetter-lawinengefahr-stufe-3-alpen": {
+        "path": "media/wetter-lawinengefahr-stufe-3-alpen-1024-r01.jpg",
+        "sha256": "012b48a10aac051fd5ed2e6e474021c9865a8d20f808e17f4861289f98745808",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-27T18:01:08+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-spengler-cup-tampere-mannheim": {
+        "path": "media/sport-spengler-cup-tampere-mannheim-1024-r01.jpg",
+        "sha256": "9a681cd0b7531bc68fb11480fb729d31584df43bdb95fa1588bbd18ceda0818b",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-27T18:01:14+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-ski-lauberhorn-zusatzrennen": {
+        "path": "media/sport-ski-lauberhorn-zusatzrennen-1024-r01.jpg",
+        "sha256": "5bed7e1516ab09299e28cc27c3f63cf881221e769fc092f7d71f98e205931abc",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-27T18:01:14+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      }
+    }
+  }
+}
