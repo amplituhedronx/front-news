@@ -1,0 +1,486 @@
+{
+  "schema_version": "1.0",
+  "edition": "morning",
+  "published_at": "2026-12-27T06:59:23+01:00",
+  "language": "de-CH",
+  "publish": true,
+  "items": [
+    {
+      "id": "politik-osze-vorsitz-einigung-georgien-schweiz",
+      "section": "Politik",
+      "lead": true,
+      "headline": "OSZE-Vorsitz 2027 bis 2030: Einigung auf Schweizer Kompromissvorschlag",
+      "summary": "Der Ständige Rat der Organisation für Sicherheit und Zusammenarbeit in Europa (OSZE) empfiehlt den Aussenministerinnen und Aussenministern der 57 Teilnehmerstaaten, Norwegen (2027), Aserbaidschan (2028), Österreich (2029) und Armenien (2030) als künftige Vorsitzländer zu bestätigen. Der amtierende OSZE-Vorsitzende, Bundesrat Ignazio Cassis, teilte den Durchbruch am Samstagabend auf X mit und sprach von einem grossen Schritt. Zuvor hatte Georgien seinen Widerstand gegen die von der Schweiz ausgearbeitete Kompromisslösung aufgegeben, wobei gleichzeitig eine Arbeitsgruppe für ein künftiges alphabetisches Rotationsprinzip vereinbart wurde. Der Beschlussentwurf durchläuft nun ein fünftägiges Stillhalteverfahren und gilt ohne schriftlichen Einspruch eines Teilnehmerstaats als angenommen.",
+      "sources": [
+        {
+          "name": "SRF News: Einigung auf OSZE-Vorsitz-Lösung – Georgien gibt Widerstand auf",
+          "url": "https://www.srf.ch/news/international/nach-langem-ringen-einigung-auf-osze-vorsitz-loesung-georgien-gibt-widerstand-auf",
+          "published_at": "2026-12-26T22:19:37+01:00"
+        },
+        {
+          "name": "SWI swissinfo.ch (Keystone-SDA): Einigung auf OSZE-Vorsitz-Lösung – Georgien gibt Widerstand auf",
+          "url": "https://www.swissinfo.ch/ger/einigung-auf-osze-vorsitz-l%C3%B6sung-georgien-gibt-widerstand-auf/92600000",
+          "published_at": "2026-12-26T22:15:00+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-27-morning/politik-osze-vorsitz-einigung-georgien-schweiz-1024-r01.jpg",
+        "alt": "KI-generierte flache Illustration eines runden diplomatischen Konferenztischs mit stilisierten Lorbeerzweigen als Symbol für die OSZE-Einigung.",
+        "caption": "Symbolbild zur Einigung auf den künftigen OSZE-Vorsitz",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "politik-ju52-absturz-bundesanwaltschaft-verfahren-eingestellt",
+      "section": "Politik",
+      "headline": "Ju-52-Absturz von 2018: Bundesanwaltschaft stellt Strafverfahren ein",
+      "summary": "Die Bundesanwaltschaft hat das jahrelange Strafverfahren zum Absturz der historischen Ju-52 bei Flims GR am 4. August 2018 eingestellt. Wie «SonntagsBlick» und Keystone-SDA berichten, ermittelte die Behörde gegen unbekannt wegen fahrlässiger Tötung und fahrlässiger Störung des öffentlichen Verkehrs und verfügte die Einstellung bereits am 20. Mai 2026. Bei dem Unglück unweit des Martinslochs waren alle 20 Menschen an Bord – 17 Passagiere, eine Flugbegleiterin und zwei Piloten – ums Leben gekommen. Die Einstellungsverfügung ist noch nicht rechtskräftig, weil eine Verfahrenspartei beim Bundesstrafgericht Beschwerde eingereicht hat.",
+      "sources": [
+        {
+          "name": "Blick / SonntagsBlick: Tante-Ju-Absturz 2018 – 20 Tote und niemand muss vor Gericht",
+          "url": "https://www.blick.ch/schweiz/tante-ju-absturz-2018-20-tote-und-niemand-muss-vor-gericht/bxp0fh4",
+          "published_at": null
+        },
+        {
+          "name": "Watson (Keystone-SDA): Sonntagsnews – Bundesanwaltschaft stellt Verfahren zu Ju-52-Absturz ein",
+          "url": "https://www.watson.ch/schweiz/gesellschaft-politik/206084775-sonntagsnews-ju-52-verfahren-eingestellt-studie-warnt-vor-neuen-akw",
+          "published_at": "2026-12-27T05:33:00+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-27-morning/politik-ju52-absturz-bundesanwaltschaft-verfahren-eingestellt-1024-r01.jpg",
+        "alt": "KI-generierte flache Illustration eines geschlossenen Aktendossiers und einer Justizwaage vor stilisierten Bündner Bergsilhouetten.",
+        "caption": "Symbolbild zur Einstellung des Strafverfahrens zum Ju-52-Absturz",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "politik-akw-neubau-deloitte-studie-nicht-bankfaehig",
+      "section": "Politik",
+      "headline": "Studie des Bundes zu neuen AKW: Deloitte stuft Neubauten als «nicht bankfähig» ein",
+      "summary": "Eine vom Bundesamt für Energie (BFE) in Auftrag gegebene Analyse des Beratungsunternehmens Deloitte warnt vor erheblichen finanziellen Risiken beim Bau neuer Atomkraftwerke in der Schweiz. Laut «SonntagsBlick» und Keystone-SDA gelten neue AKW auf dem Kapitalmarkt als «nicht bankfähig», weil Baukosten, Bauzeiten und die Finanzierung der Bauphase zu unsicher seien und Projekte nur mit umfangreichen staatlichen Subventionen und Garantien realisierbar wären. Weder Deloitte noch das zuständige UVEK können dem Bericht zufolge beziffern, wie viel ein neues Atomkraftwerk in der Schweiz genau kosten würde. Der Bericht erscheint vor der Volksabstimmung vom 28. Februar 2027 über das AKW-Neubauverbot, bei der Befürworter auf Technologieoffenheit verweisen und Gegner einen Fokus auf Sonne, Wind und Wasser fordern.",
+      "sources": [
+        {
+          "name": "Blick / SonntagsBlick: Deloitte-Bericht – AKW-Neubauten sind «nicht bankfähig»",
+          "url": "https://www.blick.ch/politik/deloitte-bericht-akw-neubauten-sind-nicht-bankfaehig/sy65418",
+          "published_at": null
+        },
+        {
+          "name": "Watson (Keystone-SDA): Sonntagsnews – Studie des Bundes warnt vor finanziellen Risiken neuer AKW",
+          "url": "https://www.watson.ch/schweiz/gesellschaft-politik/206084775-sonntagsnews-ju-52-verfahren-eingestellt-studie-warnt-vor-neuen-akw",
+          "published_at": "2026-12-27T05:33:00+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-27-morning/politik-akw-neubau-deloitte-studie-nicht-bankfaehig-1024-r01.jpg",
+        "alt": "KI-generierte flache Illustration stilisierter Kühlturm-Silhouetten neben abstrakten Kostenbalken und einem Finanzdokument.",
+        "caption": "Symbolbild zur Finanzierungsstudie für neue Atomkraftwerke",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "politik-chinesische-elektroautos-datenabfluss-bund-kontrolle",
+      "section": "Politik",
+      "headline": "Chinesische Elektroautos: Bund kontrolliert möglichen Datenabfluss nicht",
+      "summary": "Die Schweizer Behörden prüfen derzeit nicht, ob Elektroautos chinesischer Hersteller unerlaubt Daten nach China übertragen, wie die «SonntagsZeitung» und Keystone-SDA berichten. Das Bundesamt für Cybersicherheit (BACS) erklärte, umfassende technische Tests seien sehr aufwendig, und forderte mehr Testkapazitäten sowie klarere Vorgaben für Fahrzeughersteller. Das Bundesamt für Strassen (ASTRA) verwies auf ein Abkommen mit der EU, wonach Autos mit einer EU-Typengenehmigung auch in der Schweiz zugelassen werden, schloss einen Datenzugriff durch Hersteller jedoch nicht aus. Das Bundesamt für Verkehr (BAV) hält einen Schweizer Sonderweg mit strengeren Sicherheitsauflagen laut dem Bericht nicht für zielführend.",
+      "sources": [
+        {
+          "name": "Watson (Keystone-SDA): Sonntagsnews – Bund kontrolliert Datenabfluss chinesischer Elektroautos nicht",
+          "url": "https://www.watson.ch/schweiz/gesellschaft-politik/206084775-sonntagsnews-ju-52-verfahren-eingestellt-studie-warnt-vor-neuen-akw",
+          "published_at": "2026-12-27T05:33:00+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-27-morning/politik-chinesische-elektroautos-datenabfluss-bund-kontrolle-1024-r01.jpg",
+        "alt": "KI-generiertes fotorealistisches Symbolbild eines neutralen schwarzen Ladesteckers an der Ladebuchse eines silbernen Elektroautos ohne Markenlogos.",
+        "caption": "Symbolbild zur Datensicherheit bei vernetzten Elektroautos",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "politik-fdp-westschweiz-kritik-parteispitze-eu-volksmehr",
+      "section": "Politik",
+      "headline": "Streit um EU-Vertragspaket: Westschweizer FDP-Sektionen kritisieren Parteispitze",
+      "summary": "Die FDP-Kantonalparteien Waadt, Neuenburg, Genf, Freiburg und Jura haben in einem gemeinsamen Schreiben die nationale Parteileitung kritisiert. Auslöser ist laut «SonntagsZeitung», «Le Matin Dimanche» und 20 Minuten die Abstimmung von Mitte Dezember über die Frage des Volks- oder Ständemehrs beim EU-Vertragspaket, bei der acht von zehn Mitgliedern der Parteileitung für das doppelte Mehr stimmten und sich damit gegen die Haltung der FDP-Delegierten stellten. Die fünf Westschweizer Sektionen fordern die Führung auf, den Entscheid der Delegierten zu respektieren. Co-Präsidentin Susanne Vincenz-Stauffacher entgegnete, man habe in der Partei das Recht, nicht immer in allem einig zu sein; im Januar ist eine Sitzung zum Thema angesetzt.",
+      "sources": [
+        {
+          "name": "20 Minuten: Streit um Bilaterale III – Dicke Luft zwischen FDP-Spitze und Westschweizer Sektionen",
+          "url": "https://www.20min.ch/story/streit-um-bilaterale-iii-dicke-luft-zwischen-fdp-spitze-und-westschweizer-sektionen-103692019",
+          "published_at": null
+        },
+        {
+          "name": "Watson (Keystone-SDA): Sonntagsnews – Westschweizer FDP-Sektionen kritisieren Parteispitze",
+          "url": "https://www.watson.ch/schweiz/gesellschaft-politik/206084775-sonntagsnews-ju-52-verfahren-eingestellt-studie-warnt-vor-neuen-akw",
+          "published_at": "2026-12-27T05:33:00+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-27-morning/politik-fdp-westschweiz-kritik-parteispitze-eu-volksmehr-1024-r01.jpg",
+        "alt": "KI-generierte flache Illustration zweier gegenüberstehender Urnen und geometrischer Sprechblasen als Symbol für eine parteiinterne Debatte.",
+        "caption": "Symbolbild zur parteiinternen Debatte über das EU-Vertragspaket",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wirtschaft-rieter-schliessung-werk-heinsberg-spuhler",
+      "section": "Wirtschaft",
+      "headline": "Sanierung bei Rieter: Peter Spuhler kündigt Schliessung von Werk in Deutschland an",
+      "summary": "Der Winterthurer Textilmaschinenhersteller Rieter schliesst im Rahmen seines am Dienstag angekündigten Sanierungsprogramms offenbar sein Werk im deutschen Heinsberg. Das erklärte Grossaktionär und Verwaltungsratsmitglied Peter Spuhler in einem Interview mit der «NZZ am Sonntag», wie Keystone-SDA und swissinfo.ch berichten. Der Standort Schweiz soll laut Spuhler jedoch erhalten bleiben: Forschung und Entwicklung blieben in Winterthur, und wichtige Komponenten würden weiterhin in der Schweiz gefertigt. Spuhler verwies auf eine seit vier Jahren anhaltende weltweite Bestellflaute bei Textilmaschinen, zeigte sich aber zuversichtlich, dass sich der Markt wieder erholen werde.",
+      "sources": [
+        {
+          "name": "SWI swissinfo.ch (Keystone-SDA): Spuhler kündigt Schliessung von Rieter-Werk in Deutschland an",
+          "url": "https://www.swissinfo.ch/ger/spuhler-k%C3%BCndigt-schliessung-von-rieter-werk-in-deutschland-an/92600314",
+          "published_at": "2026-12-27T03:03:00+01:00"
+        },
+        {
+          "name": "NZZ am Sonntag (Paywall): Peter Spuhler im Interview über China-Konkurrenz und Rieter",
+          "url": "https://www.nzz.ch/wirtschaft/stadler-patron-peter-spuhler-fordert-abwehrmassnahmen-es-ist-eine-sauerei-wie-chinesische-unternehmen-mit-subventionierten-preisen-in-europa-einbrechen-ld.10077296",
+          "published_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-27-morning/wirtschaft-rieter-schliessung-werk-heinsberg-spuhler-1024-r01.jpg",
+        "alt": "KI-generierte flache Illustration stilisierter Fabrikdächer mit geometrischen Spindeln und Zahnrädern vor einem Konstruktionsraster.",
+        "caption": "Symbolbild zur Restrukturierung beim Textilmaschinenhersteller Rieter",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-wallis-crans-montana-aufarbeitung-brandkatastrophe",
+      "section": "Zürich & Regionen",
+      "headline": "Ein Jahr nach Crans-Montana: Debatte über Aufarbeitung im Wallis",
+      "summary": "Fast ein Jahr nach der Brandkatastrophe von Crans-Montana VS diskutiert die Walliser Politik kontrovers über die Lehren aus dem Unglück. Die Grossrätin Marie-Claude Schöpfer-Pfaffen (Neo) beanstandete in der «NZZ am Sonntag» systematische Probleme sowie mangelnde Fehlerkultur und Selbstreflexion im Kanton. Der Visper Gemeindepräsident und Vizepräsident des Verbands Walliser Gemeinden, Niklaus Furger (Mitte), wies pauschale Vorwürfe gegen das Wallis zurück und sagte, es gebe dort nicht mehr Vetternwirtschaft als anderswo. Gleichzeitig berichteten «Le Matin Dimanche» und die «SonntagsZeitung» über eine 18-jährige Genferin, die nach über hundert Operationen weiterhin auf der Intensivstation des Universitätsspitals Lausanne um ihr Leben kämpft.",
+      "sources": [
+        {
+          "name": "NZZ (Paywall): Was hat das Wallis aus der Brandkatastrophe von Crans-Montana gelernt?",
+          "url": "https://www.nzz.ch/schweiz/hat-das-wallis-aus-crans-montana-gelernt-ld.10099649",
+          "published_at": "2026-12-27T05:30:00+01:00"
+        },
+        {
+          "name": "Watson (Keystone-SDA): Sonntagsnews – Aufarbeitung der Brandkatastrophe von Crans-Montana",
+          "url": "https://www.watson.ch/schweiz/gesellschaft-politik/206084775-sonntagsnews-ju-52-verfahren-eingestellt-studie-warnt-vor-neuen-akw",
+          "published_at": "2026-12-27T05:33:00+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-27-morning/regionen-wallis-crans-montana-aufarbeitung-brandkatastrophe-1024-r01.jpg",
+        "alt": "KI-generierte flache Illustration ruhiger Walliser Berggipfel mit einem schlichten Rundbogen und einer stillen Kerzensilhouette.",
+        "caption": "Symbolbild zur Aufarbeitung der Brandkatastrophe im Wallis",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "gesellschaft-sonntagsblick-letzte-ausgabe-nach-58-jahren",
+      "section": "Gesellschaft",
+      "headline": "Medienwandel: «SonntagsBlick» erscheint nach fast 58 Jahren zum letzten Mal",
+      "summary": "An diesem Sonntag erscheint die letzte Ausgabe des «SonntagsBlicks», nachdem die erste Nummer im März 1969 herausgegeben worden war. Das Blatt aus dem Medienhaus Ringier prägte über Jahrzehnte den Schweizer Boulevard- und Enthüllungsjournalismus, unter anderem 2006 mit der Publikation eines von der Schweizer Armee abgefangenen Fax zur CIA-Geheimgefängnis-Affäre. Ringier hatte die Einstellung der Sonntagszeitung bereits im September im Zuge einer publizistischen Neuausrichtung angekündigt. Ab dem 9. Januar 2027 ersetzt der «Blick fürs Wochenende» den bisherigen Titel und erscheint künftig jeweils am Samstag.",
+      "sources": [
+        {
+          "name": "Watson (Keystone-SDA): Sonntagsnews – Nach fast 58 Jahren erscheint der «SonntagsBlick» zum letzten Mal",
+          "url": "https://www.watson.ch/schweiz/gesellschaft-politik/206084775-sonntagsnews-ju-52-verfahren-eingestellt-studie-warnt-vor-neuen-akw",
+          "published_at": "2026-12-27T05:33:00+01:00"
+        },
+        {
+          "name": "Blick: Roger Benoit im Generationen-Interview zum letzten SonntagsBlick",
+          "url": "https://www.blick.ch/sport/roger-benoit-im-generationen-interview-zum-letzten-sonntagsblick/vwcypem",
+          "published_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-27-morning/gesellschaft-sonntagsblick-letzte-ausgabe-nach-58-jahren-1024-r01.jpg",
+        "alt": "KI-generierte flache Illustration einer gefalteten gedruckten Sonntagszeitung neben einem minimalistischen Tablet auf einem Holztisch.",
+        "caption": "Symbolbild zum Abschied vom gedruckten «SonntagsBlick»",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "gesellschaft-keller-messahli-freispruch-berufung-obergericht",
+      "section": "Gesellschaft",
+      "headline": "Berufung gegen Freispruch: Fall Saïda Keller-Messahli geht ans Zürcher Obergericht",
+      "summary": "Zwei muslimische Verbände haben Berufung gegen den Freispruch der Islamkritikerin Saïda Keller-Messahli eingelegt, sodass der Fall nun vor das Zürcher Obergericht gelangt. Die Union Vaudoise des Associations Musulmanes (UVAM) und die Vereinigung islamischer Organisationen Zürich (VIOZ) werfen ihr vor, sie ungerechtfertigt in die Nähe islamistischer Organisationen gerückt zu haben. Das Bezirksgericht Zürich hatte Keller-Messahli im November vom Vorwurf der Verleumdung freigesprochen, ihre Aussagen laut «SonntagsBlick» jedoch inhaltlich nicht im Detail geprüft. VIOZ-Präsident Muris Begovic fordert nun eine solche Prüfung, während Keller-Messahli erklärte, es lägen genügend Belege für Verbindungen zur Muslimbruderschaft vor.",
+      "sources": [
+        {
+          "name": "Blick / SonntagsBlick: Islamkritikerin Saïda Keller-Messahli muss vor Obergericht",
+          "url": "https://www.blick.ch/schweiz/islamkritikerin-saida-keller-messahli-muss-vor-obergericht/kkrtxmg",
+          "published_at": null
+        },
+        {
+          "name": "Watson (Keystone-SDA): Sonntagsnews – Muslimische Verbände ziehen Freispruch von Keller-Messahli weiter",
+          "url": "https://www.watson.ch/schweiz/gesellschaft-politik/206084775-sonntagsnews-ju-52-verfahren-eingestellt-studie-warnt-vor-neuen-akw",
+          "published_at": "2026-12-27T05:33:00+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-27-morning/gesellschaft-keller-messahli-freispruch-berufung-obergericht-1024-r01.jpg",
+        "alt": "KI-generierte flache Illustration einer stilisierten Gerichts-Säulenfassade mit aufsteigenden Stufen und einer Justizwaage.",
+        "caption": "Symbolbild zum Berufungsverfahren vor dem Zürcher Obergericht",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-u20-eishockey-wm-schweiz-kanada-niederlage",
+      "section": "Sport",
+      "headline": "U20-Eishockey-WM: Schweiz verliert Auftaktspiel gegen Kanada 3:7",
+      "summary": "Die Schweizer U20-Eishockey-Nationalmannschaft hat ihr erstes Gruppenspiel an der Weltmeisterschaft in Edmonton gegen Gastgeber Kanada mit 3:7 verloren. Nach einem 0:3-Rückstand im ersten Drittel kämpfte sich das Team von Trainer Luca Cereda zu Beginn des Mitteldrittels auf 2:3 heran, ehe Kanada zur Spielmitte innert zwei Minuten zweimal traf und die Partie mit 39:23 Torschüssen bestimmte. Für die Schweiz erzielten Anton Besanidis, Jonah Neuenschwander und Maxime Sauthier die Treffer; es war die 26. Niederlage im 26. WM-Duell gegen Kanada. In den weiteren Gruppenspielen trifft die Schweizer Auswahl auf Norwegen und Tschechien.",
+      "sources": [
+        {
+          "name": "Blick: U20-Eishockey – Schweiz verliert 3:7 gegen Kanada",
+          "url": "https://www.blick.ch/sport/u20-eishockey-schweiz-verliert-37-gegen-kanada/76lt5bj",
+          "published_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-27-morning/sport-u20-eishockey-wm-schweiz-kanada-niederlage-1024-r01.jpg",
+        "alt": "KI-generiertes fotorealistisches Symbolbild eines schwarzen Eishockeypucks neben einer umwickelten Schlägerkelle auf aufgerautem Halleneis.",
+        "caption": "Symbolbild zum Auftaktspiel der Schweizer U20-Auswahl in Kanada",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-handball-cup-final-four-kadetten-staefa",
+      "section": "Sport",
+      "headline": "Handball-Cup Final Four: Kadetten Schaffhausen treffen im Final auf Aussenseiter Stäfa",
+      "summary": "Titelverteidiger Kadetten Schaffhausen steht erneut im Final des Schweizer Handball-Cups und trifft am Sonntag in Kriens LU überraschend auf NLA-Tabellenletzten Handball Stäfa. Die Schaffhauser gewannen ihren Halbfinal am Samstagabend gegen St. Otmar St. Gallen deutlich mit 34:23, wobei Odinn Rikhardsson alle seine zwölf Würfe verwandelte. Im zweiten Halbfinal lag Stäfa gegen den Kantonsrivalen GC zur Pause mit 16:21 zurück, drehte aber die Partie in der zweiten Halbzeit zu einem 38:35-Sieg. Damit kommt es am Sonntag zum Endspiel zwischen dem Rekordsieger aus Schaffhausen und dem Cupfinal-Debütanten vom Zürichsee.",
+      "sources": [
+        {
+          "name": "SRF Sport: Final Four in Kriens – Kadetten Schaffhausen im Cupfinal – Stäfa überrascht",
+          "url": "https://www.srf.ch/sport/mehr-sport/handball/final-four-in-kriens-kadetten-schaffhausen-im-cupfinal-staefa-ueberrascht",
+          "published_at": "2026-12-26T20:49:50+01:00"
+        },
+        {
+          "name": "Blick: Handball – Titelverteidiger Kadetten Schaffhausen im Cupfinal",
+          "url": "https://www.blick.ch/sport/handball/handball-titelverteidiger-kadetten-schaffhausen-im-cupfinal/7nhgq8x",
+          "published_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-27-morning/sport-handball-cup-final-four-kadetten-staefa-1024-r01.jpg",
+        "alt": "KI-generierte flache Illustration eines Handballs im Flug vor einem rot-weissen Tornetz über einem stilisierten Hallenkreis.",
+        "caption": "Symbolbild zum Schweizer Handball-Cupfinal in Kriens",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-spengler-cup-froelunda-us-collegiate-selects",
+      "section": "Sport",
+      "headline": "Spengler Cup in Davos: Frölunda bezwingt US Collegiate Selects mit 4:3",
+      "summary": "Der schwedische Klub Frölunda ist am Samstagabend mit einem spektakulären 4:3-Erfolg gegen die US Collegiate Selects in den 98. Spengler Cup in Davos gestartet. Im Schlussdrittel fielen insgesamt fünf Tore, darunter drei Treffer innert 83 Sekunden, nachdem die amerikanische Auswahl in der 45. Minute mit 2:1 in Führung gegangen war. Frölunda drehte die Begegnung in der 49. Minute innerhalb von sieben Sekunden, beginnend mit dem Ausgleich von Captain Max Friberg nach Vorarbeit von Filip Cederqvist, und rettete den knappen Vorsprung über die Zeit. Bereits im Eröffnungsspiel am Nachmittag hatten die SCL Tigers gegen die Adler Mannheim mit 4:2 gewonnen.",
+      "sources": [
+        {
+          "name": "SRF Sport: 3 Tore innert 83 Sekunden – Mit viel Spektakel: Frölunda ringt die «College Boys» nieder",
+          "url": "https://www.srf.ch/sport/eishockey/spengler-cup/3-tore-innert-83-sekunden-mit-viel-spektakel-froelunda-ringt-die-college-boys-nieder",
+          "published_at": "2026-12-26T22:57:16+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-27-morning/sport-spengler-cup-froelunda-us-collegiate-selects-1024-r01.jpg",
+        "alt": "KI-generierte flache Illustration einer stilisierten Holz-Eishalle mit gekreuzten Eishockeyschlägern und einer Puck-Flugbahn.",
+        "caption": "Symbolbild zum Spengler Cup im Davoser Eisstadion",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    }
+  ],
+  "handoff": {
+    "edition_id": "2026-12-27-morning",
+    "revision": 1,
+    "research_completed_at": "2026-12-27T06:56:00+01:00",
+    "ready_at": "2026-12-27T06:59:23+01:00",
+    "content_hash": "sha256:f1fe7b551ccdea011fac9fecd1599bd0f0dd6545c623aa0c5850e045b2a7b255",
+    "image_rights": {
+      "politik-osze-vorsitz-einigung-georgien-schweiz": {
+        "rights": "ai_generated_own"
+      },
+      "politik-ju52-absturz-bundesanwaltschaft-verfahren-eingestellt": {
+        "rights": "ai_generated_own"
+      },
+      "politik-akw-neubau-deloitte-studie-nicht-bankfaehig": {
+        "rights": "ai_generated_own"
+      },
+      "politik-chinesische-elektroautos-datenabfluss-bund-kontrolle": {
+        "rights": "ai_generated_own"
+      },
+      "politik-fdp-westschweiz-kritik-parteispitze-eu-volksmehr": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-rieter-schliessung-werk-heinsberg-spuhler": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-wallis-crans-montana-aufarbeitung-brandkatastrophe": {
+        "rights": "ai_generated_own"
+      },
+      "gesellschaft-sonntagsblick-letzte-ausgabe-nach-58-jahren": {
+        "rights": "ai_generated_own"
+      },
+      "gesellschaft-keller-messahli-freispruch-berufung-obergericht": {
+        "rights": "ai_generated_own"
+      },
+      "sport-u20-eishockey-wm-schweiz-kanada-niederlage": {
+        "rights": "ai_generated_own"
+      },
+      "sport-handball-cup-final-four-kadetten-staefa": {
+        "rights": "ai_generated_own"
+      },
+      "sport-spengler-cup-froelunda-us-collegiate-selects": {
+        "rights": "ai_generated_own"
+      }
+    },
+    "media": {
+      "politik-osze-vorsitz-einigung-georgien-schweiz": {
+        "path": "media/politik-osze-vorsitz-einigung-georgien-schweiz-1024-r01.jpg",
+        "sha256": "7ab7d616f8efb1e0944da17041d8a3bafbde365e51d1350a88446949659dca65",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-27T06:58:02+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-ju52-absturz-bundesanwaltschaft-verfahren-eingestellt": {
+        "path": "media/politik-ju52-absturz-bundesanwaltschaft-verfahren-eingestellt-1024-r01.jpg",
+        "sha256": "ff539b71c911bea262cda467abc5f8a533547f761293b6221d0a2711a5c8ad11",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-27T06:58:02+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-akw-neubau-deloitte-studie-nicht-bankfaehig": {
+        "path": "media/politik-akw-neubau-deloitte-studie-nicht-bankfaehig-1024-r01.jpg",
+        "sha256": "c88c7e37692cb391e5ee25e23c928822b57045cdf275f94e44ef20da27ec6f2c",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-27T06:58:02+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-chinesische-elektroautos-datenabfluss-bund-kontrolle": {
+        "path": "media/politik-chinesische-elektroautos-datenabfluss-bund-kontrolle-1024-r01.jpg",
+        "sha256": "d5fe631027dd978ae6266689ca4b03f7f440c48ffa44893dfbc17e2b0d85f1ec",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-27T06:58:02+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-fdp-westschweiz-kritik-parteispitze-eu-volksmehr": {
+        "path": "media/politik-fdp-westschweiz-kritik-parteispitze-eu-volksmehr-1024-r01.jpg",
+        "sha256": "a49e74941cacc958c0356e3d83d0fe3e4d7c9c169d73875eec473f376ef38bfb",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-27T06:58:02+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-rieter-schliessung-werk-heinsberg-spuhler": {
+        "path": "media/wirtschaft-rieter-schliessung-werk-heinsberg-spuhler-1024-r01.jpg",
+        "sha256": "1f38646b1d0262f438281e711c7f743748c964c1e77e4ee5c001722dfaba0baa",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-27T06:58:02+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-wallis-crans-montana-aufarbeitung-brandkatastrophe": {
+        "path": "media/regionen-wallis-crans-montana-aufarbeitung-brandkatastrophe-1024-r01.jpg",
+        "sha256": "561aed09a46e1875ab877cde21b85a4ec97a1036f90c110c8e99d463be144f31",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-27T06:58:02+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "gesellschaft-sonntagsblick-letzte-ausgabe-nach-58-jahren": {
+        "path": "media/gesellschaft-sonntagsblick-letzte-ausgabe-nach-58-jahren-1024-r01.jpg",
+        "sha256": "fde2efd54dad5e1951ac1dabc8c922014829247e655c6371000c967f029446bc",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-27T06:58:02+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "gesellschaft-keller-messahli-freispruch-berufung-obergericht": {
+        "path": "media/gesellschaft-keller-messahli-freispruch-berufung-obergericht-1024-r01.jpg",
+        "sha256": "f4f93d7a2dfbd3c152510e39f5600c9fbfbc7c21919036b7e6a60d1bc2e4d52f",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-27T06:58:03+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-u20-eishockey-wm-schweiz-kanada-niederlage": {
+        "path": "media/sport-u20-eishockey-wm-schweiz-kanada-niederlage-1024-r01.jpg",
+        "sha256": "9b3d609d0b8ea0103bc518880bd1c4b07047bd480ba2098c8ba5af8d0d36dd44",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-27T06:58:03+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-handball-cup-final-four-kadetten-staefa": {
+        "path": "media/sport-handball-cup-final-four-kadetten-staefa-1024-r01.jpg",
+        "sha256": "e9f6b74d4979952166d46ed566666b818a4823619cacc87c51cb1831e140608e",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-27T06:58:03+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-spengler-cup-froelunda-us-collegiate-selects": {
+        "path": "media/sport-spengler-cup-froelunda-us-collegiate-selects-1024-r01.jpg",
+        "sha256": "e4852c716de1a229e36245ada4dac58ea77d1e869e8453883ab96569f53fb6ad",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-27T06:58:03+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      }
+    }
+  }
+}
