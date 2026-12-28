@@ -1,0 +1,461 @@
+{
+  "schema_version": "1.0",
+  "edition": "morning",
+  "published_at": "2026-12-28T07:00:27+01:00",
+  "language": "de-CH",
+  "publish": true,
+  "items": [
+    {
+      "id": "politik-trump-kritisiert-schweizer-nullzins",
+      "section": "Politik",
+      "lead": true,
+      "headline": "US-Präsident Trump kritisiert erneut den Schweizer Nullzins",
+      "summary": "US-Präsident Donald Trump hat am Sonntag auf seiner Plattform Truth Social erneut die Tiefzinspolitik der Schweizerischen Nationalbank (SNB) angegriffen. Die Schweiz könne sich einen Leitzins von null Prozent laut Trump nur leisten, weil die USA so viel von ihr kauften; zudem forderte er, die Vereinigten Staaten sollten selbst die tiefsten Zinsen der Welt zahlen. Die SNB hatte ihren Leitzins im Juni 2025 auf null Prozent gesenkt und ihn seither, zuletzt am 10. Dezember 2026, wegen des nur leicht gestiegenen mittelfristigen Inflationsdrucks unverändert belassen. Gleichzeitig verschärfte Trump seine Kritik an der US-Notenbank Federal Reserve und bezeichnete sie als grösste Gefahr für sein Land.",
+      "sources": [
+        {
+          "name": "SWI swissinfo.ch (Keystone-SDA): Trump kritisiert erneut tiefe Zinsen in der Schweiz",
+          "url": "https://www.swissinfo.ch/ger/trump-kritisiert-erneut-tiefe-zinsen-in-der-schweiz/92602829",
+          "published_at": "2026-12-28T06:10:00+01:00"
+        },
+        {
+          "name": "Blick: Trump stichelt wegen Nullzins gegen die Schweiz",
+          "url": "https://www.blick.ch/wirtschaft/vorbild-schweiz-aber-trump-erklaert-den-nullzins-mit-unfug/24qmrv6",
+          "published_at": "2026-12-27T23:38:09+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-28-morning/politik-trump-kritisiert-schweizer-nullzins-1024-r01.jpg",
+        "alt": "KI-generierte flache Illustration einer Waage mit einem Null-Prozent-Symbol sowie stilisierten Münzen und Frachtcontainern als Symbol für Zinspolitik und Aussenhandel.",
+        "caption": "Symbolbild zur Debatte um den Schweizer Nullzins und die US-Handelspolitik",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "politik-amnesty-petition-strafgerichtshof",
+      "section": "Politik",
+      "headline": "Amnesty fordert Bundesrat zum Schutz des Internationalen Strafgerichtshofs auf",
+      "summary": "Die Schweizer Sektion von Amnesty International hat eine Petition an Bundesrat und Parlament gerichtet, um den Internationalen Strafgerichtshof (IStGH) in Den Haag gegen angedrohte US-Sanktionen zu schützen. Laut Mitteilung vom Montag läuft in 100 Tagen ein US-Ultimatum ab, das die US-Regierung im Oktober angekündigt hatte und das eine schrittweise Demontage des Gerichts vorsieht, falls bestimmte Forderungen bis zum 7. April 2027 nicht erfüllt werden. Zu den US-Forderungen zählen die Aufhebung des Haftbefehls gegen Israels ehemaligen Ministerpräsidenten Benjamin Netanjahu sowie die Einstellung von Ermittlungen zu mutmasslichen Verbrechen von US-Streitkräften in Afghanistan. Die Schweiz gehört zu den 125 Vertragsstaaten des Römer Statuts, während die USA, China, Israel und Russland nicht Mitglied des Gerichtshofs sind.",
+      "sources": [
+        {
+          "name": "SWI swissinfo.ch (Keystone-SDA): Amnesty: Bundesrat soll Internationalen Strafgerichtshof schützen",
+          "url": "https://www.swissinfo.ch/ger/amnesty:-bundesrat-soll-internationalen-strafgerichtshof-sch%C3%BCtzen/92602712",
+          "published_at": "2026-12-28T00:00:00+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-28-morning/politik-amnesty-petition-strafgerichtshof-1024-r01.jpg",
+        "alt": "KI-generierte flache Illustration einer Justizwaage über einem stilisierten Globus unter einer schützenden Kuppel als Symbol für internationale Strafjustiz.",
+        "caption": "Symbolbild zum Schutz des Internationalen Strafgerichtshofs",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "politik-frauenmehrheit-sechs-kantonsregierungen",
+      "section": "Politik",
+      "headline": "Rekord in den Kantonsregierungen: Erstmals sechs Kantone mit Frauenmehrheit",
+      "summary": "Mit dem Amtsantritt der neu gewählten Freiburger Regierung am 1. Januar 2027 verfügen erstmals sechs der 26 Schweizer Kantone über eine Frauenmehrheit in der Exekutive. Zu Zürich, Solothurn, Waadt und Genf stiessen 2025 Neuenburg und nun Freiburg hinzu, womit Frauen schweizweit 57 der 154 Regierungssitze oder 37 Prozent stellen – ein historischer Höchststand. Laut einer Auswertung des Politologen Werner Seitz sind zudem erstmals seit 2015 wieder in sämtlichen Kantonsregierungen Frauen vertreten, nachdem 2023 noch drei Kantone reine Männergremien hatten. Bei den bevorstehenden kantonalen Wahlen 2027, etwa im Kanton Zürich, könnten sich diese Mehrheitsverhältnisse allerdings rasch wieder verändern.",
+      "sources": [
+        {
+          "name": "Blick: Frauenmehrheit in sechs Kantonsregierungen – Zürich wackelt",
+          "url": "https://www.blick.ch/politik/frauenmehrheit-in-sechs-kantonsregierungen-zuerich-wackelt/2r267rq",
+          "published_at": "2026-12-27T23:59:00+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-28-morning/politik-frauenmehrheit-sechs-kantonsregierungen-1024-r01.jpg",
+        "alt": "KI-generierte flache Illustration eines halbkreisförmigen Ratstisches mit stilisierten Sitzplätzen als Symbol für die Vertretung in Schweizer Kantonsregierungen.",
+        "caption": "Symbolbild zur Zusammensetzung der Schweizer Kantonsregierungen",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wirtschaft-swisscom-flut-cyberangriffe",
+      "section": "Wirtschaft",
+      "headline": "Swisscom verzeichnet explosionsartige Zunahme von Cyberangriffen",
+      "summary": "Swisscom-Chef Christoph Aeschlimann hat in einem am Montag veröffentlichten Interview mit der Zeitung «Le Temps» vor einer stark steigenden Zahl von Cyberangriffen seit Ende September gewarnt. Die Zahl der von Softwareanbietern gemeldeten Sicherheitslücken habe sich gegenüber normalen Zeiten verdrei- bis vervierfacht, und der Schweregrad der Schwachstellen sei deutlich höher als früher. Weil Angreifer entdeckte Lücken teilweise innert weniger Minuten ausnutzten, seien deutlich mehr und raschere System-Updates nötig, um die Infrastruktur zu schützen. Zudem verwies Aeschlimann auf Risiken bei Open-Source-Software, da öffentlich einsehbarer Quellcode auch Angreifern ermögliche, ungepatchte ältere Versionen gezielt zu attackieren.",
+      "sources": [
+        {
+          "name": "SWI swissinfo.ch (Keystone-SDA): Swisscom sieht sich mit einer Flut von Cyberangriffen konfrontiert",
+          "url": "https://www.swissinfo.ch/ger/swisscom-sieht-sich-mit-einer-flut-von-cyberangriffen-konfrontiert/92603111",
+          "published_at": "2026-12-28T05:34:00+01:00"
+        },
+        {
+          "name": "Le Temps (Paywall): Swisscom-Chef Christoph Aeschlimann zur Zunahme von Cyberangriffen",
+          "url": "https://www.letemps.ch/de/cyber/cybersicherheit/swisscom-chef-christoph-aeschlimann-wir-erleben-eine-explosionsartige-zunahme-von-cyberangriffen-und-ein-ende-ist-nicht-in-sicht",
+          "published_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-28-morning/wirtschaft-swisscom-flut-cyberangriffe-1024-r01.jpg",
+        "alt": "KI-generierte flache Illustration eines digitalen Schutzschildes vor einem stilisierten Server- und Netzwerknetz gegen angreifende Pfeile als Symbol für Cybersicherheit.",
+        "caption": "Symbolbild zur Abwehr von Cyberangriffen auf Telekom-Infrastrukturen",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wirtschaft-migros-teo-weihnachts-ansturm",
+      "section": "Wirtschaft",
+      "headline": "Grosser Kundenandrang über Weihnachten in den Migros-Teo-Verkaufsstellen",
+      "summary": "Die neun unbedienten, rund um die Uhr geöffneten Migros-Teo-Verkaufsstellen haben über die Weihnachtsfeiertage einen besonders starken Kundenandrang verzeichnet. Wie die Migros Ostschweiz gegenüber «Blick» bestätigte, wurden neben Standorten wie Bürglen TG und Ohringen ZH auch die übrigen Kleinsupermärkte stark frequentiert, was stellenweise zu leeren Regalen bei Brot, Backwaren, Fleisch und Milchprodukten führte. Um während des Feiertagsansturms für Ordnung zu sorgen, setzte die Migros vor und in den Filialen externes Sicherheitspersonal ein. Nach den Feiertagen sollen die Bestände ab Montag wieder regulär aufgefüllt werden.",
+      "sources": [
+        {
+          "name": "Blick: Migros-Teo-Verkaufsstellen werden an Feiertagen überrannt",
+          "url": "https://www.blick.ch/wirtschaft/migros-teo-verkaufslaeden-ueber-weihnachten-von-kunden-bestuermt/55pkeq7",
+          "published_at": "2026-12-27T20:17:29+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-28-morning/wirtschaft-migros-teo-weihnachts-ansturm-1024-r01.jpg",
+        "alt": "KI-generierte flache Illustration eines beleuchteten Selbstbedienungs-Kleinladens an einem verschneiten Winterabend mit abstrahierten Kundinnen und Kunden.",
+        "caption": "Symbolbild zum Feiertagsbetrieb in unbedienten Kleinläden",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-appenzell-chueeligurt-boom",
+      "section": "Zürich & Regionen",
+      "headline": "Appenzeller Chüeligurt erlebt starken Nachfrageboom",
+      "summary": "Der traditionelle Appenzeller Chüeligurt mit seinen silberfarbenen Kuh-Beschlägen ist derzeit weit über das Brauchtum hinaus gefragt und findet auch bei einem jungen, städtischen Publikum grossen Anklang. Zusätzlichen Schub erhielt die Nachfrage, nachdem der US-Rapper Kanye West einen solchen Gurt trug und auch eine US-Influencerin die Region besuchte. In Appenzell arbeitet der Sattler Roger Dörig in seinem Einmann-Betrieb derzeit an der Kapazitätsgrenze und musste die Öffnungszeiten seines Ladens verkürzen, um die vielen Bestellungen von Hand fertigen zu können. Nach seiner Einschätzung spiegelt der Trend auch das Bedürfnis nach traditionellem Handwerk als Gegenpol zu schneller Mode wider.",
+      "sources": [
+        {
+          "name": "SRF News: Chüeligurt-Boom – Roger Dörig kommt mit Bestellungen kaum nach",
+          "url": "https://www.srf.ch/news/schweiz/promi-hype-chueeligurt-boom-roger-doerig-kommt-mit-bestellungen-kaum-nach",
+          "published_at": "2026-12-28T05:47:13+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-28-morning/regionen-appenzell-chueeligurt-boom-1024-r01.jpg",
+        "alt": "KI-generiertes fotorealistisches Symbolbild eines handgefertigten braunen Ledergurts mit kleinen Metallbeschlägen auf einer hölzernen Sattler-Werkbank mit Werkzeugen.",
+        "caption": "Symbolbild zum traditionellen Appenzeller Sattlerhandwerk",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-praisecamp-basel-start",
+      "section": "Zürich & Regionen",
+      "headline": "Christlicher Jugendtreff «Praisecamp» mit 7000 Teilnehmenden in Basel gestartet",
+      "summary": "In den Basler Messehallen hat am Sonntagnachmittag das «Praisecamp» begonnen, das als grösster christlicher Jugendtreff der Schweiz gilt. Die Veranstaltenden erwarten zur Ausgabe 2026 unter dem Motto «Unshakeable Hope» rund 7000 Teilnehmende im Alter von 13 bis 25 Jahren, die bis am kommenden Freitag Konzerte, Plenen und Bibelrunden besuchen. Der alle zwei Jahre stattfindende Anlass wird seit 2014 in Basel durchgeführt und basiert nahezu vollständig auf Freiwilligenarbeit. Die Ticketpreise zwischen 339 und 419 Franken umfassen das gesamte Programm sowie Verpflegung und Übernachtung in Massenschlägen.",
+      "sources": [
+        {
+          "name": "SWI swissinfo.ch (Keystone-SDA): Grosser christlicher Jugendtreff «Praisecamp» beginnt in Basel",
+          "url": "https://www.swissinfo.ch/ger/grosser-christlicher-jugendtreff-%22praisecamp%22-beginnt-in-basel/92601849",
+          "published_at": "2026-12-27T16:00:00+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-28-morning/regionen-praisecamp-basel-start-1024-r01.jpg",
+        "alt": "KI-generierte flache Illustration einer grossen Veranstaltungshalle mit warmen Bühnenscheinwerfern über einer stilisierten Menge von Teilnehmenden.",
+        "caption": "Symbolbild zum Jugendtreff in den Basler Messehallen",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "gesellschaft-wwf-artenschutzbilanz-2026",
+      "section": "Gesellschaft",
+      "headline": "WWF-Artenschutzbilanz 2026: Fischotter und Ödlandschrecke gewinnen, Tierwelt unter Druck",
+      "summary": "In seiner am Montag veröffentlichten Jahresbilanz 2026 zieht der WWF Schweiz ein gemischtes Fazit für die heimische Tierwelt nach einem von Hitzerekorden und langer Trockenheit geprägten Jahr. Zu den Gewinnern zählen die wärmeliebende Rotflügelige Ödlandschrecke, der für Menschen problematische Eichenprozessionsspinner sowie der Fischotter, der sich dank gezielter Renaturierungen trotz Trockenheit weiter ausbreiten konnte. Gleichzeitig steht die Schweizer Biodiversität laut der Naturschutzorganisation insgesamt weiter stark unter Druck, da Lebensräume schwinden und Extremwetter zunehmen. Der WWF betont, dass erfolgreiche Schutz- und Renaturierungsprojekte zeigen, dass der Artenverlust kein unabwendbares Schicksal sei.",
+      "sources": [
+        {
+          "name": "SRF News: WWF-Jahresbilanz – Diese Tiere sind die Gewinner und Verlierer 2026",
+          "url": "https://www.srf.ch/news/schweiz/wwf-jahresbilanz-diese-tiere-sind-die-gewinner-und-verlierer-2026",
+          "published_at": "2026-12-28T06:04:43+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-28-morning/gesellschaft-wwf-artenschutzbilanz-2026-1024-r01.jpg",
+        "alt": "KI-generiertes fotorealistisches Symbolbild eines Europäischen Fischotters auf feuchten Steinen an einem klaren Schweizer Bergbach mit Moos und Farnen.",
+        "caption": "Symbolbild zur WWF-Jahresbilanz der Schweizer Tierwelt",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "verkehr-genf-meiste-alkoholunfaelle-schweiz",
+      "section": "Verkehr & Wetter",
+      "headline": "Verkehrsunfälle 2025: Genf verzeichnet schweizweit die meisten schweren Alkoholunfälle",
+      "summary": "Gemessen an der Einwohnerzahl hat der Kanton Genf im Jahr 2025 schweizweit am meisten schwere Verkehrsunfälle unter Alkoholeinfluss verzeichnet. Laut einer vom Touring Club Schweiz (TCS) veröffentlichten Auswertung von Daten des Bundesamtes für Strassen kamen dort 1,02 schwere Alkoholunfälle auf 10'000 Einwohnerinnen und Einwohner – mehr als doppelt so viele wie im Landesdurchschnitt von 0,47; dahinter folgten Basel-Stadt (0,94) und das Tessin (0,84), während Ob- und Nidwalden keinen einzigen solchen Unfall registrierten. Gesamtschweizerisch sank die Zahl der Alkoholunfälle um 2,3 Prozent auf 4151, und die Zahl der tödlichen Unfälle halbierte sich nahezu von 33 auf 17. Während reine Sachschäden zurückgingen, nahmen die Alkoholunfälle mit Personenschaden jedoch um 3,6 Prozent zu, wobei fast die Hälfte auf Velo-, E-Bike-, E-Trottinett- oder Mofafahrende entfiel.",
+      "sources": [
+        {
+          "name": "SRF News: Genf verzeichnet schweizweit die meisten schweren Alkoholunfälle",
+          "url": "https://www.srf.ch/news/schweiz/verkehrsunfaelle-schweiz-genf-verzeichnet-schweizweit-die-meisten-schweren-alkoholunfaelle",
+          "published_at": "2026-12-27T19:15:08+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-28-morning/verkehr-genf-meiste-alkoholunfaelle-schweiz-1024-r01.jpg",
+        "alt": "KI-generierte flache Illustration einer stilisierten Strasse mit Auto- und Velosymbol sowie einem Warndreieck vor einer abstrakten Statistikgrafik.",
+        "caption": "Symbolbild zur Schweizer Statistik der Verkehrsunfälle unter Alkoholeinfluss",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-spengler-cup-davos-1-11",
+      "section": "Sport",
+      "headline": "Spengler Cup: HC Davos kassiert gegen US Collegiate Selects historische 1:11-Niederlage",
+      "summary": "Gastgeber und Titelverteidiger HC Davos hat zum Auftakt des Spengler Cups am Sonntagabend eine schwere 1:11-Niederlage gegen die US Collegiate Selects erlitten. Bereits nach 64 Sekunden lagen die Bündner mit 0:2 im Rückstand und fanden gegen die offensive US-Auswahl über das gesamte Spiel keinen Zugriff. Für den HCD ist es die höchste Niederlage am heimischen Traditionsturnier seit einem 2:13 gegen Dukla Jihlava im Jahr 1984. In der Gruppe Cattini stehen die Davoser damit im weiteren Turnierverlauf bereits stark unter Druck.",
+      "sources": [
+        {
+          "name": "SRF Sport: Höchste Pleite seit 1984 – 1:11-Klatsche: HC Davos wird von den «College Boys» vorgeführt",
+          "url": "https://www.srf.ch/sport/eishockey/spengler-cup/hoechste-pleite-seit-1984-1-11-klatsche-hc-davos-wird-von-den-college-boys-vorgefuehrt",
+          "published_at": "2026-12-27T22:39:14+01:00"
+        },
+        {
+          "name": "Blick Sport: HC Davos unterliegt beim Spengler Cup College-Auswahl mit 1:11",
+          "url": "https://www.blick.ch/sport/eishockey/spenglercup/hc-davos-unterliegt-beim-spengler-cup-college-auswahl-mit-111/0zk3qz6",
+          "published_at": "2026-12-27T22:40:55+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-28-morning/sport-spengler-cup-davos-1-11-1024-r01.jpg",
+        "alt": "KI-generierte flache Illustration eines Eishockeytors mit Puck und gekreuzten Schlägern vor stilisierten verschneiten Alpengipfeln.",
+        "caption": "Symbolbild zum Spengler Cup in Davos",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-u20-wm-schweiz-norwegen-overtime",
+      "section": "Sport",
+      "headline": "U20-Eishockey-WM: Schweiz schlägt Norwegen in der Verlängerung mit 3:2",
+      "summary": "Die Schweizer U20-Eishockey-Nationalmannschaft hat an der Weltmeisterschaft im kanadischen Edmonton ihren ersten Turniersieg gefeiert und Norwegen mit 3:2 nach Verlängerung besiegt. Marc Bissig erzielte den entscheidenden Treffer in der 65. Minute, nur 13 Sekunden vor dem Penaltyschiessen, nachdem zuvor Nik Lehmann und Maxime Sauthier für die Schweiz getroffen hatten. Trotz eines klaren Schussverhältnisses von 44:18 tat sich das Schweizer Team gegen den starken norwegischen Torhüter lange schwer. Nach der Auftaktniederlage gegen Kanada stehen die Schweizer nun bei zwei Punkten und treffen am Dienstag um 19 Uhr Schweizer Zeit auf Gruppenleader Tschechien.",
+      "sources": [
+        {
+          "name": "Blick Sport: U20-WM – Schweiz schlägt Norwegen dank Bissig in Overtime",
+          "url": "https://www.blick.ch/sport/eishockey/u20-wm-schweiz-schlaegt-norwegen-dank-bissig-in-overtime/ym1pljz",
+          "published_at": "2026-12-28T02:57:18+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-28-morning/sport-u20-wm-schweiz-norwegen-overtime-1024-r01.jpg",
+        "alt": "KI-generierte flache Illustration eines Eishockeypucks vor einem leuchtenden Tornetz neben einer stilisierten Stoppuhr als Symbol für einen späten Siegtreffer in der Verlängerung.",
+        "caption": "Symbolbild zum Schweizer Verlängerungssieg an der U20-WM",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-handball-cup-kadetten-sieger",
+      "section": "Sport",
+      "headline": "Handball-Cup: Kadetten Schaffhausen gewinnen Final gegen Stäfa klar mit 42:26",
+      "summary": "Die Kadetten Schaffhausen haben am Sonntag in der Krienser Pilatus Arena ihren Titel im Schweizer Handball-Cup erfolgreich verteidigt. Im Final gegen den Aussenseiter und NLA-Tabellenletzten Stäfa setzte sich der 15-fache Schweizer Meister nach einer 19:10-Pausenführung souverän mit 42:26 durch. Bester Werfer der Schaffhauser war Patrik Martinovic mit neun Toren, während Torhüter Leon Bergmann mit einer Fangquote von 52 Prozent überzeugte. Für die Kadetten ist es der zwölfte Cupsieg der Vereinsgeschichte und der dritte innerhalb von vier Jahren; Rang drei ging an die Grasshoppers.",
+      "sources": [
+        {
+          "name": "SRF Sport: Final Four in Kriens – Kadetten Schaffhausen zum 12. Mal Cupsieger",
+          "url": "https://www.srf.ch/sport/mehr-sport/handball/final-four-in-kriens-kadetten-schaffhausen-zum-12-mal-cupsieger",
+          "published_at": "2026-12-27T20:32:20+01:00"
+        },
+        {
+          "name": "Blick Sport: Kadetten fertigen Final-Debütanten ab und verteidigen Cup-Titel",
+          "url": "https://www.blick.ch/sport/handball/kadetten-fertigen-staefa-ab-und-verteidigen-cup-titel/p68w7w6",
+          "published_at": "2026-12-27T20:50:09+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-28-morning/sport-handball-cup-kadetten-sieger-1024-r01.jpg",
+        "alt": "KI-generierte flache Illustration eines Handballs vor einem Tornetz neben einer stilisierten goldenen Pokal-Silhouette auf einem Hallenboden.",
+        "caption": "Symbolbild zum Schweizer Handball-Cupfinal in Kriens",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    }
+  ],
+  "handoff": {
+    "edition_id": "2026-12-28-morning",
+    "revision": 1,
+    "research_completed_at": "2026-12-28T06:58:00+01:00",
+    "ready_at": "2026-12-28T07:00:27+01:00",
+    "content_hash": "sha256:580f7a6307d9d076d596212583e9e86e86d6278e5c535f53bc18af2f4ce7b60f",
+    "image_rights": {
+      "politik-trump-kritisiert-schweizer-nullzins": {
+        "rights": "ai_generated_own"
+      },
+      "politik-amnesty-petition-strafgerichtshof": {
+        "rights": "ai_generated_own"
+      },
+      "politik-frauenmehrheit-sechs-kantonsregierungen": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-swisscom-flut-cyberangriffe": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-migros-teo-weihnachts-ansturm": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-appenzell-chueeligurt-boom": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-praisecamp-basel-start": {
+        "rights": "ai_generated_own"
+      },
+      "gesellschaft-wwf-artenschutzbilanz-2026": {
+        "rights": "ai_generated_own"
+      },
+      "verkehr-genf-meiste-alkoholunfaelle-schweiz": {
+        "rights": "ai_generated_own"
+      },
+      "sport-spengler-cup-davos-1-11": {
+        "rights": "ai_generated_own"
+      },
+      "sport-u20-wm-schweiz-norwegen-overtime": {
+        "rights": "ai_generated_own"
+      },
+      "sport-handball-cup-kadetten-sieger": {
+        "rights": "ai_generated_own"
+      }
+    },
+    "media": {
+      "politik-trump-kritisiert-schweizer-nullzins": {
+        "path": "media/politik-trump-kritisiert-schweizer-nullzins-1024-r01.jpg",
+        "sha256": "9c5bacf725220080b9d1ad352171194d0e9fd6ae2ba543c0168d159baa37d2d4",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-28T07:00:26+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-amnesty-petition-strafgerichtshof": {
+        "path": "media/politik-amnesty-petition-strafgerichtshof-1024-r01.jpg",
+        "sha256": "9a0b8ce07cab0e9fd13ed4ebaee15457f9dc9f7552f707047e8f49c9f47bbdfc",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-28T07:00:26+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-frauenmehrheit-sechs-kantonsregierungen": {
+        "path": "media/politik-frauenmehrheit-sechs-kantonsregierungen-1024-r01.jpg",
+        "sha256": "9af98329ff189676cfc350c68619cde61004ea62d2f9028c48ca0b4c3770ee5e",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-28T07:00:26+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-swisscom-flut-cyberangriffe": {
+        "path": "media/wirtschaft-swisscom-flut-cyberangriffe-1024-r01.jpg",
+        "sha256": "2f2e27d0d8dedbb04da8ef09665836bb22ce37b024179d1dab2bba5d29689d58",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-28T07:00:26+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-migros-teo-weihnachts-ansturm": {
+        "path": "media/wirtschaft-migros-teo-weihnachts-ansturm-1024-r01.jpg",
+        "sha256": "afad743adf805d53f3967862b7ce3221b687b1fd23c9787e0d2be595b418f82c",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-28T07:00:26+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-appenzell-chueeligurt-boom": {
+        "path": "media/regionen-appenzell-chueeligurt-boom-1024-r01.jpg",
+        "sha256": "eb01c9593775c8949eac68cf369221a6a8a14be13906041bc01014fb2ecfc342",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-28T07:00:27+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-praisecamp-basel-start": {
+        "path": "media/regionen-praisecamp-basel-start-1024-r01.jpg",
+        "sha256": "43550eb546e881144a454e856ae7a2c40c144116cd09d6986be88b60df28161c",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-28T07:00:27+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "gesellschaft-wwf-artenschutzbilanz-2026": {
+        "path": "media/gesellschaft-wwf-artenschutzbilanz-2026-1024-r01.jpg",
+        "sha256": "586081ff3d82737ce5066d8449f4dcb8cd8c82b98f8928ae95d7115f11a46cd2",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-28T07:00:27+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "verkehr-genf-meiste-alkoholunfaelle-schweiz": {
+        "path": "media/verkehr-genf-meiste-alkoholunfaelle-schweiz-1024-r01.jpg",
+        "sha256": "7d79a71cea8a2fe88e287a90c1dcb99f0db1bdd55db53949924e80a0ae70fa91",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-28T07:00:27+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-spengler-cup-davos-1-11": {
+        "path": "media/sport-spengler-cup-davos-1-11-1024-r01.jpg",
+        "sha256": "8edccc5dbd362cdc38d1906de3341eb12fdf3840410e0b5f7edaa28f6039346d",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-28T07:00:27+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-u20-wm-schweiz-norwegen-overtime": {
+        "path": "media/sport-u20-wm-schweiz-norwegen-overtime-1024-r01.jpg",
+        "sha256": "9b093ee62734e18eea05b7fc60466f73e2401687a340eee23e8c33ffeff8bd22",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-28T07:00:27+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-handball-cup-kadetten-sieger": {
+        "path": "media/sport-handball-cup-kadetten-sieger-1024-r01.jpg",
+        "sha256": "0ff597f901631c139ade99c2fab8d0d97bafdc269088f5cb4b91ee208ab9926b",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-28T07:00:27+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      }
+    }
+  }
+}
