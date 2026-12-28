@@ -1,0 +1,478 @@
+{
+  "schema_version": "1.0",
+  "edition": "evening",
+  "published_at": "2026-12-28T17:56:08+01:00",
+  "language": "de-CH",
+  "publish": true,
+  "items": [
+    {
+      "id": "politik-eda-kuba-us-militaerschlag-voelkerrecht",
+      "section": "Politik",
+      "lead": true,
+      "headline": "EDA ruft nach US-Militärschlag auf Kuba zu Deeskalation und Einhaltung des Völkerrechts auf",
+      "summary": "Nach dem nächtlichen US-Militärschlag auf Ziele in Kuba hat das Eidgenössische Departement für auswärtige Angelegenheiten (EDA) am Montag Besorgnis geäussert und zu Deeskalation und Zurückhaltung aufgerufen. In seiner Stellungnahme betonte das Aussendepartement, das Völkerrecht und die UNO-Charta – insbesondere das Gewaltverbot und die Achtung der territorialen Integrität – müssten eingehalten werden, ohne die USA ausdrücklich als Aggressor zu nennen. Das EDA überprüft derzeit seine Reisehinweise, rät von touristischen und nicht dringenden Reisen nach Kuba ab und meldet rund 40 Personen in der Travel-Admin-App sowie rund 220 im Auslandschweizerregister; das Botschaftspersonal sei wohlauf. Im Schweizer Parlament stiess der Angriff von SP bis FDP auf scharfe Kritik, wobei FDP-Nationalrat Hans-Peter Portmann von einer völkerrechtswidrigen Aggression sprach.",
+      "sources": [
+        {
+          "name": "EDA: Statement – Situation in Cuba",
+          "url": "https://www.eda.admin.ch/en/statement-situation-in-cuba",
+          "published_at": null
+        },
+        {
+          "name": "Bote der Urschweiz: US-Angriff auf Kuba – Heftige Reaktionen aus der Schweiz",
+          "url": "https://www.bote.ch/nachrichten/schweizundwelt/kritik-in-der-schweiz-am-us-militaerschlag-gegen-kuba-art-1739029",
+          "published_at": "2026-12-28T11:38:00+01:00",
+          "updated_at": "2026-12-28T14:14:00+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-28-evening/politik-eda-kuba-us-militaerschlag-voelkerrecht-1024-r01.jpg",
+        "alt": "KI-generierte flache Illustration eines Diplomatie-Schreibtisches mit Olivenzweig, aufgeschlagenem Rechtsbuch und Globus als Symbol für Völkerrecht und Deeskalation.",
+        "caption": "Symbolbild zur Schweizer Stellungnahme zu Völkerrecht und Deeskalation",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "politik-kronzeugenregelung-mafia-schweiz",
+      "section": "Politik",
+      "headline": "Jüngste Mafiafälle beleben in der Schweiz Debatte über Kronzeugenregelung",
+      "summary": "Nach der Verurteilung eines langjährigen Unterstützers der kalabrischen Mafia 'Ndrangheta durch das Bundesstrafgericht in Bellinzona wird in der Schweiz erneut über die Einführung einer Kronzeugenregelung diskutiert. Der knapp sechzigjährige italienische Gartenbauer aus dem Kanton Aargau war Anfang November wegen Kokain- und Waffenhandels sowie Geldwäscherei von über 1,3 Millionen Franken zu mehr als sechs Jahren Haft und Landesverweisung verurteilt worden. Der Schlag der Bundesanwaltschaft gelang allerdings nur dank Einvernahmeprotokollen eines Kronzeugen, die italienische Strafverfolgungsbehörden übermittelt hatten. Im schweizerischen Recht existiert bis heute keine Regelung für Strafreduktion oder Straffreiheit gegen Aussagen, da entsprechende Vorstösse bislang auf politischen und juristischen Widerstand stiessen.",
+      "sources": [
+        {
+          "name": "NZZ (Abo): Erhält die Schweiz bald doch eine Kronzeugenregelung?",
+          "url": "https://www.nzz.ch/schweiz/erhaelt-die-schweiz-bald-doch-eine-kronzeugenregelung-die-juengsten-mafiafaelle-koennten-zu-einem-umdenken-fuehren-ld.10087223",
+          "published_at": "2026-12-28T17:00:00+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-28-evening/politik-kronzeugenregelung-mafia-schweiz-1024-r01.jpg",
+        "alt": "KI-generierte flache Illustration einer Justizwaage neben einem Gerichtsdossier und einem stilisierten Zeugenstand als Symbol für die Debatte um eine Kronzeugenregelung.",
+        "caption": "Symbolbild zur Debatte über eine Kronzeugenregelung im Schweizer Strafrecht",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wirtschaft-covid-selbsttests-apotheken-engpass",
+      "section": "Wirtschaft",
+      "headline": "Covid-19-Selbsttests in vielen Schweizer Apotheken wegen Lieferengpässen ausverkauft",
+      "summary": "Wegen steigender Atemwegsinfekte und einer aktuellen Corona-Welle über die Festtage sind Covid-19-Selbsttests in vielen Schweizer Apotheken derzeit ausverkauft. Die erhöhten Fallzahlen spiegeln sich laut SRF auch im aktuellen Monitoring des Bundesamts für Gesundheit (BAG) wider. Verantwortlich für die leeren Regale sind neben der gestiegenen Nachfrage kleinere Lagerbestände der Apotheken sowie Lieferengpässe bei Herstellern. Laut Angaben aus dem Apothekenhandel ist eines von zwei angebotenen Testprodukten aktuell nicht lieferbar und voraussichtlich erst im Januar wieder verfügbar.",
+      "sources": [
+        {
+          "name": "SRF Kassensturz Espresso: Covid-19-Selbsttest in der Schweiz teilweise ausverkauft",
+          "url": "https://www.srf.ch/sendungen/kassensturz-espresso/espresso/corona-welle-covid-19-selbsttest-in-der-schweiz-teilweise-ausverkauft",
+          "published_at": "2026-12-28T10:17:47+01:00"
+        },
+        {
+          "name": "Tages-Anzeiger (Abo): Corona-Selbsttests in Schweizer Apotheken teils ausverkauft",
+          "url": "https://www.tagesanzeiger.ch/corona-selbsttests-in-schweizer-apotheken-teils-ausverkauft-512733524065",
+          "published_at": "2026-12-28T15:34:00+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-28-evening/wirtschaft-covid-selbsttests-apotheken-engpass-1024-r01.jpg",
+        "alt": "KI-generierte flache Illustration eines weitgehend leeren Apothekenregals mit einer einzelnen stilisierten Selbsttest-Packung und grünem Apothekenkreuz.",
+        "caption": "Symbolbild zu Lieferengpässen bei Covid-19-Selbsttests in Apotheken",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wirtschaft-flughafen-lugano-genf-linienfluege",
+      "section": "Wirtschaft",
+      "headline": "Stadt Lugano strebt mit öffentlich-privater Partnerschaft Rückkehr von Linienflügen nach Genf an",
+      "summary": "Die Stadt Lugano will den Regionalflughafen Lugano-Agno mit einer öffentlich-privaten Partnerschaft neu beleben und wieder eine regelmässige Flugverbindung nach Genf aufbauen. Seit Ende 2019 gibt es im Tessin keine Linienflüge mehr, nachdem zuerst Darwin Airline 2017 die Genf-Strecke und später Adria Airways 2019 die Verbindung nach Zürich eingestellt hatten. Nach der Liquidation der Betreibergesellschaft Lugano Airport SA im Jahr 2020 hält die Stadt den Standort mit einer Übergangslösung und umgerechnet rund dreissig Vollzeitstellen in Betrieb. Derzeit beschränkt sich der Flugverkehr in Agno auf Privatfliegerei, Flugschule, Rega und einzelne Charterflüge.",
+      "sources": [
+        {
+          "name": "NZZ (Abo): Lugano–Genf in der Businessclass – Betrieb am Tessiner Flughafen soll wieder abheben",
+          "url": "https://www.nzz.ch/schweiz/lugano-genf-in-der-business-class-der-betrieb-am-tessiner-flughafen-soll-wieder-abheben-ld.10101780",
+          "published_at": "2026-12-28T15:00:00+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-28-evening/wirtschaft-flughafen-lugano-genf-linienfluege-1024-r01.jpg",
+        "alt": "KI-generierte flache Illustration eines kleinen Regionalflugzeugs beim Start über stilisierten Südalpen-Hügeln und einem See.",
+        "caption": "Symbolbild zu den Plänen für neue Linienflüge ab dem Flughafen Lugano-Agno",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-zuerich-drogenszene-sicherheitskosten",
+      "section": "Zürich & Regionen",
+      "headline": "Offene Drogenszene verursacht Stadt Zürich 2026 über 920'000 Franken Zusatzkosten",
+      "summary": "Die offene Drogen- und Crack-Szene kostet die Stadt Zürich im laufenden Jahr über 920'000 Franken zusätzlich für externe Sicherheitsdienste. Mit 620'000 Franken entfällt der grösste Anteil auf die Bewachung der Drogenanlaufstelle im Quartier Enge. Weitere 300'000 Franken fliessen in zusätzliche Sicherheitsmassnahmen bei einer Unterkunft für Geflüchtete an der Feldstrasse, bei der es zu Konsum und weiteren Vorfällen gekommen war. Eine finanzielle Beteiligung an privaten Sicherheits- und Reinigungskosten des lokalen Gewerbes lehnt der Zürcher Stadtrat klar ab.",
+      "sources": [
+        {
+          "name": "Tages-Anzeiger (Abo): Drogenszene Zürich – Sicherheitsdienste kosten 920'000 Franken",
+          "url": "https://www.tagesanzeiger.ch/drogenszene-zuerich-sicherheitsdienste-kosten-920000-franken-400924172493",
+          "published_at": "2026-12-28T10:31:00+01:00"
+        },
+        {
+          "name": "SRF Regionaljournal Zürich Schaffhausen: Drogenszene kostet Zürich zusätzlich fast eine Million",
+          "url": "https://www.srf.ch/audio/regionaljournal-zuerich-schaffhausen/drogenszene-kostet-zuerich-zusaetzlich-fast-eine-million?id=AUDI20261228_NR_0047",
+          "published_at": "2026-12-28T12:03:00+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-28-evening/regionen-zuerich-drogenszene-sicherheitskosten-1024-r01.jpg",
+        "alt": "KI-generierte flache Illustration stilisierter Stadtgebäude in der Abenddämmerung mit einem dezenten Balkendiagramm und Schutzschild-Symbol für städtische Sicherheitskosten.",
+        "caption": "Symbolbild zu den zusätzlichen Sicherheitsausgaben der Stadt Zürich",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-graubuenden-brandschutzkontrollen-maengel",
+      "section": "Zürich & Regionen",
+      "headline": "Gebäudeversicherung Graubünden beanstandet Mängel bei 37 Prozent der Brandschutzkontrollen",
+      "summary": "Die Gebäudeversicherung Graubünden (GVG) hat im Jahr 2026 rund 5000 Brandschutzkontrollen durchgeführt und dabei bei etwa 37 Prozent der überprüften Objekte Mängel festgestellt. Am häufigsten beanstandeten die Kontrolleure verstellte oder blockierte Fluchtwege, fehlende oder nicht sichtbare Fluchtkennzeichnungen, fehlende Löschgeräte sowie eine zu hohe Personenbelegung. GVG-Direktor Marc Handlery bezeichnete fehlendes Bewusstsein als Hauptursache, obwohl die Beanstandungsquote dank erhöhter Sensibilisierung am unteren Rand des üblichen Rahmens liege. Generelle Benutzungsverbote mussten nicht verfügt werden, da die Probleme mit Sofortmassnahmen oder Nutzungseinschränkungen behoben werden konnten.",
+      "sources": [
+        {
+          "name": "SRF: Viele Mängel bei Brandschutzkontrollen in Graubünden",
+          "url": "https://www.srf.ch/news/schweiz/unterschaetztes-risiko-viele-maengel-bei-brandschutzkontrollen-in-graubuenden",
+          "published_at": "2026-12-28T14:46:12+01:00"
+        },
+        {
+          "name": "SWI swissinfo.ch (Keystone-SDA): Bei 37 Prozent der Bündner Brandschutzkontrollen gibt es Mängel",
+          "url": "https://www.swissinfo.ch/ger/bei-37-prozent-der-b%C3%BCndner-brandschutzkontrollen-gibt-es-m%C3%A4ngel/92603809",
+          "published_at": "2026-12-28T09:00:00+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-28-evening/regionen-graubuenden-brandschutzkontrollen-maengel-1024-r01.jpg",
+        "alt": "KI-generierte flache Illustration eines Klemmbretts mit Prüfzeichen neben einem grünen Notausgangs-Piktogramm und einem roten Feuerlöscher vor stilisierten Bergen.",
+        "caption": "Symbolbild zu den jährlichen Brandschutzkontrollen im Kanton Graubünden",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "gesellschaft-delfine-rotes-meer-forscherin",
+      "section": "Gesellschaft",
+      "headline": "Schweizer Meeresbiologin dokumentiert im Roten Meer Delfine an illegalen Fischfallen",
+      "summary": "Eine neue Netflix-Dokumentation zeigt ungewöhnliche Beobachtungen der Schweizer Meeresbiologin Angela Ziltener im Roten Meer. In dem Film «Dolphins: My Close Encounters» umkreisen zwei Delfine, die Ziltener seit ihrer Jugend kennt, die Forscherin an der Wasseroberfläche und tauchen wiederholt zum Meeresboden ab. Auf diese Weise führten die beiden Tiere die Biologin an einem einzigen Tag zu vier illegalen Fischfallen, aus denen Ziltener gefangene Fische befreien konnte. Die Aufnahmen lösen neue Diskussionen über mögliches Mitgefühl bei Meeressäugern aus, das wissenschaftlich bislang allerdings nicht bewiesen ist.",
+      "sources": [
+        {
+          "name": "20 Minuten: Delfine führen Schweizer Forscherin zu illegalen Fischfallen",
+          "url": "https://www.20min.ch/story/netflix-doku-delfine-fuehren-schweizer-forscherin-zu-illegalen-fischfallen-103692985",
+          "published_at": "2026-12-28T16:57:00+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-28-evening/gesellschaft-delfine-rotes-meer-forscherin-1024-r01.jpg",
+        "alt": "KI-generiertes fotorealistisches Symbolbild zweier Delfine, die in klarem türkisfarbenem Meerwasser über einem Korallenriff schwimmen.",
+        "caption": "Symbolbild zu den Meeresbeobachtungen der Schweizer Biologin im Roten Meer",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "verkehr-ballwil-bahnuebergang-unfall",
+      "section": "Verkehr & Wetter",
+      "headline": "Zug erfasst Auto auf Bahnübergang in Ballwil LU – 62-jähriger Lenker in Lebensgefahr",
+      "summary": "In Ballwil im Kanton Luzern ist ein 62-jähriger Autofahrer bei einer Kollision mit einem Zug auf einem Bahnübergang lebensbedrohlich verletzt worden. Wie die Luzerner Behörden am Montag mitteilten, bog der Lenker am Samstagabend gegen 19.50 Uhr von der Luzernstrasse in die Kiesstrasse ab, als sein Fahrzeug auf dem Übergang vom Zug erfasst wurde. Der Rettungsdienst 144 brachte den Schwerverletzten ins Spital. Die Luzernstrasse musste vorübergehend gesperrt werden; der entstandene Sachschaden wird auf rund 65'000 Franken geschätzt.",
+      "sources": [
+        {
+          "name": "20 Minuten: Ballwil LU – Zug erfasst Auto, Fahrer lebensbedrohlich verletzt",
+          "url": "https://www.20min.ch/story/ballwil-lu-zug-erfasst-auto-fahrer-lebensbedrohlich-verletzt-103692927",
+          "published_at": "2026-12-28T14:22:00+01:00"
+        },
+        {
+          "name": "Nau.ch (Staatskanzlei Kanton Luzern): Auto von Zug erfasst – Fahrer lebensbedrohlich verletzt",
+          "url": "https://www.nau.ch/ort/hochdorf/ballwil-lu-auto-von-zug-erfasst-fahrer-lebensbedrohlich-verletzt-67219792",
+          "published_at": "2026-12-28T14:28:00+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-28-evening/verkehr-ballwil-bahnuebergang-unfall-1024-r01.jpg",
+        "alt": "KI-generierte flache Illustration einer geschlossenen rot-weissen Bahnschranke mit Warnlicht neben leeren Gleisen in der Dämmerung.",
+        "caption": "Symbolbild zur Verkehrssicherheit an Schweizer Bahnübergängen",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wetter-silvester-kaltfront-schneefallgrenze",
+      "section": "Verkehr & Wetter",
+      "headline": "Kaltfront zum Jahreswechsel senkt Schneefallgrenze in der Silvesternacht unter 1000 Meter",
+      "summary": "Zum Jahreswechsel bringt eine Kaltfront wechselhaftes und kälteres Wetter in die Schweiz. Laut Meteorologe Michael Eichmann von Meteo News wird der Silvestertag windig, bewölkt und wiederholt nass, mit einzelnen sonnigen Abschnitten und möglichen Graupelschauern bis in tiefe Lagen am Nachmittag. In der Silvesternacht sinkt die Schneefallgrenze kontinuierlich unter 1000 Meter, sodass einzelne Flocken auch in tieferen Lagen möglich sind, für eine geschlossene Schneedecke im Mittelland aber nicht reichen dürften. Der Neujahrstag soll bei vier bis fünf Grad meist trocken bleiben, bevor am Wochenende die Chancen auf Schnee im Mittelland wieder steigen.",
+      "sources": [
+        {
+          "name": "Blick: Wetter an Silvester – Schneefallgrenze sinkt unter 1000 Meter",
+          "url": "https://www.blick.ch/schweiz/silvester-wetter-schneefallgrenze-sinkt-unter-1000-meter/nglfb5q",
+          "published_at": "2026-12-28T14:25:00+01:00",
+          "updated_at": "2026-12-28T16:24:00+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-28-evening/wetter-silvester-kaltfront-schneefallgrenze-1024-r01.jpg",
+        "alt": "KI-generiertes fotorealistisches Symbolbild einer verschneiten voralpinen Hügellandschaft mit leichtem Schneefall über Tannenwäldern in der Abenddämmerung.",
+        "caption": "Symbolbild zur sinkenden Schneefallgrenze rund um den Jahreswechsel",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-ski-alpin-odermatt-bormio-sieg",
+      "section": "Sport",
+      "headline": "Marco Odermatt gewinnt erstmals Abfahrt in Bormio – Alexis Monney wird Dritter",
+      "summary": "Marco Odermatt hat am Montag zum ersten Mal in seiner Karriere die Weltcup-Abfahrt auf der Stelvio in Bormio gewonnen. Der 29-jährige Nidwaldner setzte sich in 1:53,24 Minuten mit 0,33 Sekunden Vorsprung vor dem Kanadier Cameron Alexander durch und feierte seinen 57. Weltcupsieg insgesamt. Für ein zweites Schweizer Podest sorgte Alexis Monney, der mit 0,50 Sekunden Rückstand den dritten Rang belegte. Mit dem Triumph schloss Odermatt eine der letzten grossen Lücken in seinem Palmarès bei den Abfahrtsklassikern.",
+      "sources": [
+        {
+          "name": "SRF Sport: Abfahrt in Bormio – Odermatt schliesst Bormio-Lücke, Monney Dritter",
+          "url": "https://www.srf.ch/sport/ski-alpin/weltcup-maenner/abfahrt-in-bormio-odermatt-schliesst-bormio-luecke-stelvio-spezialist-monney-3",
+          "published_at": null
+        },
+        {
+          "name": "Tages-Anzeiger (Abo): Abfahrt in Bormio – Nach historischem Sieg zitterte Odermatts Hand",
+          "url": "https://www.tagesanzeiger.ch/abfahrt-in-bormio-im-ticker-odermatt-gegen-von-allmen-353975419569",
+          "published_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-28-evening/sport-ski-alpin-odermatt-bormio-sieg-1024-r01.jpg",
+        "alt": "KI-generierte flache Illustration eines steilen verschneiten Berghangs mit roten und blauen Abfahrtstoren sowie einem goldenen Podest-Stern als Symbol für den Weltcupsieg.",
+        "caption": "Symbolbild zum Schweizer Doppelerfolg bei der Weltcup-Abfahrt in Bormio",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-ski-alpin-kasper-gosau-podest",
+      "section": "Sport",
+      "headline": "Vanessa Kasper fährt im Riesenslalom von Gosau erstmals aufs Weltcup-Podest",
+      "summary": "Die 30-jährige Engadinerin Vanessa Kasper hat am Montag beim Frauen-Riesenslalom im österreichischen Gosau überraschend den dritten Platz belegt und damit ihr erstes Weltcup-Podest überhaupt erreicht. Nach dem siebten Zwischenrang im ersten Lauf verbesserte sie sich im zweiten Durchgang auf das Treppchen und beendete eine elfmonatige Podest-Durststrecke der Schweizer Frauen in dieser Disziplin. Der Sieg bei Nebel und Regen ging an die Kroatin Zrinka Ljutic vor der Neuseeländerin Alice Robinson; Camille Rast verbesserte sich von Rang 13 auf Platz fünf. Mit dem Ergebnis erfüllte Kasper zugleich die Qualifikationslimite für die Heim-WM in Crans-Montana.",
+      "sources": [
+        {
+          "name": "SRF Sport: Riesenslalom in Gosau – Kasper überrascht bei Ljutic-Sieg mit Podest-Premiere",
+          "url": "https://www.srf.ch/sport/ski-alpin/weltcup-frauen/riesenslalom-in-gosau-kasper-ueberrascht-bei-ljutic-sieg-mit-podest-premiere",
+          "published_at": null
+        },
+        {
+          "name": "Tages-Anzeiger (Abo): Riesenslalom in Gosau – Vanessa Kasper stürmt auf das Podest",
+          "url": "https://www.tagesanzeiger.ch/vanessa-kasper-schafft-es-aufs-podest-304633128900",
+          "published_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-28-evening/sport-ski-alpin-kasper-gosau-podest-1024-r01.jpg",
+        "alt": "KI-generierte flache Illustration einer geschwungenen Riesenslalom-Piste mit roten und blauen Torflaggen und einer stilisierten Podest-Silhouette.",
+        "caption": "Symbolbild zu Vanessa Kaspers Weltcup-Podestpremiere in Gosau",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-spengler-cup-scl-tigers-halbfinal",
+      "section": "Sport",
+      "headline": "Spengler Cup: SCL Tigers schlagen Ilves Tampere 2:0 und ziehen direkt in den Halbfinal ein",
+      "summary": "Bei ihrer Turnierpremiere am Spengler Cup in Davos haben die SCL Tigers am Montagnachmittag auch ihr zweites Gruppenspiel gewonnen und den finnischen Vertreter Ilves Tampere mit 2:0 besiegt. Nach dem 4:2-Auftaktsieg gegen Adler Mannheim sichern sich die Emmentaler damit den Sieg in der Gruppe Torriani und ziehen direkt in den Halbfinal vom Mittwoch ein. Torhüter Luca Boltshauser hielt seinen Kasten rein, während Langnau auf den gegen Mannheim am Knie verletzten Stürmer Julian Schmutz verzichten musste, der bis zu sechs Wochen ausfällt.",
+      "sources": [
+        {
+          "name": "Nau.ch: SCL Tigers schlagen Tampere und stehen am Spengler Cup im Halbfinal",
+          "url": "https://www.nau.ch/sport/eishockey/scl-tigers-schlagen-tampere-und-stehen-am-spengler-cup-im-halbfinal-67219629",
+          "published_at": "2026-12-28T17:23:00+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-28-evening/sport-spengler-cup-scl-tigers-halbfinal-1024-r01.jpg",
+        "alt": "KI-generierte flache Illustration eines Eishockey-Anspielkreises von oben mit zwei gekreuzten Schlägern, einem Puck und stilisierten Holzdach-Linien.",
+        "caption": "Symbolbild zum Halbfinaleinzug der SCL Tigers am Spengler Cup in Davos",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    }
+  ],
+  "handoff": {
+    "edition_id": "2026-12-28-evening",
+    "revision": 1,
+    "research_completed_at": "2026-12-28T17:54:07+01:00",
+    "ready_at": "2026-12-28T17:56:08+01:00",
+    "image_rights": {
+      "politik-eda-kuba-us-militaerschlag-voelkerrecht": {
+        "rights": "ai_generated_own"
+      },
+      "politik-kronzeugenregelung-mafia-schweiz": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-covid-selbsttests-apotheken-engpass": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-flughafen-lugano-genf-linienfluege": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-zuerich-drogenszene-sicherheitskosten": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-graubuenden-brandschutzkontrollen-maengel": {
+        "rights": "ai_generated_own"
+      },
+      "gesellschaft-delfine-rotes-meer-forscherin": {
+        "rights": "ai_generated_own"
+      },
+      "verkehr-ballwil-bahnuebergang-unfall": {
+        "rights": "ai_generated_own"
+      },
+      "wetter-silvester-kaltfront-schneefallgrenze": {
+        "rights": "ai_generated_own"
+      },
+      "sport-ski-alpin-odermatt-bormio-sieg": {
+        "rights": "ai_generated_own"
+      },
+      "sport-ski-alpin-kasper-gosau-podest": {
+        "rights": "ai_generated_own"
+      },
+      "sport-spengler-cup-scl-tigers-halbfinal": {
+        "rights": "ai_generated_own"
+      }
+    },
+    "media": {
+      "politik-eda-kuba-us-militaerschlag-voelkerrecht": {
+        "path": "media/politik-eda-kuba-us-militaerschlag-voelkerrecht-1024-r01.jpg",
+        "sha256": "807a01c5f3525e14719a5e00ed7368ea2b15bd907899c4077096e739b267b5fb",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-28T17:54:23+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-kronzeugenregelung-mafia-schweiz": {
+        "path": "media/politik-kronzeugenregelung-mafia-schweiz-1024-r01.jpg",
+        "sha256": "e73f4124bea83bf58bf63e77d9243253ae2f30ae623e4e5e6fb91ccdb05f75c7",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-28T17:54:23+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-covid-selbsttests-apotheken-engpass": {
+        "path": "media/wirtschaft-covid-selbsttests-apotheken-engpass-1024-r01.jpg",
+        "sha256": "593880df216f733c58e7c2e110a7ebdc01d1f11f05d940ac046f9dfd98a6e222",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-28T17:54:23+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-flughafen-lugano-genf-linienfluege": {
+        "path": "media/wirtschaft-flughafen-lugano-genf-linienfluege-1024-r01.jpg",
+        "sha256": "a10cbd32a34c594f6dc92656805c5f0b6f27aef9fef076932fc3ee4770c86f17",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-28T17:54:23+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-zuerich-drogenszene-sicherheitskosten": {
+        "path": "media/regionen-zuerich-drogenszene-sicherheitskosten-1024-r01.jpg",
+        "sha256": "50ad855191dcf679d39bc9d05f38d9e94035323014578f74eef19bd78f7d2e49",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-28T17:54:23+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-graubuenden-brandschutzkontrollen-maengel": {
+        "path": "media/regionen-graubuenden-brandschutzkontrollen-maengel-1024-r01.jpg",
+        "sha256": "0121f3930d96a23284f58101244a06f76a06e19f84c889c82a300d8acd605257",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-28T17:54:24+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "gesellschaft-delfine-rotes-meer-forscherin": {
+        "path": "media/gesellschaft-delfine-rotes-meer-forscherin-1024-r01.jpg",
+        "sha256": "5d61458d1bd58fa497d701a867249c52d7b8f7a9dcf8140cec1e7d8689ecf125",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-28T17:54:50+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "verkehr-ballwil-bahnuebergang-unfall": {
+        "path": "media/verkehr-ballwil-bahnuebergang-unfall-1024-r01.jpg",
+        "sha256": "df0331ce294189ff6daf8570e2a5e3c4c22f758f325ad6154f9edff94710ca18",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-28T17:54:50+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wetter-silvester-kaltfront-schneefallgrenze": {
+        "path": "media/wetter-silvester-kaltfront-schneefallgrenze-1024-r01.jpg",
+        "sha256": "4ec736460d916e68d6c49bf9b4210fe4012befd291f1e886483e7e6ea60c697c",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-28T17:54:50+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-ski-alpin-odermatt-bormio-sieg": {
+        "path": "media/sport-ski-alpin-odermatt-bormio-sieg-1024-r01.jpg",
+        "sha256": "6a81cbd33b6f9175c138779df5dfb8792558a06a52cfb54fe4f93c30fac6109e",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-28T17:54:50+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-ski-alpin-kasper-gosau-podest": {
+        "path": "media/sport-ski-alpin-kasper-gosau-podest-1024-r01.jpg",
+        "sha256": "68cfedacfd2f74951014074fff60b96fcb991694220a1c2a69a49d249a89c0fd",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-28T17:54:50+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-spengler-cup-scl-tigers-halbfinal": {
+        "path": "media/sport-spengler-cup-scl-tigers-halbfinal-1024-r01.jpg",
+        "sha256": "35e810409d93fb71e8f4eed07f733a6eaf538276c415ac482968c5e30d5392a0",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-28T17:54:50+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      }
+    },
+    "content_hash": "sha256:c253704d38e0ceb36888ab42be7df8a6a98ad8391613974c8410e1bb8c377b80"
+  }
+}
