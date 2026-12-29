@@ -1,0 +1,467 @@
+{
+  "schema_version": "1.0",
+  "edition": "evening",
+  "published_at": "2026-12-29T17:59:08+01:00",
+  "language": "de-CH",
+  "publish": true,
+  "items": [
+    {
+      "id": "wirtschaft-landi-cyberattacke-kundendaten-onlineshop",
+      "section": "Wirtschaft",
+      "lead": true,
+      "headline": "Landi Schweiz von Cyberattacke betroffen – E-Mail-Adressen aus Onlineshop abgeflossen",
+      "summary": "Unbekannte haben nach einer Cyberattacke auf den Webshop der Fachmarktkette Landi Schweiz auf E-Mail-Adressen von Kundinnen und Kunden zugegriffen. Laut dem zur Agrargruppe Fenaco gehörenden Unternehmen sind weder Passwörter noch Zahlungsdaten betroffen; Angaben zur Zahl der Betroffenen, zur Dauer des Zugriffs und zur ausgenutzten Schwachstelle machte Landi nicht. Nach Entdeckung des Vorfalls wurde der unbefugte Zugriff nach Firmenangaben gestoppt und die Sicherheitslücke geschlossen. Landi arbeitet den Vorfall mit externen Spezialisten auf und ruft die Kundschaft trotz fehlender Hinweise auf Missbrauch zu Vorsicht vor Phishing-Nachrichten auf.",
+      "sources": [
+        {
+          "name": "SWI swissinfo.ch (Keystone-SDA): Nach Cyberattacke auf Landi – Unbefugte greifen auf Daten zu",
+          "url": "https://www.swissinfo.ch/ger/nach-cyberattacke-auf-landi:-unbefugte-greifen-auf-daten-zu/92608873",
+          "published_at": "2026-12-29T09:41:00+01:00"
+        },
+        {
+          "name": "NZZ: Landi von Cyberattacke betroffen – Kundendaten aus Onlineshop abgeflossen (Kurzmeldungen Schweiz)",
+          "url": "https://www.nzz.ch/schweiz/schweiz-die-neuesten-meldungen-ld.10096711",
+          "published_at": "2026-12-29T15:34:00+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-29-evening/wirtschaft-landi-cyberattacke-kundendaten-onlineshop-1024-r01.jpg",
+        "alt": "KI-generierte flache Illustration eines Einkaufswagens neben einem Laptop mit geöffnetem Briefumschlag und Warnschild als Symbol für eine Cyberattacke auf einen Onlineshop.",
+        "caption": "Symbolbild zur Cyberattacke auf den Onlineshop von Landi Schweiz",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "politik-budgetdebatten-bund-kantone-waadt-obwalden-ohne-budget",
+      "section": "Politik",
+      "headline": "Budgetdebatten verhärten sich: Kantone Waadt und Obwalden starten ohne Budget ins Jahr 2027",
+      "summary": "Bei den Haushaltsdebatten für das Jahr 2027 sind die politischen Fronten im Bund und in mehreren Kantonen stark verhärtet. Während das Bundesparlament nach einer ersten Ablehnung durch eine Allianz aus linken Parteien und SVP erst im zweiten Anlauf einen Kompromiss fand, starten die Kantone Waadt und Obwalden ohne verabschiedetes Budget ins neue Jahr. In der Waadt lehnten linke Parteien und Grünliberale die Vorlage im Grossen Rat knapp ab, worauf die Kantonsregierung ankündigte, keinen überarbeiteten Entwurf vorzulegen und geplante Mehrausgaben von rund 400 Millionen Franken zurückzustellen. Der Lausanner Volkswirtschaftsprofessor Marius Brülhart führt die Blockaden auf das bevorstehende Wahljahr sowie auf nicht gegenfinanzierte Volksentscheide wie die 13. AHV-Rente im Bund und eine Steuersenkung in der Waadt zurück.",
+      "sources": [
+        {
+          "name": "NZZ (Paywall möglich): Es harzt bei den Budgetdebatten im Bund und in den Kantonen",
+          "url": "https://www.nzz.ch/schweiz/wahljahr-und-nicht-finanzierte-volksentscheide-schaffen-druck-es-harzt-bei-den-budgetdebatten-im-bund-und-in-den-kantonen-ld.10102780",
+          "published_at": "2026-12-29T15:00:00+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-29-evening/politik-budgetdebatten-bund-kantone-waadt-obwalden-ohne-budget-1024-r01.jpg",
+        "alt": "KI-generierte flache Illustration einer leicht geneigten Waage mit Münzen und stilisierten Parlamentssäulen als Symbol für politische Budgetdebatten.",
+        "caption": "Symbolbild zu den verhärteten Budgetdebatten im Bund und in den Kantonen",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wirtschaft-meyer-burger-aktionaere-strafanzeige-ex-leitung",
+      "section": "Wirtschaft",
+      "headline": "Über 500 Meyer-Burger-Aktionäre bereiten Strafanzeige gegen frühere Firmenleitung vor",
+      "summary": "Mehr als 500 Aktionärinnen und Aktionäre des Ende 2025 untergegangenen Schweizer Solarunternehmens Meyer Burger haben sich beim Schweizerischen Anlegerschutzverein für rechtliche Schritte registriert. Der Verein will im ersten Quartal 2027 bei der Bundesanwaltschaft Strafanzeige gegen einzelne Mitglieder der ehemaligen Geschäftsleitung und des Verwaltungsrats einreichen und stützt sich dabei auf angebliche Widersprüche aus US-Insolvenzunterlagen. Ob den früheren Verantwortlichen strafrechtlich relevantes Fehlverhalten nachgewiesen werden kann, ist offen; ein nicht genannter Prozessfinanzierer soll die Kosten vorschiessen. Am 26. Januar entscheidet das Regionalgericht Oberland in Thun über den Nachlassvertrag, der Gläubigern bei Forderungen von 258 Millionen Franken weniger als ein Prozent Rückzahlung in Aussicht stellt.",
+      "sources": [
+        {
+          "name": "Tages-Anzeiger: Hunderte Meyer-Burger-Aktionäre wollen gegen ehemalige Firmenchefs vorgehen",
+          "url": "https://www.tagesanzeiger.ch/meyer-burger-aktionaere-planen-strafanzeige-2027-195620816925",
+          "published_at": "2026-12-29T13:27:00+01:00"
+        },
+        {
+          "name": "Blick: Hunderte Meyer-Burger-Aktionäre planen Strafanzeige",
+          "url": "https://www.blick.ch/schweiz/bern/meyer-burger-jetzt-droht-den-ex-bossen-eine-strafanzeige/t0lrthr",
+          "published_at": "2026-12-29T15:21:23+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-29-evening/wirtschaft-meyer-burger-aktionaere-strafanzeige-ex-leitung-1024-r01.jpg",
+        "alt": "KI-generierte flache Illustration eines Solarmoduls neben einem Richterhammer und einem abwärts gerichteten Pfeil als Symbol für rechtliche Schritte nach dem Niedergang einer Solarfirma.",
+        "caption": "Symbolbild zu den geplanten rechtlichen Schritten von Meyer-Burger-Aktionären",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wirtschaft-post-weihnachtsgeschaeft-38-millionen-pakete",
+      "section": "Wirtschaft",
+      "headline": "Schweizerische Post stellt im Weihnachtsgeschäft rund 38 Millionen Pakete zu",
+      "summary": "Die Schweizerische Post hat zwischen Anfang November und Weihnachten rund 38 Millionen Pakete verarbeitet und zugestellt. In dieser Zeit beförderten die Angestellten durchschnittlich rund eine Million Pakete sowie elf Millionen Briefe, Zeitungen und Werbesendungen pro Tag, wobei der 15. Dezember mit 1,3 Millionen Paketen der volumenstärkste Tag war. Bereits rund um die Rabattwoche Ende November verzeichnete die Post mit rund 7,8 Millionen sortierten Paketen zwischen dem 23. November und dem 2. Dezember einen neuen Höchstwert. Zur Bewältigung des saisonalen Ansturms beschäftigte das Unternehmen rund 600 zusätzliche Temporärangestellte in Paketzentren, Filialen, im Kundendienst und auf den Zustelltouren.",
+      "sources": [
+        {
+          "name": "SRF News: Post verarbeitet im Weihnachtsgeschäft 38 Millionen Pakete",
+          "url": "https://www.srf.ch/news/schweiz/weihnachtsstress-post-verarbeitet-im-weihnachtsgeschaeft-38-millionen-pakete",
+          "published_at": "2026-12-29T12:40:39+01:00"
+        },
+        {
+          "name": "RTS Info: La Poste a distribué 38 millions de colis entre novembre et Noël",
+          "url": "https://www.rts.ch/info/suisse/2026/article/la-poste-distribue-38-millions-de-colis-entre-novembre-et-noel-29461804.html",
+          "published_at": "2026-12-29T17:13:08+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-29-evening/wirtschaft-post-weihnachtsgeschaeft-38-millionen-pakete-1024-r01.jpg",
+        "alt": "KI-generierte flache Illustration eines Förderbands mit gestapelten Kartonpaketen in einer modernen Sortierhalle als Symbol für das Weihnachtsgeschäft der Post.",
+        "caption": "Symbolbild zum hohen Paketaufkommen im Weihnachtsgeschäft der Post",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wirtschaft-staatsanleihen-nachhaltigkeitsrating-schweiz-platz-zwei",
+      "section": "Wirtschaft",
+      "headline": "Nachhaltigkeits-Rating für Staatsanleihen: Schweiz belegt weltweit zweiten Platz hinter Dänemark",
+      "summary": "Im aktuellen ESG-Nachhaltigkeits-Rating für Staatsanleihen des ZKB-Fondshauses Swisscanto erreicht die Schweiz 2026 mit 98 Punkten den zweiten Platz hinter Spitzenreiter Dänemark (100 Punkte). Die Bewertung untersucht für Grossinvestoren wie Pensionskassen neben der Staatsführung und der sozialen Gerechtigkeit auch Umweltrisiken, die bei Staatsanleihen langfristige Gefahren bergen können. Während die Schweiz bei Regierungsführung und Sozialem sehr gut abschneidet, belastet der hohe Einsatz fossiler Brennstoffe in der Infrastruktur und die damit verbundene Luftbelastung die Umweltteilnote. Laut Swisscanto-Nachhaltigkeitschef Ruben Feldman könnte ein rascherer Ausstieg aus fossilen Energien sowohl das Rating als auch die öffentliche Gesundheit verbessern.",
+      "sources": [
+        {
+          "name": "SRF News: Schweizer Staatsanleihen – Nachhaltigkeits-Rating: Warum die Schweiz hinter Dänemark landet",
+          "url": "https://www.srf.ch/news/wirtschaft/schweizer-staatsanleihen-nachhaltigkeits-rating-warum-die-schweiz-hinter-daenemark-landet",
+          "published_at": "2026-12-29T10:20:43+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-29-evening/wirtschaft-staatsanleihen-nachhaltigkeitsrating-schweiz-platz-zwei-1024-r01.jpg",
+        "alt": "KI-generierte flache Illustration eines grünen Blatts auf einem Stapel stilisierter Wertpapiere vor Windrad und Alpenpanorama als Symbol für nachhaltige Staatsanleihen.",
+        "caption": "Symbolbild zum Nachhaltigkeits-Rating von Schweizer Staatsanleihen",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-zuerich-keine-neuen-oeffentlichen-e-ladestationen",
+      "section": "Zürich & Regionen",
+      "headline": "Stadt Zürich erstellt seit Juni 2025 keine neuen E-Ladestationen auf öffentlichem Grund",
+      "summary": "In der Stadt Zürich ist seit Juni 2025 keine einzige neue Ladestation für Elektroautos auf öffentlichem Grund gebaut worden. Das geht aus einer Antwort des Stadtrats auf eine Anfrage der GLP hervor, die das Vorgehen kritisiert und das geplante städtische Pilotprojekt als unnötig bezeichnet. Die Stadt verweist darauf, dass sie zunächst private Parkplätze und städtische Liegenschaften priorisiert habe und die Elektrizitätswerke ewz seit Juni 2025 rund 500 öffentlich zugängliche Ladestationen auf Privatgrund errichtet hätten. Auf öffentlichem Grund will der Stadtrat im Jahr 2027 mit einem Pilotprojekt von 18 Ladestationen an vier Standorten in den Quartieren Binz und Alt-Wiedikon starten.",
+      "sources": [
+        {
+          "name": "SRF News: Elektromobilität in der Stadt – Zürich will mehr E-Autos, baut aber zu wenig Ladestationen",
+          "url": "https://www.srf.ch/news/schweiz/elektromobilitaet-in-der-stadt-zuerich-will-mehr-e-autos-baut-aber-zu-wenig-ladestationen",
+          "published_at": "2026-12-29T17:23:07+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-29-evening/regionen-zuerich-keine-neuen-oeffentlichen-e-ladestationen-1024-r01.jpg",
+        "alt": "KI-generierte flache Illustration eines Elektroautos an einer ruhigen Stadtstrasse neben einem nicht angeschlossenen Ladestecker als Symbol für die Ladeinfrastruktur.",
+        "caption": "Symbolbild zur Debatte über öffentliche E-Ladestationen in der Stadt Zürich",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-lachen-sz-eisfeld-evakuierung-bombendrohung",
+      "section": "Zürich & Regionen",
+      "headline": "Polizei evakuiert Eisfeld in Lachen SZ nach Bombendrohung und Geldforderung",
+      "summary": "Ein telefonischer Drohanruf hat am Dienstagmorgen kurz nach 10 Uhr in Lachen im Kanton Schwyz einen grösseren Einsatz von Polizei und Feuerwehr ausgelöst. Nach Angaben der Kantonspolizei Schwyz behauptete eine unbekannte Täterschaft, auf dem Eisfeld in der Äusseren Haab zwei Sprengsätze platziert zu haben, und forderte die Hinterlegung mehrerer Tausend Franken. Die Behörden räumten das gesamte Gelände, sperrten es für die Öffentlichkeit und liessen das Areal von Sprengstoffspürhunden der Luzerner Polizei absuchen. Da keine verdächtigen Gegenstände gefunden wurden, gab die Polizei das Eisfeld wieder frei und führt nun Ermittlungen zur Täterschaft.",
+      "sources": [
+        {
+          "name": "Tages-Anzeiger: Wegen Bombendrohung – Polizei evakuiert Eisfeld in Lachen",
+          "url": "https://www.tagesanzeiger.ch/lachen-bombendrohung-auf-eisfeld-areal-evakuiert-704858455998",
+          "published_at": "2026-12-29T16:04:00+01:00"
+        },
+        {
+          "name": "Blick: Polizei evakuiert Eisfeld in Lachen SZ nach Drohanruf",
+          "url": "https://www.blick.ch/schweiz/zentralschweiz/schwyz/lachen-sz-eisfeld-nach-bombendrohung-evakuiert/zsszngc",
+          "published_at": "2026-12-29T15:45:33+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-29-evening/regionen-lachen-sz-eisfeld-evakuierung-bombendrohung-1024-r01.jpg",
+        "alt": "KI-generierte flache Illustration eines leeren, mit rot-weissem Absperrband und Warnkegel gesicherten Freiluft-Eisfelds als Symbol für eine vorsorgliche Räumung.",
+        "caption": "Symbolbild zur Räumung des Eisfelds in Lachen SZ",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-basler-fasnacht-2027-motto-duss-und-dinn",
+      "section": "Zürich & Regionen",
+      "headline": "Basler Fasnacht 2027 stellt unter dem Motto «duss und dinn» die Kellerfasnacht in den Fokus",
+      "summary": "Das Basler Fasnacht-Comité hat am Dienstag das Motto «duss und dinn» sowie die neuen Plaketten für die Basler Fasnacht 2027 vorgestellt. Der von Künstler Magnus Roth gestaltete Entwurf zeigt eine Schnitzelbank in einem Cliquenkeller samt Treppe und Notausgangsschild auf dem Hut und setzte sich gegen 188 weitere Eingaben durch. Mit dem Fokus auf Innenveranstaltungen und Sicherheit reagiert das Comité auch auf strengere Brandschutzkontrollen nach der Brandkatastrophe von Crans-Montana vor rund einem Jahr. Die Preise für die Plaketten bleiben trotz gestiegener Materialkosten unverändert; erstmals wird zudem ein Nachwuchsentwurf der zehnjährigen Bonnie Schmid prämiert.",
+      "sources": [
+        {
+          "name": "SRF News: Motto «duss und dinn» – Basler Fasnacht 2027 rückt Innenveranstaltungen in den Fokus",
+          "url": "https://www.srf.ch/news/schweiz/motto-duss-und-dinn-basler-fasnacht-2027-rueckt-innenveranstaltungen-in-den-fokus",
+          "published_at": "2026-12-29T16:03:48+01:00"
+        },
+        {
+          "name": "Basler Zeitung: Die Basler Plakette 2027 ehrt die Kellerfasnacht",
+          "url": "https://www.bazonline.ch/die-basler-plakette-2027-ehrt-die-kellerfasnacht-989758349873",
+          "published_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-29-evening/regionen-basler-fasnacht-2027-motto-duss-und-dinn-1024-r01.jpg",
+        "alt": "KI-generierte flache Illustration einer leuchtenden Fasnachtslaterne, einer Piccoloflöte und eines gewölbten Kellereingangs als Symbol für die Basler Fasnacht.",
+        "caption": "Symbolbild zum Motto und zur Kellerfasnacht der Basler Fasnacht 2027",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "gesellschaft-wels-fisch-des-jahres-2027-klimawandel",
+      "section": "Gesellschaft",
+      "headline": "Fisch des Jahres 2027: Wärmeliebender Wels breitet sich in Schweizer Gewässern aus",
+      "summary": "Der Schweizerische Fischerei-Verband (SFV) hat den Europäischen Wels (Silurus glanis) zum Fisch des Jahres 2027 gekürt. Da sich viele Schweizer Gewässer seit 1960 um ein bis drei Grad erwärmt haben, profitiert der bis zu drei Meter lange Raubfisch vom Klimawandel; die Fänge in der Freizeitfischerei haben sich laut SFV innert zwanzig Jahren verzwanzigfacht. Während der Verband Chancen für Fischerei und Gastronomie sieht, warnt er zugleich vor ökologischen Risiken für geschwächte Wanderfische wie Aale oder Lachse, etwa an Wehren und Fischtreppen. Angesichts der Tatsache, dass drei von vier einheimischen Fischarten auf der Roten Liste stehen, fordert der SFV von der Politik eine raschere Umsetzung des Gewässerschutzgesetzes.",
+      "sources": [
+        {
+          "name": "SRF News: Fisch des Jahres 2027 – Der Wels erobert Schweizer Gewässer",
+          "url": "https://www.srf.ch/news/schweiz/gewinner-des-klimawandels-fisch-des-jahres-2027-der-wels-erobert-schweizer-gewaesser",
+          "published_at": "2026-12-29T13:36:36+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-29-evening/gesellschaft-wels-fisch-des-jahres-2027-klimawandel-1024-r01.jpg",
+        "alt": "KI-generiertes, fotorealistisch wirkendes Symbolbild eines grossen Europäischen Welses mit langen Barteln über Kieselsteinen in klarem grünblauem Süsswasser.",
+        "caption": "Symbolbild zum Europäischen Wels als Fisch des Jahres 2027",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "verkehr-westschweiz-oev-tl-tpg-cyberangriff-stoerungen",
+      "section": "Verkehr & Wetter",
+      "headline": "Nach Cyberangriffen auf Westschweizer ÖV dauern digitale Störungen bei TL und TPG an",
+      "summary": "Bei den Verkehrsbetrieben in Lausanne (TL) und Genf (TPG) halten die Folgen jüngster Cyberangriffe auf die digitalen Plattformen weiter an. Seit dem Angriff auf die TL am 15. Dezember sind Website, mobile App und die Echtzeit-Anzeigetafeln an den Haltestellen ausser Betrieb, obwohl der reguläre Bus- und Metrobetrieb rasch wiederhergestellt werden konnte. Ein Sprecher der TL erklärte gegenüber RTS, die schrittweise Absicherung der komplexen Webplattformen nehme viel Zeit in Anspruch, weshalb noch kein genaues Datum für die Wiederinbetriebnahme genannt werden könne. Bei den Genfer TPG soll der Online-Shop erst am 25. Januar wieder verfügbar sein, rund zwei Monate nach dem dortigen Angriff im November.",
+      "sources": [
+        {
+          "name": "RTS Info: Les perturbations numériques se prolongent pour les usagers des TL et des TPG",
+          "url": "https://www.rts.ch/info/suisse/2026/article/cyberattaque-les-perturbations-se-prolongent-pour-les-tl-et-les-tpg-29461214.html",
+          "published_at": "2026-12-29T09:43:38+01:00",
+          "updated_at": "2026-12-29T11:03:00+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-29-evening/verkehr-westschweiz-oev-tl-tpg-cyberangriff-stoerungen-1024-r01.jpg",
+        "alt": "KI-generierte flache Illustration einer städtischen Tram- und Bushaltestelle mit ausgefallener digitaler Abfahrtsanzeige als Symbol für IT-Störungen im öffentlichen Verkehr.",
+        "caption": "Symbolbild zu den anhaltenden digitalen Störungen bei TL und TPG",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-bormio-super-g-drei-schweizer-auf-podest",
+      "section": "Sport",
+      "headline": "Super-G in Bormio: Stefan Rogentin, Marco Odermatt und Lenz Hächler fahren aufs Podest",
+      "summary": "Beim alpinen Ski-Weltcup-Super-G in Bormio haben am Dienstag gleich drei Schweizer Athleten das Podest erreicht. Hinter dem österreichischen Sieger Raphael Haaser (1:27,65 Minuten) belegte der Bündner Stefan Rogentin mit 0,33 Sekunden Rückstand den zweiten Platz. Den dritten Rang teilten sich zeitgleich (+0,35 Sekunden) Marco Odermatt und der 23-jährige Zuger Lenz Hächler, der mit Startnummer 33 erstmals überhaupt in die Top 15 und sogleich auf ein Weltcup-Podest fuhr. Alexis Monney wurde Sechster, während Franjo von Allmen auf Rang 13 fuhr.",
+      "sources": [
+        {
+          "name": "SRF Sport: Super-G in Bormio – Haaser feiert den Sieg, aber drei Schweizer sind auf dem Podest",
+          "url": "https://www.srf.ch/sport/ski-alpin/weltcup-maenner/super-g-in-bormio-haaser-feiert-den-sieg-aber-drei-schweizer-sind-auf-dem-podest",
+          "published_at": "2026-12-29T12:54:11+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-29-evening/sport-bormio-super-g-drei-schweizer-auf-podest-1024-r01.jpg",
+        "alt": "KI-generiertes, fotorealistisch wirkendes Symbolbild von alpinen Rennski, Skistöcken und einem Skihelm mit Skibrille im frisch präparierten Schnee vor sonnigen Alpengipfeln.",
+        "caption": "Symbolbild zum Schweizer Dreifach-Podest beim Super-G in Bormio",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-spengler-cup-hc-davos-scheidet-gegen-ilves-aus",
+      "section": "Sport",
+      "headline": "Spengler Cup: HC Davos verspielt 3:1-Führung gegen Ilves Tampere und scheidet aus",
+      "summary": "Gastgeber HC Davos hat am Dienstagnachmittag auch seine dritte Partie am diesjährigen Spengler Cup verloren und ist im Pre-Halbfinal ausgeschieden. Gegen das finnische Team Ilves Tampere lagen die Bündner nach Toren von Joseph Blandisi und Julian Parrée bei Spielhälfte mit 3:1 in Führung, gaben den Vorsprung aber noch vor der zweiten Pause zum 3:3 aus der Hand. Im Schlussdrittel handelte sich der HCD in eigener Überzahl zwei Strafen ein, worauf Iivari Heikkinen im 5-gegen-3-Powerplay das entscheidende 4:3 erzielte, das nach Videokonsultation gegeben wurde. Ilves Tampere trifft nun am Mittwoch im Halbfinal auf Frölunda, während die SCL Tigers auf den Sieger des Abendspiels zwischen den Adler Mannheim und den US Collegiate Selects warten.",
+      "sources": [
+        {
+          "name": "SRF Sport: Spengler Cup – Vom 3:1 zum 3:4: Davos am Heim-Turnier gescheitert",
+          "url": "https://www.srf.ch/sport/eishockey/spengler-cup/spengler-cup-pre-halbfinals-vom-3-1-zum-3-4-davos-am-heim-turnier-gescheitert",
+          "published_at": "2026-12-29T17:44:27+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-29-evening/sport-spengler-cup-hc-davos-scheidet-gegen-ilves-aus-1024-r01.jpg",
+        "alt": "KI-generierte flache Illustration gekreuzter Eishockeyschläger und eines Pucks vor einem Eishockeytor unter gewölbten Holzbalken als Symbol für den Spengler Cup.",
+        "caption": "Symbolbild zum Ausscheiden des HC Davos am Spengler Cup",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    }
+  ],
+  "handoff": {
+    "edition_id": "2026-12-29-evening",
+    "revision": 1,
+    "research_completed_at": "2026-12-29T17:59:08+01:00",
+    "ready_at": "2026-12-29T17:59:08+01:00",
+    "image_rights": {
+      "wirtschaft-landi-cyberattacke-kundendaten-onlineshop": {
+        "rights": "ai_generated_own"
+      },
+      "politik-budgetdebatten-bund-kantone-waadt-obwalden-ohne-budget": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-meyer-burger-aktionaere-strafanzeige-ex-leitung": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-post-weihnachtsgeschaeft-38-millionen-pakete": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-staatsanleihen-nachhaltigkeitsrating-schweiz-platz-zwei": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-zuerich-keine-neuen-oeffentlichen-e-ladestationen": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-lachen-sz-eisfeld-evakuierung-bombendrohung": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-basler-fasnacht-2027-motto-duss-und-dinn": {
+        "rights": "ai_generated_own"
+      },
+      "gesellschaft-wels-fisch-des-jahres-2027-klimawandel": {
+        "rights": "ai_generated_own"
+      },
+      "verkehr-westschweiz-oev-tl-tpg-cyberangriff-stoerungen": {
+        "rights": "ai_generated_own"
+      },
+      "sport-bormio-super-g-drei-schweizer-auf-podest": {
+        "rights": "ai_generated_own"
+      },
+      "sport-spengler-cup-hc-davos-scheidet-gegen-ilves-aus": {
+        "rights": "ai_generated_own"
+      }
+    },
+    "media": {
+      "wirtschaft-landi-cyberattacke-kundendaten-onlineshop": {
+        "path": "media/wirtschaft-landi-cyberattacke-kundendaten-onlineshop-1024-r01.jpg",
+        "sha256": "f40bf1803062989204ed3bfdda47719096b95416f335d5d960390e20b009b8b1",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-29T17:59:08+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-budgetdebatten-bund-kantone-waadt-obwalden-ohne-budget": {
+        "path": "media/politik-budgetdebatten-bund-kantone-waadt-obwalden-ohne-budget-1024-r01.jpg",
+        "sha256": "3285591a38bd6fa2c442d2afd09605f4e8df5af847109ebe5b1b3f8832df3b75",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-29T17:59:08+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-meyer-burger-aktionaere-strafanzeige-ex-leitung": {
+        "path": "media/wirtschaft-meyer-burger-aktionaere-strafanzeige-ex-leitung-1024-r01.jpg",
+        "sha256": "728f83897ec950ea8accfa693be424eb16213d63f11630eed42bb5ec2304acb7",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-29T17:59:08+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-post-weihnachtsgeschaeft-38-millionen-pakete": {
+        "path": "media/wirtschaft-post-weihnachtsgeschaeft-38-millionen-pakete-1024-r01.jpg",
+        "sha256": "c1ef98d551c4edd327bf3214ee2595b03b7d738d4e723de229c0d8e6de8290ba",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-29T17:59:08+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-staatsanleihen-nachhaltigkeitsrating-schweiz-platz-zwei": {
+        "path": "media/wirtschaft-staatsanleihen-nachhaltigkeitsrating-schweiz-platz-zwei-1024-r01.jpg",
+        "sha256": "a7959a62b9181087973f2aad3cae41cc0367b0d53df464325f5d545ca86e960b",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-29T17:59:08+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-zuerich-keine-neuen-oeffentlichen-e-ladestationen": {
+        "path": "media/regionen-zuerich-keine-neuen-oeffentlichen-e-ladestationen-1024-r01.jpg",
+        "sha256": "8ec709c5856a66a7e6d0c03a01e108b41235b9ea251e102b724222b910bebb76",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-29T17:59:08+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-lachen-sz-eisfeld-evakuierung-bombendrohung": {
+        "path": "media/regionen-lachen-sz-eisfeld-evakuierung-bombendrohung-1024-r01.jpg",
+        "sha256": "eeeb15138641b9162be955252d5a36dcde3d1e459e9350bb09b1af3fd88a048f",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-29T17:59:08+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-basler-fasnacht-2027-motto-duss-und-dinn": {
+        "path": "media/regionen-basler-fasnacht-2027-motto-duss-und-dinn-1024-r01.jpg",
+        "sha256": "e07d2e724d378cf56d8d1e2f6b4524a9cf85484ca8cce9197c8091dd7b2f5016",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-29T17:59:08+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "gesellschaft-wels-fisch-des-jahres-2027-klimawandel": {
+        "path": "media/gesellschaft-wels-fisch-des-jahres-2027-klimawandel-1024-r01.jpg",
+        "sha256": "1c6bae17fd116e97383ae4b14d62a0e355e942474f037505fa66fb4fbc546348",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-29T17:59:08+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "verkehr-westschweiz-oev-tl-tpg-cyberangriff-stoerungen": {
+        "path": "media/verkehr-westschweiz-oev-tl-tpg-cyberangriff-stoerungen-1024-r01.jpg",
+        "sha256": "6611ffe432627b2f0f6d2a993b505e323c66aed1735bf851a5c9873bd63b1de3",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-29T17:59:08+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-bormio-super-g-drei-schweizer-auf-podest": {
+        "path": "media/sport-bormio-super-g-drei-schweizer-auf-podest-1024-r01.jpg",
+        "sha256": "35c6808b9986d0469e2ed947806a68dc26cdf4c20a9edeed8bc9b98e29363977",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-29T17:59:08+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-spengler-cup-hc-davos-scheidet-gegen-ilves-aus": {
+        "path": "media/sport-spengler-cup-hc-davos-scheidet-gegen-ilves-aus-1024-r01.jpg",
+        "sha256": "f6636dd05e0b31c32cbcbf97275562b26383a4fe75bc7caf812304757e84c203",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-29T17:59:08+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      }
+    },
+    "content_hash": "sha256:8449850af43c4eba22f1c0031e6aaa443cff7aa3d05d2caf079d22a1436a93e3"
+  }
+}
