@@ -1,0 +1,478 @@
+{
+  "schema_version": "1.0",
+  "edition": "morning",
+  "published_at": "2026-12-29T07:03:11+01:00",
+  "language": "de-CH",
+  "publish": true,
+  "items": [
+    {
+      "id": "wirtschaft-datasport-cyberangriff-eine-million-daten",
+      "section": "Wirtschaft",
+      "lead": true,
+      "headline": "Hacker stehlen über eine Million Datensätze bei Schweizer Sportdienstleister Datasport",
+      "summary": "Unbekannte haben am Montagmorgen die Online-Systeme des Schweizer Sportdienstleisters Datasport angegriffen und Daten kopiert. Betroffen sind rund 100'000 Wettkampfanmeldungen sowie die Sportlerdatenbank myDS mit über einer Million Einträgen, darunter Namen, Adressen, Geburtsdaten, E-Mail-Adressen und Telefonnummern; in einzelnen Fällen wurden auch IBAN-Nummern entwendet, während Kreditkarten- und Zugangsdaten laut Datasport unberührt blieben. Das Unternehmen stoppte den Angriff, nahm das Anmeldeportal vorübergehend vom Netz und schloss die Sicherheitslücke. Datasport erstattete Strafanzeige, meldete den Vorfall dem Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten (EDÖB) und zieht eine externe Spezialfirma für die Untersuchung bei.",
+      "sources": [
+        {
+          "name": "Datasport: Information zum Cyberangriff",
+          "url": "https://datasport.com/de/cyberangriff",
+          "published_at": null
+        },
+        {
+          "name": "SWI swissinfo.ch (Keystone-SDA): Hacker stehlen über eine Million Daten bei Datasport",
+          "url": "https://www.swissinfo.ch/ger/hacker-stehlen-%C3%BCber-eine-million-daten-bei-datasport/92608016",
+          "published_at": "2026-12-28T23:37:00+01:00"
+        },
+        {
+          "name": "SRF News: Cyberangriffe und Datenlecks – Hacker stehlen über eine Million Daten bei Datasport",
+          "url": "https://www.srf.ch/news/wirtschaft/cyberangriffe-und-datenlecks-hacker-stehlen-ueber-eine-million-daten-bei-datasport",
+          "published_at": "2026-12-17T08:24:00+01:00",
+          "updated_at": "2026-12-28T23:03:00+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-29-morning/wirtschaft-datasport-cyberangriff-eine-million-daten-1024-r01.jpg",
+        "alt": "KI-generierte flache Illustration mit Stoppuhr, Läufer-Silhouette und aufgebrochenem digitalem Vorhängeschloss als Symbol für einen Cyberangriff auf einen Sportdienstleister.",
+        "caption": "Symbolbild zum Cyberangriff auf die Datenbank von Datasport",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "politik-sportveranstalter-klarheit-russland-sanktionen",
+      "section": "Politik",
+      "headline": "Schweizer Sportveranstalter fordern vom Bundesrat Klarheit zu EU-Russland-Sanktionen",
+      "summary": "Weil der Bundesrat noch nicht über eine Übernahme des 22. EU-Sanktionspakets gegen Russland entschieden hat, sehen sich Schweizer Sportveranstalter vor grossen Planungsunsicherheiten. Ruedi Kunz, Direktor des Beachvolleyball-Turniers in Gstaad, wo 2027 auch die Europameisterschaft stattfindet, verlangt rasche Klarheit von der Politik und warnt, der Sport dürfe kein Spielball zwischen Nationen sein. Die Berner SP-Nationalrätin und Sportpolitikerin Andrea Zryd fordert eine Übernahme der EU-Sanktionen, damit Veranstalter nicht allein über Startberechtigungen russischer Teams entscheiden müssen. Das Staatssekretariat für Wirtschaft (Seco) und das Bundesamt für Sport erklären auf Anfrage von SRF, das Sanktionspaket werde derzeit geprüft und der Bundesrat werde sich zu gegebener Zeit damit befassen; über Wettkampfteilnahmen entschieden zudem die Sportverbände.",
+      "sources": [
+        {
+          "name": "SRF News: Schweizer Sportveranstalter wollen Klarheit in der Russland-Frage",
+          "url": "https://www.srf.ch/news/schweiz/eu-sanktionen-gegen-russland-schweizer-sportveranstalter-wollen-klarheit-in-der-russland-frage",
+          "published_at": "2026-12-28T18:31:50+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-29-morning/politik-sportveranstalter-klarheit-russland-sanktionen-1024-r01.jpg",
+        "alt": "KI-generierte flache Illustration eines Stadions mit Schiedsrichterpfeife und Dossiers als Symbol für Sportveranstaltungen und Sanktionspolitik.",
+        "caption": "Symbolbild zur Debatte über Russland-Sanktionen im Schweizer Sport",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "politik-debatte-smart-brillen-meta-regulierung",
+      "section": "Politik",
+      "headline": "Nach Urteil in den Niederlanden: Schweizer Politik streitet über Regeln für Kamerabrillen",
+      "summary": "Nachdem ein Gericht in Amsterdam den Verkauf von Meta-Brillen mit Videofunktion in den Niederlanden vorläufig verboten hat, diskutiert auch die Schweizer Politik über strengere Vorgaben für smarte Kamerabrillen. SP-Nationalrat David Roth fordert per Motion, dass der Bundesrat Regeln prüft – darunter Verbote für automatisierte Gesichtserkennung und das KI-Training mit Aufnahmen ohne Einwilligung sowie unmanipulierbare Signalleuchten –, und die Stiftung für Konsumentenschutz (SKS) begrüsst bis zu einer Regulierung ein Verkaufsverbot. Der Bundesrat empfiehlt die Ablehnung der Motion, zeigt sich aber offen für einen Untersuchungsbericht; Politiker von FDP und SVP wie Adrian Schoop, Christian Wasserfallen und Franz Grüter lehnen ein Technologieverbot ab und verweisen auf Eigenverantwortung sowie das geltende Datenschutzrecht. Über Roths Motion muss als Nächstes der Nationalrat entscheiden.",
+      "sources": [
+        {
+          "name": "20 Minuten: Meta-Brillen – Schweizer Politik diskutiert strengere Regeln",
+          "url": "https://www.20min.ch/story/meta-brillen-schweizer-politik-diskutiert-strengere-regeln-103692934",
+          "published_at": "2026-12-29T04:59:00+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-29-morning/politik-debatte-smart-brillen-meta-regulierung-1024-r01.jpg",
+        "alt": "KI-generierte flache Illustration einer Brille mit kleinem Kamerasymbol neben Datenschutzschild und Richterhammer als Symbol für die Regulierung smarter Brillen.",
+        "caption": "Symbolbild zur politischen Debatte über Kamerabrillen und Datenschutz",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "politik-silvester-feuerwerk-2026-noch-erlaubt",
+      "section": "Politik",
+      "headline": "Trotz angenommener Volksinitiative: An Silvester 2026 bleibt Feuerwerk in der Schweiz erlaubt",
+      "summary": "Obwohl Volk und Stände am 29. November mit 59,8 Prozent Ja-Stimmen die Feuerwerksinitiative angenommen haben, gelten zum kommenden Jahreswechsel noch keine neuen nationalen Einschränkungen. Wie die Schweizerische Koordinationsstelle für Feuerwerk (SKF) mitteilt, bleiben Bundesbern zwei Jahre Zeit für die gesetzliche Umsetzung, weshalb an Silvester 2026 und am 1. August 2027 weiterhin alle Produkte verwendet werden dürfen, sofern keine kommunalen Verbote oder Trockenheitsvorgaben gelten. Künftig sollen Kantone lautes Feuerwerk zudem weiterhin für Veranstaltungen von überregionaler Bedeutung bewilligen können. Gleichzeitig werden offizielle Silvesterfeuerwerke in Städten seltener: Zürich plant ab 00.20 Uhr ein Seefeuerwerk und Luzern eines am Neujahrsabend, während Lausanne darauf verzichtet und stattdessen die Kathedrale beleuchtet.",
+      "sources": [
+        {
+          "name": "SWI swissinfo.ch (Keystone-SDA): An Silvester ist dieses Jahr Feuerwerk noch erlaubt",
+          "url": "https://www.swissinfo.ch/ger/an-silvester-ist-dieses-jahr-feuerwerk-noch-erlaubt/92605219",
+          "published_at": "2026-12-28T13:03:00+01:00"
+        },
+        {
+          "name": "RTS Info: Feu vert pour les fusées à Nouvel An malgré la récente votation",
+          "url": "https://www.rts.ch/info/suisse/2026/article/feux-d-artifice-aucun-changement-pour-le-nouvel-an-2027-29460809.html",
+          "published_at": "2026-12-28T20:14:00+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-29-morning/politik-silvester-feuerwerk-2026-noch-erlaubt-1024-r01.jpg",
+        "alt": "KI-generiertes fotorealistisches Symbolbild eines bunten Feuerwerks am Nachthimmel über einem ruhigen See vor dunklen Hügeln.",
+        "caption": "Symbolbild zum Silvesterfeuerwerk am Jahreswechsel 2026/27",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wirtschaft-moebel-schnetzer-gossau-gerettet",
+      "section": "Wirtschaft",
+      "headline": "Nach Konkurs in Gossau SG: Zürcher Unternehmer rettet Traditionshaus Möbel Schnetzer",
+      "summary": "Das im Juli nach 56 Jahren in Konkurs geratene Ostschweizer Möbelhaus Schnetzer in Gossau SG wird weitergeführt. Der Zürcher Unternehmer Mostafa Khodarahm übernimmt das Traditionshaus unter dem bisherigen Namen zusammen mit dem langjährigen Geschäftsführer Markus Gadola und allen neun bisherigen Angestellten und plant zusätzliche Stellen. Für 2027 konnte nach zähen Verhandlungen ein moderater Mietzins vereinbart werden; bis Mitte 2027 werden im Liquidationsverkauf über 5000 Markenartikel geräumt. Nach kleineren Umbauten soll Möbel Schnetzer Anfang 2028 ohne Küchenabteilung, dafür mit Fokus auf Polstermöbel und Schlafkomfort im mittleren Preissegment wiedereröffnen.",
+      "sources": [
+        {
+          "name": "Blick: Ostschweizer Möbelhaus gerettet – der alte Chef kehrt zurück",
+          "url": "https://www.blick.ch/schweiz/ostschweiz/st-gallen/irre-wende-nach-konkurs-ostschweizer-moebelhaus-gerettet/rvmgk1f",
+          "published_at": "2026-12-28T18:06:00+01:00",
+          "updated_at": "2026-12-28T21:34:00+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-29-morning/wirtschaft-moebel-schnetzer-gossau-gerettet-1024-r01.jpg",
+        "alt": "KI-generierte flache Illustration eines Sessels, einer Stehlampe und einer geöffneten Ladentür als Symbol für die Rettung eines Möbelhauses.",
+        "caption": "Symbolbild zur Weiterführung von Möbel Schnetzer in Gossau SG",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-kuba-proteste-genf-basel-bern-zuerich",
+      "section": "Zürich & Regionen",
+      "headline": "Hunderte Menschen demonstrieren in Genf, Basel, Bern und Zürich gegen US-Angriff auf Kuba",
+      "summary": "Mehrere hundert Menschen haben am späten Montagnachmittag und am Abend in mehreren Schweizer Städten gegen die US-Luftangriffe auf Kuba protestiert. Laut Keystone-SDA und Polizeiangaben versammelten sich in Genf rund 100 bis 150 Personen, auf dem Basler Marktplatz rund 150 Menschen sowie Dutzende auf dem Berner Bahnhofplatz; auch in Zürich kam es laut Blick unter Polizeiaufgebot zu einer Kundgebung. Die Teilnehmenden richteten ihre Parolen gegen US-Präsident Donald Trump und forderten die Schweiz auf, Kriegsmaterialexporte in die USA einzustellen. Der Bundesrat hatte im März wegen des Iran-Konflikts neue Ausfuhren in die USA ausgesetzt, bestehende Bewilligungen jedoch belassen; Ende November stimmte das Stimmvolk zudem einer Lockerung des Kriegsmaterialgesetzes für 36 Partnerländer zu.",
+      "sources": [
+        {
+          "name": "SWI swissinfo.ch (Keystone-SDA): Strassenproteste in Genf, Basel, Bern gegen US-Luftangriff auf Kuba",
+          "url": "https://www.swissinfo.ch/ger/strassenproteste-in-genf,-basel,-bern-gegen-us-luftangriff-auf-kuba/92607397",
+          "published_at": "2026-12-28T22:02:00+01:00"
+        },
+        {
+          "name": "Blick: Nach US-Militärschlägen – Video zeigt die Demo gegen die USA in Zürich",
+          "url": "https://www.blick.ch/schweiz/zuerich/nach-us-militaerschlaegen-zahlreiche-demonstrationen/lrd1qyx",
+          "published_at": "2026-12-28T21:54:00+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-29-morning/regionen-kuba-proteste-genf-basel-bern-zuerich-1024-r01.jpg",
+        "alt": "KI-generierte flache Illustration von abstrahierten Demonstrationsschildern und einem Megafon auf einem Stadtplatz bei Dämmerung.",
+        "caption": "Symbolbild zu den Kundgebungen in mehreren Schweizer Städten",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-masernausbruch-basel-bag-aufwand",
+      "section": "Zürich & Regionen",
+      "headline": "Masernausbruch in beiden Basel: BAG weist auf grossen Aufwand und Quarantänen bis in den Aargau hin",
+      "summary": "Bereits wenige Masernfälle führen laut dem Bundesamt für Gesundheit (BAG) zu einem erheblichen Aufwand für Behörden und Betroffene. Nach drei am 15. Dezember bekannt gewordenen Erkrankungen in Basel-Stadt und Basel-Landschaft mussten dort 73 Personen in Quarantäne, auch weil eine infizierte Person während der Ansteckungsphase drei Spitäler aufgesucht hatte. Im Nachbarkanton Aargau klärte der Kantonsärztliche Dienst im Rahmen des Contact Tracing 27 Personen ab; sieben Aargauerinnen und Aargauer mussten in Quarantäne, sechs davon befinden sich weiterhin darin, ohne dass dort bislang Erkrankungen festgestellt wurden. Obwohl die WHO 2019 die Elimination der endemischen Masern in der Schweiz anerkannte, betont das BAG, dass importierte Fälle bei Impflücken jederzeit lokale Ausbrüche auslösen können.",
+      "sources": [
+        {
+          "name": "SRF News (Keystone-SDA): Masernausbruch in Basel – BAG: Wenige Masernfälle führen zu erheblichem Aufwand",
+          "url": "https://www.srf.ch/news/schweiz/masernausbruch-in-basel-bag-wenige-masernfaelle-fuehren-zu-erheblichem-aufwand",
+          "published_at": "2026-12-28T17:51:01+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-29-morning/regionen-masernausbruch-basel-bag-aufwand-1024-r01.jpg",
+        "alt": "KI-generierte flache Illustration eines medizinischen Schutzschilds mit Spritze und vernetzten Kontaktpunkten als Symbol für Impfschutz und Contact Tracing.",
+        "caption": "Symbolbild zu Contact Tracing und Impfschutz bei Masern",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "gesellschaft-crime-as-a-service-franzoesische-banden-schweiz",
+      "section": "Gesellschaft",
+      "headline": "«Crime as a Service»: Französische Banden rekrutieren online Jugendliche für Straftaten in der Schweiz",
+      "summary": "Schweizer Polizeibehörden warnen vor einer starken Zunahme von «Crime as a Service», bei dem organisierte Banden aus Frankreich online junge Täter für Delikte in der Schweiz anheuern. Laut dem Bundesamt für Polizei (Fedpol) stieg die Zahl der Fälle nach diesem Muster von 204 im Jahr 2025 auf 541 im Jahr 2026, meist Einbruchsversuche in Garagenbetriebe und Fahrzeugdiebstähle sowie Überfälle auf Geldautomaten oder Waffengeschäfte. In den vergangenen zwei Jahren wurden in der Schweiz über 500 rekrutierte Täter mit einem Durchschnittsalter von 21 Jahren identifiziert, darunter mehr als ein Dutzend Schweizer Jugendliche; der jüngste war 14 Jahre alt. Die Genfer Polizeikommandantin Monica Bonfanti erklärte gegenüber dem «Tages-Anzeiger», die Auftragnehmer müssten sich bei ihren Taten filmen lassen und würden dadurch für weitere Aufträge erpressbar.",
+      "sources": [
+        {
+          "name": "20 Minuten: Organisiertes Verbrechen – Französische Banden heuern Schweizer an",
+          "url": "https://www.20min.ch/story/crime-as-a-service-franzoesische-banden-heuern-schweizer-fuer-straftaten-an-103693033",
+          "published_at": "2026-12-28T18:28:00+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-29-morning/gesellschaft-crime-as-a-service-franzoesische-banden-schweiz-1024-r01.jpg",
+        "alt": "KI-generierte flache Illustration eines Smartphones mit vernetzten Verbindungslinien und einer Lupe als Symbol für Online-Rekrutierung durch kriminelle Netzwerke.",
+        "caption": "Symbolbild zu grenzüberschreitender Online-Rekrutierung im organisierten Verbrechen",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "verkehr-aargau-mobile-blitzer-72-stunden-regel",
+      "section": "Verkehr & Wetter",
+      "headline": "Umsetzung der Blitzer-Initiative im Aargau: Mobile Radarkästen dürfen ab 2027 nur noch 72 Stunden messen",
+      "summary": "Mit dem Inkrafttreten der im März angenommenen Volksinitiative «Blitzerabzocke stoppen» gelten im Kanton Aargau ab 2027 deutlich strengere Regeln für Geschwindigkeitskontrollen. Semistationäre mobile Radarkästen dürfen neu höchstens 72 Stunden am selben Standort messen, statt wie bisher rund eine Woche; danach müssen die Regionalpolizeien die Geräte abschalten, selbst wenn ein Kasten zur Vermeidung doppelten Umplatzierungsaufwands noch vor Ort stehen bleibt. Auch der einzige fest installierte Blitzer des Kantons in Baden muss per 1. Januar 2027 abgeschaltet werden, da die Bewilligungspflicht rückwirkend gilt; die Stadt Baden hat ein Gesuch für den Weiterbetrieb eingereicht. Repol-Aargau-Präsident René Lippuner erklärte gegenüber SRF, die Polizei werde keine möglichen Schlupflöcher nutzen und rechne nicht mit mehr Schnellfahrern, da Lenkende nicht wüssten, wann ein Gerät aufgestellt wurde.",
+      "sources": [
+        {
+          "name": "SRF News: Blitzer im Aargau – Nach drei Tagen wird den Aargauer Blitzern der Stecker gezogen",
+          "url": "https://www.srf.ch/news/schweiz/blitzer-im-aargau-nach-drei-tagen-wird-den-aargauer-blitzern-der-stecker-gezogen",
+          "published_at": "2026-12-29T05:54:47+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-29-morning/verkehr-aargau-mobile-blitzer-72-stunden-regel-1024-r01.jpg",
+        "alt": "KI-generierte flache Illustration eines mobilen Radarkastens an einer Landstrasse neben einer Uhr und einem gezogenen Netzstecker.",
+        "caption": "Symbolbild zur neuen 72-Stunden-Regel für mobile Blitzer im Aargau",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-ski-alpin-wengen-zusaetzlicher-super-g",
+      "section": "Sport",
+      "headline": "Lauberhornrennen: Wengen erhält am 14. Januar einen zusätzlichen Weltcup-Super-G",
+      "summary": "Die Organisatoren der Lauberhornrennen in Wengen führen im Januar ein zusätzliches Speedrennen durch. Wie SRF und Blick berichten, findet am Donnerstag, 14. Januar, ein Ersatz-Super-G für das abgesagte Rennen in Copper Mountain statt, womit die ursprünglich offene Debatte zugunsten des Berner Oberlands entschieden wurde. Das Programm vom 12. bis 17. Januar umfasst damit zwei Abfahrtstrainings am Dienstag und Mittwoch, zwei Super-G am Donnerstag und Freitag, die Abfahrt am Samstag sowie den Slalom am Sonntag. Gleichzeitig setzte die FIS die abgesagte Abfahrt von Gröden neu für Freitag, 26. Februar, in Saalbach an.",
+      "sources": [
+        {
+          "name": "SRF Sport: Ersatz für Copper Mountain – Bereits am Donnerstag: Zusätzlicher Super-G am Lauberhorn",
+          "url": "https://www.srf.ch/sport/ski-alpin/weltcup-maenner/ersatz-fuer-copper-mountain-bereits-am-donnerstag-zusaetzlicher-super-g-am-lauberhorn",
+          "published_at": null
+        },
+        {
+          "name": "Blick Sport: Entscheidung über zusätzliches Lauberhorn-Rennen gefallen",
+          "url": "https://www.blick.ch/sport/ski/zusaetzlicher-super-g-bei-lauberhornrennen-in-wengen/qyte7tm",
+          "published_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-29-morning/sport-ski-alpin-wengen-zusaetzlicher-super-g-1024-r01.jpg",
+        "alt": "KI-generiertes fotorealistisches Symbolbild einer frisch präparierten alpinen Skirennstrecke mit roten und blauen Super-G-Toren vor verschneiten Berggipfeln.",
+        "caption": "Symbolbild zum zusätzlichen Weltcup-Super-G im Januar",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-spengler-cup-hc-davos-frolunda-1-2",
+      "section": "Sport",
+      "headline": "Spengler Cup: HC Davos zeigt Reaktion, verliert aber auch gegen Frölunda mit 1:2",
+      "summary": "Gastgeber HC Davos hat am Montagabend am Spengler Cup zwar eine deutliche Reaktion auf die historische 1:11-Startniederlage gegen die U.S. Collegiate Selects gezeigt, blieb jedoch erneut ohne Punkte. Gegen den fünffachen Champions-League-Sieger Frölunda HC aus Schweden hielt das Team von Trainer Josh Holden lange mit, ehe Samuel Fagemo in der 53. Minute nach Vorarbeit von Henrik Tömmernes den 2:1-Siegtreffer erzielte. Trotz einer späten Schlussoffensive in Überzahl und ohne Torhüter gelang den Bündnern der Ausgleich nicht mehr. Der HCD muss damit den Umweg über die Pre-Halbfinals nehmen, während die SCL Tigers bereits fix für die Halbfinals vom Mittwoch qualifiziert sind.",
+      "sources": [
+        {
+          "name": "SRF Sport: Spengler Cup – Davos zeigt sich verbessert, verliert aber erneut",
+          "url": "https://www.srf.ch/sport/eishockey/spengler-cup/spengler-cup-gruppe-cattini-davos-zeigt-sich-verbessert-verliert-aber-erneut",
+          "published_at": "2026-12-28T22:43:00+01:00"
+        },
+        {
+          "name": "Blick Sport: HC Davos unterliegt Frölunda HC am Spengler Cup mit 1:2",
+          "url": "https://www.blick.ch/sport/eishockey/spenglercup/hc-davos-unterliegt-froelunda-hc-am-spengler-cup-mit-12/k22jft4",
+          "published_at": "2026-12-28T22:42:00+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-29-morning/sport-spengler-cup-hc-davos-frolunda-1-2-1024-r01.jpg",
+        "alt": "KI-generierte flache Illustration zweier gekreuzter Eishockeyschläger und eines Pucks auf einer Eisfläche unter einem geschwungenen Holzdach.",
+        "caption": "Symbolbild zum Spengler-Cup-Spiel des HC Davos gegen Frölunda",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-vierschanzentournee-oberstdorf-fuenf-schweizer",
+      "section": "Sport",
+      "headline": "Vierschanzentournee in Oberstdorf: Alle fünf Schweizer schaffen Qualifikation – Sina Arnet bei Frauen-Premiere out",
+      "summary": "Beim Auftakt der Vierschanzentournee der Männer in Oberstdorf haben alle fünf gestarteten Schweizer Skispringer den Einzug in den Wettkampf vom Dienstag geschafft. Bester Schweizer in der Qualifikation war Gregor Deschwanden auf Rang 10 mit 129 Metern, der damit im K.-o.-Duell auf Landsmann Sandro Hauswirth (40.) trifft; zudem qualifizierten sich Remo Imhof (25.), Juri Kesseli (38.) und Killian Peier (41.). Bei der historischen ersten Vierschanzentournee der Frauen verpasste die 21-jährige Schweizerin Sina Arnet hingegen als 36. den Cut der besten 30. Den Auftaktsieg bei den Frauen sicherte sich vor 15'000 Zuschauern die Norwegerin Eirin Maria Kvandal vor Nika Prevc und Nozomi Maruyama.",
+      "sources": [
+        {
+          "name": "SRF Sport: Auftakt Vierschanzentournee – Schweizer Duell in Oberstdorf",
+          "url": "https://www.srf.ch/sport/mehr-sport/skispringen/auftakt-vierschanzentournee-schweizer-duell-in-oberstdorf",
+          "published_at": "2026-12-28T19:52:00+01:00"
+        },
+        {
+          "name": "SRF Sport: Erste Tournee der Frauen – Arnet verpasst Qualifikation – Kvandal schreibt Geschichte",
+          "url": "https://www.srf.ch/sport/mehr-sport/skispringen/erste-tournee-der-frauen-arnet-verpasst-qualifikation-kvandal-schreibt-geschichte",
+          "published_at": "2026-12-28T19:19:00+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-29-morning/sport-vierschanzentournee-oberstdorf-fuenf-schweizer-1024-r01.jpg",
+        "alt": "KI-generierte flache Illustration einer Skisprungschanze vor winterlichen Bergen mit gekreuzten Sprungskiern.",
+        "caption": "Symbolbild zum Auftakt der Vierschanzentournee in Oberstdorf",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    }
+  ],
+  "handoff": {
+    "edition_id": "2026-12-29-morning",
+    "revision": 1,
+    "research_completed_at": "2026-12-29T07:00:00+01:00",
+    "ready_at": "2026-12-29T07:03:11+01:00",
+    "image_rights": {
+      "wirtschaft-datasport-cyberangriff-eine-million-daten": {
+        "rights": "ai_generated_own"
+      },
+      "politik-sportveranstalter-klarheit-russland-sanktionen": {
+        "rights": "ai_generated_own"
+      },
+      "politik-debatte-smart-brillen-meta-regulierung": {
+        "rights": "ai_generated_own"
+      },
+      "politik-silvester-feuerwerk-2026-noch-erlaubt": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-moebel-schnetzer-gossau-gerettet": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-kuba-proteste-genf-basel-bern-zuerich": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-masernausbruch-basel-bag-aufwand": {
+        "rights": "ai_generated_own"
+      },
+      "gesellschaft-crime-as-a-service-franzoesische-banden-schweiz": {
+        "rights": "ai_generated_own"
+      },
+      "verkehr-aargau-mobile-blitzer-72-stunden-regel": {
+        "rights": "ai_generated_own"
+      },
+      "sport-ski-alpin-wengen-zusaetzlicher-super-g": {
+        "rights": "ai_generated_own"
+      },
+      "sport-spengler-cup-hc-davos-frolunda-1-2": {
+        "rights": "ai_generated_own"
+      },
+      "sport-vierschanzentournee-oberstdorf-fuenf-schweizer": {
+        "rights": "ai_generated_own"
+      }
+    },
+    "media": {
+      "wirtschaft-datasport-cyberangriff-eine-million-daten": {
+        "path": "media/wirtschaft-datasport-cyberangriff-eine-million-daten-1024-r01.jpg",
+        "sha256": "adb2933a2a3914aecaf73472b20d859270ef71b68d848e2cf0822805f83a2a82",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-29T07:03:11+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-sportveranstalter-klarheit-russland-sanktionen": {
+        "path": "media/politik-sportveranstalter-klarheit-russland-sanktionen-1024-r01.jpg",
+        "sha256": "6da3106453f4492acba14708780f3c507617083973a3e527a80e00533a835fd8",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-29T07:03:11+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-debatte-smart-brillen-meta-regulierung": {
+        "path": "media/politik-debatte-smart-brillen-meta-regulierung-1024-r01.jpg",
+        "sha256": "2df3d6f19a2db9115046d6695771c82928530c819406bf2c4ed4c5224ee2c993",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-29T07:03:11+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-silvester-feuerwerk-2026-noch-erlaubt": {
+        "path": "media/politik-silvester-feuerwerk-2026-noch-erlaubt-1024-r01.jpg",
+        "sha256": "ccdd80db9722953fc3d3d1a4309f144f8d1334202c30b199dd4f2c68a3c277d9",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-29T07:03:11+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-moebel-schnetzer-gossau-gerettet": {
+        "path": "media/wirtschaft-moebel-schnetzer-gossau-gerettet-1024-r01.jpg",
+        "sha256": "7ff2cf4f0d6a9afac3b7d39b2f247cd3b1027454bf52e170d9b4306b2670529d",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-29T07:03:11+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-kuba-proteste-genf-basel-bern-zuerich": {
+        "path": "media/regionen-kuba-proteste-genf-basel-bern-zuerich-1024-r01.jpg",
+        "sha256": "7307c35d6308ad6c111dccd8d3f00d7dd0add77b03d7f9df6a50701df35b0856",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-29T07:03:11+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-masernausbruch-basel-bag-aufwand": {
+        "path": "media/regionen-masernausbruch-basel-bag-aufwand-1024-r01.jpg",
+        "sha256": "0c25d3f419e91e8475e159f6a0eead8b08252de586dd537650edb28e6226fa5d",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-29T07:03:11+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "gesellschaft-crime-as-a-service-franzoesische-banden-schweiz": {
+        "path": "media/gesellschaft-crime-as-a-service-franzoesische-banden-schweiz-1024-r01.jpg",
+        "sha256": "8f994cc1a0be2414ff9d0003da5b5ab2603c872d7355d8f99fdcaa9a81555800",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-29T07:03:11+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "verkehr-aargau-mobile-blitzer-72-stunden-regel": {
+        "path": "media/verkehr-aargau-mobile-blitzer-72-stunden-regel-1024-r01.jpg",
+        "sha256": "384e6750748ec09cd97b002ced145e15ec8b527b22d35bd89282a9e83b7818db",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-29T07:03:11+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-ski-alpin-wengen-zusaetzlicher-super-g": {
+        "path": "media/sport-ski-alpin-wengen-zusaetzlicher-super-g-1024-r01.jpg",
+        "sha256": "6da31d7681f8a40bd73762428f6f7377e6801ed2d354a9b52292e7592673c361",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-29T07:03:11+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-spengler-cup-hc-davos-frolunda-1-2": {
+        "path": "media/sport-spengler-cup-hc-davos-frolunda-1-2-1024-r01.jpg",
+        "sha256": "f6eb45e78cf009b043cfd7b514c47e56dc33170ac0f9027bf33d7d57414b946f",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-29T07:03:11+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-vierschanzentournee-oberstdorf-fuenf-schweizer": {
+        "path": "media/sport-vierschanzentournee-oberstdorf-fuenf-schweizer-1024-r01.jpg",
+        "sha256": "685a5acab436ca266ebc10983e3389ace17243c23d5c22b9224fca9846c13c2b",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images)",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-29T07:03:11+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      }
+    },
+    "content_hash": "sha256:e11b08c6e60c73b97b860f7d4c4b9eada64034a96821923a98234c29f6d097c9"
+  }
+}
