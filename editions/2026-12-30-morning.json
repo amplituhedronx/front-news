@@ -1,0 +1,452 @@
+{
+  "schema_version": "1.0",
+  "edition": "morning",
+  "published_at": "2026-12-30T07:01:57+01:00",
+  "language": "de-CH",
+  "publish": true,
+  "items": [
+    {
+      "id": "wetter-sturmtief-jahreswechsel-orkanboeen-skigebiete",
+      "section": "Verkehr & Wetter",
+      "lead": true,
+      "headline": "Stürmischer Jahreswechsel: Sturmtief bringt Orkanböen und Einschränkungen in Skigebieten",
+      "summary": "Nach sonnigen Festtagen kündigt SRF Meteo für den Jahreswechsel einen deutlichen Wetterumschwung an. Bereits an Silvester werden auf den Gipfeln Böen um 100 km/h erwartet, im Flachland nimmt der Wind im Laufe des Donnerstags zu. Der Höhepunkt des Sturms wird zwischen Freitagabend und der Nacht auf Samstag, 2. Januar, erwartet, mit Sturmböen von 70 bis 110 km/h im Flachland und Orkanböen bis 160 km/h in den Bergen. Meteorologen raten, Wälder zu meiden und lose Gegenstände zu sichern; von Donnerstag bis Samstag ist in Skigebieten mit teilweise eingeschränktem Betrieb zu rechnen.",
+      "sources": [
+        {
+          "name": "SRF Meteo: Weatherwatch – Stürmischer Start ins neue Jahr",
+          "url": "https://www.srf.ch/meteo/meteo-stories/weatherwatch-stuermischer-start-ins-neue-jahr",
+          "published_at": null,
+          "updated_at": "2026-12-29T20:29:00+01:00"
+        },
+        {
+          "name": "Blick: Sturm und zwei Meter Neuschnee in den Alpen erwartet",
+          "url": "https://www.blick.ch/schweiz/wintereinbruch-in-den-alpen-bis-zu-zwei-meter-neuschnee/gmvl8gk",
+          "published_at": "2026-12-29T18:24:00+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-30-morning/wetter-sturmtief-jahreswechsel-orkanboeen-skigebiete-1024-r01.jpg",
+        "alt": "KI-generiertes, fotorealistisch wirkendes Symbolbild: verschneiter Alpengrat unter dunklen Sturmwolken, Wind weht Schnee vom Grat; keine Aufnahme eines realen Ortes.",
+        "caption": "Symbolbild zum stürmischen Wetter über den Jahreswechsel",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "verkehr-skigebiete-ansturm-volle-parkplaetze",
+      "section": "Verkehr & Wetter",
+      "headline": "Festtags-Ansturm: Mehrere Skigebiete melden volle Parkplätze und raten von Anreise ab",
+      "summary": "Das sonnige Ferienwetter hat am Dienstag mehrere Schweizer Skigebiete an ihre Kapazitätsgrenzen gebracht. Der Flumserberg und der Pizol im Kanton St. Gallen meldeten belegte Parkplätze, der Pizol riet dringend von einer Anreise ab. Auch die Klewenalp-Stockhütte und die Berner Axalp meldeten volle Parkplätze und verwiesen auf die Anreise mit dem öffentlichen Verkehr. Mit dem für Silvester und Neujahr angekündigten Sturm sind ab Donnerstag zudem wetterbedingte Einschränkungen im Skibetrieb möglich.",
+      "sources": [
+        {
+          "name": "Tages-Anzeiger: Skigäste füllen alle Parkplätze am Flumserberg und Pizol (Paywall möglich)",
+          "url": "https://www.tagesanzeiger.ch/flumserberg-ausgelastet-parkplaetze-in-skigebieten-voll-996592188427",
+          "published_at": "2026-12-29T15:46:00+01:00"
+        },
+        {
+          "name": "20 Minuten: Skigebiete raten wegen Andrang über die Festtage von Anreise ab",
+          "url": "https://www.20min.ch/story/andrang-ueber-festtage-raten-von-anreise-ab-skigebiete-schicken-leute-wieder-heim-103693494",
+          "published_at": "2026-12-29T13:02:00+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-30-morning/verkehr-skigebiete-ansturm-volle-parkplaetze-1024-r01.jpg",
+        "alt": "KI-generierte flache Illustration einer Talstation mit Sessellift und vollem Parkplatz vor sonnigen Schneebergen, mit herannahendem Bus.",
+        "caption": "Symbolbild zum Andrang in den Skigebieten",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "politik-pro-kuba-kundgebungen-lausanne-bern",
+      "section": "Politik",
+      "headline": "Erneut Kundgebungen gegen US-Angriff auf Kuba – diesmal in Lausanne und Bern",
+      "summary": "Am Dienstagabend haben in Lausanne laut Keystone-SDA zwischen 200 und 300 Menschen gegen die US-Luftangriffe auf Kuba protestiert; dabei wurde unter anderem eine US-Flagge verbrannt. In Bern zogen nach Medienberichten rund 200 Personen, teils vermummt, von der Innenstadt in Richtung US-Botschaft, wo die Polizei sie stoppte. Die Kantonspolizei Bern bestätigte die Kundgebung, machte aber keine Angaben zur Teilnehmerzahl; laut SRF blieben die Kundgebungen friedlich. Bereits am Montag hatte es Proteste in mehreren Schweizer Städten gegeben, und das EDA rät derzeit von nicht dringenden und touristischen Reisen nach Kuba ab.",
+      "sources": [
+        {
+          "name": "SWI swissinfo.ch (Keystone-SDA): Hunderte Menschen an Pro-Kuba-Kundgebungen in Lausanne und Bern",
+          "url": "https://www.swissinfo.ch/ger/hunderte-menschen-an-pro-kuba-kundgebungen-in-lausanne-und-bern/92612255",
+          "published_at": "2026-12-29T23:19:00+01:00"
+        },
+        {
+          "name": "SRF: Ticker zum Konflikt zwischen den USA und Kuba",
+          "url": "https://www.srf.ch/news/international/usa/konflikt-zwischen-usa-und-kuba-hunderte-demonstrieren-in-lausanne-und-bern-gegen-us-angriff",
+          "published_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-30-morning/politik-pro-kuba-kundgebungen-lausanne-bern-1024-r01.jpg",
+        "alt": "KI-generierte flache Illustration einer abendlichen Strassenkundgebung mit anonymen Silhouetten, leeren Transparenten und Polizeiabsperrung im Hintergrund.",
+        "caption": "Symbolbild zu den Kundgebungen in Lausanne und Bern",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "politik-freiburg-abgewaehlter-staatsrat-demierre-kritik",
+      "section": "Politik",
+      "headline": "Abgewählter Freiburger SVP-Staatsrat Philippe Demierre bricht sein Schweigen",
+      "summary": "Der Freiburger Regierungspräsident Philippe Demierre (SVP), der Ende November im zweiten Wahlgang mit 247 Stimmen Rückstand nicht wiedergewählt worden war, hat sich erstmals ausführlich geäussert. In einem Interview mit «Le Temps» erhebt er Vorwürfe gegen die regionalen Zeitungen «Freiburger Nachrichten» und «La Liberté», gegen die bürgerlichen Bündnispartner Mitte und FDP sowie gegen Exponenten der eigenen Partei. Die NZZ weist darauf hin, dass Demierre zuvor Interviewanfragen der Regionalzeitungen abgelehnt und die traditionelle Bilanzmedienkonferenz ausgelassen hatte. Eine Beschwerde der SVP gegen das Wahlresultat hatte das Kantonsgericht im Dezember abgewiesen; der neue Staatsrat ist inzwischen vereidigt.",
+      "sources": [
+        {
+          "name": "NZZ: Abgewählter Freiburger Staatsrat Philippe Demierre rechnet ab (Paywall möglich)",
+          "url": "https://www.nzz.ch/schweiz/ein-abgewaehlter-staatsrat-rechnet-ab-ld.10103742",
+          "published_at": "2026-12-29T17:09:00+01:00"
+        },
+        {
+          "name": "Le Temps: Philippe Demierre packt aus, bevor er den Freiburger Staatsrat verlässt (Paywall möglich)",
+          "url": "https://www.letemps.ch/de/schweiz/freiburg/ich-hatte-das-gefuhl-dass-man-mir-systematisch-den-kopf-unter-wasser-druckte-philippe-demierre-packt-aus-bevor-er-den-freiburger-staatsrat-verlasst",
+          "published_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-30-morning/politik-freiburg-abgewaehlter-staatsrat-demierre-kritik-1024-r01.jpg",
+        "alt": "KI-generierte flache Illustration eines leeren Rednerpults mit Mikrofon, einer Wahlurne mit leeren Stimmzetteln und eines abgewandten Stuhls.",
+        "caption": "Symbolbild zur Freiburger Staatsratswahl",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wirtschaft-schneisingen-rechenzentrum-grundwasserschutz",
+      "section": "Wirtschaft",
+      "headline": "Geplantes Rechenzentrum in Schneisingen AG scheitert am Grundwasserschutz",
+      "summary": "Der Gemeinderat von Schneisingen hat das Baugesuch der US-Firma Stack Infrastructure für ein Rechenzentrum mit rund 30 Megawatt Leistung abgewiesen. Ausschlaggebend war laut Gemeinde der Schutz eines Grundwasservorkommens; der Kanton Aargau erteilte keine Ausnahmebewilligung. Für ein stabiles Fundament auf dem Torfboden hätten zahlreiche Pfähle durch die Kiesschicht gerammt werden müssen, was den Grundwasserstrom zu stark unterbrochen hätte. Stack betreibt bereits ein Rechenzentrum in Rafz ZH und baut ein weiteres in Beringen SH; die Firma prüft nun mit den Behörden das weitere Vorgehen.",
+      "sources": [
+        {
+          "name": "SRF: Rechencenter im Aargau scheitert am Grundwasser",
+          "url": "https://www.srf.ch/news/schweiz/wasserschutz-verunmoeglicht-bau-aargauer-rechencenter-von-der-natur-gebodigt",
+          "published_at": "2026-12-30T05:56:00+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-30-morning/wirtschaft-schneisingen-rechenzentrum-grundwasserschutz-1024-r01.jpg",
+        "alt": "KI-generierte flache Querschnitt-Illustration eines Rechenzentrumsgebäudes über Bodenschichten mit einem blauen Grundwasserstrom.",
+        "caption": "Symbolbild zum gescheiterten Rechenzentrum im Aargau",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wirtschaft-ey-boersenranking-schweizer-konzerne-top-100",
+      "section": "Wirtschaft",
+      "headline": "EY-Ranking: Roche, Novartis und Nestlé unter den 100 wertvollsten Börsenkonzernen",
+      "summary": "Laut einer Auswertung des Beratungsunternehmens EY sind drei Schweizer Unternehmen unter den 100 wertvollsten börsenkotierten Konzernen der Welt: Roche auf Rang 37, Novartis auf Rang 51 und Nestlé auf Rang 65. Alle drei waren bereits im Vorjahr in der Liste vertreten. Insgesamt haben 64 der 100 Unternehmen ihren Sitz in den USA, vier mehr als Ende 2025; als einziges Nicht-US-Unternehmen in den Top 10 steht Saudi Aramco auf Rang 10. An der Spitze liegt Apple mit einem Börsenwert von gut 5 Billionen Dollar, getragen vom Boom rund um künstliche Intelligenz.",
+      "sources": [
+        {
+          "name": "SRF: Börsenranking 2026 – Die Schweiz ist mit 3 Konzernen in den Top 100 vertreten",
+          "url": "https://www.srf.ch/news/wirtschaft/boersenranking-2026-die-schweiz-ist-mit-3-konzernen-in-den-top-100-vertreten",
+          "published_at": "2026-12-29T21:05:00+01:00"
+        },
+        {
+          "name": "cash: US-Dominanz bei den wertvollsten Konzernen – Drei Schweizer in Top 100",
+          "url": "https://www.cash.ch/news/us-dominanz-bei-den-wertvollsten-konzernen-drei-schweizer-in-top-100-995332",
+          "published_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-30-morning/wirtschaft-ey-boersenranking-schweizer-konzerne-top-100-1024-r01.jpg",
+        "alt": "KI-generierte flache Illustration eines steigenden Balkendiagramms mit Globus und drei rot hervorgehobenen Balken.",
+        "caption": "Symbolbild zum Ranking der wertvollsten Börsenkonzerne",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "wirtschaft-flughafen-bern-comeback-passagiere",
+      "section": "Wirtschaft",
+      "headline": "Flughafen Bern-Belp: Acht Jahre nach dem Skywork-Aus wieder mehr Angebot",
+      "summary": "Nach dem Konkurs der Regionalfluggesellschaft Skywork 2018 war die Zahl der Passagiere am Flughafen Bern von rund 151'600 auf 35'787 im Jahr 2019 eingebrochen, 2020 fiel sie wegen der Pandemie auf rund 16'200. Wie Blick berichtet, erzielte der Flughafen 2025 zum vierten Mal in Folge einen Gewinn und zählte 60'402 Passagiere. Für 2027 sind laut einer Zusammenstellung des Fachportals «Travelnews» 20 feste Reiseziele ab Bern geplant, vier weitere sind auf Anfrage buchbar. Getragen wird das Angebot vor allem von Reiseveranstaltern, nachdem auch die eigene virtuelle Airline Flybair Ende 2024 eingestellt worden war.",
+      "sources": [
+        {
+          "name": "Blick: Das erstaunliche Comeback des Flughafens Bern",
+          "url": "https://www.blick.ch/schweiz/bern/nach-skywork-pleite-flughafen-bern-feiert-starkes-comeback/g7syr3x",
+          "published_at": "2026-12-29T20:15:00+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-30-morning/wirtschaft-flughafen-bern-comeback-passagiere-1024-r01.jpg",
+        "alt": "KI-generierte flache Illustration eines kleinen Regionalflughafens mit startendem Passagierflugzeug vor verschneiten Bergen.",
+        "caption": "Symbolbild zum Regionalflughafen Bern-Belp",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "regionen-baeretswil-waldarbeiter-toedlicher-unfall",
+      "section": "Zürich & Regionen",
+      "headline": "Bäretswil ZH: Waldarbeiter stirbt beim Fällen eines Baumes",
+      "summary": "In Bäretswil im Zürcher Oberland ist am Dienstagnachmittag ein 61-jähriger Waldarbeiter tödlich verunglückt. Laut Kantonspolizei Zürich fällte er gegen 14 Uhr mit zwei Helfern in einem steil abfallenden Waldstück einen Baum, der aus noch nicht geklärten Gründen auf ihn stürzte. Trotz sofortiger Reanimation durch Ersthelfer, Feuerwehr, Rettungsdienst und Rega starb der Mann vor Ort. Die Feuerwehr barg den Leichnam im steilen Gelände; Kantonspolizei und Forensisches Institut Zürich klären die Unfallursache ab.",
+      "sources": [
+        {
+          "name": "Kanton Zürich (Kantonspolizei): Bäretswil – Mann bei Holzerarbeiten tödlich verunfallt",
+          "url": "https://www.zh.ch/de/news-uebersicht/medienmitteilungen/2026/12/261229f_baeretswil_unfall.html",
+          "published_at": null
+        },
+        {
+          "name": "Blick: Waldarbeiter (†61) wird in Bäretswil von Baum erschlagen",
+          "url": "https://www.blick.ch/schweiz/zuerich/baeretswil-zh-waldarbeiter-von-baum-erschlagen/5syer9w",
+          "published_at": "2026-12-29T17:53:00+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-30-morning/regionen-baeretswil-waldarbeiter-toedlicher-unfall-1024-r01.jpg",
+        "alt": "KI-generierte flache Illustration eines steilen Waldhangs mit gefälltem Baumstamm, Motorsäge und Schutzhelm auf einem Baumstrunk, ohne Personen.",
+        "caption": "Symbolbild zum Arbeitsunfall im Wald",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-spengler-cup-selects-ueberrollen-mannheim-halbfinal-tigers",
+      "section": "Sport",
+      "headline": "Spengler Cup: US-College-Auswahl fegt Mannheim 8:1 vom Eis und trifft nun auf die SCL Tigers",
+      "summary": "Die US Collegiate Selects haben im Pre-Halbfinal des Spengler Cups in Davos die Adler Mannheim mit 8:1 besiegt, zwei Tage nach ihrem 11:1 gegen Gastgeber HC Davos. Im Halbfinal am Mittwoch treffen sie auf die SCL Tigers, die sich bereits direkt qualifiziert hatten. Getrübt wurde der Sieg durch den Ausfall des 20-jährigen Michael Hage, der nach einem Check von Mannheims Verteidiger Daniel Renouf in der 36. Minute angeschlagen in die Kabine musste; Renouf erhielt einen Platzverweis. Ob Hage im Halbfinal spielen kann, war zunächst offen.",
+      "sources": [
+        {
+          "name": "SRF Sport: «College Boys» fegen auch Adler vom Eis – im Halbfinal warten die Tigers",
+          "url": "https://www.srf.ch/sport/eishockey/spengler-cup/im-halbfinal-warten-die-tigers-college-boys-fegen-auch-adler-vom-eis-und-sorgen-sich-um-hage",
+          "published_at": "2026-12-29T22:54:00+01:00"
+        },
+        {
+          "name": "Tages-Anzeiger: Jetzt müssen die SCL Tigers die furiose US-College-Auswahl stoppen (Paywall möglich)",
+          "url": "https://www.tagesanzeiger.ch/jetzt-muessen-die-scl-tigers-die-furiose-us-college-auswahl-stoppen-226097491830",
+          "published_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-30-morning/sport-spengler-cup-selects-ueberrollen-mannheim-halbfinal-tigers-1024-r01.jpg",
+        "alt": "KI-generierte flache Illustration einer Eishockeyfläche von oben mit Puck, zwei gekreuzten Stöcken und Tor, ohne Spieler und Logos.",
+        "caption": "Symbolbild zum Spengler Cup in Davos",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-vierschanzentournee-oberstdorf-deschwanden-rang-vier",
+      "section": "Sport",
+      "headline": "Vierschanzentournee: Gregor Deschwanden zum Auftakt in Oberstdorf Vierter",
+      "summary": "Gregor Deschwanden hat beim Auftakt der Vierschanzentournee in Oberstdorf den 4. Rang erreicht, sein bestes Resultat an dieser Schanze. Der 35-jährige Luzerner verbesserte sich nach Sprüngen auf 129 und 133 Meter um vier Plätze und verpasste das Podest um 2,1 Punkte. Mit Sandro Hauswirth als Zehntem klassierte sich ein weiterer Schweizer in den Top 10, Remo Imhof wurde 17. Den Sieg holte der Norweger Marius Lindvik vor Titelverteidiger Domen Prevc (SLO) und Stephan Embacher (AUT).",
+      "sources": [
+        {
+          "name": "SRF Sport: Deschwanden jubelt in Oberstdorf über Rang 4 – Lindvik gewinnt",
+          "url": "https://www.srf.ch/sport/mehr-sport/skispringen/start-der-vierschanzentournee-deschwanden-jubelt-in-oberstdorf-ueber-rang-4-lindvik-gewinnt",
+          "published_at": "2026-12-29T19:25:00+01:00"
+        },
+        {
+          "name": "Nau.ch: Gregor Deschwanden springt zum Tour-Auftakt auf Rang 4",
+          "url": "https://www.nau.ch/sport/wintersport/tour-auftakt-gregor-deschwanden-springt-zum-auftakt-auf-rang-4-67219884",
+          "published_at": "2026-12-29T18:48:00+01:00"
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-30-morning/sport-vierschanzentournee-oberstdorf-deschwanden-rang-vier-1024-r01.jpg",
+        "alt": "KI-generiertes, fotorealistisch wirkendes Symbolbild einer leeren, beleuchteten Skisprungschanze in der Abenddämmerung; keine Aufnahme der Schanze in Oberstdorf.",
+        "caption": "Symbolbild zur Vierschanzentournee",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sport-u20-wm-schweiz-niederlage-tschechien",
+      "section": "Sport",
+      "headline": "U20-Eishockey-WM: Schweiz verliert gegen Tschechien 1:4",
+      "summary": "Die Schweizer U20-Nationalmannschaft hat an der Junioren-WM in Kanada ihr drittes Gruppenspiel in Edmonton gegen Tschechien mit 1:4 verloren. Tschechien ging nach zwölf Minuten im Powerplay in Führung und entschied die Partie im letzten Drittel. Nach der Startniederlage gegen Gastgeber Kanada und dem Sieg gegen Norwegen nach Verlängerung liegt das Team von Trainer Luca Cereda vor dem letzten Gruppenspiel mit zwei Punkten auf Rang drei. Am Donnerstag um 19 Uhr Schweizer Zeit trifft die Schweiz auf Lettland; mit einem Sieg dürfte sie den Viertelfinal erreichen.",
+      "sources": [
+        {
+          "name": "SRF Sport: U20-Nati gegen Tschechien ohne Exploit",
+          "url": "https://www.srf.ch/sport/eishockey/eishockey-allgemein/1-4-niederlage-im-3-wm-spiel-u20-nati-gegen-tschechien-ohne-exploit",
+          "published_at": "2026-12-29T21:32:00+01:00"
+        },
+        {
+          "name": "Blick: U20-WM – Schweiz verliert gegen Tschechien",
+          "url": "https://www.blick.ch/sport/eishockey/nati/u20-wm-schweiz-verliert-14-gegen-tschechien/qtppt0s",
+          "published_at": null
+        }
+      ],
+      "image": {
+        "type": "illustration",
+        "src": "assets/editions/2026-12-30-morning/sport-u20-wm-schweiz-niederlage-tschechien-1024-r01.jpg",
+        "alt": "KI-generierte flache Illustration von Eishockeyhelm, Handschuhen und Stock auf einer Spielerbank neben der Bande, ohne Gesichter und Logos.",
+        "caption": "Symbolbild zur U20-Eishockey-WM",
+        "credit": "Front News",
+        "status": "ready"
+      }
+    }
+  ],
+  "handoff": {
+    "edition_id": "2026-12-30-morning",
+    "revision": 1,
+    "research_completed_at": "2026-12-30T07:01:57+01:00",
+    "ready_at": "2026-12-30T07:01:57+01:00",
+    "image_rights": {
+      "wetter-sturmtief-jahreswechsel-orkanboeen-skigebiete": {
+        "rights": "ai_generated_own"
+      },
+      "verkehr-skigebiete-ansturm-volle-parkplaetze": {
+        "rights": "ai_generated_own"
+      },
+      "politik-pro-kuba-kundgebungen-lausanne-bern": {
+        "rights": "ai_generated_own"
+      },
+      "politik-freiburg-abgewaehlter-staatsrat-demierre-kritik": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-schneisingen-rechenzentrum-grundwasserschutz": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-ey-boersenranking-schweizer-konzerne-top-100": {
+        "rights": "ai_generated_own"
+      },
+      "wirtschaft-flughafen-bern-comeback-passagiere": {
+        "rights": "ai_generated_own"
+      },
+      "regionen-baeretswil-waldarbeiter-toedlicher-unfall": {
+        "rights": "ai_generated_own"
+      },
+      "sport-spengler-cup-selects-ueberrollen-mannheim-halbfinal-tigers": {
+        "rights": "ai_generated_own"
+      },
+      "sport-vierschanzentournee-oberstdorf-deschwanden-rang-vier": {
+        "rights": "ai_generated_own"
+      },
+      "sport-u20-wm-schweiz-niederlage-tschechien": {
+        "rights": "ai_generated_own"
+      }
+    },
+    "media": {
+      "wetter-sturmtief-jahreswechsel-orkanboeen-skigebiete": {
+        "path": "media/wetter-sturmtief-jahreswechsel-orkanboeen-skigebiete-1024-r01.jpg",
+        "sha256": "278514427d09b86008d1bca3ce4c7f382cfef084d4c15404a08ca499334d632e",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images); 'KI-Illustration' label added with Pillow",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-30T06:59:31+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "verkehr-skigebiete-ansturm-volle-parkplaetze": {
+        "path": "media/verkehr-skigebiete-ansturm-volle-parkplaetze-1024-r01.jpg",
+        "sha256": "702380ed35b8fad4c003b0ee8d434f8e3d4790061e7aadd6cfd234f30db824b7",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images); 'KI-Illustration' label added with Pillow",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-30T06:59:31+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-pro-kuba-kundgebungen-lausanne-bern": {
+        "path": "media/politik-pro-kuba-kundgebungen-lausanne-bern-1024-r01.jpg",
+        "sha256": "3403d5e47aabf24fc14de2febff2084c543084cf3c4170147d3d28310c5c7187",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images); 'KI-Illustration' label added with Pillow",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-30T06:59:31+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "politik-freiburg-abgewaehlter-staatsrat-demierre-kritik": {
+        "path": "media/politik-freiburg-abgewaehlter-staatsrat-demierre-kritik-1024-r01.jpg",
+        "sha256": "cc89e727a271f162cf7b3b74ead786f71317526d5c5b7540610c8ec8ee41800d",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images); 'KI-Illustration' label added with Pillow",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-30T06:59:31+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-schneisingen-rechenzentrum-grundwasserschutz": {
+        "path": "media/wirtschaft-schneisingen-rechenzentrum-grundwasserschutz-1024-r01.jpg",
+        "sha256": "2cfe03ada694aeac4d57d7ea4587feedbc400ddb07fcfc22ed961b8ab57421ec",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images); 'KI-Illustration' label added with Pillow",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-30T06:59:31+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-ey-boersenranking-schweizer-konzerne-top-100": {
+        "path": "media/wirtschaft-ey-boersenranking-schweizer-konzerne-top-100-1024-r01.jpg",
+        "sha256": "63cfe8bcc32a0558fe81648bd38d508a12c4a90323dbde019fd24d4455f9aaec",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images); 'KI-Illustration' label added with Pillow",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-30T06:59:31+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "wirtschaft-flughafen-bern-comeback-passagiere": {
+        "path": "media/wirtschaft-flughafen-bern-comeback-passagiere-1024-r01.jpg",
+        "sha256": "4039c282eb0e72ae35d722a3e8a37cac3d42a8822ba56d669d65ac5605f478dc",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images); 'KI-Illustration' label added with Pillow",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-30T06:59:31+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "regionen-baeretswil-waldarbeiter-toedlicher-unfall": {
+        "path": "media/regionen-baeretswil-waldarbeiter-toedlicher-unfall-1024-r01.jpg",
+        "sha256": "94ea05d2185168b63233ada54c348a71371197f7ed48a8e711f68e6d9e288442",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images); 'KI-Illustration' label added with Pillow",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-30T06:59:31+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-spengler-cup-selects-ueberrollen-mannheim-halbfinal-tigers": {
+        "path": "media/sport-spengler-cup-selects-ueberrollen-mannheim-halbfinal-tigers-1024-r01.jpg",
+        "sha256": "2212760cf3830b7126ca94ad4c9bebe555456aff19d62345489b3282e3731194",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images); 'KI-Illustration' label added with Pillow",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-30T06:59:31+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-vierschanzentournee-oberstdorf-deschwanden-rang-vier": {
+        "path": "media/sport-vierschanzentournee-oberstdorf-deschwanden-rang-vier-1024-r01.jpg",
+        "sha256": "e060178f21f12fc600d130eeba5b83c328799c158f4d4bc005ef2e82ce2de27a",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images); 'KI-Illustration' label added with Pillow",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-30T06:59:31+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      },
+      "sport-u20-wm-schweiz-niederlage-tschechien": {
+        "path": "media/sport-u20-wm-schweiz-niederlage-tschechien-1024-r01.jpg",
+        "sha256": "8a94cbe3a2ebbbb8f1bb8aceb2aca57ff412cbb42451d3c9482de5a2ff52088d",
+        "generator": "Grok Bot GenerateImage (text-only prompt, no reference images); 'KI-Illustration' label added with Pillow",
+        "model": "undisclosed",
+        "model_note": "the GenerateImage tool does not expose the underlying model name",
+        "license": "AI-generated for Front News; no third-party rights claimed",
+        "created_at": "2026-12-30T06:59:31+01:00",
+        "credit": "Front News",
+        "image_rights": "ai_generated_own"
+      }
+    },
+    "content_hash": "sha256:86920459803497d33cfad565f79bff90f935460b60108d7af3f5deef586d5f67"
+  }
+}
